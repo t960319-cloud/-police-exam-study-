@@ -5,7 +5,9 @@ import {validateLegalEvent,applyLegalEvents} from '../lib/legal-updates.ts';
 const events=JSON.parse(fs.readFileSync(new URL('../lib/curated-updates.json',import.meta.url),'utf8'));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
-const ALL_QUESTIONS=[...QUESTIONS,...papers.flatMap(p=>p.questions)],ALL_ESSAYS=[...ESSAYS,...papers.flatMap(p=>p.essays)];
+const nextEvidence=JSON.parse(fs.readFileSync(new URL('../docs/legal-evidence-2026-11-29-next60.json',import.meta.url),'utf8'));
+const previousQuestions=new Map(nextEvidence.previousQuestionSnapshots.map(q=>[q.id,q]));
+const ALL_QUESTIONS=[...QUESTIONS,...papers.flatMap(p=>p.questions)].map(q=>previousQuestions.get(q.id)??q),ALL_ESSAYS=[...ESSAYS,...papers.flatMap(p=>p.essays)];
 const ids=new Set([...ALL_QUESTIONS,...ALL_ESSAYS,...LAWS].map(x=>x.id));
 const eventIds=new Set();let previous=0;
 for(const e of events){
@@ -16,7 +18,7 @@ for(const e of events){
 const event=events.find(e=>e.eventId==='legal-correction-20261110-thirdparty-12');assert(event);
 // Keep the previous batch assertions on their historical event snapshot.
 // The new batch has its own source hashes, grading invariants and current counts below.
-const historicalEvents=events.filter(e=>!e.eventId.startsWith('legal-review-20261126-verify60-'));
+const historicalEvents=events.filter(e=>!e.eventId.startsWith('legal-review-20261126-verify60-')&&!e.eventId.startsWith('legal-review-20261129-next60-'));
 const result=applyLegalEvents(ALL_QUESTIONS,ALL_ESSAYS,historicalEvents,LAWS);
 const corrected=result.questions.find(q=>q.id==='scene114-12');assert(corrected);
 assert(corrected.options[1].correction.includes('警察分局長'));assert(corrected.options[2].correction.includes('1次'));
@@ -724,3 +726,4 @@ console.log('Fifty key-only supplements, preserved audit history, technical limi
 }
 console.log('All remaining 42 comparisons completed, 168 options, original special grading and explicit version gaps passed.');
 await import('./check-verified60.mjs');
+await import('./check-next60.mjs');

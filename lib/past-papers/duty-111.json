@@ -1073,26 +1073,26 @@
       "options": [
         {
           "text": "1 車 2 人汽車巡邏，僅由帶班者攜帶 1 台無線電，負責通訊，駕駛者無須攜帶，專心負責駕駛",
-          "explanation": "不能只讓帶班者攜一台而完全免除駕駛者的通訊裝備。",
-          "correction": "依裝備規定及編組各自備妥無線電。",
+          "explanation": "113裝備規定第3點第1款列巡邏應攜無線電手攜機等，但未逐字列出「一車二人每人各一台」的數量。本題A依原官方答案屬錯誤，不能僅用新清單宣稱完整查清個別台數。",
+          "correction": "保留原判讀；各員攜行及台數應核一般巡邏與通訊裝備規定，不從清單自行推算。",
           "trueStatement": false
         },
         {
           "text": "夜間（18 時之後）機車巡邏由分局長視天候及治安狀況決定是否穿防彈衣",
-          "explanation": "原巡邏規定的夜間機巡防護要求，不是單純由分局長視天候任意決定。",
-          "correction": "依現行機車巡邏防護裝備規定穿戴。",
+          "explanation": "113裝備規定第3點第3款區分日勤6至18時由主管長官視天候治安律定，夜勤及深夜勤均應穿著防彈衣。B把日勤裁量移到夜間，與新全文不符。",
+          "correction": "機巡夜勤及深夜勤均穿防彈衣；日勤才依規定由主管長官律定。",
           "trueStatement": false
         },
         {
           "text": "2 人 2 車機車巡邏，由第 2 車（後方）負責帶班指揮及巡邏簽章表簽章事宜",
-          "explanation": "原題兩車機巡的帶班指揮與巡簽由第1車負責，非第2車。",
-          "correction": "第2車改為第1車。",
+          "explanation": "原題C依官方給分錯誤。新113巡簽程序只明列兩部機車一前一後保持安全距離，前後得不定時互換；到點後分任警戒及巡簽，完成後帶班先上機車，另員警戒。不能據此永久固定後車帶班或把舊第一車口訣當新全文。",
+          "correction": "按具體勤務律定帶班，前後位置與巡簽分工分別處理；111原版固定車序條文仍待補。",
           "trueStatement": false
         },
         {
           "text": "汽車巡邏期間，下車值勤時，是否配戴防彈頭盔，授權由帶班人員視治安狀況決定",
-          "explanation": "本項為當年官方答案：汽巡下車是否配戴防彈頭盔由帶班人員依治安狀況判斷。",
-          "correction": "無須依原題修正；現行防護裝備作業規定仍須核對。",
+          "explanation": "113裝備規定第3點第2款第2目明定汽巡下車由帶班人員視治安狀況決定戴防彈頭盔、勤務帽及攜帶相關裝備，直接支持D。車內外防彈衣仍均應穿。",
+          "correction": "保留D；頭盔裁量不等於車內外防彈衣也可免穿。",
           "trueStatement": true
         }
       ],
@@ -1108,10 +1108,36 @@
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
         "status": "review",
-        "note": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
-        "sources": []
+        "law": "臺灣警察專科學校・警力數編配及應勤裝備攜行規定113.1.1生效公告；臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點；臺灣警察專科學校・警力數編配及應勤裝備攜行規定總說明與逐點說明；臺灣警察專科學校113.4.29函轉警政署113.4.26修正巡邏簽章程序；臺灣警察專科學校・113.4.26執行巡邏簽章作業程序完整2頁",
+        "checkedAt": "2026-11-29",
+        "note": "新增113.1.1生效完整10點裝備規定及逐點說明，補強B、D現行對照；又新增113.4.26巡簽完整2頁及函轉原件，釐清兩車前後可互換、巡簽警戒分工與上車順序。這些來源未完整交代111年一般巡邏規定與每人無線電台數，故仍保留待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
+        "newRule": "汽巡下車頭盔由帶班判斷；機巡夜勤防彈衣應穿，兩車巡簽另看113新版程序。",
+        "sources": [
+          {
+            "title": "臺灣警察專科學校・警力數編配及應勤裝備攜行規定113.1.1生效公告",
+            "url": "https://admin.tpa.edu.tw/p/405-1015-8349%2Cc967.php?Lang=zh-tw"
+          },
+          {
+            "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+          },
+          {
+            "title": "臺灣警察專科學校・警力數編配及應勤裝備攜行規定總說明與逐點說明",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZFZMdEt2QXlrT3ROMjlTZU5JcEozNEUvZnBwNmZOYlNjNGpQckUxVXNxblhmNG4wa25jamxTUEZ3YU5HZUJZTmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno3T2RhY0YrWUEvVWQ3ZEE5S010c3pHTG5pT29QbzNoSjNjT3lvZ0hkK01WOWNPcTdPMVdQd2xhTXVML0FnY3Bqdm8wQzMvS1dvVG95NXZ6TEF0ellNSGtmZEIyT3NCUVpWYkdsMUJWMHBDeEtWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+          },
+          {
+            "title": "臺灣警察專科學校113.4.29函轉警政署113.4.26修正巡邏簽章程序",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiMXpHN04rV1NnRWhDQVh5Y29QV2pYUzhMaGFDTFM5RHIyR0luOCtnY1BhRjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRjYUtMaUZDeHJRVmVUVW1LbWw1VWtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+          },
+          {
+            "title": "臺灣警察專科學校・113.4.26執行巡邏簽章作業程序完整2頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+          }
+        ],
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "本項為當年官方答案：汽巡下車是否配戴防彈頭盔由帶班人員依治安狀況判斷。",
+      "takeaway": "汽巡下車頭盔由帶班判斷；機巡夜勤防彈衣應穿，兩車巡簽另看113新版程序。",
       "sources": [
         {
           "title": "考選部111年內軌四等警察勤務概要原卷",
@@ -1124,8 +1150,29 @@
         {
           "title": "考選部最終答案及更正清冊",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        },
+        {
+          "title": "臺灣警察專科學校・警力數編配及應勤裝備攜行規定113.1.1生效公告",
+          "url": "https://admin.tpa.edu.tw/p/405-1015-8349%2Cc967.php?Lang=zh-tw"
+        },
+        {
+          "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+        },
+        {
+          "title": "臺灣警察專科學校・警力數編配及應勤裝備攜行規定總說明與逐點說明",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZFZMdEt2QXlrT3ROMjlTZU5JcEozNEUvZnBwNmZOYlNjNGpQckUxVXNxblhmNG4wa25jamxTUEZ3YU5HZUJZTmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno3T2RhY0YrWUEvVWQ3ZEE5S010c3pHTG5pT29QbzNoSjNjT3lvZ0hkK01WOWNPcTdPMVdQd2xhTXVML0FnY3Bqdm8wQzMvS1dvVG95NXZ6TEF0ellNSGtmZEIyT3NCUVpWYkdsMUJWMHBDeEtWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+        },
+        {
+          "title": "臺灣警察專科學校113.4.29函轉警政署113.4.26修正巡邏簽章程序",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiMXpHN04rV1NnRWhDQVh5Y29QV2pYUzhMaGFDTFM5RHIyR0luOCtnY1BhRjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRjYUtMaUZDeHJRVmVUVW1LbWw1VWtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+        },
+        {
+          "title": "臺灣警察專科學校・113.4.26執行巡邏簽章作業程序完整2頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
         }
-      ]
+      ],
+      "currentAnswer": "保留官方答案D。新取得113.1.1生效裝備規定第3點，汽巡下車時由帶班人員視治安狀況決定戴防彈頭盔；機巡夜勤及深夜勤均應穿防彈衣。113.4.26巡簽程序另規範兩部機車一前一後、前後得不定時互換，不能把原題C的固定第一／第二車敘述無條件當成今日全程規則。"
     },
     {
       "id": "duty111_16",
@@ -1408,26 +1455,26 @@
       "options": [
         {
           "text": "巡邏區（線）至少每年定期檢討 1 次",
-          "explanation": "原題巡邏區線定期檢討並非僅每年一次。",
-          "correction": "依巡簽與巡邏規定所定檢討週期辦理；現行全文待核。",
+          "explanation": "臺中細則第17條對巡邏計畫表與區線圖明定至少每半年檢討一次，不能只記每年一次。但這是地方規則佐證，尚非完整全國要點核驗。",
+          "correction": "本題A依原官方答案錯誤；現行全國及各地方檢討義務應分別核對，不用每年一次作統一標準。",
           "trueStatement": false
         },
         {
           "text": "設置巡邏箱位置，應注意適當性與明顯性，以供巡簽",
-          "explanation": "設置位置須兼顧巡簽安全與隱密，不是以讓所有人明顯看見為要求。",
-          "correction": "明顯性改為依規定兼顧安全及隱密。",
+          "explanation": "113巡簽程序要求到點下車前注意安全、下車後巡視周邊、分任警戒及巡簽，可證明安全考量；但其全文沒有直接列巡邏箱位置應注意「隱密性」的原句，不能由此硬補。",
+          "correction": "保留原題B錯誤判讀；箱位的適當、安全、隱密等精確用語及例外仍待設置要點全文。",
           "trueStatement": false
         },
         {
           "text": "規劃員警巡簽巡邏箱時，應於巡邏箱設置處周遭適當範圍，實施重點守望勤務 15 分鐘",
-          "explanation": "不得把所有巡邏箱附近守望一律定為15分鐘。",
-          "correction": "按原規定守望時數及治安情勢安排，不以本項15分鐘作現行標準。",
+          "explanation": "臺中細則第16條載巡至要點應停留守望並簽到，113巡簽程序載巡視及警戒，二者均不能證明所有巡邏箱固定15分鐘。原題C仍不正確。",
+          "correction": "守望多久應依完整有效規定及勤務規劃；不把15分鐘或自行推估數字當全國標準。",
           "trueStatement": false
         },
         {
           "text": "治安要點及交通衝要處所是設置巡邏箱地點的選項之一",
-          "explanation": "治安要點及交通衝要處所是原規範設置巡邏箱的選項之一。",
-          "correction": "無須依原題修正。",
+          "explanation": "臺中細則第16條要求依地區特性、治安及交通等時空因素選定巡邏要點，與D的治安交通選點方向相符。全國要點中「交通衝要處所」的精確設置選項仍待完整原件核對。",
+          "correction": "保留官方D；地方規劃原則可輔助理解，但不宣稱已逐字核全國要點。",
           "trueStatement": true
         }
       ],
@@ -1443,10 +1490,27 @@
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
         "status": "review",
-        "note": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
-        "sources": []
+        "law": "臺中市政府主管法規系統・107.8.30勤務實施細則第16、17條；臺灣警察專科學校113.4.29函轉警政署113.4.26修正巡邏簽章程序；臺灣警察專科學校・113.4.26執行巡邏簽章作業程序完整2頁",
+        "checkedAt": "2026-11-29",
+        "note": "新增臺中官方完整細則及113巡簽程序，對照半年檢討與巡簽安全作法。臺中細則明定適用臺中市警察局，不能冒充全國統一要點；113巡簽程序雖將設置及巡簽巡邏箱實施要點列為依據，並未重印其全文，故全國週期、隱密性用語及守望分鐘數仍保留待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
+        "newRule": "巡邏區線檢討、巡邏箱設置、到點安全分工是三層規則；不要由一份巡簽SOP推定全部。",
+        "sources": [
+          {
+            "title": "臺中市政府主管法規系統・107.8.30勤務實施細則第16、17條",
+            "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+          },
+          {
+            "title": "臺灣警察專科學校113.4.29函轉警政署113.4.26修正巡邏簽章程序",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiMXpHN04rV1NnRWhDQVh5Y29QV2pYUzhMaGFDTFM5RHIyR0luOCtnY1BhRjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRjYUtMaUZDeHJRVmVUVW1LbWw1VWtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+          },
+          {
+            "title": "臺灣警察專科學校・113.4.26執行巡邏簽章作業程序完整2頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+          }
+        ]
       },
-      "takeaway": "治安要點及交通衝要處所是原規範設置巡邏箱的選項之一。",
+      "takeaway": "巡邏區線檢討、巡邏箱設置、到點安全分工是三層規則；不要由一份巡簽SOP推定全部。",
       "sources": [
         {
           "title": "考選部111年內軌四等警察勤務概要原卷",
@@ -1459,8 +1523,21 @@
         {
           "title": "考選部最終答案及更正清冊",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        },
+        {
+          "title": "臺中市政府主管法規系統・107.8.30勤務實施細則第16、17條",
+          "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+        },
+        {
+          "title": "臺灣警察專科學校113.4.29函轉警政署113.4.26修正巡邏簽章程序",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiMXpHN04rV1NnRWhDQVh5Y29QV2pYUzhMaGFDTFM5RHIyR0luOCtnY1BhRjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRjYUtMaUZDeHJRVmVUVW1LbWw1VWtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+        },
+        {
+          "title": "臺灣警察專科學校・113.4.26執行巡邏簽章作業程序完整2頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
         }
-      ]
+      ],
+      "currentAnswer": "保留官方答案D。新取得臺中勤務細則第16、17條，至少每半年檢討巡邏計畫與區線圖，並依地區治安交通狀況規劃；113.4.26完整巡簽程序則強調到點下車前後安全觀察、分任警戒及簽章。兩者增加週期與巡簽安全依據，仍欠全國「設置及巡簽巡邏箱實施要點」完整最新版，不能由地方細則或兩頁巡簽SOP補出全國位置及固定守望分鐘數。"
     },
     {
       "id": "duty111_21",

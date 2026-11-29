@@ -153,26 +153,26 @@
       "options": [
         {
           "text": "奉命以警備車解送人犯乙，由你單警開車載送乙，警員甲騎警用機車在後戒護",
-          "explanation": "單警駕車同時戒護人犯，後車機車同仁無法取代車內必要戒護；不能以如此配置概括滿足解送安全。",
-          "correction": "依人犯風險及解送規定配置駕駛、車內戒護與必要支援。",
+          "explanation": "A牽涉解送至少人數及同車戒護分工。第11條的備勤定義無法證明單警開車、另一人騎車跟隨即可符合完整解送規範。",
+          "correction": "依有效解送規定配置隨車戒護；不得以後方機車在場等同車內戒護。",
           "trueStatement": false
         },
         {
           "text": "排解糾紛應由值班處理，你和警員甲毋須介入",
-          "explanation": "備勤即供臨時派遣與事故應變，不能因值班職掌接報或排解糾紛即表示毋須支援。",
-          "correction": "改為依所長或值班派遣迅速支援、處理事故。",
+          "explanation": "B排解糾紛不能一律交值班。第11條第5款值班以通訊聯絡、傳令及受理報告為主，第6款備勤則供突發事件機動使用及臨時派遣。",
+          "correction": "由值班受理、通報並依指揮派遣適當警力處理。",
           "trueStatement": false
         },
         {
           "text": "保持機動，未奉派執勤時，應精神抖擻端坐備勤區，依規定不得整理文書簿冊",
-          "explanation": "備勤應保持機動，不是僵坐且一律不得整理文書；可否從事其他工作須不妨礙即時出勤。",
-          "correction": "改為於不妨礙備勤機動下依規定處理內部工作。",
+          "explanation": "C的不得整理文書及必須端坐，並非第11條第6款所定備勤內容；關鍵是機構內整裝待命、保持可立即機動。",
+          "correction": "在不影響整裝待命及受派能力前提下，依機關作業規定辦理。",
           "trueStatement": false
         },
         {
           "text": "以不配帶槍彈為原則，但突發事故受命機動出勤或臨時勤務之派遣，則依所服勤務性質配帶",
-          "explanation": "原題備勤以不配帶槍彈為原則，機動出勤或臨時受派時依實際勤務性質配帶。",
-          "correction": "無須修正；出勤前仍須落實槍彈、裝備檢查。",
+          "explanation": "D是原官方正答，但第23條僅規定裝備按需要配備及由警政署訂標準；現有巡簽SOP明指112.12.15專門裝備函，尚不能據此證實所有備勤不配槍原則及每種例外。",
+          "correction": "保留原題D，實勤按勤務性質及有效裝備、領槍規定，不概括套用不配槍。",
           "trueStatement": true
         }
       ],
@@ -188,10 +188,23 @@
       "answerStatus": "官方原卷及當年度答案已核；官方目錄未列本科更正",
       "amendment": {
         "status": "review",
-        "note": "備勤配槍及解送戒護細節須核當日有效攜行與解送SOP；不能由原題直接推論現行一切備勤均不配槍。 原卷及當年度官方答案已核；現行完整作業規定仍須以最新原件確認。",
-        "sources": []
+        "law": "全國法規資料庫・警察勤務條例第11、17、21、22、23條；內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
+        "checkedAt": "2026-11-29",
+        "note": "新增警察勤務條例第11條第6款及第23條，直接校正備勤定義與裝備授權層級；113.4.26巡簽完整SOP第5點又明引112.12.15應勤裝備函，可確認裝備另有專門規範，但不能倒推其未取得全文內容。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "備勤配槍及解送戒護細節須核當日有效攜行與解送SOP；不能由原題直接推論現行一切備勤均不配槍。 原卷及當年度官方答案已核；現行完整作業規定仍須以最新原件確認。",
+        "newRule": "備勤應能受派出勤，不能僵化為只能端坐；槍彈攜行須按當日勤務及有效專門規定。",
+        "sources": [
+          {
+            "title": "全國法規資料庫・警察勤務條例第11、17、21、22、23條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+          },
+          {
+            "title": "內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+          }
+        ]
       },
-      "takeaway": "原題備勤以不配帶槍彈為原則，機動出勤或臨時受派時依實際勤務性質配帶。",
+      "takeaway": "備勤應能受派出勤，不能僵化為只能端坐；槍彈攜行須按當日勤務及有效專門規定。",
       "sources": [
         {
           "title": "考選部・113年四等警察情境實務概要原卷",
@@ -200,8 +213,17 @@
         {
           "title": "考選部・113年本科標準答案（目錄未另列更正）",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0905&q=1"
+        },
+        {
+          "title": "全國法規資料庫・警察勤務條例第11、17、21、22、23條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+        },
+        {
+          "title": "內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
         }
-      ]
+      ],
+      "currentAnswer": "原官方答案D保留。備勤的法定內容是機構內整裝待命供機動使用；配槍與解送細節仍依專門有效規定。"
     },
     {
       "id": "scene113-04",

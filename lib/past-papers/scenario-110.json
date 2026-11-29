@@ -500,26 +500,26 @@
       "options": [
         {
           "text": "立即派員趕往現場，同時向上級報告，並視情況請求支援",
-          "explanation": "先派員、報告並視需要請求支援，符合重大事故快速反應。",
-          "correction": "本題無須修正。",
+          "explanation": "A的派員、必要救護支援及通報由事故處理辦法第9條第1項第2款及第4項支持；法定重大事故並須迅報警政署及通報運安會等。",
+          "correction": "依事故種類、傷亡及現場需求派遣並完成法定通報。",
           "trueStatement": true
         },
         {
           "text": "倘經初步了解為重大交通事故或 A1 交通事故，應立即通知刑事或鑑識人員支援現場蒐證",
-          "explanation": "重大或A1事故需要刑事、鑑識協助保全物證，不能只做交通表單。",
-          "correction": "依現場狀況及案件需要通知支援。",
+          "explanation": "B涉及何時應立即通知刑事或鑑識人員的具體內部分工。第9條可支持必要支援，但不能代替題示兩類事故一律啟動的完整SOP。",
+          "correction": "依重大／A1事故專門規定及現場蒐證需求通知，勿只憑一般通報條文宣稱完整已核。",
           "trueStatement": true
         },
         {
           "text": "你到現場發現負責事故處理的員警處理速度太慢，應立即指派專人接手處理",
-          "explanation": "不能僅因主觀認為慢，就無交接地任意更換承辦人；會破壞處理連貫與證據紀錄。",
-          "correction": "指揮官應掌握原因、督導協調，必要調整須明確交接。",
+          "explanation": "C只用主觀速度慢決定立即接手，忽略處理連續性。新取得警政署勤休修正說明明載重大與A1事故人員有連續性及無法取代性，但不是禁止任何有因、有交接的調整。",
+          "correction": "先查明延誤原因並調度支援；必要更換須保全紀錄、明確交接。",
           "trueStatement": false
         },
         {
           "text": "現場若有傷者待救援時，應立即通報消防機關救護傷患",
-          "explanation": "救護優先於一般測繪文書，應迅速通報消防並協助安全救援。",
-          "correction": "兼顧救護通道與現場證據保護。",
+          "explanation": "D由第9條第1項第3款直接支持迅速通報消防救護；不得等文書蒐證完成才救人。",
+          "correction": "迅速通報及協助救護，同時維持現場安全與證據保護。",
           "trueStatement": true
         }
       ],
@@ -536,15 +536,23 @@
       "answerStatus": "原卷、官方初答及最終更正已核",
       "amendment": {
         "status": "review",
-        "note": "安全救護、指揮協調及證據連續性是本題核心；題目指定重大事故指揮及鑑識支援SOP的最新完整原件仍待核對。",
+        "law": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條；警政署・警察機關輪班輪休人員勤休實施要點部分規定修正總說明及對照表（第5點說明二）",
+        "checkedAt": "2026-11-29",
+        "note": "新增警政署勤休實施要點修正對照表第5點說明二，明述A1未必是法定重大事故，仍須積極保全現場、勘察蒐證及移送，且處理人員有連續性及無法取代性；這是C不能只因「太慢」即替換的重要補證。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "安全救護、指揮協調及證據連續性是本題核心；題目指定重大事故指揮及鑑識支援SOP的最新完整原件仍待核對。",
+        "newRule": "重大事故指揮須兼顧救護、現場完整及處理連續；調整承辦須有原因及交接。",
         "sources": [
           {
-            "title": "道路交通事故處理辦法",
+            "title": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+          },
+          {
+            "title": "警政署・警察機關輪班輪休人員勤休實施要點部分規定修正總說明及對照表（第5點說明二）",
+            "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1399548925173567488&module=wg034&type=s"
           }
         ]
       },
-      "takeaway": "不能僅因主觀認為慢，就無交接地任意更換承辦人；會破壞處理連貫與證據紀錄。",
+      "takeaway": "重大事故指揮須兼顧救護、現場完整及處理連續；調整承辦須有原因及交接。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察情境實務概要原卷",
@@ -559,10 +567,15 @@
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=110070&c=601&s=1205&q=1"
         },
         {
-          "title": "道路交通事故處理辦法",
+          "title": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+        },
+        {
+          "title": "警政署・警察機關輪班輪休人員勤休實施要點部分規定修正總說明及對照表（第5點說明二）",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1399548925173567488&module=wg034&type=s"
         }
-      ]
+      ],
+      "currentAnswer": "原官方答案C保留。第9條直接支持派員、救護及通報；新取得勤休修正說明又明載重大或A1事故處理的連續性及無法取代性，但尚未補齊刑事／鑑識支援SOP。"
     },
     {
       "id": "scene110-08",
@@ -1646,26 +1659,26 @@
       "options": [
         {
           "text": "測量甲車之煞車痕長度",
-          "explanation": "煞車痕長度結合路面摩擦等資料，可供專業分析估速。",
-          "correction": "不能只以長度單一數字不經計算就斷言車速。",
+          "explanation": "A可提供客觀估速線索，但2006手冊Appendix I公式還需要拖曳係數等假設，煞痕長度本身不能涵蓋碰撞後殘餘能量、道路坡度及煞車系統差異。",
+          "correction": "量測煞痕並保存路面條件，交由合格重建分析；不可只憑長度直接宣稱事故前精確速度。",
           "trueStatement": true
         },
         {
           "text": "調閱事故路口之監視器",
-          "explanation": "監視影像若有可靠時間與距離尺度，可分析車速。",
-          "correction": "應保存原檔、影格及現場尺度，避免只看視覺快慢。",
+          "explanation": "B原始連續影像可配合已知距離及時間差重建運動；事故處理辦法第10條第1項第6款明列合法監視器及行車紀錄證據。時間戳與畫面比例仍須校驗。",
+          "correction": "保存原檔、影格率與時間資訊，確認距離及視角後估速。",
           "trueStatement": true
         },
         {
           "text": "測繪乙之機車倒地位置",
-          "explanation": "倒地位置與碰撞、滑移跡證可配合重建事故。",
-          "correction": "須合併車損及其他物證，不能單憑倒地點得精確速度。",
+          "explanation": "C的倒地最終位置是事故第10條第1項第4、5款調查資料之一；NASS CDS的Damage and Trajectory明列撞擊點、最終靜止位置、車損及摩擦等資料合用，故它有重建價值但不能單獨決定甲車速度。",
+          "correction": "測繪倒地點並連結撞擊點、移動軌跡、車損及路面條件。",
           "trueStatement": true
         },
         {
           "text": "製作甲與目擊證人筆錄",
-          "explanation": "原卷答案D：雙方互異或概括的陳述，不能單獨有效釐清實際車速。",
-          "correction": "陳述仍是證據線索，應與影像、痕跡及專業分析交互驗證，非一概無證據價值。",
+          "explanation": "D兩人對速度的概括陳述不足獨立解決矛盾，但第10條第2項仍要求詢問當事人證人並記錄；證人的距離、觀察時間或錄影來源可能再提供可驗證線索。",
+          "correction": "照實製作筆錄、追問觀察基礎，並與客觀跡證相互比對；不得刪成無須詢問。",
           "trueStatement": false
         }
       ],
@@ -1682,19 +1695,19 @@
       "answerStatus": "原卷、官方初答及最終更正已核",
       "amendment": {
         "status": "review",
-        "note": "本題官方D針對原情境的陳述不足以有效釐清車速。不是宣告人證完全無證據價值；精確估速仍須原始影像、跡證及專業重建，現場SOP最新原件待核。",
+        "law": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條",
+        "checkedAt": "2026-11-29",
+        "note": "新增NHTSA官方託管2006 Colorado手冊Appendix I及2011 NASS CDS重建章節，明確補出煞痕需摩擦／拖曳係數、終止位置要與撞擊點及車損合用的限制；兩份是歷史美國技術文獻，不是臺灣現行SOP或本案鑑定結果。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "本題官方D針對原情境的陳述不足以有效釐清車速。不是宣告人證完全無證據價值；精確估速仍須原始影像、跡證及專業重建，現場SOP最新原件待核。",
+        "newRule": "煞痕、原始影像、碰撞與最終位置可互相校驗；不能由倒地點或一句「很快」單獨算出精確車速。",
         "sources": [
           {
-            "title": "道路交通事故處理辦法",
+            "title": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
-          },
-          {
-            "title": "刑事訴訟法",
-            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
           }
         ]
       },
-      "takeaway": "原卷答案D：雙方互異或概括的陳述，不能單獨有效釐清實際車速。",
+      "takeaway": "煞痕、原始影像、碰撞與最終位置可互相校驗；不能由倒地點或一句「很快」單獨算出精確車速。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察情境實務概要原卷",
@@ -1709,14 +1722,23 @@
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=110070&c=601&s=1205&q=1"
         },
         {
-          "title": "道路交通事故處理辦法",
+          "title": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
         },
         {
           "title": "刑事訴訟法",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+        },
+        {
+          "title": "NHTSA官方託管・Colorado Investigating Officer’s Traffic Accident Reporting Manual（2006版，Appendix I）",
+          "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/co_accident_reporting_manual_0706_rev42106_sub3_29_09.pdf"
+        },
+        {
+          "title": "NHTSA・2011 NASS CDS Coding and Editing Manual（Damage and Trajectory / Impact Speed）",
+          "url": "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf"
         }
-      ]
+      ],
+      "currentAnswer": "原官方答案D保留。D是在本題雙方陳述矛盾且欠具體測量的情況下較難獨立有效釐清，並非筆錄沒有證據價值。"
     }
   ],
   "essays": [

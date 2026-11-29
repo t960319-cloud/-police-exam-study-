@@ -1,0 +1,62 @@
+追加60題選擇法源／適用版本查證：forensics
+查核日2026-11-29（Asia/Taipei）。原件擷取時間保留實際UTC，前次成功存本重用不冒稱重新請求；HTTP200仍核對實際文件。以下為實讀節錄或明示核讀摘記，資料種類與版本見逐題註記。
+
+【NIJ測繪：移動前畫圖與原始紀錄】
+https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf
+pp18、27：先照相，再於物件移動或破壞前製作草圖；可依案件製作周圍、量測、物證位置等不同圖。離場後不得直接改動原始草圖；原始版本須保存。
+
+【NIJ血跡乾燥及包裝】
+https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf
+pp44–45：避免過熱與塑膠封裝；濕物自然乾燥。原句：Never expose it to heat, such as from a blow dryer. 分件乾燥，保留承接紙及掉落微物。
+
+【NIJ微物、爆裂物及文書】
+https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf
+p86：膠帶採集相對真空法較能保留最近沉積之微物。p56：爆裂物證據須先聯繫專業人員。pp57–60：避免破壞文書污跡，記錄並保存原包材。
+
+【刑警辦事細則114.11.5】
+https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0010042
+第9條理化科掌理槍彈、化學、微物、文書、影音、測謊及痕跡等鑑識；第11條生物科掌理現場生物跡證採證、鑑定、比對及建檔；第27條為偵查大隊職掌，未在此逐一列第五大隊股級收件表。
+
+【新北刑事鑑識中心地方能量】
+https://www.police.ntpc.gov.tw/cp-3331-4872-1.html
+組織編制第二股辦理空氣槍鑑定、痕跡與刀械鑑驗等；工作概況列空氣槍鑑定與槍彈及刀械初篩與鑑驗。本頁標示114.1.16更新，不以頁尾112.7.31當本文修法日。
+
+【刑事訴訟法鑑定許可】
+https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001
+第204至204之2條：因鑑定必要之侵入處分須經許可，許可書記載標的、鑑定事項、鑑定人及期間；執行時出示許可書及身分文件。第204之3另定拒絕時處理。
+
+【115偵查手冊明確轉介專門規則】
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+第67點勘察可依現場、案情、裝備與警力彈性調整。第69點把搜索扣押、檢察官現地勘驗與鑑定許可分開。第72點另指刑事鑑識手冊及刑案現場數位證物蒐證手冊，不能把本件偵查手冊冒作兩本專門手冊。
+
+【ETSI通知承載例外】
+https://www.etsi.org/deliver/etsi_es/201600_201699/201671/03.02.01_60/es_201671v030201p.pdf
+V3.2.1 §5.1.0容許部分HI1資訊（如故障通報）用HI2機制送向執法機關；§7.2列啟用、停用、修改及例外情形通知；§8.1.0列HI1 type of information (notifications and alarms)。
+
+【SWGDE原生格式與受限擷取】
+https://www.swgde.org/documents/published-complete-listing/18-v-001-2-0/
+§§4.2.4、4.3.2–4.3.3.1：建立並核驗工作副本；優先原生格式。只有受限情境才擷取播放器輸出，須維持影格率、影格數、解析度及比例並記錄限制；非原生格式可能失去時間資訊。
+
+【SWGDE影格計時】
+https://www.swgde.org/documents/published-complete-listing/19-v-005-swgde-best-practice-for-frame-timing-analysis-of-video-stored-in-iso-base-media-file-formats/
+§§3–6：私有格式可能使播放器誤報影格率；影格計時不應使用轉碼或螢幕擷取檔。ISO媒體stts記樣本時長，ctts處理解碼與呈現時間差；不可預設所有影格等時。
+
+【Google原廠GSA語法】
+https://www.google.com/support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/request_format.html
+產品Request Format分列site網域／目錄限制、filetype MIME類型、OR聯集、intitle一個詞位於標題及allintitle所有詞位於標題；此為Google Search Appliance產品文件，不是現行Google Web所有語法保證。
+
+【Google Web進階表單】
+https://www.google.com/advanced_search?hl=en
+實讀表單分列site or domain、file type、terms appearing；最後一欄有in the title of the page。它證明標題限制用途，不能單獨證明全部文字操作符的即時行為。
+
+【Lee型態與位置非簡單互斥】
+https://www.avensonline.org/fulltextarticles/JFI-2330-0396-01-0004.html
+原文pattern列印痕、壓痕、條痕、裂痕與沉積，例有家具配置圖樣；conditional則列屍體狀態及物證精確位置。直接接觸形成物質交換的定義列於transfer，而非pattern的唯一條件。
+
+【NIST型態形成與誤配限制】
+https://www.nist.gov/news-events/news/2018/02/how-good-match-it-putting-statistics-forensic-firearms-identification
+槍管在彈頭留下條痕，彈底與機件接觸留下壓痕；不同槍也可能有相近刻痕。原文稱槍彈、指紋等為pattern evidence，並強調量化相似與錯誤機率的限制。
+
+【UNODC連結分析明列地點】
+https://unodc.org/documents/organized-crime/Law-Enforcement/SOCTA_Handbook.pdf
+Network analysis直接說圖形軟體展示links between individuals, locations, events and organizations；同章說明角色、控制層級、內外關係及情報缺口用途，不能用D推成永遠排除地點。

@@ -7,10 +7,12 @@ import {needsLegalReview} from '../lib/study-priorities.ts';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'));
 const evidence=read('../docs/legal-evidence-2026-11-26-verify60.json');
-const events=read('../lib/curated-updates.json');
+const events=read('../lib/curated-updates.json').filter(e=>!e.eventId.startsWith('legal-review-20261129-next60-'));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
-const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)],essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
+const nextEvidence=read('../docs/legal-evidence-2026-11-29-next60.json');
+const previousQuestions=new Map(nextEvidence.previousQuestionSnapshots.map(q=>[q.id,q]));
+const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)].map(q=>previousQuestions.get(q.id)??q),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
 const result=applyLegalEvents(raw.questions,raw.essays,events,raw.laws);
 const allIds=new Set([...raw.questions,...raw.essays,...raw.laws].map(q=>q.id));
 const canonical=value=>JSON.stringify(value,(_key,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);

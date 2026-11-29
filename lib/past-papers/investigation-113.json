@@ -491,26 +491,26 @@
       "options": [
         {
           "text": "肇事逃逸車輛之引擎蓋溫度",
-          "explanation": "引擎蓋溫度會隨時間與環境改變，103版第16點把溫度列易逝跡證；它不是題幹所說直接碰觸形成的外觀印痕例子。",
-          "correction": "記錄溫度與量測條件並注意時效；不能由熱度一項精確推定駕駛、行車時間或犯人。",
+          "explanation": "Lee將引擎溫度列transient易逝資訊；溫度本身未描述印痕或配置圖樣。分類仍可隨問題交疊，例如溫度影響事件重建。",
+          "correction": "量測並記錄時間、環境與方法；不能由單一熱度精確反推肇事時間或人員。",
           "trueStatement": false
         },
         {
           "text": "殺人案被害人屍體陳屍位置",
-          "explanation": "B為原官方答案；然而陳屍位置首先是位置與現場情況線索。114官方型態性跡證報告列鞋印、工具痕、輪胎印、血跡型態等，不能由B反推任何屍體位置都是直接接觸印痕。",
-          "correction": "保留B計分並明列分類疑義；屍體上的壓痕、血跡形態等可另作型態分析，但須有具體痕跡，不以位置名稱取代。",
+          "explanation": "Lee把身體狀態、物證確切位置列conditional，另在pattern列家具配置圖樣，顯示位置資訊可能有不同分析功能。B只說陳屍位置，欠缺具體圖樣及命題分類。",
+          "correction": "保留B給分與待核。若分析屍體姿態、接觸壓痕或血跡配置，須具體描述資料及推論，不能以答案鍵補出不存在的痕跡。",
           "trueStatement": true
         },
         {
           "text": "性侵害案犯罪嫌疑人殘留於杯口緣之唾液",
-          "explanation": "杯緣唾液是可採取的生物跡證，103版第62點第3款規定轉移瓶口斑跡送驗；題示著重留下的物質，未描述可分析的接觸外觀圖樣。",
-          "correction": "以合法生物採證與比對處理；若另有唇印或其他形態，另按其外觀證據評估，不能把全部唾液直接改稱型態性。",
+          "explanation": "Lee把身體接觸造成的體液等列transfer；杯緣唾液首先是轉移生物物質。題目未說另有可分析唇印或沉積形態。",
+          "correction": "依生物跡證採集、保存與比對；若另有圖樣再分析，不能將所有唾液自動改稱型態性。",
           "trueStatement": false
         },
         {
           "text": "強盜案犯罪嫌疑人遺留於現場之手機",
-          "explanation": "遺留手機可連結人員與現場，也可能含數位、指紋及生物跡證；僅有手機一物不等於已描述某種碰觸印痕。",
-          "correction": "分別保全裝置、數位資料與表面跡證，依具體證據說明關聯，不能因可關連嫌犯就直接認為型態性。",
+          "explanation": "Lee將遺留個人物品與現場的人員連結列associative；手機亦可含數位、指紋與生物資料，但遺留物名稱本身不等於某一具體型態。",
+          "correction": "保全裝置、數位及表面物證，逐項說明關連及形態，避免在分類前先認定持有人即犯嫌。",
           "trueStatement": false
         }
       ],
@@ -529,27 +529,19 @@
       "answerStatus": "官方最終答案已核",
       "amendment": {
         "status": "review",
-        "law": "新北市政府警察局112年〈玻璃毀損案偵查與鑑識之研究〉；基隆市警察局114.10.20赴美現場重建研習報告・第21—23頁（web工具實讀）；法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史完整原文）・第16、62點",
-        "checkedAt": "2026-11-23",
-        "note": "已讀新北112官方型態性研究及114官方研習報告型態性跡證章節，與原題文字存在分類疑義；未取得命題教材或正式更正，不改原B及全部給分，仍待核。 核讀日2026-11-23（Asia/Taipei）；已核範圍限所引內容，不以網頁更新或本次查核日當修法日，保留原題及全部官方給分。 本輪補齊A～D逐項說明，保留原題、原選項及官方初始與最終給分；補充詳解與已核範圍分開，查核日不是修法日。",
-        "oldRule": "原資料僅為官方答案對照與短考點，完整A～D逐項詳解及適用依據未齊。",
-        "newRule": "型態、位置情況、物質轉移與關連功能分開；保留B給分，不以答案鍵消除題幹分類疑義。",
+        "law": "考選部・113年官方原卷",
+        "checkedAt": "2026-11-29",
+        "note": "本輪新增作者分類全文及NIST槍彈型態形成原理，修正把pattern限縮為接觸印痕的說法。Lee明列furniture position patterns，也顯示不能以「位置」二字直接否定所有pattern。 保留原題、原選項及官方初始／最終給分；下述新證據只更新詳解與已核範圍。2026-11-29為本次複核日，原件取得時間另列且不改寫。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已讀新北112官方型態性研究及114官方研習報告型態性跡證章節，與原題文字存在分類疑義；未取得命題教材或正式更正，不改原B及全部給分，仍待核。 核讀日2026-11-23（Asia/Taipei）；已核範圍限所引內容，不以網頁更新或本次查核日當修法日，保留原題及全部官方給分。 本輪補齊A～D逐項說明，保留原題、原選項及官方初始與最終給分；補充詳解與已核範圍分開，查核日不是修法日。",
+        "newRule": "區分時間易逝、情況位置、轉移物質與可分析圖樣。分類依待證問題可以交疊；不能把所有位置一律排除型態，也不能由官方答案反推任一陳屍位置都是型態物證。",
         "sources": [
           {
-            "title": "新北市政府警察局112年〈玻璃毀損案偵查與鑑識之研究〉",
-            "url": "https://www.rde.ntpc.gov.tw/userfiles/1160700/files/2_%E7%8E%BB%E7%92%83%E6%AF%80%E6%90%8D%E6%A1%88%E5%81%B5%E6%9F%A5%E8%88%87%E9%91%91%E8%AD%98%E4%B9%8B%E7%A0%94%E7%A9%B6.pdf"
-          },
-          {
-            "title": "基隆市警察局114.10.20赴美現場重建研習報告・第21—23頁（web工具實讀）",
-            "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01704/f1762227400945.pdf"
-          },
-          {
-            "title": "法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史完整原文）・第16、62點",
-            "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true"
+            "title": "考選部・113年官方原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=113060&q=1&s=1105&t=Q"
           }
         ]
       },
-      "takeaway": "型態、位置情況、物質轉移與關連功能分開；保留B給分，不以答案鍵消除題幹分類疑義。",
+      "takeaway": "區分時間易逝、情況位置、轉移物質與可分析圖樣。分類依待證問題可以交疊；不能把所有位置一律排除型態，也不能由官方答案反推任一陳屍位置都是型態物證。",
       "sources": [
         {
           "title": "考選部・113年官方原卷",
@@ -574,9 +566,17 @@
         {
           "title": "法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史完整原文）・第16、62點",
           "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true"
+        },
+        {
+          "title": "Lee／Pagliaro（2013）Forensic Evidence and Crime Scene Investigation：作者原文分類",
+          "url": "https://www.avensonline.org/fulltextarticles/JFI-2330-0396-01-0004.html"
+        },
+        {
+          "title": "NIST（2018）：How Good a Match is It? Forensic Firearms Identification",
+          "url": "https://www.nist.gov/news-events/news/2018/02/how-good-match-it-putting-statistics-forensic-firearms-identification"
         }
       ],
-      "currentAnswer": "原官方答案B保留，但本輪發現題幹用語與分類有待釐清：官方研究把鞋印、指紋、工具痕及血跡噴濺等外觀型態稱型態性；單獨陳屍位置並未直接等於接觸痕跡。未取得命題原分類，不指定新的現行單選答案。"
+      "currentAnswer": "官方B保留。新增Lee／Pagliaro原文顯示型態包含印痕、裂痕、沉積與配置圖樣，範圍不限直接碰觸；但「單獨陳屍位置」仍不足自行消除本題分類疑義。"
     },
     {
       "id": "investigation113_07",
@@ -4520,26 +4520,26 @@
       "options": [
         {
           "text": "社會知名人士",
-          "explanation": "監察院引107年警察注意事項第5點把社會知名人士列為得單一指認情形；現行官方指認文章也列社會（地區）知名人士。",
-          "correction": "知名度例外仍應確認指認人確實具有足以辨認的客觀記憶，避免誘導並完整記錄。",
+          "explanation": "社會或地區知名人士的外貌辨識可能已有獨立基礎，官方列為得單一指認的例外；仍須查明指認人的實際認識與記憶基礎。",
+          "correction": "A列舉可保留，但知名不等於指認永不可能錯誤，仍須中立操作及完整記錄。",
           "trueStatement": true
         },
         {
           "text": "與指認人不熟識",
-          "explanation": "官方指認文章列互為熟識或長期近距離接觸等降低誤認風險的情況，並沒有僅因不熟識而可單一指認的原則；B方向相反。",
-          "correction": "對陌生嫌疑人原則採外型無重大差異的六名以上真人選擇式列隊，並先描述、先告知未必在列。",
+          "explanation": "官方例外列「與指認人互為熟識」，或其他明列的可靠接觸基礎，不是僅因彼此不熟就允許單一指認。",
+          "correction": "B為原題應選項；不熟識原則仍依六名以上、外型無重大差異之選擇式列隊程序辦理。",
           "trueStatement": false
         },
         {
           "text": "曾與指認人長時間近距離接觸",
-          "explanation": "監察院引107年第5點及115官方文章均把曾長期近距離接觸列為例外類型，可減少單純陌生指認的誤認風險。",
-          "correction": "仍應先問實際接觸時間、距離、視線及確信程度，不能只憑一句曾接觸就省略評估。",
+          "explanation": "監察院直接引述規範將長期近距離接觸列為例外，可降低陌生人初次辨識的風險；仍須先記錄接觸的實際期間、距離及情境。",
+          "correction": "C可保留；不能把短暫遠距離瞥見硬當成長期近距離接觸。",
           "trueStatement": true
         },
         {
           "text": "為經當場或持續追緝而逮捕之現行犯者",
-          "explanation": "D與監察院所引107年條文相近，但115官方綜合文章的現行犯例外寫法較具體，含經指認人當場逮捕或其他無誤認之虞；兩者不能任意互換。",
-          "correction": "保留當年D的給分位置；完整現行警察注意事項未取得前，不教成任何警方追緝逮捕的現行犯都可單一指認。",
+          "explanation": "官方報告第5點直接列當場或持續追緝逮捕之現行犯或準現行犯類型。須有連續追緝及身分辨識的實際基礎，不因警方事後逮到任何人便當然符合。",
+          "correction": "D屬原題列舉；仍須記錄當場或持續追緝經過，避免把追緝中斷或另案逮捕混入。",
           "trueStatement": true
         }
       ],
@@ -4550,32 +4550,35 @@
       "lawIds": [],
       "difficulty": "基礎",
       "target": "錯誤",
-      "verified": false,
+      "verified": true,
       "origin": "113年內軌四等｜犯罪偵查概要｜第48題",
       "paperYear": 113,
       "paperTrack": "內軌",
       "paperNumber": 48,
       "answerStatus": "官方最終答案已核",
       "amendment": {
-        "status": "review",
-        "law": "臺灣臺北地方檢察署・淺談指認程序（115年5月8日完整文章）；監察院調查報告・指認程序（完整報告，摘列107年注意事項）",
-        "checkedAt": "2026-11-20",
-        "note": "已於2026-11-20（Asia/Taipei）補充列示官方原件可證明的內容；原題、選項及當年度初始／最終給分均維持。整題仍有下列明示缺口，未升為已核。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
-        "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
-        "newRule": "真人列隊是原則；知名、熟識、長時間近距離接觸或特定現行犯等例外，重點是降低誤認風險。不能因不熟識而反採單一指認。",
+        "status": "none",
+        "law": "臺北地檢署115.5.8〈淺談指認程序〉全文（含真人單一指認例外）；監察院完整調查報告（摘列指認規則第5點單一指認例外）；警專公開115版警察偵查犯罪手冊完整主文",
+        "checkedAt": "2026-11-29",
+        "note": "已完整對讀監察院報告第5點摘引與115年臺北地檢全文所列單一指認情形，直接覆蓋本題四項。官方直接摘引足以核此例外分類；未冒稱取得整份注意事項全部最新沿革。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已於2026-11-20（Asia/Taipei）補充列示官方原件可證明的內容；原題、選項及當年度初始／最終給分均維持。整題仍有下列明示缺口，未升為已核。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
+        "newRule": "真人單一指認為列隊原則的例外，須核有無誤認風險，不能以不熟識代替熟識條件。",
         "sources": [
           {
-            "title": "臺灣臺北地方檢察署・淺談指認程序（115年5月8日完整文章）",
+            "title": "臺北地檢署115.5.8〈淺談指認程序〉全文（含真人單一指認例外）",
             "url": "https://www.tpc.moj.gov.tw/292885/976681/661783/1396443/post"
           },
           {
-            "title": "監察院調查報告・指認程序（完整報告，摘列107年注意事項）",
+            "title": "監察院完整調查報告（摘列指認規則第5點單一指認例外）",
             "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/42749"
+          },
+          {
+            "title": "警專公開115版警察偵查犯罪手冊完整主文",
+            "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
           }
-        ],
-        "effectiveStatus": "unverified"
+        ]
       },
-      "takeaway": "真人列隊是原則；知名、熟識、長時間近距離接觸或特定現行犯等例外，重點是降低誤認風險。不能因不熟識而反採單一指認。",
+      "takeaway": "真人單一指認為列隊原則的例外，須核有無誤認風險，不能以不熟識代替熟識條件。",
       "sources": [
         {
           "title": "考選部・113年官方原卷",
@@ -4590,15 +4593,19 @@
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=113060&t=A"
         },
         {
-          "title": "臺灣臺北地方檢察署・淺談指認程序（115年5月8日完整文章）",
+          "title": "臺北地檢署115.5.8〈淺談指認程序〉全文（含真人單一指認例外）",
           "url": "https://www.tpc.moj.gov.tw/292885/976681/661783/1396443/post"
         },
         {
-          "title": "監察院調查報告・指認程序（完整報告，摘列107年注意事項）",
+          "title": "監察院完整調查報告（摘列指認規則第5點單一指認例外）",
           "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/42749"
+        },
+        {
+          "title": "警專公開115版警察偵查犯罪手冊完整主文",
+          "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
         }
       ],
-      "currentAnswer": "當年度官方B；陌生人不是單一指認的當然例外，D的現行完整條件仍待正式注意事項核對。"
+      "currentAnswer": "保留官方B。「與指認人不熟識」本身不是單一指認例外；社會知名、熟識或長期近距離接觸、當場或持續追緝逮捕等，須有降低誤認風險的具體理由。"
     },
     {
       "id": "investigation113_49",

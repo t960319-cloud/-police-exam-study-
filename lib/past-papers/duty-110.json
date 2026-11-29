@@ -156,26 +156,26 @@
       "options": [
         {
           "text": "異議有理，停止臨檢、身分查證，任其離去；或更正執行臨檢、身分查證之方法、程序或行為後，繼續執行之",
-          "explanation": "警職法第29條及103年場所臨檢程序均將有理由區分為停止或更正。",
-          "correction": "更正後仍須有合法執行基礎。",
+          "explanation": "完整113.3.8場所程序執行階段2(1)明列有理由時停止，或更正方法、程序、行為後續行；是否能續行仍取決於合法職權要件。",
+          "correction": "保留此項；不得將更正程序解為無法定基礎仍得臨檢。",
           "trueStatement": true
         },
         {
           "text": "異議無理由，於請示分局長後，續行臨檢、身分查證，執行程序與同意受檢相同",
-          "explanation": "103年程序載異議無理由時續行，未將請示分局長列為一律前置步驟；第29條亦無此規定。",
-          "correction": "本題選B；完整最新場所SOP仍待核。",
+          "explanation": "執行階段2(2)原文為異議無理由時續行，程序與同意受檢相同；並無「請示分局長後」的一律前置規定，B多加限制。",
+          "correction": "刪除一律請示分局長後，按程序續行；本題仍選B。",
           "trueStatement": false
         },
         {
           "text": "受檢人請求時，填具警察行使職權民眾異議紀錄表一式三聯",
-          "explanation": "103年程序載受檢人請求時製作三聯：受檢人、執行單位、上級機關各一。",
-          "correction": "此為已取得版本，現行完整表單仍待確認。",
+          "explanation": "2(3)明定受檢人請求時填具異議紀錄表一式三聯：第一聯受檢人收執，第二聯執行單位留存，第三聯送上級機關。",
+          "correction": "保留三聯及分送對象，不能把上級機關收聯誤作事前批准。",
           "trueStatement": true
         },
         {
           "text": "警察執行帶往勤務處所查證身分措施，適用提審法之規定",
-          "explanation": "103年程序及提審法列帶往勤務處所應告知提審權利。",
-          "correction": "法院受理與否依提審法個案判斷。",
+          "explanation": "完整程序載帶往時告知提審權利、填寫及交付通知書；注意事項（五）說明其為踐行提審法第2條法律告知，並載未告知的第11條責任。",
+          "correction": "本項指提審法保障及告知義務；能否准予提審仍由法院依法判斷。",
           "trueStatement": true
         }
       ],
@@ -185,34 +185,31 @@
       ],
       "difficulty": "基礎",
       "target": "錯誤",
-      "verified": false,
+      "verified": true,
       "origin": "110年內軌四等・警察勤務概要・第3題",
       "paperYear": 110,
       "paperTrack": "內軌",
       "paperNumber": 3,
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
-        "status": "review",
-        "law": "警察職權行使法第29條；警政署103年場所臨檢程序",
-        "checkedAt": "2026-11-16",
-        "effectiveStatus": "unverified",
-        "note": "已讀警政署103年程序完整原件；另有後續版本，最新完整場所臨檢程序及表單沿革未確認，故保留待核。",
+        "status": "none",
+        "law": "臺灣警察專科學校・113.3.8路檢及場所臨檢程序附件入口；臺灣警察專科學校・113.3.8執行臨檢場所身分查證作業程序完整6頁",
+        "checkedAt": "2026-11-29",
+        "note": "原解析僅有103年程序且標最新完整場所SOP未齊；本輪補入官方入口標示1130308的完整場所附件，逐項核對異議有／無理由、三聯分送及提審告知。這是取得較新完整版本，不是本日修法；未將路檢或盤檢程序當場所SOP。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已讀警政署103年程序完整原件；另有後續版本，最新完整場所臨檢程序及表單沿革未確認，故保留待核。",
+        "newRule": "異議無理由續行，不以一律請示分局長為前提；請求時製作三聯紀錄。",
         "sources": [
           {
-            "title": "警察職權行使法第3、6、7、27、29條",
-            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            "title": "臺灣警察專科學校・113.3.8路檢及場所臨檢程序附件入口",
+            "url": "https://admin.tpa.edu.tw/p/404-1015-8456.php?Lang=zh-tw"
           },
           {
-            "title": "提審法第1、2、5、7條",
-            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010008"
-          },
-          {
-            "title": "警政署103年場所臨檢身分查證作業程序原件",
-            "url": "https://www.npa.gov.tw/ch/app/faq/doc?detailNo=801310763162533888&module=faq&type=s"
+            "title": "臺灣警察專科學校・113.3.8執行臨檢場所身分查證作業程序完整6頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VUtLVkVyTVU2amFxekQ2NVB4MktvOG90NVV4dGhxZUxubFJmdTB1S1hveCsrckZmWUVEaWhjNU1rM1ExNDA1c3pERko4bzBlNzNIRnczVDRVaDJoQ1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2pmeTc0ekYxU0VCQVBhY3VEbFl2NWFxY1dXQ1RnVGNGdDBVUklTc0NmY2d1QzYwWU00U1dtRzBXb0tueVIzQUFnOERPYWpIOEV3cTVITnBldVZxN0VSVHE4dFdyS3l3V3kwbUI2MnU5bngxWXlYMW1UcmJzbENxOVY3SWFpNWZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
           }
         ]
       },
-      "takeaway": "異議有理由應停止或更正；無理由續行，經請求製作異議紀錄。",
+      "takeaway": "異議無理由續行，不以一律請示分局長為前提；請求時製作三聯紀錄。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察勤務概要原卷",
@@ -237,9 +234,17 @@
         {
           "title": "警政署103年場所臨檢身分查證作業程序原件",
           "url": "https://www.npa.gov.tw/ch/app/faq/doc?detailNo=801310763162533888&module=faq&type=s"
+        },
+        {
+          "title": "臺灣警察專科學校・113.3.8路檢及場所臨檢程序附件入口",
+          "url": "https://admin.tpa.edu.tw/p/404-1015-8456.php?Lang=zh-tw"
+        },
+        {
+          "title": "臺灣警察專科學校・113.3.8執行臨檢場所身分查證作業程序完整6頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VUtLVkVyTVU2amFxekQ2NVB4MktvOG90NVV4dGhxZUxubFJmdTB1S1hveCsrckZmWUVEaWhjNU1rM1ExNDA1c3pERko4bzBlNzNIRnczVDRVaDJoQ1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2pmeTc0ekYxU0VCQVBhY3VEbFl2NWFxY1dXQ1RnVGNGdDBVUklTc0NmY2d1QzYwWU00U1dtRzBXb0tueVIzQUFnOERPYWpIOEV3cTVITnBldVZxN0VSVHE4dFdyS3l3V3kwbUI2MnU5bngxWXlYMW1UcmJzbENxOVY3SWFpNWZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
         }
       ],
-      "currentAnswer": "B為官方答案：已取得警政署103年場所臨檢程序，異議無理由時續行，並無題示一律請示分局長的前置步驟；仍待確認完整最新版本。"
+      "currentAnswer": "保留官方答案B。新取得警專公開113.3.8場所臨檢程序完整原件：異議無理由即續行，未規定一律先請示分局長；請求時仍製作三聯異議紀錄，帶往查證則告知提審權利。此程序與原答案所涉核心規則一致。"
     },
     {
       "id": "duty110_04",
@@ -507,26 +512,26 @@
       "options": [
         {
           "text": "「臨檢」乃是為達成維護治安目的之「行政行為」；「搜索」則是為達成維護治安目的之「司法行為」",
-          "explanation": "原題以行政預防性臨檢與刑事證據搜索區分目的及性質，實際措施仍各有法定要件。",
-          "correction": "無須依原題修正；不能只憑名稱推定措施合法。",
+          "explanation": "原題以預防行政臨檢與刑事偵查搜索辨識性質。115手冊第156、157點把搜索連結發現犯罪嫌疑人、證據及法定執行原因；不能只以維護治安的概括目的取代搜索要件。",
+          "correction": "按實際職權目的與法定要件判斷，不能由措施名稱直接推出合法。",
           "trueStatement": true
         },
         {
           "text": "對於自願性同意搜索，即便民眾起初拒絕警察之請求，但警察不屈不撓不斷重複徵求同意，最後民眾同意搜索仍屬之",
-          "explanation": "不斷施壓可能侵蝕自由意思，不能僅因最後口頭答應即推定自願。",
-          "correction": "須由有權人出於自由意願同意，並依法告知及記錄。",
+          "explanation": "110台上6095說明受搜索人明知有權拒絕仍本於自由意志接受搜索，才符合權利自主。反覆施壓後的最終答應，不能單憑結果即一概視為自願，B的概括斷言錯誤。",
+          "correction": "應依全部情況判斷是否有自由意願，並確認同意權限與法定記錄程序。",
           "trueStatement": false
         },
         {
           "text": "自願受搜索同意書只能在搜索之前或當時完成，不能於事後補正",
-          "explanation": "同意應在搜索前或當時存在，事後簽名不能溯及補正先前無權搜索。",
-          "correction": "無須修正。",
+          "explanation": "100台上7112直接指出，自願同意筆錄或同意書是同意搜索生效要件，須在搜索前或當時完成，不能事後補正；它與搜索完成後記載結果的搜索、扣押筆錄不同。",
+          "correction": "保留C；勿將可於搜索後完成的結果筆錄，混成同意書也可事後補簽。",
           "trueStatement": true
         },
         {
           "text": "警察得到旅館櫃檯人員同意，進入被告的房間搜索，為無效之同意",
-          "explanation": "旅館櫃檯通常無權替代房客同意搜索其受隱私保障客房。",
-          "correction": "無須修正。",
+          "explanation": "110台上6095要求共通進入、接近、相互使用的完整管領支配權。旅館櫃檯通常只有營業或管理關係，不能僅因能開門便取代房客同意其受隱私保障客房被搜索。",
+          "correction": "應取得有權人的有效同意，或具備其他獨立法定搜索依據；共同管領及其範圍須具體查明。",
           "trueStatement": true
         }
       ],
@@ -536,18 +541,35 @@
       ],
       "difficulty": "進階",
       "target": "錯誤",
-      "verified": false,
+      "verified": true,
       "origin": "110年內軌四等・警察勤務概要・第7題",
       "paperYear": 110,
       "paperTrack": "內軌",
       "paperNumber": 7,
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
-        "status": "review",
-        "note": "本題原卷及官方最終答案已核對；行政規則完整現行版本或爭點仍待核對，不將當年答案直接當現行執法定論。",
-        "sources": []
+        "status": "none",
+        "law": "司法院裁判書系統・最高法院100年度台上字第7112號刑事判決（同意書面與搜索筆錄之區別）；司法院裁判書系統・最高法院110年度台上字第6095號刑事判決（自願性及共同管領權限）；臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
+        "checkedAt": "2026-11-29",
+        "note": "本輪補入兩份最高法院完整判決，區分100台上7112的同意書面與搜索、扣押筆錄；以110台上6095的共同管領判準說明櫃檯人員通常不能同意搜索住客客房。D為依判準涵攝，該案本身是配偶共享住宅客廳，未冒稱判決處理旅館案。公開115手冊第157點另核刑訴131條之1文字。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "本題原卷及官方最終答案已核對；行政規則完整現行版本或爭點仍待核對，不將當年答案直接當現行執法定論。",
+        "newRule": "分別檢驗自願性、同意權限、書面時點；事後搜索筆錄不能替代事前同意。",
+        "sources": [
+          {
+            "title": "司法院裁判書系統・最高法院100年度台上字第7112號刑事判決（同意書面與搜索筆錄之區別）",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c100%2c%e5%8f%b0%e4%b8%8a%2c7112%2c20111222&ot=in"
+          },
+          {
+            "title": "司法院裁判書系統・最高法院110年度台上字第6095號刑事判決（自願性及共同管領權限）",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c110%2c%e5%8f%b0%e4%b8%8a%2c6095%2c20220608%2c1&ot=in"
+          },
+          {
+            "title": "臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
+            "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+          }
+        ]
       },
-      "takeaway": "不斷施壓可能侵蝕自由意思，不能僅因最後口頭答應即推定自願。",
+      "takeaway": "分別檢驗自願性、同意權限、書面時點；事後搜索筆錄不能替代事前同意。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察勤務概要原卷",
@@ -560,8 +582,21 @@
         {
           "title": "考選部最終答案及更正清冊",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "司法院裁判書系統・最高法院100年度台上字第7112號刑事判決（同意書面與搜索筆錄之區別）",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c100%2c%e5%8f%b0%e4%b8%8a%2c7112%2c20111222&ot=in"
+        },
+        {
+          "title": "司法院裁判書系統・最高法院110年度台上字第6095號刑事判決（自願性及共同管領權限）",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c110%2c%e5%8f%b0%e4%b8%8a%2c6095%2c20220608%2c1&ot=in"
+        },
+        {
+          "title": "臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
+          "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
         }
-      ]
+      ],
+      "currentAnswer": "保留官方答案B。同意搜索要有自由意願及適格同意權人，不能僅憑警察反覆徵求後終於答應便認定自願；100台上7112明示同意書面須在搜索前或當時完成，110台上6095則要求具有完整共同管領權限，不能只憑旅館櫃檯身分代替房客同意。"
     },
     {
       "id": "duty110_08",
@@ -1125,26 +1160,26 @@
       "options": [
         {
           "text": "受理一般刑事案件，應給予報案民眾報案三聯單；受理汽機車失竊案類，應給予報案民眾車輛協尋電腦輸入單，俗稱四聯單",
-          "explanation": "110年3月1日起已啟用統一受（處）理案件證明單，不應續把三聯單、四聯單作現行通稱程序。",
-          "correction": "改依受（處）理案件證明單作業規定。",
+          "explanation": "110年統一原表已把一般刑案及車（牌）輛協尋列在同一受（處）理案件證明單；115年答覆亦統一列出。A仍分稱舊三聯單、四聯單，不能反映這份統一表單。",
+          "correction": "依受理案類開立統一受（處）理案件證明單，不用舊俗稱取代正式表單。",
           "trueStatement": false
         },
         {
           "text": "受理兒少性剝削擅離安置案件時，應給予報案民眾受（處）理案件證明單",
-          "explanation": "本項符合題示統一證明單受理類型，為當年公告答案。",
-          "correction": "無須依原題修正；目前表單類型及系統流程仍須核對新版。",
+          "explanation": "官方110年原表直接印有「兒少性剝削擅離安置」勾選欄，115.8.4答覆再次將此類案件列入，B有實際表單及較新官方答覆支持。",
+          "correction": "保留B與原給分；實際案件欄位按有效表單填寫。",
           "trueStatement": true
         },
         {
           "text": "派出所開立之報案三聯單第一聯應交付報案人；第二聯應交由分局勤務指揮中心；第三聯應由實際處理單位妥存備查",
-          "explanation": "採舊制三聯單且聯次流向亦不可取代新制規定。",
-          "correction": "依新制開具證明單並留存紀錄。",
+          "explanation": "C以舊三聯單方式敘述流轉，不能由本輪取得的統一證明單推出仍應如此分送；原題不選C。兩份新來源沒有完整規範所有內部流轉層級。",
+          "correction": "勿把舊三聯分送順序套到現行證明單；完整流轉規定仍待核。",
           "trueStatement": false
         },
         {
           "text": "若 e 化平臺內各作業系統因天災或不可抗力等因素，無法於線上受理報案時，應以人工製單方式交予民眾，並將人工表單陳報所屬上級機關（構），不須於系統補登",
-          "explanation": "人工受理後仍應依規定於系統恢復後補登，不得免除。",
-          "correction": "刪除不須補登，依規定補登。",
+          "explanation": "系統故障時是否人工製單及恢復後如何補登，屬e化平台作業程序，不能僅因已有紙本證明單便推論免補登。原題D不正確，但本輪兩份新原件未載完整補登條款。",
+          "correction": "保留原題判讀，不採「不須補登」作現行準則；補登時間與流程另核完整規範。",
           "trueStatement": false
         }
       ],
@@ -1160,10 +1195,23 @@
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
         "status": "review",
-        "note": "本題原卷及官方最終答案已核對；行政規則完整現行版本或爭點仍待核對，不將當年答案直接當現行執法定論。",
-        "sources": []
+        "law": "雲林縣政府官方公開・110年受（處）理案件證明單原表；苗栗縣警察局115.8.4答覆・民眾報案是否應索取報案證明單",
+        "checkedAt": "2026-11-29",
+        "note": "新增110年官方原表及115.8.4警察局答覆，直接證明統一證明單的案類，不再只靠當年答案。兩份原件可支持A、B的表單辨識；其內容沒有完整規定三聯流轉、系統故障後補登程序，故保留待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "本題原卷及官方最終答案已核對；行政規則完整現行版本或爭點仍待核對，不將當年答案直接當現行執法定論。",
+        "newRule": "統一證明單已列兒少性剝削擅離安置；人工製單與後續補登要另核完整規範。",
+        "sources": [
+          {
+            "title": "雲林縣政府官方公開・110年受（處）理案件證明單原表",
+            "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEwMDMwOV8xMTAwMDA0MTY2X1BBUjIucGRm&u=LzAwMS9VcGxvYWQvNTA0L3JlbGZpbGUvMTQyOTEvMzI4MDU0LzI2NWU1OGNjLTA3ZDgtNDZjOC1iYjJhLWRjN2NlMGI2ZjgyOS5wZGY%3D"
+          },
+          {
+            "title": "苗栗縣警察局115.8.4答覆・民眾報案是否應索取報案證明單",
+            "url": "https://service.miaoli.gov.tw/FAQTable.aspx?n=2236"
+          }
+        ]
       },
-      "takeaway": "本項符合題示統一證明單受理類型，為當年公告答案。",
+      "takeaway": "統一證明單已列兒少性剝削擅離安置；人工製單與後續補登要另核完整規範。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察勤務概要原卷",
@@ -1176,8 +1224,17 @@
         {
           "title": "考選部最終答案及更正清冊",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "雲林縣政府官方公開・110年受（處）理案件證明單原表",
+          "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEwMDMwOV8xMTAwMDA0MTY2X1BBUjIucGRm&u=LzAwMS9VcGxvYWQvNTA0L3JlbGZpbGUvMTQyOTEvMzI4MDU0LzI2NWU1OGNjLTA3ZDgtNDZjOC1iYjJhLWRjN2NlMGI2ZjgyOS5wZGY%3D"
+        },
+        {
+          "title": "苗栗縣警察局115.8.4答覆・民眾報案是否應索取報案證明單",
+          "url": "https://service.miaoli.gov.tw/FAQTable.aspx?n=2236"
         }
-      ]
+      ],
+      "currentAnswer": "保留官方答案B。雲林官方公開110年原表明列「兒少性剝削擅離安置」案類；苗栗縣警察局115.8.4官方答覆也將此案類列為可請求開立受（處）理案件證明單。本輪已補上B的表單及較新服務依據，但e化平台完整最新規範未取得，C的流轉及D的人工補登仍不作現行全套已核。"
     },
     {
       "id": "duty110_16",
@@ -1477,26 +1534,26 @@
       "options": [
         {
           "text": "該要點所稱防護型應勤裝備，指以辣椒精、胡椒及芥末等非瓦斯化學成分製造之防護型噴霧器及其他防護型應勤裝備",
-          "explanation": "本項為原要點對防護型應勤裝備之定義。",
-          "correction": "無須依原題修正。",
+          "explanation": "附錄四第2點逐字列辣椒精、胡椒、芥末等非瓦斯化學成分製成的防護型噴霧器及其他防護型應勤裝備，A符合該版定義。",
+          "correction": "保留非瓦斯成分及其他防護裝備的文字，不擴張為任何成分噴霧均屬此要點。",
           "trueStatement": true
         },
         {
           "text": "使用防護型噴霧器應先口頭警告相對人，仍不聽從時，即得使用。但情況急迫時，不在此限",
-          "explanation": "原則口頭警告，急迫情況例外，符合題示規範。",
-          "correction": "無須依原題修正。",
+          "explanation": "第3點第2項原則要求先口頭警告，仍不聽從才使用；情況急迫為例外。並須先有前項依法執勤及使用適當的基礎，不是只要警告未從就可無條件噴灑。",
+          "correction": "連同前項使用要件與必要性判斷閱讀；急迫例外限警告程序。",
           "trueStatement": true
         },
         {
           "text": "使用防護型噴霧器後，應提供必要之救護或醫療協助，並將使用經過情形報告該管長官",
-          "explanation": "使用後提供必要救護或醫療並報告長官，是原規範要求。",
-          "correction": "無須依原題修正。",
+          "explanation": "第5點明定必要救護或醫療協助及將經過報告該管長官；第4點另要求原因消滅立即停用，制止或上銬後避免臉部接觸地面影響呼吸。",
+          "correction": "保留救護及報告義務；控制相對人後仍須顧及呼吸並停止不再必要的使用。",
           "trueStatement": true
         },
         {
           "text": "警察人員依法執行職務遭受強暴、脅迫、抗拒或其他事實需要，經報告派出所所長准許後，即得使用",
-          "explanation": "應由現場依法判斷使用時機及必要性，並非先報所長准許才產生使用權。",
-          "correction": "刪除以所長准許替代法定使用要件之文字。",
+          "explanation": "第3點沒有以派出所所長事前准許作為一律必要條件。D把事後報告與事前核准混在一起，且核准本身不能取代法定使用要件。",
+          "correction": "按依法執勤、客觀事實需要、使用適當及警告規則判斷；用後依第5點報告。",
           "trueStatement": false
         }
       ],
@@ -1514,10 +1571,19 @@
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
         "status": "review",
-        "note": "本題原卷及官方最終答案已核對；行政規則完整現行版本或爭點仍待核對，不將當年答案直接當現行執法定論。",
-        "sources": []
+        "law": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+        "checkedAt": "2026-11-29",
+        "note": "新增可逐項對讀的105.11.10完整6點原文（警專學報附錄四頁31），不是僅引用學理主文。補出第4點地形地物、呼吸、風向及原因消滅停用四項限制，使「即得使用」不能被讀成任意使用；後續修正沿革仍缺，維持待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "本題原卷及官方最終答案已核對；行政規則完整現行版本或爭點仍待核對，不將當年答案直接當現行執法定論。",
+        "newRule": "區分事前法定使用要件、原則先警告、事後救護報告；所長核准不能替代使用要件。",
+        "sources": [
+          {
+            "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+            "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+          }
+        ]
       },
-      "takeaway": "應由現場依法判斷使用時機及必要性，並非先報所長准許才產生使用權。",
+      "takeaway": "區分事前法定使用要件、原則先警告、事後救護報告；所長核准不能替代使用要件。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察勤務概要原卷",
@@ -1530,8 +1596,13 @@
         {
           "title": "考選部最終答案及更正清冊",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
         }
-      ]
+      ],
+      "currentAnswer": "保留官方答案D。官方警專學報附錄四完整刊載105.11.10注意要點：使用時機由依法執勤遇強暴、脅迫、抗拒或其他事實需要且認使用適當等要件決定，沒有一律先經所長准許；用後才有向該管長官報告義務。完整最新沿革仍未取得，故不宣稱105版就是2026全部現行規範。"
     },
     {
       "id": "duty110_21",
@@ -1605,26 +1676,26 @@
       "options": [
         {
           "text": "將經過情形報告該管長官",
-          "explanation": "105.8.4槍械規範第7點第3款為「將經過情形報告該管長官」，附錄原文可直接對讀。",
-          "correction": "符合該版明文；不必等事後書面調查才報告。",
+          "explanation": "105規範第7點第3款要求將經過報告該管長官；歷史與現行警械使用條例第10條亦要求用械後即時報告，警棍指揮例外與本題槍械不同。這不是等機關調查結束才報告。",
+          "correction": "保留A；用槍經過即時報告，後續調查義務由相應機關依規定辦理。",
           "trueStatement": true
         },
         {
           "text": "即時追捕其他嫌犯並通報相關單位",
-          "explanation": "第7點完整列舉的三款沒有本項；本題問「不包括」而不是禁止追捕。不能反向解說成用槍後任何情況都不得追捕其他嫌犯。",
-          "correction": "本題選B；追捕與通報仍須另依合法權限、現場安全及指揮分工決定，不能取代救護與證據保全。",
+          "explanation": "105規範第7點三項沒有「即時追捕其他嫌犯」；B是本題不包括項。這不是禁止依法追捕。第8點及現行法律另規範機關調查輔助，亦不能取代現場救護保全。",
+          "correction": "保留B；追捕須另依權限、風險及分工，不能用它替代明定的現場處置。",
           "trueStatement": false
         },
         {
           "text": "通報並協助保全現場及蒐集證據",
-          "explanation": "第7點第2款原文即「通報並協助保全現場及蒐集證據」，保全使用警械經過的證據亦利後續調查。",
-          "correction": "符合已取得版本；應同時維護傷患救護及現場安全。",
+          "explanation": "105規範第7點第2款直接列通報並協助保全現場及蒐集證據。現場保全與現行第10條之1死亡或重傷爭議調查、第10條之3所屬機關調查，是不同層次，不能等爭議成立才保全。",
+          "correction": "保留C；立即保全可供事後調查，兩者不能互相替代。",
           "trueStatement": true
         },
         {
           "text": "現場有人員傷亡時，應迅速通報救護或送醫，並作必要之保護或戒護",
-          "explanation": "第7點第1款逐字列出本項；現行警械使用條例第10條之2另以法律要求人員傷亡時迅速報救護或送醫，並作必要保護或戒護。",
-          "correction": "本項有歷史規範及現行法律雙重支持；最新整份槍械規範沿革仍待核。",
+          "explanation": "105規範第7點第1款及現行法律第10條之2均要求迅速救護或送醫及必要保護戒護。第10條之3要求所屬機關接報後調查並提供涉訟輔助與諮商，並未以先認定用械違法為前提。",
+          "correction": "保留D；任何符合條文的現場傷亡先辦救護，不等待死亡重傷爭議調查或違法判定。",
           "trueStatement": true
         }
       ],
@@ -1642,36 +1713,31 @@
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
         "status": "changed",
-        "law": "警專學報111年6月第7卷第7期・附錄105.8.4警察人員使用槍械規範全文（頁27—28）；警械使用條例現行全文・第10條之2至第10條之3；考選部110年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊",
-        "checkedAt": "2026-11-20",
-        "note": "已逐項核對警專學報正式附錄所載105.8.4槍械規範全文第7點，並核現行警械使用條例第10條之2、第10條之3。原規範完整最新沿革尚未齊備，保留待核；111.10.19法律增訂救護及機關調查輔助不改當年B給分。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
-        "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
-        "newRule": "用槍後先救護、保全現場證據及報告；追捕需求須另依現場情勢與任務判斷。",
+        "law": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）；全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）；全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3；全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+        "checkedAt": "2026-11-29",
+        "note": "本題既有105規範與現行救護條文，本輪新增91.6.26歷史全文及111.10.19沿革對照，並補第10條之1的死亡／重傷爭議門檻與第10條之3機關接獲通報後義務，避免把所有調查都解成同一觸發條件。法律修正不改110給分；槍械規範本身最新全文及沿革仍未齊。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已逐項核對警專學報正式附錄所載105.8.4槍械規範全文第7點，並核現行警械使用條例第10條之2、第10條之3。原規範完整最新沿革尚未齊備，保留待核；111.10.19法律增訂救護及機關調查輔助不改當年B給分。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
+        "newRule": "現場救護報告、所屬機關調查輔助、死亡重傷爭議調查，各有不同主體及門檻。",
         "sources": [
           {
-            "title": "警專學報111年6月第7卷第7期・附錄105.8.4警察人員使用槍械規範全文（頁27—28）",
+            "title": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）",
             "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
           },
           {
-            "title": "警械使用條例現行全文・第10條之2至第10條之3",
+            "title": "全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）",
+            "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080042&lnndate=20020626&lser=001"
+          },
+          {
+            "title": "全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
           },
           {
-            "title": "考選部110年內軌四等警察勤務概要原卷",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
-          },
-          {
-            "title": "考選部標準答案",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
-          },
-          {
-            "title": "考選部最終答案及更正清冊",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+            "title": "全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+            "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080042"
           }
-        ],
-        "effectiveStatus": "unverified"
+        ]
       },
-      "takeaway": "用槍後先救護、保全現場證據及報告；追捕需求須另依現場情勢與任務判斷。",
+      "takeaway": "現場救護報告、所屬機關調查輔助、死亡重傷爭議調查，各有不同主體及門檻。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察勤務概要原卷",
@@ -1686,15 +1752,23 @@
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
         },
         {
-          "title": "警專學報111年6月第7卷第7期・附錄105.8.4警察人員使用槍械規範全文（頁27—28）",
+          "title": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）",
           "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
         },
         {
-          "title": "警械使用條例現行全文・第10條之2至第10條之3",
+          "title": "全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+        },
+        {
+          "title": "全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）",
+          "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080042&lnndate=20020626&lser=001"
+        },
+        {
+          "title": "全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080042"
         }
       ],
-      "currentAnswer": "原官方答案B；105.8.4規範第7點列救護／保護戒護、現場證據保全、向長官報告三類即時處置，沒有將「即時追捕其他嫌犯」列為該點的必要項目。"
+      "currentAnswer": "保留官方答案B。105.8.4槍械規範第7點的現場三項為救護及保護戒護、現場證據保全、向長官報告。新增對讀91.6.26歷史法律與111.10.19修法沿革，釐清現行第10條之2為現場救護、第10條之3為所屬機關調查及輔助，第10條之1另限死亡或重傷爭議的專家調查機制；不能把這三個層次混成警員必須先追捕或先等調查才救護。"
     },
     {
       "id": "duty110_23",

@@ -1,0 +1,693 @@
+{
+  "checkedAt": "2026-11-29",
+  "scope": "四組共40題獨立複核；根代理另讀勤務A及法規20題與關鍵原件，逐項確認新增內容、適用時點及保留缺口。補充60題不等於60題全部查證結案。",
+  "reports": {
+    "methods": {
+      "approved": [
+        "investigation114_45",
+        "investigation114_21",
+        "investigation113_48",
+        "investigation110_35",
+        "investigation110_34",
+        "investigation112_12",
+        "investigation114_20",
+        "investigation110_11",
+        "investigation112_24",
+        "investigation115_27"
+      ],
+      "issues": [
+        {
+          "id": "investigation114_21",
+          "severity": "minor",
+          "reason": "非阻擋補強：B已正確限於危險槍枝及搜索、拘捕密接，並禁止倒造逮捕理由；若再寫出原案在合法查證、拍搜過程已見露出槍管，能更清楚防止讀者只憑「後來搜得槍」套用例外。當前稿已有必要限制，毋須因此降verified。",
+          "suggestedFix": "可在B解釋「原案」後補「員警依法查證及拍搜時已見褲襠露出槍管，現行犯拘捕基礎已存在」；保留官方B與verified=true，不修改原題。",
+          "sourceEvidence": {
+            "path": "/tmp/police-verify60-courts4-1091832-full.txt",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c109%2c%e5%8f%b0%e4%b8%8a%2c1832%2c20200423%2c1&ot=in",
+            "text": "原判決引警職法6、7條查證及拍搜，已見褲襠露槍管後控制取得並現行犯逮捕；自然時間先取槍後捕之些微差異，因危險槍枝、密接及未另侵犯安全隱私而認合法。"
+          }
+        }
+      ],
+      "checkedSources": [
+        {
+          "path": "/tmp/police-next60-draft-methods.json",
+          "sha256": "c4d8b1ac6eccadf5baab169c895e8878c852a417307eb4e36e2753e9cee0e22f",
+          "scope": "當前10題全部40選項逐題對照原候選；verified=6、pending=4；無阻擋問題，未修改稿件、原題、選項或給分。"
+        },
+        {
+          "path": "/tmp/police-next60-candidates-methods.json",
+          "scope": "全部10題原題、四選項與官方答案對照；現稿僅補詳解及現行適用限制。"
+        },
+        {
+          "key": "criminal27",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001",
+          "path": "/tmp/next60methods-law-criminal27.txt",
+          "scope": "刑訴95、97、100之2、122、128、128之1、130、154、156、231、242；電話實質詢問分流、令狀及對質保障。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "penal27",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+          "path": "/tmp/next60methods-law-penal27.txt",
+          "scope": "刑法13、62、135、227、227之1、229之1；主觀要件、自首、妨害公務及14歲年齡分流。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "handbook115",
+          "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968",
+          "path": "/tmp/police-last42-root-handbook115.txt",
+          "scope": "15至17點自首、117點對質及附件十三指向、140至141點拘捕部署與安全；主文沒有本題11527四步驟附件。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "971509-full",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c97%2c%e5%8f%b0%e4%b8%8a%2c1509%2c20080410&ot=in",
+          "path": "/tmp/police-verify60-courts5-971509-full.txt",
+          "scope": "判決理由具體特定、光碟工具列舉與原案概括票載文字；現稿未將竊盜工具冒稱判決原案。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "1091832-full",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c109%2c%e5%8f%b0%e4%b8%8a%2c1832%2c20200423%2c1&ot=in",
+          "path": "/tmp/police-verify60-courts4-1091832-full.txt",
+          "scope": "依法查證、拍搜時發覺褲襠露槍管，控制取得槍彈後密接現行犯逮捕；非一般先搜索找犯罪再補捕。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "1113032-data",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2C111%2C%E5%8F%B0%E4%B8%8A%2C3032%2C20220713%2C1",
+          "path": "/tmp/police-verify60-courts2-1113032-data.txt",
+          "scope": "理由明列附帶搜索二目的及被拘捕人能立即控制界線，排除整個大眾交通車廂；本案隨身背包搜索及同意搜索區別。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "identify2026",
+          "url": "https://www.tpc.moj.gov.tw/292885/976681/661783/1396443/post",
+          "path": "/tmp/v60inv-identify2026.txt",
+          "scope": "真人原則六名以上及例外熟識、知名、長期近距離接觸等；指認前嫌疑人未必在列。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "id-report",
+          "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/42749",
+          "path": "/tmp/police-plus50-investigation-id-report.txt",
+          "scope": "第5點逐列知名、熟識、長期近距離接觸及當場／持續追緝逮捕例外，直接覆蓋11348四項。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "const1129-html",
+          "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=345006",
+          "path": "/tmp/last42-methods-const1129-html.txt",
+          "scope": "主文及多數理由37至44；理由38明列律師因此製作資料，39排除搜索扣押及妨害證據例外。現稿11420=false並明示C為目的性延伸，無過度已核。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "prosecutionguideline",
+          "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL010166",
+          "path": "/tmp/next60methods-prosecutionguideline.txt",
+          "scope": "34點對質請求除顯無必要不得拒絕，35點有利事實追查及自白外其他證據，99點嫌疑人不一定在列及禁止誘導。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "child-sex",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050023",
+          "path": "/tmp/last42-methods-child-sex.txt",
+          "scope": "9條社工詢訊問陪同、14保密、15查獲救援24小時交主管機關、16安置起72小時評估、17扣除、26保護優先、31年齡分流。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "childrights113",
+          "url": "https://ws.moi.gov.tw/Download.ashx?n=5Lit5aSu6K2m5a%2Bf5aSn5a24LTExM%2BW5tOWFkuasiuaVmeadkC5wZGY%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMC8yMTI5MC9lYjEyZGZhYS1mNTNkLTQ3YjItOWE4ZC1jOWY5YzljN2E4ODkucGRm",
+          "path": "/tmp/last42-methods-childrights113.txt",
+          "scope": "印刷104頁3(1)直接陪同加害者指認及訊問；105頁3(3)一律代號、向婦幼隊取號及彌封；3(4)另列人口販運鑑別；106頁通報系統。已依更新稿確認不再泛稱缺陪同指認官方教材。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "trafficking-guideline",
+          "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL049614",
+          "path": "/tmp/next60methods-finish-trafficking-guideline.txt",
+          "scope": "113.4.25版第6、7點疑似人口販運對象及社工陪同指認／24小時交接；17點身分保密、18點書類代號，現稿未混淆。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "gender-handbook",
+          "url": "https://www.mdares.gov.tw/files/mdares/web_structure/6778/A01_1.pdf",
+          "path": "/tmp/v60scene-round5-gender-handbook.txt",
+          "scope": "印刷52頁性影像取號段落將兒少性剝削轉依各該規定，另分系統建置前機制；無法代證11224 A指定系統全體案件。",
+          "rawHashAndBytes": "match"
+        },
+        {
+          "key": "cy-template-response-webcapture",
+          "url": "https://www.cy.gov.tw/AP_HOME/Op_Upload/eDoc/%E5%85%AC%E5%A0%B1/100/1000000482778%28%E5%85%A8%29.pdf",
+          "path": "/tmp/next60methods-finish-cy-template-response-webcapture.txt",
+          "scope": "公報2778期印刷49頁之100年官方函復：定型例稿基本問答參考，依個案與刑法構成要件調整。現稿如實標search_service文字擷取及原PDF直取403。",
+          "rawHashAndBytes": "match"
+        }
+      ]
+    },
+    "duty-b": {
+      "approved": true,
+      "issues": [
+        {
+          "id": "duty114_09",
+          "severity": "low",
+          "reason": "引用小節標號有誤，無礙答案及版本判斷。完整111.8.30 SOP第5頁的週期文字位於「五、注意事項（二）處罰條例第七條之二規定以科學儀器取得違規證據」第4目，不是（一）4。",
+          "suggestedFix": "將本題amendmentNote、選項A及對應excerpts中的「注意事項（一）4」統一改為「五、注意事項（二）4」。C及verified=true可維持。",
+          "sourceEvidence": [
+            {
+              "path": "/tmp/v60scene-traffic-guide.txt",
+              "lines": "498至522",
+              "text": "第五頁，共六頁；五、注意事項；（一）執勤時僅列1、2；（二）科學儀器部分第4目列固定式每半年、非固定式每個月。"
+            }
+          ]
+        },
+        {
+          "id": "duty113_11",
+          "severity": "low",
+          "reason": "選項B用「判決不容本人」稱呼保訓會行政再申訴決定，文類不精確，未影響所引登記責任內容。",
+          "suggestedFix": "將「判決不容本人以非值班人員免責」改為「該再申訴決定不採本人以非值班或領用管制人員為由免責的主張」。",
+          "sourceEvidence": [
+            {
+              "path": "/tmp/police-next60b-gun2018.txt",
+              "pages": "印刷108至110頁",
+              "text": "文件為107公申決字第0028號再申訴決定書；理由二對非值班或領用管制人員主張記載核無足採。"
+            }
+          ]
+        }
+      ],
+      "checkedSources": [
+        {
+          "key": "stalk-mohw",
+          "url": "https://www.mohw.gov.tw/dl-97606-75ab2a3a-fae8-4b49-8608-3d260383e05d.html",
+          "rawPath": "/tmp/police-verify60-duty8-stalk-mohw",
+          "textPath": "/tmp/police-verify60-duty8-stalk-mohw.txt",
+          "readScope": "印刷281至284頁完整跟騷SOP",
+          "finding": "A個案綜合判斷；B分局婦幼審查、副分局長以上核定及急迫先審後補；C地方應變後再中央；D刑案資料次月5日。四項直接涵蓋，true可維持。",
+          "retrievedAtPreserved": "2026-11-24T08:39:11.039462+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "fines",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080029",
+          "rawPath": "/tmp/police-next60b-fines",
+          "textPath": "/tmp/police-next60b-fines.txt",
+          "readScope": "第19條之2全文、115.10.30修正日期",
+          "finding": "第1項15分鐘／漱口、連續錄影、流程吐氣；第3項成功後不得再測但明顯異常另處理；第5項拒絕配合時另告知法律效果。11406分階段解釋無實質錯誤。",
+          "retrievedAtPreserved": "2026-11-27T04:02:17.053128+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "breath-sop-entry-pdf",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=QjVkUGRlUmVUYVVodUFhWjBIU293QlZqdUlaUlllb1V0THYxaFcyKzczVExSNlQxbUo3ZGt6TXUxWU9nd1AxNDJnd1BqSCsvZ3B0eUc3UHVhUFVlVGlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RUYzSHZrWXVRYThNM01Mbk1wYitCeVpBamh2VEZ2RkZwZXdoUGJiMjNqTk5wNjN3V0UvSkdSTHZ1TXFxRVRxeG84S2JFVUZEbTdHN0tkcFNjWjZJK2NKeXkrT0pIc2lFdC9RZ09UKzROY0VwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967",
+          "rawPath": "/tmp/police-plus50-duty-scene-breath-sop-entry-pdf.raw",
+          "textPath": "/tmp/police-plus50-duty-scene-breath-sop-entry-pdf.txt",
+          "readScope": "完整9頁中第3頁前置程序、配合／拒測流程與告知",
+          "finding": "新吹嘴、15分鐘與請求漱口、吐氣不足再測，以及勸導告知拒測法律效果分列。11406未宣稱拒測可不告知，true可維持。",
+          "retrievedAtPreserved": "2026-11-20T08:57:44.258817+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "traffic-guide",
+          "url": "https://tcrt.taichung.gov.tw/df_ufiles/163/%E4%BA%A4%E9%80%9A%E5%9F%B7%E6%B3%95%E9%98%B2%E8%B2%AA%E6%8C%87%E5%BC%95.pdf",
+          "rawPath": "/tmp/v60scene-traffic-guide",
+          "textPath": "/tmp/v60scene-traffic-guide.txt",
+          "readScope": "所附111.8.30一般交通違規SOP完整6頁，特別第5頁（指引印刷20頁）",
+          "finding": "固定每半年、非固定每月原文直接支持11409 C；小節應為五、注意事項（二）4，草稿誤標（一）4，為可直接修正的引用瑕疵。",
+          "retrievedAtPreserved": "2026-11-24T08:30:27.228342+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "traffic-draft",
+          "url": "https://join.gov.tw/idea/detail/328128fc-cf55-4c95-a58b-b00eea88aac4",
+          "rawPath": "/tmp/police-next60b2-traffic-draft",
+          "textPath": "/tmp/police-next60b2-traffic-draft.txt",
+          "readScope": "官方回應115.1.14邀集研修與後續推動規劃段落",
+          "finding": "該段明用修正草案及刻正檢討策進，草稿未當作已施行新規，且11409本身明指111.8.30版，版本界線正確。",
+          "retrievedAtPreserved": "2026-11-27T04:04:18.153744+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "assist-entry-21",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=ajFGbHpvVlRydHYvTFJVM3FzbVZSbTIxQUkzaWRWS1ErV2ZlckFUWmNIazd1SExzaG4xUDZMc0pVMEM1M1FhV1FhWityVUNTSE9UN3lTZ2lqaFRLSFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dXlYN2ZmZHhoUU9vMk0yS1VNODkzVWdxb3h3eXc1Uyt6eTI0clgzODdZMDE3Y1FkTmpYRTltM05Iekk4N1ZpbjVlSUdlVjYwekdjemxQQkFMbTZsWmEySzNtV0ZUOTg0T0lGdjh0bHFLdmZ6c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967",
+          "rawPath": "/tmp/police-verify60-duty3-assist-entry-21",
+          "textPath": "/tmp/police-verify60-duty3-assist-entry-21.txt",
+          "readScope": "113.5.13警專行字1130004413號函完整2頁",
+          "finding": "函轉113.5.8內政部函，直接列權限範圍及回歸行政程序法19、行政執行法6，未附本題四類協辦分類全文；11307 false及限制合理。",
+          "retrievedAtPreserved": "2026-11-24T08:34:14.254223+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "gun2018",
+          "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=ODYyODE5MzI2NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2OTUvOTlmZjVjNTEtZDYzMS00ODM0LWE2NmItYzBmMmJiZDE3OTk3LnBkZg%3D%3D",
+          "rawPath": "/tmp/police-next60b-gun2018",
+          "textPath": "/tmp/police-next60b-gun2018.txt",
+          "readScope": "印刷108至110頁107公申決0028、125至128頁0032",
+          "finding": "專用簿冊本人登記責任、置取證歷史責任及當時所長上下午清點均有原文；草稿明限歷史並區分地方電子移交，11311 false合理。行政再申訴決定不宜稱判決。",
+          "retrievedAtPreserved": "2026-11-27T04:02:18.463750+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "inspection2025",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186417&KWD1=&KWD2=&KWD3=",
+          "rawPath": "/tmp/police-next60b-inspection2025",
+          "textPath": "/tmp/police-next60b-inspection2025.txt",
+          "readScope": "115公審決000243、115.3.31決定理由一及三",
+          "finding": "直接引勤務督察實施規定2、3點為主官管及督察人員，足核11312 C的詞語錯誤；四類、週旬與完整分級未過度證成，false合理。",
+          "retrievedAtPreserved": "2026-11-27T04:02:17.055883+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "taichung-taipei",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198",
+          "rawPath": "/tmp/police-next60b3-taichung-taipei",
+          "textPath": "/tmp/police-next60b3-taichung-taipei.txt",
+          "readScope": "臺北110.2.9勤務細則全文中11、27至34、48至51條",
+          "finding": "28條50公尺及特別規定例外；31條值班簿冊公文收發；34條第4款無臨時勤務應整理文書簿冊；48至51條人數、30分鐘、月1次及專案暗語考詢均直接可核。草稿將其限地方交叉證據，未代證全國缺件，11325／11405／11421／11525 false合理。",
+          "retrievedAtPreserved": "2026-11-27T04:05:52.814885+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "duty-act",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026",
+          "rawPath": "/tmp/police-next60b-duty-act",
+          "textPath": "/tmp/police-next60b-duty-act.txt",
+          "readScope": "勤務條例11條第6款及全篇標示",
+          "finding": "備勤為機構內整裝待命、突發機動或臨時派遣；目的條款未直接列替補缺勤、其他交辦全部項目。11525未把B非標準列舉擴張為全面禁止文書，false合理。",
+          "retrievedAtPreserved": "2026-11-27T04:02:17.053467+00:00",
+          "integrity": {
+            "sha256Matches": true,
+            "bytesMatch": true
+          }
+        },
+        {
+          "key": "original-items-comparison",
+          "path": "/tmp/police-next60-candidates-duty-b.json",
+          "readScope": "10題題幹、A至D全文、trueStatement及官方給分對照；未重抓官方試卷",
+          "finding": "逐項對照後，草稿僅補explanation／correction及查核狀態；3 true、7 false的範圍劃分與已取得原件相符。"
+        }
+      ]
+    },
+    "scene": {
+      "approved": true,
+      "issues": [
+        {
+          "id": "scene115-15",
+          "severity": "low",
+          "reason": "非阻擋性文字精度建議：D解析引用第2點時省去「駕駛警備車至停留點或駐地時」的前提。現稿已維持verified=false並列最新版缺口，足以避免誇稱全題核清；補回前提可進一步防止讀者把歷史條文誤讀為任何短暫下車均一律熄火上鎖。",
+          "suggestedFix": "在D解析引用規範前，補上「該歷史第2點以駕駛警備車至停留點或駐地時為前提」；保留D原給分及verified=false，不擴張成緊急現場所有下車情況都已有完整規範。",
+          "sourceEvidence": {
+            "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/39046",
+            "textPath": "/tmp/next60scene3-cy-vehicle.txt",
+            "location": "正文11頁，第2點引文",
+            "quote": "「駕駛警備車至停留點或駐地時，應停妥於可監守、安全之適當位置，並熄火上鎖，將鑰匙隨身攜帶。」"
+          }
+        }
+      ],
+      "checkedSources": [
+        {
+          "key": "patrol-stamp-entry",
+          "ids": "scene112-04",
+          "url": "https://admin.tpa.edu.tw/p/404-1015-8629.php?Lang=zh-tw",
+          "textPath": "/tmp/next60scene-patrol-stamp-entry.txt",
+          "checkedRanges": "公告入口與附件標題",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:01:29.410331+00:00"
+        },
+        {
+          "key": "patrol-stamp-0",
+          "ids": "scene112-04",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiMXpHN04rV1NnRWhDQVh5Y29QV2pYUzhMaGFDTFM5RHIyR0luOCtnY1BhRjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRjYUtMaUZDeHJRVmVUVW1LbWw1VWtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967",
+          "textPath": "/tmp/next60scene2-patrol-stamp-0.txt",
+          "checkedRanges": "113.4.29函主旨及依113.4.26署函之說明",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:02:12.737576+00:00"
+        },
+        {
+          "key": "patrol-stamp-1",
+          "ids": "scene112-04、scene113-03",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967",
+          "textPath": "/tmp/next60scene2-patrol-stamp-1.txt",
+          "checkedRanges": "完整2頁執行階段（一）至（六）及第5點裝備另引規範",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:02:12.737870+00:00"
+        },
+        {
+          "key": "npa-stalking-study",
+          "ids": "scene114-09",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1192738981213638656&module=wg032&type=s",
+          "textPath": "/tmp/next60scene-npa-stalking-study.txt",
+          "checkedRanges": "封面研究不代表機關意見聲明；正文174、256頁對題名安全提醒單的既有內容記載",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:01:29.410516+00:00"
+        },
+        {
+          "key": "road-accident",
+          "ids": "scene110-07、scene110-20",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090",
+          "textPath": "/tmp/next60scene3-road-accident.txt",
+          "checkedRanges": "第2、9、10條：重大事故分類、派員救護通報、現場位置及人證等資料",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:04:55.197455+00:00"
+        },
+        {
+          "key": "road-fine",
+          "ids": "scene115-19",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080029",
+          "textPath": "/tmp/next60scene3-road-fine.txt",
+          "checkedRanges": "第16條第1項第3款第3、8、12目及第17條",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:04:55.197796+00:00"
+        },
+        {
+          "key": "road-act",
+          "ids": "scene115-19、scene115-18",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012",
+          "textPath": "/tmp/next60scene3-road-act.txt",
+          "checkedRanges": "版本施行註記；第7條之2第1項第7款、第2項第6款；第54條第3款",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:04:55.198105+00:00"
+        },
+        {
+          "key": "crash-speed",
+          "ids": "scene110-20",
+          "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/co_accident_reporting_manual_0706_rev42106_sub3_29_09.pdf",
+          "textPath": "/tmp/next60scene3-crash-speed.txt",
+          "checkedRanges": "Appendix I Estimating Speed，速度公式需煞痕長度及拖曳係數",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:04:56.525090+00:00"
+        },
+        {
+          "key": "crash-trajectory",
+          "ids": "scene110-20",
+          "url": "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf",
+          "textPath": "/tmp/next60scene3-crash-trajectory.txt",
+          "checkedRanges": "Damage and Trajectory Analysis，碰撞點、最終位置、摩擦與車損等輸入",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:04:56.528704+00:00"
+        },
+        {
+          "key": "npa-hours",
+          "ids": "scene110-07",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1399548925173567488&module=wg034&type=s",
+          "textPath": "/tmp/next60scene3-npa-hours.txt",
+          "checkedRanges": "第5點修正對照說明二：A1與法定重大事故區別及處理連續性",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:04:57.245845+00:00"
+        },
+        {
+          "key": "cy-vehicle",
+          "ids": "scene115-15",
+          "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/39046",
+          "textPath": "/tmp/next60scene3-cy-vehicle.txt",
+          "checkedRanges": "正文11、13頁；引安全注意事項第2點及未收鑰匙、未上鎖的個案違失",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:04:57.446972+00:00"
+        },
+        {
+          "key": "duty-act-correct",
+          "ids": "scene111-01、scene113-03",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026",
+          "textPath": "/tmp/next60scene4-duty-act-correct.txt",
+          "checkedRanges": "第11條第5、6款、第17、21、22、23條",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:05:52.789931+00:00"
+        },
+        {
+          "key": "npa-data-audit",
+          "ids": "scene112-01",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1340978389414055936&module=govinfo&type=s",
+          "textPath": "/tmp/next60scene4-npa-data-audit.txt",
+          "checkedRanges": "正文61至62頁資訊、政風、督察聯合稽核實績",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:05:52.790178+00:00"
+        },
+        {
+          "key": "npa-data-guide",
+          "ids": "scene112-01",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1440876834798440448&module=wg042&type=s",
+          "textPath": "/tmp/next60scene4-npa-data-guide.txt",
+          "checkedRanges": "正文32至33頁；附錄3日誌調閱與稽核、附錄4第3點資安法源",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:05:52.790386+00:00"
+        },
+        {
+          "key": "personal-data",
+          "ids": "scene112-01",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+          "textPath": "/tmp/next60scene4-personal-data.txt",
+          "checkedRanges": "114.11.11修法部分條文施行日未定註記",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-27T04:05:52.790685+00:00"
+        },
+        {
+          "key": "stalking-safety-kcg",
+          "ids": "scene114-09",
+          "url": "https://kcpd.kcg.gov.tw/News_Photo_Content.aspx?n=86A6FCB5E1D6943B&s=6E2CD210FB9027A3&sms=3A734F229B2EC121",
+          "textPath": "/tmp/v60scene-round8-stalking-safety-kcg.txt",
+          "checkedRanges": "官方頁五項提醒：冷靜求助、蒐證、自我防衛、避免正面接觸、110",
+          "rawHashAndBytesMatch": true,
+          "retrievedAtPreserved": "2026-11-24T08:38:28.248851+00:00"
+        }
+      ]
+    },
+    "forensics": {
+      "approved": true,
+      "issues": [],
+      "checkedSources": [
+        {
+          "key": "google-gsa",
+          "url": "https://www.google.com/support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/request_format.html",
+          "rawPath": "/tmp/next60f-google-gsa",
+          "textPath": "/tmp/next60f-google-gsa.txt",
+          "retrievedAt": "2026-11-27T04:02:44.289472+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "Google Search Appliance Request Format之site/filetype/OR/intitle章",
+          "finding": "intitle限其後一詞，allintitle限全部詞；site限制站域／目錄；filetype與ext分列；OR是布林任一。稿件明示GSA產品文件，未保證現行Web全部操作符行為。"
+        },
+        {
+          "key": "google-advanced",
+          "url": "https://www.google.com/advanced_search?hl=en",
+          "rawPath": "/tmp/next60f-google-advanced",
+          "textPath": "/tmp/next60f-google-advanced.txt",
+          "retrievedAt": "2026-11-27T04:02:44.289957+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "Google Web Advanced Search已擷取表單",
+          "finding": "現行擷取表單有terms appearing／title、site or domain及file type等欄位；稿件只以其補強標題限定用途，沒有冒作intitle現行Web完整語法保證。"
+        },
+        {
+          "key": "unodc-network",
+          "url": "https://unodc.org/documents/organized-crime/Law-Enforcement/SOCTA_Handbook.pdf",
+          "rawPath": "/tmp/next60f-unodc-network",
+          "textPath": "/tmp/next60f-unodc-network.txt",
+          "retrievedAt": "2026-11-27T04:02:44.290083+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "SOCTA Handbook Network analysis完整PDF章",
+          "finding": "原文明列individuals, locations, events and organizations；115_38保持false並區分地點納入網路與命題中文三分法，未將技術分析當資料取得法律授權。"
+        },
+        {
+          "key": "nist-pattern",
+          "url": "https://www.nist.gov/news-events/news/2018/02/how-good-match-it-putting-statistics-forensic-firearms-identification",
+          "rawPath": "/tmp/next60f-nist-pattern",
+          "textPath": "/tmp/next60f-nist-pattern.txt",
+          "retrievedAt": "2026-11-27T04:02:44.507977+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "NIST 2018槍彈型態與誤配限制",
+          "finding": "只作接觸形成刻痕／壓痕與比較限制之例證；未據以確認陳屍位置分類或改變給分。"
+        },
+        {
+          "key": "ntpc-center",
+          "url": "https://www.police.ntpc.gov.tw/cp-3331-4872-1.html",
+          "rawPath": "/tmp/next60f2-ntpc-center",
+          "textPath": "/tmp/next60f2-ntpc-center.txt",
+          "retrievedAt": "2026-11-27T04:04:00.698806+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "新北刑事鑑識中心114.1.16官方組織職掌",
+          "finding": "第二股明列空氣槍鑑定，工作概況列槍彈初篩與鑑驗；稿件只作單一地方能量證據，未外推所有局或當期分工。"
+        },
+        {
+          "key": "swgde-web-open",
+          "url": "https://www.swgde.org/documents/published-complete-listing/18-v-001-2-0/",
+          "rawPath": "/tmp/next60f-swgde-web-open.json",
+          "textPath": "/tmp/next60f-swgde-web-open.json",
+          "retrievedAt": "2026-11-27T04:06:38.737Z",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "18-V-001第4.2至4.4；19-V-005計時章的既存web open原輸出",
+          "finding": "核見原生檔優先、受限轉碼／螢幕擷取、記錄損失與差異、工作副本，以及stts與ctts等計時資料。稿件正確揭露此為web open存檔，未將curl短回應冒充PDF全文。"
+        },
+        {
+          "key": "nij-guide",
+          "url": "https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf",
+          "rawPath": "/tmp/f60-add-nij-guide",
+          "textPath": "/tmp/f60-add-nij-guide.txt",
+          "retrievedAt": "2026-11-24T08:32:37.215867+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "2013 NIJ／NFSTC正文17至20、27、44至45、56至60、86頁",
+          "finding": "直接核見多張草圖、移物前繪圖、不得離場後直接修改原圖、濕血衣自然乾燥及禁吹風機熱源、專業爆裂物處理、膠帶較真空保留近次沉積之優點。稿件僅作一般技術依據，未冒充臺灣新版規章。"
+        },
+        {
+          "key": "fourway-lee",
+          "url": "https://www.avensonline.org/fulltextarticles/JFI-2330-0396-01-0004.html",
+          "rawPath": "/tmp/f60-extra-fourway-lee",
+          "textPath": "/tmp/f60-extra-fourway-lee.txt",
+          "retrievedAt": "2026-11-24T08:38:34.280548+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "Lee／Pagliaro 2013作者全文分類段",
+          "finding": "pattern列imprints、fractures、deposits及furniture position patterns；conditional列位置等資訊，transfer列體液，associative連結人與現場。113_06保持false，未以來源重定唯一新答案。"
+        },
+        {
+          "key": "cib-rules",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0010042",
+          "rawPath": "/tmp/f60-extra-cib-rules",
+          "textPath": "/tmp/f60-extra-cib-rules.txt",
+          "retrievedAt": "2026-11-24T08:38:34.281185+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "D0010042辦事細則第9、11、21之3、27條",
+          "finding": "理化科、生物科、刑事鑑識中心及偵查大隊職掌與稿件吻合；110_05仍false，未由科級職掌推定全國股級送件分工。"
+        },
+        {
+          "key": "etsi",
+          "url": "https://www.etsi.org/deliver/etsi_es/201600_201699/201671/03.02.01_60/es_201671v030201p.pdf",
+          "rawPath": "/tmp/police-key50-root-etsi",
+          "textPath": "/tmp/police-key50-root-etsi.txt",
+          "retrievedAt": "2026-11-23T13:08:32.003607+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "ES 201 671 V3.2.1第5.0、5.1.0、7.2、8.1.0節",
+          "finding": "5.1.0明許部分HI1資訊例如fault reporting選用HI2機制；7.2列啟用、停用、修改與例外通知；8.1.0列HI1 notifications and alarms。112_28保持false且明示B有選用實作例外，未硬宣唯一A。"
+        },
+        {
+          "key": "forensics-report2020",
+          "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true",
+          "rawPath": "/tmp/police-key50-forensics-forensics-report2020",
+          "textPath": "/tmp/police-key50-forensics-forensics-report2020.txt",
+          "retrievedAt": "2026-11-23T13:04:48.349684+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "103.3.11歷史手冊第23、33、45、47、48及58等點",
+          "finding": "第33點逐項吻合110_02四項；第23點為步驟參考而非絕對次序，第45點直接支持先留意彈頭殼微物。稿件明示歷史版，未冒稱115新版。"
+        },
+        {
+          "key": "handbook115",
+          "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968",
+          "rawPath": "/tmp/police-key50-forensics-handbook115",
+          "textPath": "/tmp/police-key50-forensics-handbook115.txt",
+          "retrievedAt": "2026-11-23T13:04:48.350653+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "115警察偵查犯罪手冊第67、69、70點",
+          "finding": "第67點允許彈性調整；第69點區分同意、搜索扣押、檢察官現地勘驗及鑑定許可；第70點含裝備不足／技術困難之防爆通報條件。稿件正確區分本手冊與刑事鑑識專門手冊。"
+        },
+        {
+          "key": "criminal-current",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001",
+          "rawPath": "/tmp/police-next60-law2-criminal-current",
+          "textPath": "/tmp/police-next60-law2-criminal-current.txt",
+          "retrievedAt": "2026-11-27T04:04:29.260179+00:00",
+          "sha256Verified": true,
+          "bytesVerified": true,
+          "checkedSection": "刑訴第204至204之3條",
+          "finding": "第204條以鑑定人、鑑定必要及法官／檢察官許可為前提；204之1列許可書內容；204之2定出示義務；稿件未把鑑定許可擴作警察任意搜索授權。"
+        }
+      ],
+      "reviewedAt": "2026-11-29",
+      "reviewedDraft": "/tmp/police-next60-draft-forensics.json",
+      "draftSha256": "b98d90f52c971afafb1174cfea3dd76cb5e1d12f3db0be585cf7fa2dd0b20530",
+      "scope": "有界只讀複核10題、40選項及既存原件；未網搜、未新增缺件要求、未改原稿。3 true以明示的一般題意及直接原文範圍核實；7 false保留命題教材、版本或唯一答案缺口。技術／法律來源邊界、GSA與現行Web差異、ETSI例外及NIJ非臺灣新版手冊等均已明示。"
+    }
+  },
+  "rootReviewedQuestions": [
+    "q14",
+    "q16",
+    "duty110_03",
+    "duty110_07",
+    "duty110_15",
+    "duty110_20",
+    "duty112_10",
+    "duty111_15",
+    "duty111_20",
+    "duty110_22",
+    "law112-inner-10",
+    "law112-inner-21",
+    "law112-inner-23",
+    "law112-outer-20",
+    "law113-inner-19",
+    "law113-outer-22",
+    "law114-inner-13",
+    "law114-inner-16",
+    "law114-inner-19",
+    "law115-inner-11"
+  ],
+  "precisionFixes": [
+    "11421：先見槍管而有拘捕基礎，非先違法搜索後倒造理由",
+    "11515：警備車熄火上鎖歷史條款限至停留點或駐地時",
+    "11409：週期規範點次正為五、注意事項（二）4",
+    "11311：保訓會再申訴決定不稱判決",
+    "112內23：航警核准不當然全面排除地方管轄；母子法噪音條次未同步的正式解釋仍保留",
+    "q16：歷史題查核標為changed/mixed，舊法不復活"
+  ],
+  "effectiveStatusNormalization": {
+    "law113-inner-19": "mixed",
+    "law114-inner-16": "mixed",
+    "q14": "mixed",
+    "duty113_11": "unverified",
+    "scene112-04": "in-force"
+  },
+  "invariants": {
+    "supplementedQuestions": 60,
+    "verifiedQuestions": 22,
+    "retainedReview": 38,
+    "reviewedOptions": 240,
+    "verifiedEssays": 0,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 54,
+    "preservedProductionEvents": 57,
+    "unselectedRawObjectsUnchanged": true,
+    "originalScoringAndAllocationUnchanged": true,
+    "sourceAndProductionHistoryConverge": true,
+    "counts": {
+      "questionsNotVerified": 115,
+      "essaysNotVerified": 25,
+      "reviewFilter": 116
+    },
+    "learningDataWrites": 0
+  },
+  "learningDataWrites": 0
+}

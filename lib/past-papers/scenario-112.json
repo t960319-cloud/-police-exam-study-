@@ -21,26 +21,26 @@
       "options": [
         {
           "text": "警察人員巡邏時使用 M-Police 盤查人車，必須是為執行勤務或是維護治安的目的才可查詢相 關資料",
-          "explanation": "公務資料查詢須有執行勤務或治安任務的合法目的，不能為私人好奇或人情查詢。",
-          "correction": "無須修正；並應限於職務所需範圍。",
+          "explanation": "A的因公查詢方向由防貪指引32頁及附錄資安規定支持；「維護治安」須是具體法定職務與必要範圍，不能是好奇查詢的空泛理由。",
+          "correction": "先有合法勤務及查證目的，再於權限必要範圍內查詢。",
           "trueStatement": true
         },
         {
           "text": "每一位同仁都有自己的帳號密碼，凡查過必留下痕跡，各單位主管、政風與督察單位會定期或 不定期實施資安稽核，若員警查詢對象與公務、案件無關，會要求員警說明，若理由未正當合 理就會予以懲處",
-          "explanation": "帳密專用、查詢留痕與事後稽核是防止濫查的基本控管；查詢應能具體連結職務或案件。",
-          "correction": "無須修正；不得共用帳號或事後捏造公務事由。",
+          "explanation": "B由指引附錄3第2、3點直接支持：資訊、政風、督察、業務單位與主管得依權限調閱；日誌包含作業時間、使用者、查詢條件、實際查詢者與查詢事由。第5點並定期／不定期稽核，決算61至62頁另有聯合督導實績。異常與懲處仍須查明事實，非註記異常即當然處罰。",
+          "correction": "如實登載用途及保存紀錄；查無合理公務依據時依程序調查處理。",
           "trueStatement": true
         },
         {
           "text": "警察機關資通安全維護，依據個人資料保護法、國家機密保護法、政府資訊公開法、資通安全 管理法等相關規定辦理，違反規定致觸犯刑事法令者，依各該法令查究處理",
-          "explanation": "資安及個資處理須同時遵守個資、機密、資訊公開與資通安全等規範；行政懲處不排除刑事責任。",
-          "correction": "無須修正。",
+          "explanation": "C列舉的個資法、國家機密保護法、政府資訊公開法、資通安全管理法，與指引附錄4第3點逐一相符；涉刑事責任仍須依各罪構成要件。個資法114.11.11新修正須分辨生效條文，不能只按公布日期套用全部新制。",
+          "correction": "分別核現行有效的個資、保密、公開及資安規範與刑事構成要件。",
           "trueStatement": true
         },
         {
           "text": "M-Police 警用行動電腦具人臉辨識功能，執勤時遇有需辨別身分的案件，可隨時線上查尋，即 時確認相關人等身分，有效快速獲得進一步資訊，可快速釐清案情，是警察辦案的利器",
-          "explanation": "錯在「可隨時線上查尋」。即使系統具相片比對或辨識功能，仍須有法定職務、查詢權限及必要性，不能據設備功能無限制查人。",
-          "correction": "改為依法定職務、核定權限及必要範圍查詢；系統當時實際功能須核原件。",
+          "explanation": "D的「可隨時線上查尋」欠缺因公、必要性及權限條件。新增來源沒有完整功能規格，故不將其錯誤單獨歸因於所有M-Police均無人臉辨識；原官方D保留。",
+          "correction": "改為具法定查證原因且符合授權功能及查詢權限時，才可於必要範圍內操作。",
           "trueStatement": false
         }
       ],
@@ -56,19 +56,29 @@
       "answerStatus": "官方原卷及當年度答案已核；官方目錄未列本科更正",
       "amendment": {
         "status": "review",
-        "note": "114.11.11個資法修正已公布，但法規庫明示部分條文施行日未定；不得只見最後修正日即將新條文當作已生效。M-Police現行功能、查詢權限及內部稽核程序仍待最新原件，本題原卷及官方答案已核。",
-        "law": "個人資料保護法及警用行動電腦查詢規範",
-        "date": "2025-11-11",
-        "oldRule": "執行法定職務所需範圍內查詢，禁止私人目的濫查。",
-        "newRule": "新公布個資法部分條文尚未施行，應分別核對實際生效狀態；設備功能不擴張法定查詢權。",
+        "law": "警政署・警政防貪指引手冊（114.11；正文32、33頁，附錄3、4完整日誌與資安規定）；警政署及所屬112至113年度前瞻基礎建設計畫第4期特別決算・立法院決議辦理情形（正文61至62頁）；全國法規資料庫・個人資料保護法（114.11.11修正部分條文施行日未定）",
+        "checkedAt": "2026-11-29",
+        "note": "新增警政署114.11防貪指引完整本及附錄3、4，正文32至33頁要求主管抽核日誌並即時通報非因公查詢；112至113年度特別決算61至62頁另列資訊、政風、督察聯合督導實績。保留114.11.11個資法部分新條文施行日未定的版本提示。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "114.11.11個資法修正已公布，但法規庫明示部分條文施行日未定；不得只見最後修正日即將新條文當作已生效。M-Police現行功能、查詢權限及內部稽核程序仍待最新原件，本題原卷及官方答案已核。",
+        "newRule": "具備帳號或查詢功能，不等於取得任意查詢權；因公目的、身分查證與系統權限須分別具備。",
         "sources": [
           {
-            "title": "個人資料保護法",
-            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021"
+            "title": "警政署・警政防貪指引手冊（114.11；正文32、33頁，附錄3、4完整日誌與資安規定）",
+            "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1440876834798440448&module=wg042&type=s"
+          },
+          {
+            "title": "警政署及所屬112至113年度前瞻基礎建設計畫第4期特別決算・立法院決議辦理情形（正文61至62頁）",
+            "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1340978389414055936&module=govinfo&type=s"
+          },
+          {
+            "title": "全國法規資料庫・個人資料保護法（114.11.11修正部分條文施行日未定）",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
           }
-        ]
+        ],
+        "effectiveDate": "114.11.11個資法修正部分條文施行日未定；本題未將未生效部分逕作現行義務",
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "錯在「可隨時線上查尋」。即使系統具相片比對或辨識功能，仍須有法定職務、查詢權限及必要性，不能據設備功能無限制查人。",
+      "takeaway": "具備帳號或查詢功能，不等於取得任意查詢權；因公目的、身分查證與系統權限須分別具備。",
       "sources": [
         {
           "title": "考選部・112年四等警察情境實務概要原卷",
@@ -81,8 +91,21 @@
         {
           "title": "個人資料保護法",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021"
+        },
+        {
+          "title": "警政署・警政防貪指引手冊（114.11；正文32、33頁，附錄3、4完整日誌與資安規定）",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1440876834798440448&module=wg042&type=s"
+        },
+        {
+          "title": "警政署及所屬112至113年度前瞻基礎建設計畫第4期特別決算・立法院決議辦理情形（正文61至62頁）",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1340978389414055936&module=govinfo&type=s"
+        },
+        {
+          "title": "全國法規資料庫・個人資料保護法（114.11.11修正部分條文施行日未定）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
         }
-      ]
+      ],
+      "currentAnswer": "原官方答案D保留。新資料可直接支持因公目的、日誌追查及主管稽核；仍不能由未刊載功能表就斷言M-Police全版本絕無人臉辨識。"
     },
     {
       "id": "scene112-02",
@@ -257,26 +280,26 @@
       "options": [
         {
           "text": "為保持機動及便於聯繫，行進間須注意前方可疑人車，且採併排騎乘方式巡邏",
-          "explanation": "機車併排會壓縮操控及反應空間，不是巡邏安全的標準做法。",
-          "correction": "改為前後保持安全距離，兼顧相互警戒及交通規則。",
+          "explanation": "A的併排騎乘不符現行執行階段(二)：二部機車應一前一後保持安全距離；(一)並要求行進間注意周邊，不是只看前方。",
+          "correction": "採前後位置並注意周邊；不得以聯繫方便取代安全距離。",
           "trueStatement": false
         },
         {
           "text": "二部機車巡邏時，應一前一後，保持安全距離，前後要不定時互換",
-          "explanation": "本題巡邏簽章程序採前後配置、安全距離及不定時互換，兼顧觀察與協同。",
-          "correction": "無須修正。",
+          "explanation": "B核心與執行階段(二)一致。新全文精確用語是「前後得不定時互換」，保留原官方B，但不把「要」解為不分道路、車流均須頻繁互換。",
+          "correction": "互換須配合安全狀況；記住現行SOP的「得」及前後安全距離。",
           "trueStatement": true
         },
         {
           "text": "路口臨時停車僅注意前方有無可疑人、車或可疑人近身",
-          "explanation": "錯在「僅注意前方」；路口暫停仍須環顧周遭、側後方及有無人員接近。",
-          "correction": "改為持續注意前後左右人車、接近者與逃生動線。",
+          "explanation": "C的「僅注意前方」漏掉(一)所定路口臨停應提高警戒及留意可疑人車近身，警戒範圍不能限於前方。",
+          "correction": "臨停觀察周邊並留意近身接近。",
           "trueStatement": false
         },
         {
           "text": "到達巡邏點時要馬上下車，立即在巡邏箱簽章",
-          "explanation": "到巡邏點應先觀察環境與安全，再停車、警戒、簽章；不能為簽章而立即失去警戒。",
-          "correction": "改為先觀察確認安全，分工警戒再簽章。",
+          "explanation": "D省略(三)、(四)：到點下車前注意周遭，下車後宜徒巡周邊，確認無安全顧慮後分別警戒及巡簽；(六)還規定不可二人同時上車。",
+          "correction": "先確認安全、分工警戒再巡簽；完成後由帶班機巡員先上車，另一人警戒。",
           "trueStatement": false
         }
       ],
@@ -284,18 +307,37 @@
       "lawIds": [],
       "difficulty": "進階",
       "target": "正確",
-      "verified": false,
+      "verified": true,
       "origin": "112年內軌四等｜警察情境實務概要｜第4題",
       "paperYear": 112,
       "paperTrack": "內軌",
       "paperNumber": 4,
       "answerStatus": "官方原卷及當年度答案已核；官方目錄未列本科更正",
       "amendment": {
-        "status": "review",
-        "note": "巡邏簽章SOP完整現行原件待核；本題依原卷核心安全要領解讀。 原卷及當年度官方答案已核；現行完整作業規定仍須以最新原件確認。",
-        "sources": []
+        "status": "none",
+        "law": "臺灣警察專科學校・執行巡邏簽章作業程序公布頁（113.4.29轉頒）；臺灣警察專科學校113.4.29警專行字第1130004074號函（依警政署113.4.26函，自即日生效）；內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
+        "checkedAt": "2026-11-29",
+        "note": "已取得113.4.26修正巡邏簽章SOP完整2頁及113.4.29轉頒函；執行階段(一)至(六)逐項核對，並補原解析未提及的巡簽後上車次序。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "巡邏簽章SOP完整現行原件待核；本題依原卷核心安全要領解讀。 原卷及當年度官方答案已核；現行完整作業規定仍須以最新原件確認。",
+        "newRule": "機巡前後保持安全距離；巡簽先察看、分工警戒，完成後分次上車。",
+        "sources": [
+          {
+            "title": "臺灣警察專科學校・執行巡邏簽章作業程序公布頁（113.4.29轉頒）",
+            "url": "https://admin.tpa.edu.tw/p/404-1015-8629.php?Lang=zh-tw"
+          },
+          {
+            "title": "臺灣警察專科學校113.4.29警專行字第1130004074號函（依警政署113.4.26函，自即日生效）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiMXpHN04rV1NnRWhDQVh5Y29QV2pYUzhMaGFDTFM5RHIyR0luOCtnY1BhRjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRjYUtMaUZDeHJRVmVUVW1LbWw1VWtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+          },
+          {
+            "title": "內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+          }
+        ],
+        "effectiveDate": "113.4.26警署行字第1130097348號函修正；警專113.4.29轉頒函載自即日生效",
+        "effectiveStatus": "in-force"
       },
-      "takeaway": "本題巡邏簽章程序採前後配置、安全距離及不定時互換，兼顧觀察與協同。",
+      "takeaway": "機巡前後保持安全距離；巡簽先察看、分工警戒，完成後分次上車。",
       "sources": [
         {
           "title": "考選部・112年四等警察情境實務概要原卷",
@@ -304,8 +346,21 @@
         {
           "title": "考選部・112年本科標準答案（目錄未另列更正）",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1205&q=1"
+        },
+        {
+          "title": "臺灣警察專科學校・執行巡邏簽章作業程序公布頁（113.4.29轉頒）",
+          "url": "https://admin.tpa.edu.tw/p/404-1015-8629.php?Lang=zh-tw"
+        },
+        {
+          "title": "臺灣警察專科學校113.4.29警專行字第1130004074號函（依警政署113.4.26函，自即日生效）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiMXpHN04rV1NnRWhDQVh5Y29QV2pYUzhMaGFDTFM5RHIyR0luOCtnY1BhRjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRjYUtMaUZDeHJRVmVUVW1LbWw1VWtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+        },
+        {
+          "title": "內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
         }
-      ]
+      ],
+      "currentAnswer": "原官方答案B保留。113.4.26修正全文仍採前後保持安全距離，但寫作「前後得不定時互換」；勿把原卷的「要」擴成固定頻率的強制輪換。"
     },
     {
       "id": "scene112-05",

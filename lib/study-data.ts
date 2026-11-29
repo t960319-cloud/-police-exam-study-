@@ -945,77 +945,85 @@ q("q10","警察勤務","missing","緊急查尋的年齡組合","依官方公開�
 },
 q("q13","警察勤務","report","受理地等於管轄地嗎","民眾旅途中於甲地派出所報案，以下何者正確？",3,[["甲地只要受理即對所有案件當然有管轄權","受理窗口不直接決定案件管轄。","依案件犯罪地及特別管轄規定判斷。"],["甲地無管轄就無受理義務","將管轄與受理混為一談。","先受理再依權責處理。"],["犯罪結果地與管轄永遠無關","結果地可能是管轄連結因素。","應依具體犯罪類型及管轄規定審查。"],["受理報案與管轄責任分開判斷","不能只用報案地推定唯一管轄。"]],["report"],"受理是服務義務，管轄另依法判斷。"),
 {
-  "id": "q14",
-  "subject": "警察勤務",
-  "topic": "escort",
-  "title": "解送前的財物處理",
-  "stem": "依解送人犯辦法第6條，人犯攜帶金錢或貴重物品，何者正確？",
-  "answer": 0,
-  "options": [
-    {
-      "text": "應登冊交解送人員保管，到達後點交接收機關",
-      "explanation": "【歷史題解；現行依據待核】符合第6條第7款。 原先所引《解送人犯辦法》已廢止，不能據此認定目前全部流程要求。",
-      "correction": "原選項及舊題給分保留；讀現行制度時，先撤回廢止辦法的法源引用，再核對現行警政原件。",
-      "trueStatement": true
+    "id": "q14",
+    "subject": "警察勤務",
+    "topic": "escort",
+    "title": "解送前的財物處理",
+    "stem": "依解送人犯辦法第6條，人犯攜帶金錢或貴重物品，何者正確？",
+    "answer": 0,
+    "options": [
+      {
+        "text": "應登冊交解送人員保管，到達後點交接收機關",
+        "explanation": "廢止前第6條第7款記載「人犯攜帶金錢或貴重物品，應冊交解送人員保管，到達目的地後，點交接收機關」。原選項以「登冊」表達該紀錄交接要求，A為歷史題答案。",
+        "correction": "保留A作舊辦法題；現行財物清冊、保管及交接作法須另依有效規範，不沿用已廢止條號。",
+        "trueStatement": true
+      },
+      {
+        "text": "交由員警自行保留，無須紀錄",
+        "explanation": "舊第6條第7款要求冊交及到達點交，不是交給員警個人自行保留。省略紀錄，也無從完成可核對的交接。",
+        "correction": "歷史規則應冊交解送人員保管並點交接收機關；不得將保管解作私人留用。",
+        "trueStatement": false
+      },
+      {
+        "text": "一律交媒體保管",
+        "explanation": "該款指定解送人員及接收機關，媒體不在法定交接鏈中。手冊中維護人犯名譽的要求，也不是授權把財物交給媒體。",
+        "correction": "保管與交接依指定機關及執行人員辦理，不交媒體。",
+        "trueStatement": false
+      },
+      {
+        "text": "到達後不須交接財物",
+        "explanation": "舊條文明文要求到達目的地後點交接收機關；只有出發時移交而免除終點交接，仍不符合原規則。",
+        "correction": "歷史題須補上到達後點交接收機關；現行細節另查有效SOP。",
+        "trueStatement": false
+      }
+    ],
+    "lawIds": [
+      "e6"
+    ],
+    "takeaway": "歷史第6條要求財物冊交、到達點交；辦法廢止後，不能只靠舊條文宣稱現行流程。",
+    "difficulty": "基礎",
+    "target": "正確",
+    "verified": true,
+    "origin": "主題改編練習",
+    "amendment": {
+      "status": "changed",
+      "law": "全國法規資料庫・已廢止解送人犯辦法完整18條（第6條第7款、第11條第3款）；全國法規資料庫・解送人犯辦法沿革（110.12.13廢止）；臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
+      "checkedAt": "2026-11-29",
+      "note": "本輪取得廢止前完整18條及完整沿革，閉合第6條的歷史依據。另對讀公開115版偵查犯罪手冊第218、221、222點：它們規範解送、戒護及途中注意事項，不能拿相近的安全要求補成第6條第7款財物清冊規則。保留原題、選項、trueStatement及給分，已核範圍限歷史版本；未宣稱舊法恢復效力。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+      "oldRule": "更正本站法源狀態誤標。已確認舊辦法廢止，但尚未取得警政署現行注意事項全文；不據此推翻歷屆原題或官方答案，也不推定相同文字當然仍有現行效力。 本輪核對正式站既有補充與Git來源，將已發布內容完整收錄；原核對紀錄2026-11-12保留於歷史，本日為內容盤點日，未將本輪收錄當成新修法。",
+      "newRule": "歷史第6條要求財物冊交、到達點交；辦法廢止後，不能只靠舊條文宣稱現行流程。",
+      "sources": [
+        {
+          "title": "全國法規資料庫・已廢止解送人犯辦法完整18條（第6條第7款、第11條第3款）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007"
+        },
+        {
+          "title": "全國法規資料庫・解送人犯辦法沿革（110.12.13廢止）",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0040007"
+        },
+        {
+          "title": "臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
+          "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+        }
+      ],
+      "effectiveStatus": "mixed"
     },
-    {
-      "text": "交由員警自行保留，無須紀錄",
-      "explanation": "【歷史題解；現行依據待核】缺少登冊與點交。 原先所引《解送人犯辦法》已廢止，不能據此認定目前全部流程要求。",
-      "correction": "原選項及舊題給分保留；讀現行制度時，先撤回廢止辦法的法源引用，再核對現行警政原件。",
-      "trueStatement": false
-    },
-    {
-      "text": "一律交媒體保管",
-      "explanation": "【歷史題解；現行依據待核】媒體不是規定的保管或接收單位。 原先所引《解送人犯辦法》已廢止，不能據此認定目前全部流程要求。",
-      "correction": "原選項及舊題給分保留；讀現行制度時，先撤回廢止辦法的法源引用，再核對現行警政原件。",
-      "trueStatement": false
-    },
-    {
-      "text": "到達後不須交接財物",
-      "explanation": "【歷史題解；現行依據待核】忽略財物點交義務。 原先所引《解送人犯辦法》已廢止，不能據此認定目前全部流程要求。",
-      "correction": "原選項及舊題給分保留；讀現行制度時，先撤回廢止辦法的法源引用，再核對現行警政原件。",
-      "trueStatement": false
-    }
-  ],
-  "lawIds": [
-    "e6"
-  ],
-  "takeaway": "歷史對照保留；解送人犯辦法已廢止，現行流程待核。",
-  "difficulty": "基礎",
-  "target": "正確",
-  "verified": false,
-  "origin": "主題改編練習",
-  "amendment": {
-    "status": "changed",
-    "law": "解送人犯辦法（已廢止）；執行解送人犯注意事項（現行原件待核）",
-    "date": "110.12.13廢止",
-    "checkedAt": "2026-11-20",
-    "oldRule": "本站曾將解送人犯辦法第6、11條列為已核對的現行基礎，並用於主題題與部分歷屆解析。",
-    "newRule": "全國法規資料庫沿革載明本辦法110.12.13經行政院院臺法字第1100195624號令廢止；舊條文只能作歷史資料，不能替代警政署現行注意事項。",
-    "note": "更正本站法源狀態誤標。已確認舊辦法廢止，但尚未取得警政署現行注意事項全文；不據此推翻歷屆原題或官方答案，也不推定相同文字當然仍有現行效力。 本輪核對正式站既有補充與Git來源，將已發布內容完整收錄；原核對紀錄2026-11-12保留於歷史，本日為內容盤點日，未將本輪收錄當成新修法。",
+    "currentAnswer": "原題明指解送人犯辦法第6條，按廢止前條文判讀，保留A及原給分。完整第6條第7款確有冊交解送人員保管、到達目的地點交接收機關的要求；本辦法110.12.13廢止。這項已核指歷史題的法源與答案，並未認證2026年財物登冊交接的全部現行SOP。",
     "sources": [
       {
-        "title": "全國法規資料庫・解送人犯辦法廢止沿革",
+        "title": "全國法規資料庫・解送人犯辦法沿革（110.12.13廢止）",
         "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0040007"
       },
       {
-        "title": "全國法規資料庫・已廢止解送人犯辦法",
+        "title": "全國法規資料庫・已廢止解送人犯辦法完整18條（第6條第7款、第11條第3款）",
         "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007"
+      },
+      {
+        "title": "臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
+        "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
       }
     ]
   },
-  "currentAnswer": "保留原題及原答案作為歷史判讀，不以已廢止的解送人犯辦法推定考試當時或現行規定。現行「執行解送人犯注意事項」完整原件與適用版本仍待補核。",
-  "sources": [
-    {
-      "title": "全國法規資料庫・解送人犯辦法廢止沿革",
-      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0040007"
-    },
-    {
-      "title": "全國法規資料庫・已廢止解送人犯辦法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007"
-    }
-  ]
-},
 {
   "id": "q15",
   "subject": "警察勤務",
@@ -1108,54 +1116,82 @@ q("q13","警察勤務","report","受理地等於管轄地嗎","民眾旅途中�
   ]
 },
 {
-  "id": "q16",
-  "subject": "警察勤務",
-  "topic": "escort",
-  "title": "多人要求如廁",
-  "stem": "解送途中二名以上人犯同時要求如廁，依解送人犯辦法，應如何處理？",
-  "answer": 1,
-  "options": [
-    {
-      "text": "全部同時前往即可",
-      "explanation": "就原題歷史條文及本次手冊第222點第3款對照，兩人同時要求應分別前往，不能全部同時帶往。",
-      "correction": "分別前往並安排必要戒護、防逃；新手冊點次與原題舊辦法分列。",
-      "trueStatement": false
+    "id": "q16",
+    "subject": "警察勤務",
+    "topic": "escort",
+    "title": "多人要求如廁",
+    "stem": "解送途中二名以上人犯同時要求如廁，依解送人犯辦法，應如何處理？",
+    "answer": 1,
+    "options": [
+      {
+        "text": "全部同時前往即可",
+        "explanation": "舊第11條第3款規定二人以上同時要求應分批前往；手冊第222點第3款在其適用範圍也要求二人分別前往，均不能解成全部同時放行。",
+        "correction": "依適用版本分批或分別處理並維持必要戒護。",
+        "trueStatement": false
+      },
+      {
+        "text": "應分批前往並注意防逃",
+        "explanation": "B符合舊第11條第3款。新手冊另載「應嚴防脫逃，遇有二人同時要求如廁時，應分別前往」，支持相近防逃作法，但法源與適用範圍應分列。",
+        "correction": "保留B的歷史給分；新手冊補充須註明第222點及其長途、公用交通工具前提。",
+        "trueStatement": true
+      },
+      {
+        "text": "一律禁止任何如廁需求",
+        "explanation": "兩份規定都規範如廁時如何防逃，沒有以全面禁止任何如廁需求取代處理；一律禁止也超出該文字。",
+        "correction": "安排適當如廁及戒護，不以全面禁止作為原則。",
+        "trueStatement": false
+      },
+      {
+        "text": "允許其自行離開視線",
+        "explanation": "分批、分別前往的目的在維持戒護、防止脫逃，不能因此容許其自行離開有效戒護。",
+        "correction": "維持必要監控及戒護，不任其自行離去。",
+        "trueStatement": false
+      }
+    ],
+    "lawIds": [
+      "e11"
+    ],
+    "takeaway": "舊辦法分批、新手冊分別；引用時連同廢止狀態及手冊適用前提一起讀。",
+    "difficulty": "基礎",
+    "target": "正確",
+    "verified": true,
+    "origin": "主題改編練習",
+    "amendment": {
+      "status": "changed",
+      "law": "全國法規資料庫・已廢止解送人犯辦法完整18條（第6條第7款、第11條第3款）；全國法規資料庫・解送人犯辦法沿革（110.12.13廢止）；臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
+      "checkedAt": "2026-11-29",
+      "note": "新增完整舊第11條及廢止沿革，並逐字對照手冊第222點本文與第3款。過去只摘「分別前往」會遺漏長途、公用交通工具前提，本輪補正範圍。歷史版本與公開115版手冊分列，舊辦法不因相近文字重獲現行效力。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+      "oldRule": "依警專官方公開標示115年新版之偵查犯罪手冊第218、221、222點補充；本批核對該附件所載版本，未取得全部後續沿革、獨立解送SOP或固定警力座位細則。解送人犯辦法110.12.13廢止，舊條文不作現行授權。 題幹明指已廢止辦法，故保留歷史與待核標示，不因新手冊有相近文字便改成現行法題。",
+      "newRule": "舊辦法分批、新手冊分別；引用時連同廢止狀態及手冊適用前提一起讀。",
+      "sources": [
+        {
+          "title": "全國法規資料庫・已廢止解送人犯辦法完整18條（第6條第7款、第11條第3款）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007"
+        },
+        {
+          "title": "全國法規資料庫・解送人犯辦法沿革（110.12.13廢止）",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0040007"
+        },
+        {
+          "title": "臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
+          "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+        }
+      ],
+      "date": "110.12.13舊辦法廢止；115公開手冊另列適用範圍",
+      "effectiveStatus": "mixed"
     },
-    {
-      "text": "應分批前往並注意防逃",
-      "explanation": "B為原題保留答案；本次手冊第222點第3款亦有分別前往、防逃要求，但不能把它仍稱作現行解送人犯辦法第11條。",
-      "correction": "原題作歷史判讀；版本補充改引公開115版手冊第222點第3款。",
-      "trueStatement": true
-    },
-    {
-      "text": "一律禁止任何如廁需求",
-      "explanation": "手冊規範如何在如廁時防逃，沒有以一律禁止如廁取代必要的處理及戒護。",
-      "correction": "依需求及安全分別處理，不能用全面禁止取代個別判斷。",
-      "trueStatement": false
-    },
-    {
-      "text": "允許其自行離開視線",
-      "explanation": "手冊要求嚴防脫逃，容許人犯任意離開有效戒護與此要求相反。",
-      "correction": "全程維持必要戒護，兩人同時要求時分別前往。",
-      "trueStatement": false
-    }
-  ],
-  "lawIds": [
-    "e11"
-  ],
-  "takeaway": "舊題指明已廢止辦法仍作歷史；115版手冊另有分別如廁、防逃規定。",
-  "difficulty": "基礎",
-  "target": "正確",
-  "verified": false,
-  "origin": "主題改編練習",
-  "amendment": {
-    "status": "review",
-    "law": "警專公開之追緝程序／偵查犯罪手冊及所列法律",
-    "checkedAt": "2026-11-19",
-    "note": "依警專官方公開標示115年新版之偵查犯罪手冊第218、221、222點補充；本批核對該附件所載版本，未取得全部後續沿革、獨立解送SOP或固定警力座位細則。解送人犯辦法110.12.13廢止，舊條文不作現行授權。 題幹明指已廢止辦法，故保留歷史與待核標示，不因新手冊有相近文字便改成現行法題。",
+    "currentAnswer": "保留B作解送人犯辦法歷史題答案。舊第11條第3款為二人以上同時要求如廁時分批前往並嚴防藉機脫逃；公開115版手冊第222點第3款另規定二人同時要求時分別前往。後者有「長途解送需使用公用交通工具」的適用前提，不能抹去此前提而稱任何解送均已由新SOP全面核定。",
     "sources": [
       {
-        "title": "臺灣警察專科學校刑事警察科・公開標示115年新版偵查犯罪手冊第218、221、222點（PDF34至35頁）",
+        "title": "全國法規資料庫・解送人犯辦法沿革（110.12.13廢止）",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0040007"
+      },
+      {
+        "title": "全國法規資料庫・已廢止解送人犯辦法完整18條（第6條第7款、第11條第3款）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007"
+      },
+      {
+        "title": "臺灣警察專科學校刑事警察科・公開115年新版偵查犯罪手冊第157、218、221、222點",
         "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
       },
       {
@@ -1172,34 +1208,6 @@ q("q13","警察勤務","report","受理地等於管轄地嗎","民眾旅途中�
       }
     ]
   },
-  "currentAnswer": "保留原題及原答案B作已廢止辦法的歷史題型；警專公開115版手冊第222點第3款另明定兩人同時要求如廁應分別前往並嚴防脫逃。相近要求另有官方依據，不代表舊辦法恢復效力。",
-  "sources": [
-    {
-      "title": "全國法規資料庫・解送人犯辦法廢止沿革",
-      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0040007"
-    },
-    {
-      "title": "全國法規資料庫・已廢止解送人犯辦法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007"
-    },
-    {
-      "title": "臺灣警察專科學校刑事警察科・公開標示115年新版偵查犯罪手冊第218、221、222點（PDF34至35頁）",
-      "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
-    },
-    {
-      "title": "臺灣警察專科學校刑事警察科・115年新版手冊附件入口",
-      "url": "https://crime.tpa.edu.tw/p/405-1016-10084%2Cc968.php"
-    },
-    {
-      "title": "全國法規資料庫・刑事訴訟法第89條之1、92及130條",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
-    },
-    {
-      "title": "全國法規資料庫・執行拘提逮捕解送使用戒具實施辦法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030058"
-    }
-  ]
-},
 q("q17","警察法規","weapons","警械使用原因消失","警械使用原因已消滅，員警應如何處理？",3,[["可用至長官到場","長官是否到場不是繼續使用的法定原因。","原因消滅應立即停止。"],["為警示效果可繼續使用","警示效果不能取代必要性。","重新確認法定事由，已無原因就停止。"],["使用後一律不必報告","原則應即時報告，警棍指揮有例外。","依第10條報告。"],["應立即停止使用","符合警械使用條例第7條。"]],["w6"],"原因消滅，立即停止。"),
 q("q18","警察法規","weapons","合法使用致第三人損失","員警依法使用警械，致無可歸責事由的第三人受有損失，下列何者正確？",0,[["第三人得依條例第11條第3項請求補償","合法使用致第三人損失，適用補償規定。"],["合法行為所以第三人一律不得請求","忽略合法使用的特別補償。","得依第11條第3項判斷補償。"],["一律等同員警故意違法國賠","混淆行為合法性及補償。","先區分違法賠償與合法第三人補償。"],["補償辦法一律由經濟部訂定","第11條第4項為內政部定之。","改為內政部。"]],["w11"],"合法第三人是補償；違法侵權另看國賠。"),
 q("q19","警察法規","weapons","警械許可辦法的訂定機關","警械種類規格、許可條件及申請審查等事項之辦法，依第14條由何機關定之？",1,[["內政部警政署","本條辦法訂定機關為內政部。","改為內政部。"],["內政部","符合第14條第2項。"],["經濟部商品檢驗局","不是本條法定訂定機關。","改為內政部。"],["行政院","不是本項明文的訂定機關。","改為內政部。"]],["w14"],"許可可授權；辦法由內政部。",{origin:"你近期警械題・依102四等08題意重整"}),
