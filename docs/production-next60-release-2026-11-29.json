@@ -1,0 +1,138 @@
+{
+  "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+  "liveUrl": "https://police-exam-study.middlelapwing4.chatgpt.site",
+  "sourceCommit": "303b070ce2ad0b62d6829aebcff320078fba8759",
+  "version": 51,
+  "versionId": "appgprj_6af12822277881919dd2fcce0d109104~appgver_e6a2be09de68819181c98f37b6a09c8f",
+  "deploymentId": "appgdep_6b0c1bffc7cc8191a9ee29494b54a838",
+  "status": "succeeded",
+  "deployedAt": "2026-11-29T12:35:26.623470+00:00",
+  "recordedDateAsiaTaipei": "2026-11-29",
+  "archiveStorage": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000079e0820682ea1d27e6879b99",
+    "content_hash": "sha256:f9475be5a64f8028aaa827c57a51a40581d3dc55e3901601667b389b545498d2",
+    "size_bytes": 22179840,
+    "file_count": 188
+  },
+  "localArchive": {
+    "archive": "/tmp/police-release-303b070.tar",
+    "sha256": "2298da06fc6166de2172a499f47012284a5fe822ebfa70bdf5a9272a8f08962a",
+    "fileCount": 188,
+    "bytes": 22374400,
+    "sourceSha": "303b070ce2ad0b62d6829aebcff320078fba8759",
+    "databaseBinding": "DB",
+    "eventCompiledIn": [
+      "dist/server/_next/static/route-C_BH6p0N.js"
+    ]
+  },
+  "platformReadback": {
+    "id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "latest_version_number": 51,
+    "current_live_url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "access_mode": "public"
+  },
+  "access": "public",
+  "databaseBinding": "DB",
+  "sourceBranchesVerified": [
+    "GitHub main",
+    "Sites configured source branch"
+  ],
+  "sourceForcePush": false,
+  "preservedCuratedEvents": 54,
+  "preservedProductionEvents": 57,
+  "supplementedQuestions": 60,
+  "reviewedOptions": 240,
+  "verifiedQuestions": 22,
+  "retainedReviewInBatch": 38,
+  "unchangedEssays": 66,
+  "remainingKeyOnlyQuestions": 0,
+  "counts": {
+    "questionsNotVerified": 115,
+    "essaysNotVerified": 25,
+    "reviewFilter": 116
+  },
+  "inventory": {
+    "questions": 910,
+    "essays": 66,
+    "laws": 33,
+    "perOptionAnalyses": 910,
+    "answerKeyComparisons": 0
+  },
+  "readback": {
+    "checkedAt": "2026-11-29T12:35:53.425307+00:00",
+    "api": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+    "method": "GET",
+    "pages": [
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+        "response": "200 200",
+        "events": 50,
+        "sha256": "0d91e2fac2a8dc62aaeffc230505290f6972d774bb09cb0becc14d401c741c8d"
+      },
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates?cursor=eyJ0aW1lIjoxNzk1MTY2Mzk0Njg1LCJpZCI6ImxlZ2FsLXJldmlldy0yMDI2MTEyMC1wbHVzNTAtYiJ9",
+        "response": "200 200",
+        "events": 9,
+        "sha256": "b3f667dd371c2884ac7a9e9d22b8bf137ed947d3018b2f207040783f125e7a30"
+      }
+    ],
+    "eventCount": 59,
+    "curatedCount": 56,
+    "allCuratedEventsMatch": true,
+    "preservedPreviousEvents": 57,
+    "previousEventsUnchanged": true,
+    "newEventIds": [
+      "legal-review-20261129-next60-a",
+      "legal-review-20261129-next60-b"
+    ],
+    "newEventPatchCounts": [
+      30,
+      30
+    ],
+    "supplementedQuestions": 60,
+    "verifiedQuestions": 22,
+    "reviewedOptions": 240,
+    "verifiedEssays": 0,
+    "retainedReviewInBatch": 38,
+    "hasNextCursor": false,
+    "replayOrder": "createdAt ascending, eventId tie-breaker",
+    "fullReplay": {
+      "all1009ContentsMatchSource": true,
+      "questions": 910,
+      "essays": 66,
+      "laws": 33,
+      "questionsVerified": 795,
+      "questionsNotVerified": 115,
+      "essaysNotVerified": 25,
+      "reviewFilterQuestions": 116,
+      "perOptionAnalyses": 910,
+      "answerKeyComparisons": 0
+    },
+    "learningDataWrites": 0
+  },
+  "invariants": {
+    "supplementedQuestions": 60,
+    "verifiedQuestions": 22,
+    "retainedReview": 38,
+    "reviewedOptions": 240,
+    "verifiedEssays": 0,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 54,
+    "preservedProductionEvents": 57,
+    "unselectedRawObjectsUnchanged": true,
+    "originalScoringAndAllocationUnchanged": true,
+    "sourceAndProductionHistoryConverge": true,
+    "counts": {
+      "questionsNotVerified": 115,
+      "essaysNotVerified": 25,
+      "reviewFilter": 116
+    },
+    "learningDataWrites": 0
+  },
+  "evidence": "legal-evidence-2026-11-29-next60.json",
+  "learningRecordsModified": false,
+  "accountAcceptance": "本輪未執行正式帳號保存、跨裝置或還原驗收；匿名教材與全部歷史讀回不代替帳號驗收。"
+}
