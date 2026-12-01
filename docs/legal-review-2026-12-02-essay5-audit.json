@@ -1,0 +1,449 @@
+{
+  "checkedAt": "2026-12-02",
+  "scope": "有界研究完成五題；根代理逐題核讀模型及法律條文，另由不同研究者獨立審查少女題及宗教／交通兩題，巡邏題對讀完整SOP十四點與新舊對照並交叉檢核法定要件。",
+  "reports": [
+    {
+      "reviewedAt": "2026-12-01T18:16:39.770979+00:00",
+      "reviewer": "essay5_patrol",
+      "scope": "有界獨立審查：已實讀六筆fresh原件，限定指定法律與失蹤要點；並對讀原113.7.3巡邏SOP及fresh警職法第6、7條。只產出本審查檔，未改repo、Git或兩份稿。",
+      "inputs": [
+        {
+          "path": "/tmp/police-essay5-draft-missing.json",
+          "sha256": "35387e8efc07e6a92ecab458f2c6a0e550d623d8bddeb6a81f334078581b9a34"
+        },
+        {
+          "path": "/tmp/police-essay5-draft-patrol.json",
+          "sha256": "808def9aa8b549e7c0afefb4c0c9c7fb8d48a27a6daadfd0d2413ae78f080ff7"
+        }
+      ],
+      "retrievalArtifactsChecked": [
+        {
+          "key": "missing",
+          "rawPath": "/tmp/police-essay5-root-missing",
+          "textPath": "/tmp/police-essay5-root-missing.txt",
+          "retrievedAt": "2026-12-01T18:13:07.333519+00:00",
+          "http": "200 200 text/html; charset=utf-8",
+          "bytes": 27688,
+          "sha256": "e667017d25c8b34046d7aaaa7652192588e3944e112065c94df5bb9c3d60acf5",
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "missing-history",
+          "rawPath": "/tmp/police-essay5-root-missing-history",
+          "textPath": "/tmp/police-essay5-root-missing-history.txt",
+          "retrievedAt": "2026-12-01T18:13:07.333858+00:00",
+          "http": "200 200 text/html; charset=utf-8",
+          "bytes": 11928,
+          "sha256": "b82fd9e78e8a150ed9888744e8756ae157e1e401e797678c7ebd5b35a6d1f16b",
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "powers",
+          "rawPath": "/tmp/police-essay5-root-powers",
+          "textPath": "/tmp/police-essay5-root-powers.txt",
+          "retrievedAt": "2026-12-01T18:13:07.338356+00:00",
+          "http": "200 200 text/html; charset=utf-8",
+          "bytes": 67765,
+          "sha256": "401fdfa199e882b2eb5b1534f2d55b92183ee920635f0f98c543339924488ef5",
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "child",
+          "rawPath": "/tmp/police-essay5-root-child",
+          "textPath": "/tmp/police-essay5-root-child.txt",
+          "retrievedAt": "2026-12-01T18:13:07.339985+00:00",
+          "http": "200 200 text/html; charset=utf-8",
+          "bytes": 163904,
+          "sha256": "13736e0f35e2956b9ad21bd2dc98c8dbb8cd7a21e09ddaf7d30f7961906cdf6b",
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "suicide",
+          "rawPath": "/tmp/police-essay5-root-suicide",
+          "textPath": "/tmp/police-essay5-root-suicide.txt",
+          "retrievedAt": "2026-12-01T18:13:09.017584+00:00",
+          "http": "200 200 text/html; charset=utf-8",
+          "bytes": 54239,
+          "sha256": "44205ea605d3cd54194a0acee9aad8cd0a22e7ce3659628e15d061ef9c07d4d2",
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "suicide-rules",
+          "rawPath": "/tmp/police-essay5-root-suicide-rules",
+          "textPath": "/tmp/police-essay5-root-suicide-rules.txt",
+          "retrievedAt": "2026-12-01T18:13:09.428874+00:00",
+          "http": "200 200 text/html; charset=utf-8",
+          "bytes": 54493,
+          "sha256": "295853d22fcb00bfa572b428750630fb8514d2c5900239a389a5a0856bb178f8",
+          "localHashAndBytesMatched": true
+        }
+      ],
+      "s03": {
+        "verdict": "核心法律判斷可通過；建議發布前補齊兩處已引用程序的收尾，現有文字未見實質擴張強制權或錯誤期限。",
+        "checks": [
+          {
+            "topic": "警職19、20、26與15歲強制措施",
+            "result": "pass",
+            "reason": "第26條迫切危害、非進入不能救護；第19條意圖自殺且非管束不能救護生命，危險結束即終止、最長24小時及即時通知保護，均表達正確。稿明確排除僅失聯或未成年即拘束24小時，亦未把管束當詢問取供工具。第20條尚可補明列舉事由與必要性並存。"
+          },
+          {
+            "topic": "兒少53、54通報主體及24小時",
+            "result": "pass",
+            "reason": "稿以符合第53條保護情形為前提寫立即通報最遲24小時，與警察執行業務知悉時的義務相符；未將第54條擅加24小時期限。戶籍地通報依要點5(6)，尋獲保護個案的當地＋符合5(6)另報戶籍地也正確。"
+          },
+          {
+            "topic": "兒少56、57保護安置主體及72小時",
+            "result": "pass_with_completion",
+            "reason": "稿將保護或緊急安置交地方主管機關、警方協助，未混成警方自行決定安置；72小時上限及續置聲請法院正確。但既援引57條，宜補緊急安置當下由主管機關通報法院及警察、通知父母監護人及法定例外。"
+          },
+          {
+            "topic": "自殺法11＋細則13",
+            "result": "pass",
+            "reason": "稿明確區分有自殺之虞即緊急查尋與知悉自殺行為情事後24小時內的自殺防治系統通報，未將單純意念強稱當然觸發該法通報。應保留這個區分。"
+          },
+          {
+            "topic": "失蹤5、6、7與定位流程",
+            "result": "pass_with_scope",
+            "reason": "受理即查尋、獨立自殺之虞事由、未滿7歲24小時且疑刑案列管不適用15歲，都正確。已寫緊急筆錄＋電信資料申請表→勤務指揮中心依適用規範申請→分局防治單位追蹤管考複查；亦排除要點本身授權監聽或任意搜索。定位實體適用法源未另核清，只能維持現有「依適用法規申請」的範圍，不能將本稿改成已全面核實電信強制調取權。"
+          },
+          {
+            "topic": "失蹤9、12通知及後續訪查",
+            "result": "pass_with_completion",
+            "reason": "非保護未成年先通知原報案人，通知不到才家長或指定親友，無法通知或未到場通知社工臨時安置；7日內、每3個月至少1次、滿3年以上每年1次及戶籍地勤區員警主體均正確。稿漏第9點末段社工未到場時警方仍須完成受處理並陳報分局通報主管機關。"
+          }
+        ],
+        "publicationCompletions": [
+          {
+            "location": "analysis 二（四）第57條句",
+            "severity": "procedure-completeness",
+            "current": "第57條緊急安置不逾72小時，續置須聲請法院。",
+            "suggested": "緊急安置時，主管機關應即通報當地地方法院及警察，並通知父母、監護人；無父母、監護人或通知顯有困難得不通知。安置不逾72小時，續置由主管機關聲請法院裁定。",
+            "source": "兒少權法第57條第1、2項",
+            "reason": "補足立即通知的主體與法定例外；現有72小時敘述本身無誤。"
+          },
+          {
+            "location": "analysis 二（五）通知社工臨時安置之後",
+            "severity": "procedure-completeness",
+            "suggested": "社工經通知仍未到場，員警仍應完成受處理，視個案陳報分局通報該管主管機關。",
+            "source": "失蹤人口查尋作業要點第9點第2項",
+            "reason": "避免程序停在「通知社工」而無人到場時缺少依法收尾。"
+          }
+        ],
+        "optionalPrecision": [
+          {
+            "location": "analysis 二（三）戒具句",
+            "suggested": "依法管束中且有抗拒、攻擊或自殺自傷等第20條列舉情形，於必要時始得使用警銬或核定戒具；不得以管束強令供述。",
+            "reason": "現稿「另須第20條必要性」並未明講只要必要即可，但完整背誦宜同時列出法定情形。"
+          },
+          {
+            "location": "analysis 二（四）第53條句",
+            "suggested": "警察執行業務知悉第53條第1項情形，應立即通報，最遲自知悉起24小時。",
+            "reason": "將既有正確期限的起算與警察義務主體明文化。"
+          }
+        ],
+        "noFinding": [
+          "沒有把24小時列管當受理等待期",
+          "沒有把家屬報案當作無限制進入／拘束授權",
+          "沒有將地方主管機關的72小時緊急安置誤寫成警方管束期間",
+          "沒有把僅自殺意念直接當成自殺法法定24小時通報"
+        ]
+      },
+      "duty115_s02": {
+        "verdict": "（五）（六）建議發布前精確改寫，避免合理懷疑及抗拒／逃逸被讀成所有帶所查證的額外要件；M-Police例外核心未錯，可照原文範圍補足。",
+        "legalComparison": {
+          "law7_2": "依前項第二款、第三款之方法顯然無法查證身分時，警察得將該人民帶往勤務處所查證；帶往時非遇抗拒不得使用強制力，且其時間自攔停起，不得逾三小時，並應即向該管警察勤務指揮中心報告及通知其指定之親友或律師。",
+          "sop5": "SOP執行（五）是在第6條第1項第1款犯罪合理懷疑情境中，補述無法查證且有抗拒攔停或逃逸之虞時的告知與比例強制措施；不是第7條第2項全部案件的統一發動條件。",
+          "finding": "現稿（五）僅寫「符合合理懷疑」而未標明犯罪合理懷疑款次；（六）雖引用第7條第2項，仍宜明示「依詢問基本資料、令出示證件之方法顯然無法」的法定門檻。否則合讀可能一方面將無法簡化成顯然無法之前，另一方面誤認全部帶所均須犯罪合理懷疑且抗拒／逃逸。"
+        },
+        "recommendedReplacements": [
+          {
+            "location": "analysis（五）",
+            "text": "（五）SOP就警職第6條第1項第1款犯罪合理懷疑情境，對無法查證身分且有抗拒攔停或逃逸之虞者，先告知得依法帶所及遇抗拒將用必要強制力；不得率以上銬限制自由。"
+          },
+          {
+            "location": "analysis（六）",
+            "text": "（六）一般帶所查證須有警職第6條事由，並依詢問基本資料、令出示證件之方法顯然無法查證身分；帶往非遇抗拒不得強制，自攔停起不逾三小時，並即報勤指中心。"
+          },
+          {
+            "location": "analysis（四）",
+            "text": "（四）未帶、拒出示或證件顯不符而無從確認身分，得用M-Police相片資料查證，限執勤或維護治安目的。相片比對是輔助驗證身分最後手段；蒐集當事人影像作比對前，須告知事由並經同意，但為執行法定職務之必要範圍者不在此限。"
+          }
+        ],
+        "mPoliceOriginal": "113.7.3巡邏SOP注意事項（七）2：「M-Police相片比對功能係輔助驗證身分之最後手段，蒐集當事人影像以使用M-Police相片比對系統前，須告知當事人事由，並經當事人同意。但為執行法定職務之必要範圍者，不在此限。」",
+        "mPoliceConclusion": "原稿的「法定職務必要範圍例外」沒有自行新增例外，但較原文簡略；應限於所述蒐集影像使用比對系統及法定職務必要範圍，不寫成所有勤務一律無須告知同意。"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-01T18:19:45.793524+00:00",
+      "reviewer": "essay5_patrol",
+      "input": {
+        "path": "/tmp/police-essay5-draft-religion-traffic.json",
+        "sha256": "813fd0b56d9fe3063c415912d00281d67b2c95cb51925096deaf96c7429c9cfa"
+      },
+      "scope": "有界獨立審查；已實讀fresh警職6、7條，刑訴122至131之1及146至148條，道交3、7之2、55、56、60條，裁罰細則10至13條，標線規則168條；另對讀113.3.8與113.7.3巡邏/路檢宗教段落及111.8.30交通SOP完整六頁。未改稿、repo或Git。",
+      "evidenceArtifacts": [
+        {
+          "key": "police-powers",
+          "textPath": "/tmp/police-essay5-rt-police-powers.txt",
+          "retrievedAt": "2026-12-01T18:12:49.109959+00:00",
+          "sha256": "b0461a4e2a3a469668ac93fe448f71ebc1416957caaeb2992185a654e8fd58b9",
+          "bytes": 67765,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "criminal-procedure",
+          "textPath": "/tmp/police-essay5-rt-criminal-procedure.txt",
+          "retrievedAt": "2026-12-01T18:12:49.110403+00:00",
+          "sha256": "0aa28407f55f180d5bc553d871cd5bc8274394910612f39c582f4da84de46757",
+          "bytes": 461388,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "traffic-act",
+          "textPath": "/tmp/police-essay5-rt-traffic-act.txt",
+          "retrievedAt": "2026-12-01T18:12:49.110640+00:00",
+          "sha256": "bad01b2d83a6d57dd8357acd62e3f53822e18c23d13308bc864fc02cfbfb91f9",
+          "bytes": 192486,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "traffic-fines",
+          "textPath": "/tmp/police-essay5-rt-traffic-fines.txt",
+          "retrievedAt": "2026-12-01T18:12:49.110802+00:00",
+          "sha256": "f571247d68d7fb9aa6fb14739036d9deae6a2220ed39e7f4b12e0fa76e0f751f",
+          "bytes": 132340,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "marking",
+          "textPath": "/tmp/police-essay5-rt-mark-marking.txt",
+          "retrievedAt": "2026-12-01T18:13:08.559118+00:00",
+          "sha256": "891369c8404de112eb8af1c0613a682e4a55e62a2c7b17f23b88a21161a0ec33",
+          "bytes": 302754,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "patrol1130703-0",
+          "textPath": "/tmp/police-verify60-duty4-patrol1130703-0.txt",
+          "retrievedAt": "2026-11-24T08:34:45.416677+00:00",
+          "sha256": "f1ac3aa5afe8ce92fc54ae6e7e5900024e1da02486e6fa2bc0f1d1468e1b057c",
+          "bytes": 229784,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "patrol1130703-1",
+          "textPath": "/tmp/police-verify60-duty4-patrol1130703-1.txt",
+          "retrievedAt": "2026-11-24T08:34:45.416913+00:00",
+          "sha256": "fd1c3222cc97c6ca7d1356bc13e5ec25edf617778b1ff6f4b7f8d83d933efb6e",
+          "bytes": 436938,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "patrol1130703-2",
+          "textPath": "/tmp/police-verify60-duty4-patrol1130703-2.txt",
+          "retrievedAt": "2026-11-24T08:34:45.417095+00:00",
+          "sha256": "61f4ee22b45b3c5a079ccb7fc13d65f1e93587b016e41edab497019c63f176a7",
+          "bytes": 322995,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "patrol1130703-3",
+          "textPath": "/tmp/police-verify60-duty4-patrol1130703-3.txt",
+          "retrievedAt": "2026-11-24T08:34:45.417255+00:00",
+          "sha256": "77fd7fb9760737195062eb7815ff9cc2e08225f4b7dab533ca840b93b28a706a",
+          "bytes": 371514,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "patrol1130703-4",
+          "textPath": "/tmp/police-verify60-duty4-patrol1130703-4.txt",
+          "retrievedAt": "2026-11-24T08:34:46.650924+00:00",
+          "sha256": "8f431869d96201c14e4c257aa66cc698e143645f195b303ed8d0b0af80d6f84a",
+          "bytes": 249488,
+          "localHashAndBytesMatched": true
+        },
+        {
+          "key": "traffic-guide",
+          "textPath": "/tmp/v60scene-traffic-guide.txt",
+          "retrievedAt": "2026-11-24T08:30:27.228342+00:00",
+          "sha256": "27455bb5e0c6aed54c0f56251d432ad6be4172d7fb8adb19c75079d7cc3268db",
+          "bytes": 3196794,
+          "localHashAndBytesMatched": true
+        }
+      ],
+      "parentReportedAppliedChanges": [
+        {
+          "target": "duty113_s02",
+          "change": "第6條知情者改為「有事實足認其對已發生或即將發生犯罪知情」，並於結論加「本文為本站擬答，非官方評分標準」。",
+          "review": "應採納，與fresh第6條第1項第2款相符；原「知悉已發生或將發生犯罪」欠缺事實門檻且主體易混。"
+        },
+        {
+          "target": "scene112-e2",
+          "change": "原題112時點與現行程序另列；第60條112.6.30新罰不回填考前，amendmentStatus改changed、effectiveStatus改mixed，並於note及結論說明。",
+          "review": "同意這項版本標示修正；本審查不將舊draft的none/in-force列為可保留結論。黃線核心與56條第1項第4款600–1200元未變，與60條罰度已改可同時成立。"
+        }
+      ],
+      "religion": {
+        "id": "duty113_s02",
+        "verdict": "主要法律判斷可通過；在root已報告採納第6條及結論修正後，建議補齊第131條第2項層報檢察長及兩項用語。",
+        "checks": [
+          {
+            "topic": "宗教行政進入113考前與113.7.3差別",
+            "result": "pass",
+            "reason": "舊文確為對外開放時段（公共場所狀態）或管理人同意；新文改除有立即明顯危險外應取得管理人同意。稿並指出SOP不能自行創設強制進入權，以警職26條迫切危害＋非進入不能救護為法律例示，未倒用新文為原題文字。"
+          },
+          {
+            "topic": "警職6條知情者",
+            "result": "correction-accepted-from-parent",
+            "reason": "必須寫人對犯罪知情，且有事實足認；root擬改法正確。「知悉犯罪」未明誰知悉且省略事實門檻，不能原樣保留。"
+          },
+          {
+            "topic": "刑訴131第1項主體與三種急迫情形",
+            "result": "pass",
+            "reason": "警察可依第1項依法發動；稿保留對象確實在內與在內犯罪急迫等要件，沒有僅因逃跑或一般犯罪嫌疑即任意進入。"
+          },
+          {
+            "topic": "刑訴131第2項主體及24小時",
+            "result": "pass_with_completion",
+            "reason": "稿正確限定檢察官決定或指揮，警察不得自行發動。24小時是預判證據偽造、變造、湮滅、隱匿風險的期間，不是警察可先自行搜查24小時。宜完整補偵查中、相當理由及並層報檢察長。"
+          },
+          {
+            "topic": "刑訴131第3、4項報告及效果",
+            "result": "pass",
+            "reason": "稿對警方執行後3日內報檢察官及法院的雙報、法院5日內撤銷與法院得宣告扣得物不得作證據都正確。檢察官親執則3日內陳報法院，勿擴寫成任何主體都雙報；本題是警方程序，現稿並未誤寫。"
+          },
+          {
+            "topic": "刑訴130立即可觸及及131之1同意",
+            "result": "pass",
+            "reason": "已列身體、隨身物、所用交通工具及當時立即可觸及處所，明確排除整棟宗教建築；允許進入與自願同意搜索分開，出示證件及筆錄也保留。"
+          },
+          {
+            "topic": "夜間、在場及其餘程序",
+            "result": "pass",
+            "reason": "稿以依法辦理夜間限制及在場程序概括，未主張宗教場所一律可夜間搜索，也沒有以管理人同意進入取代全部搜索要件。"
+          }
+        ],
+        "concreteEdits": [
+          {
+            "priority": "required-for-procedure-completeness",
+            "location": "analysis 二（二）第131條第2項句",
+            "replaceWith": "第131條第2項限檢察官於偵查中，有相當理由認情況急迫、非迅速搜索則24小時內證據有偽造、變造、湮滅或隱匿之虞時，逕行或指揮警察等執行，並層報檢察長；警察不得自行發動。",
+            "source": "fresh刑訴法第131條第2項",
+            "reason": "現稿主體及24小時方向正確，但漏法定層報。"
+          },
+          {
+            "priority": "wording",
+            "location": "analysis 一（二）「詢問或請示證件」",
+            "replaceWith": "詢問基本資料或令出示身分證明文件",
+            "source": "警職法第7條第1項第2、3款",
+            "reason": "「請示證件」應改為出示證件。"
+          },
+          {
+            "priority": "precision",
+            "location": "analysis 一（二）帶往勤務處所句",
+            "replaceWith": "帶往勤務處所須依詢問基本資料、令出示證件之方法顯然無法查證身分；帶往非遇抗拒不得使用強制力，自攔停起不逾3小時，並即報勤指中心、通知指定親友或律師。",
+            "source": "警職法第7條第2項",
+            "reason": "比「通常方法」更精確，且補非遇抗拒不得強制的限制。"
+          },
+          {
+            "priority": "already-reported-adopted",
+            "location": "conclusion",
+            "append": "本文為本站擬答，非官方評分標準。",
+            "reason": "root已報告採納，交付版本應確認確實出現。"
+          }
+        ]
+      },
+      "traffic": {
+        "id": "scene112-e2",
+        "verdict": "第11、12、3、56、7之2、60條的核心涵攝可通過；採root的changed/mixed版本處理，並補勸導實施程序及非官方結語。",
+        "versionDecision": {
+          "amendmentStatus": "changed",
+          "effectiveStatus": "mixed",
+          "note": "112原題考前制度與第60條112.6.30以後罰度分列，不回填新罰；現行56條黃線停車600–1200元及黃線基本管制未變。"
+        },
+        "checks": [
+          {
+            "topic": "裁罰細則11拒簽、拒收",
+            "result": "pass",
+            "reason": "拒簽仍交付、記明事由與交付時間；拒收先告知到案時間及處所，記明事由與告知事項始視為收受，均與fresh第11條第1項第1款相符。稿亦排除事後倒填視為收受；第16條不是拒簽法源。"
+          },
+          {
+            "topic": "第12條勸導",
+            "result": "pass_with_completion",
+            "reason": "列舉情形、未嚴重危害安全秩序、情節輕微及不舉發適當等前提，以及得而非駕駛在場即必先勸導，都正確；深夜0–6時三種排除也正確。建議補作成書面紀錄並請簽名的實施步驟。"
+          },
+          {
+            "topic": "黃線有效時間及臨停第3條目的",
+            "result": "pass",
+            "reason": "禁止停車黃實線原則7–20時，延縮另以標字或標誌及附牌表示；臨停須上、下人客或裝卸物目的、未滿3分鐘、立即行駛三條件。發動與人在場不足；第55條第2項未滿7歲兒童或行動不便者上下車時間例外亦正確。"
+          },
+          {
+            "topic": "第56條款次、罰額、移置",
+            "result": "pass",
+            "reason": "有效黃線處停車適用56條第1項第4款，法定600–1200元；第4項先責令移置，不予移置或不在車內時得由法定人員移置。未把罰鍰誤列第55條或併排停車罰額。"
+          },
+          {
+            "topic": "第7之2及60逃逸涵攝",
+            "result": "pass",
+            "reason": "稿要求先有依法明確制止或稽查，並查證知悉及逃逸；單純不悅、口頭反對或依指示移車不自動套60條。當場不能或不宜攔截且符合7之2第1項第4款才逕舉，與111SOP第4頁相符，並未把所有駛離都當逃逸。"
+          },
+          {
+            "topic": "原違停與送達",
+            "result": "pass",
+            "reason": "已查明違停仍依法完成舉發及送達，與另認定不服稽查逃逸分列。111SOP明載兩項違規事實與原條款加60條第1項，稿此處正確；現行非當場送達依第11條另辦。"
+          }
+        ],
+        "concreteEdits": [
+          {
+            "priority": "required-for-procedure-completeness",
+            "location": "analysis 一（三）第12條勸導說明之後",
+            "append": "若施以勸導，應在無礙交通處告知違規事實、指導正確方法，作成書面紀錄並請其簽名；不聽勸導者，必要時仍得舉發。",
+            "source": "fresh裁罰細則第12條第3、4項及111SOP注意事項（三）",
+            "reason": "補齊勸導裁量後的具體程序。"
+          },
+          {
+            "priority": "already-reported-adopted",
+            "location": "amendmentStatus/effectiveStatus/amendmentNote/conclusion",
+            "action": "採root報告的changed/mixed並明列112原題與現行程序；第60條新罰不回填原考前，勿保留舊draft的none/in-force結論。"
+          },
+          {
+            "priority": "required-editorial",
+            "location": "conclusion",
+            "append": "本文為本站擬答，非官方評分標準。",
+            "reason": "兩題均應明確標示擬答性質。"
+          }
+        ]
+      }
+    }
+  ],
+  "appliedPrecisionFixes": [
+    "巡邏（五）犯罪合理懷疑特定情境與第7條第2項一般帶所要件分開；詢問基本資料、令出示證件均顯然無法查證及非遇抗拒不得使用強制力明示。",
+    "M-Police最後手段、蒐集影像比對前告知與同意及法定職務必要範圍例外依原件。",
+    "少女緊急安置由主管機關通報法院、警察及通知父母監護人，法定例外保留；社工未到場時警方仍應完成受處理並通報。",
+    "宗教盤查知情者精確對應警職第6條；第131條第2項由檢察官決定或指揮並層報檢察長，警方不得自行發動。",
+    "交通拒簽／拒收依統裁細則第11條，非第16條；勸導須合法裁量、無礙交通、書面紀錄及請簽名。",
+    "112交通題黃線核心不變，但第60條112.6.30新罰度不回填考前；整題按版本混合標changed／mixed。",
+    "五題結語均明示本站擬答，非官方評分標準；無新增官方細部分數。"
+  ],
+  "invariants": {
+    "supplementedQuestions": 0,
+    "verifiedQuestions": 0,
+    "reviewedOptions": 0,
+    "verifiedEssays": 5,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 56,
+    "preservedProductionEvents": 59,
+    "unselectedRawObjectsUnchanged": true,
+    "originalScoringAndAllocationUnchanged": true,
+    "sourceAndProductionHistoryConverge": true,
+    "counts": {
+      "questionsNotVerified": 115,
+      "essaysNotVerified": 20,
+      "reviewFilter": 116
+    },
+    "learningDataWrites": 0
+  },
+  "learningDataWrites": 0
+}

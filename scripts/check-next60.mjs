@@ -6,12 +6,15 @@ import {applyLegalEvents,validateLegalEvent} from '../lib/legal-updates.ts';
 import {needsLegalReview} from '../lib/study-priorities.ts';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'));
+// Preserve the actual earlier source snapshot for historical cohort assertions.
+const essayEvidence=read('../docs/legal-evidence-2026-12-02-essay5.json');
+const previousEssays=new Map(essayEvidence.previousEssaySnapshots.map(e=>[e.id,e]));
 const evidence=read('../docs/legal-evidence-2026-11-29-next60.json');
 const earlier=read('../docs/legal-evidence-2026-11-26-verify60.json');
-const events=read('../lib/curated-updates.json');
+const events=read('../lib/curated-updates.json').filter(e=>!essayEvidence.eventIds.includes(e.eventId));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
-const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)],essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
+const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)],essays:[...ESSAYS,...papers.flatMap(p=>p.essays)].map(e=>previousEssays.get(e.id)??e),laws:LAWS};
 const canonical=value=>JSON.stringify(value,(_key,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 const hash=value=>createHash('sha256').update(canonical(value)).digest('hex');
 const omit=(obj,keys)=>Object.fromEntries(Object.entries(obj).filter(([key])=>!keys.includes(key)));

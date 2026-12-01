@@ -1,0 +1,1078 @@
+{
+  "checkedAt": "2026-12-02",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "577fef161b36e347b5d6c0903443f3cf2ab01533",
+  "previousDeployment": 51,
+  "requestedEssays": 5,
+  "supplementedEssays": 5,
+  "verifiedEssays": 5,
+  "verifiedQuestions": 0,
+  "targets": [],
+  "essayTargets": [
+    "duty111_s01",
+    "duty115_s02",
+    "duty113_s02",
+    "scene112-e2",
+    "s03"
+  ],
+  "eventIds": [
+    "legal-review-20261202-essay5"
+  ],
+  "eventPatchCounts": [
+    5
+  ],
+  "preservedCuratedEvents": 56,
+  "preservedCuratedCanonicalSha256": "d323968267bf36047924f44ed695488e8f19247037ba972d978c2f9aaf6602bd",
+  "preservedProductionEvents": 59,
+  "previousEssaySnapshots": [
+    {
+      "id": "duty111_s01",
+      "subject": "警察勤務",
+      "topic": "chase",
+      "title": "111申論一：逆向拒停逃逸可否追車",
+      "prompt": "甲騎機車違規逆向行駛，被當時身著制服騎乘警用機車執勤之警員A、B攔停，但甲見兩警前來取締時，出現慌張神色，且不服攔停逃逸，A、B二人乃騎車追逐。請問：警察追車，有何現行法律作為依據？警察執法時，見對象逃逸可否追車？（25分）",
+      "points": 25,
+      "minutes": 25,
+      "allocation": [
+        {
+          "title": "追緝法源、任務分類與可否追緝判斷",
+          "points": 25
+        }
+      ],
+      "lawIds": [
+        "a3",
+        "a4",
+        "a6",
+        "a8",
+        "p88",
+        "chase"
+      ],
+      "model": {
+        "intro": "警察執行勤務應先確認法律依據、發動要件及必要程序，兼顧勤務目的與人民權益。茲依題意分述如下。",
+        "basis": "警職法第3、4、6至8條；道交條例第7條之2、第60條；具體犯罪事實另審刑訴法。已取得警專110.07.23追緝程序完整2頁，並與警政署111年期刊分析分列；後續最新完整SOP及沿革仍待核。",
+        "analysis": "一、分類與法源\n逆向為交通違規，拒停逃逸須按交通法源處理；單憑逃逸或慌張不當然構成現行犯。若另有具體犯罪事實，應分別審查刑事要件。\n二、現場處置與風險\n（一）先記錄違規、車輛與方向，依警職法第3條衡量目的、替代手段、人車流、天候、速度與道路情況。\n（二）當場不能或不宜攔截製單，且符合道交第7條之2第1項第4款時，得依法逕行舉發；拒停逃逸另審第60條。\n（三）已取得的110.07.23路檢追緝程序，執行階段第1款規定拒停後得以追蹤稽查方式，同時通報逃逸方向並持續通報，視需要請求追查路線勤務支援；第2款明定客觀無法或不宜攔停時，依警職法第3條第2項終止；第3款已攔停車輛轉依身分查證或巡邏盤查程序。不能把支援視需要誤讀成通報亦可延後。警政署111年文章所述交通違規蒐證及刑案追緝，屬各自任務及當時程序分析，仍須分流。\n（四）如有刑案事由，另依具體事實評估必要性及是否通報支援；不能因有嫌疑即忽視公共安全或強制處分要件。\n※110版完整2頁現已取得，含當時防疫及裝備規定；不推定全篇在今日均維持相同。最新完整SOP與修正沿革仍待核，本站擬答非官方評分標準。",
+        "conclusion": "綜上，應依法行政、遵守比例原則，隨個案情勢調整措施，在維持治安與保障人民權益間作成合乎法律的判斷。"
+      },
+      "checklist": [
+        "交通違規與刑案追緝分開",
+        "具體指出警職法與刑訴法適用",
+        "逃逸不當然是現行犯",
+        "衡量道路人車及危害風險",
+        "持續通報並重新檢討必要性"
+      ],
+      "verified": false,
+      "paperYear": 111,
+      "paperTrack": "內軌",
+      "paperNumber": 1,
+      "origin": "111年內軌四等・警察勤務概要・申論第一題",
+      "amendment": {
+        "status": "review",
+        "law": "警職法與道交條例；110.07.23路檢追緝程序",
+        "checkedAt": "2026-11-19",
+        "note": "已取得110.07.23追緝程序完整2頁，明列拒停時同時並持續通報、視需要請求支援、客觀無法或不宜攔停時依警職法第3條第2項終止；已攔停則轉後續身分查證程序。該附件是110年版本，未核實全部後續修正或另一份巡邏盤查SOP，不宣稱為最新完整SOP。 本站擬答非官方評分標準；原題及配分不變。",
+        "sources": [
+          {
+            "title": "全國法規資料庫・警察職權行使法第3條",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=3"
+          },
+          {
+            "title": "全國法規資料庫・道交條例第7條之2",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=7-2"
+          },
+          {
+            "title": "全國法規資料庫・道交條例第60條",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=60"
+          },
+          {
+            "title": "警政署《警光》795期第37至38頁・追蹤稽查與刑案追緝分析（111年）",
+            "url": "https://police.npa.gov.tw/ch/app/data/doc?detailNo=1045621374451716096&module=wg079&type=s"
+          },
+          {
+            "title": "臺灣警察專科學校行政警察科・110.07.23執行路檢攔檢追緝車輛作業程序完整2頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=WG5maXlKUFNJdGJNcFVWNUc4ZWw0cGZPa1RWL044ZGVlaHlwZndYTENjZ2p3YWJhLzZ4UUg0dElWUjdwSkxVb0xSaFV6Y0xGWnh0S2NqYm5sbGt1S2lsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=c2dqeUErbFpLQ3dEaHUzMzl5UzdDVnY4Tzc5MHdlc0VRdzVCVDE5Nk9HM1FqTHRhK1Yyd2NBNGl4MEJWV0hDT3BYWXNzS1VkV2ZrL0R1czh0bkJldmxKckZFam5Gd3Rlc0kwSW85aEE1U3RUV09Sdm5jdFJwT3ZxNzdLOTBSblJLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+          },
+          {
+            "title": "臺灣警察專科學校行政警察科・1100723追緝程序附件入口",
+            "url": "https://admin.tpa.edu.tw/p/404-1015-7011-1.php?Lang=zh-tw"
+          },
+          {
+            "title": "全國法規資料庫・警察職權行使法第3、4、6至8及29條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+          },
+          {
+            "title": "全國法規資料庫・道路交通管理處罰條例第7條之2及60條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "考選部111年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        },
+        {
+          "title": "全國法規資料庫・警察職權行使法第3條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=3"
+        },
+        {
+          "title": "全國法規資料庫・道交條例第7條之2",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=7-2"
+        },
+        {
+          "title": "全國法規資料庫・道交條例第60條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=60"
+        },
+        {
+          "title": "警政署《警光》795期第37至38頁・追蹤稽查與刑案追緝分析（111年）",
+          "url": "https://police.npa.gov.tw/ch/app/data/doc?detailNo=1045621374451716096&module=wg079&type=s"
+        },
+        {
+          "title": "臺灣警察專科學校行政警察科・1100723追緝程序附件入口",
+          "url": "https://admin.tpa.edu.tw/p/404-1015-7011-1.php?Lang=zh-tw"
+        },
+        {
+          "title": "臺灣警察專科學校行政警察科・110.07.23執行路檢攔檢追緝車輛作業程序完整2頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=WG5maXlKUFNJdGJNcFVWNUc4ZWw0cGZPa1RWL044ZGVlaHlwZndYTENjZ2p3YWJhLzZ4UUg0dElWUjdwSkxVb0xSaFV6Y0xGWnh0S2NqYm5sbGt1S2lsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=c2dqeUErbFpLQ3dEaHUzMzl5UzdDVnY4Tzc5MHdlc0VRdzVCVDE5Nk9HM1FqTHRhK1Yyd2NBNGl4MEJWV0hDT3BYWXNzS1VkV2ZrL0R1czh0bkJldmxKckZFam5Gd3Rlc0kwSW85aEE1U3RUV09Sdm5jdFJwT3ZxNzdLOTBSblJLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+        },
+        {
+          "title": "全國法規資料庫・警察職權行使法第3、4、6至8及29條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        },
+        {
+          "title": "全國法規資料庫・道路交通管理處罰條例第7條之2及60條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012"
+        }
+      ]
+    },
+    {
+      "id": "duty115_s02",
+      "subject": "警察勤務",
+      "topic": "chase",
+      "title": "巡邏勤務中盤查人車執行要領",
+      "prompt": "巡邏是兼具「攻守並重」特性的警察勤務，根據內政部警政署發布之巡邏勤務中盤查（檢）人、車標準作業程序，巡邏勤務執行要領為何？（25分）",
+      "points": 25,
+      "minutes": 25,
+      "allocation": [
+        {
+          "title": "巡邏盤查人車執行要領（題內未細分配分）",
+          "points": 25
+        }
+      ],
+      "lawIds": [
+        "a3",
+        "a4",
+        "a6",
+        "a7",
+        "a8"
+      ],
+      "model": {
+        "intro": "臨檢盤查與巡邏均須具備法定發動要件，並兼顧員警、受檢人及第三人安全。茲依題意分述。",
+        "basis": "警察勤務條例巡邏勤務規定、警職法第3、4、6至8條及題示盤查人車SOP；完整SOP點次與細節待核。",
+        "analysis": "一、出勤前完成任務交付、分工及裝備檢查，確認通訊與蒐證功能。\n二、巡邏時持續觀察治安、交通及可疑情事；盤查須有客觀事實及法定事由，避免無差別攔查。\n三、攔查前評估道路、車流、對象、人數及退避位置，向勤務指揮中心報告地點、對象特徵及必要支援。\n四、依法表明身分並告知事由，以組合警力分工檢查、警戒；注意受檢者手部及可能藏匿危險物處，採取與風險相當之措施。\n五、查證、檢查、強制離車、逮捕或搜索應各自具備法定要件，不得僅以拒檢或不悅態度取代。\n六、情勢升高時適時請求支援、維護現場安全，拒檢逃逸另依案類及追緝規範評估，持續通報蒐證。\n七、處置完成依法回報、記錄及辦理後續移送、舉發或救護事項。\n※本段是結構提示，正式背誦須補核本題指定SOP的完整執行要領。",
+        "conclusion": "應依法行政，依比例原則選擇必要且適當之措施，持續通報及完整蒐證，以兼顧執勤安全與人民權益。"
+      },
+      "checklist": [
+        "有法源與發動要件",
+        "依題目指定指引或SOP分項",
+        "涵蓋警力、位置、裝備與安全",
+        "有通報、蒐證及比例原則",
+        "已核對指定程序的完整版本"
+      ],
+      "verified": false,
+      "paperYear": 115,
+      "paperTrack": "內軌",
+      "paperNumber": 2,
+      "origin": "115年內軌四等警察勤務概要申論第2題",
+      "amendment": {
+        "status": "review",
+        "note": "已收錄官方原題；以下僅為法律與安全的作答架構。題目指定工作指引／SOP完整最新版尚待原件核對，勿將架構當作逐字標準答案。",
+        "sources": [
+          {
+            "title": "警察職權行使法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "考選部115年原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+        },
+        {
+          "title": "警察職權行使法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        }
+      ]
+    },
+    {
+      "id": "duty113_s02",
+      "subject": "警察勤務",
+      "topic": "powers",
+      "title": "進入宗教場所：行政盤查與刑事搜捕",
+      "prompt": "試論述警察人員依據警察職權行使法「發現犯罪徵候或危害事實進行身分查證盤查」以及依刑事訴訟法「追緝現行犯或拘捕犯罪嫌疑人」而進入宗教場所執法方式，應注意事項為何？（25分）",
+      "points": 25,
+      "minutes": 25,
+      "allocation": [
+        {
+          "title": "概念、法源與適用範圍",
+          "points": 5
+        },
+        {
+          "title": "依題分項論述內容及程序",
+          "points": 20
+        }
+      ],
+      "allocationNote": "分段配分為練習建議；原卷僅標示本題25分，未另配小題分數。",
+      "lawIds": [
+        "a3",
+        "a4",
+        "a6",
+        "a7",
+        "a29",
+        "p88",
+        "p130"
+      ],
+      "model": {
+        "intro": "警察勤務應在法律授權範圍內，依合法程序達成維護治安及服務人民之目的。茲依題旨分項說明。",
+        "basis": "警職法第3、4、6、7、29條；刑訴法第88、128、130、131條；臺北市公開路檢攔檢程序之宗教場所條款及監察院113年調查。最新完整內規仍待確認。",
+        "analysis": "一、行政查證：先判斷合法進入，再判斷對人查證\n（一）警職法第6條以公共場所或合法進入之場所，且具備法定查證事由為前提；合理懷疑須有客觀事實，不可僅因見警轉身就一律推定犯罪。\n（二）已取得的警政路檢程序說明：進入宗教場所應分辨是否對外開放時段，或取得管理人同意；非開放空間亦須有合法進入依據。進入後對特定人查證，仍須獨立符合第6條及比例原則。\n（三）依第4、7、29條表明身分、告知事由及處理異議，減少對禮拜、誦經及其他宗教活動的干擾；不得把管理人同意直接當成搜索或拘捕人民的概括許可。\n二、刑事追緝與搜索\n（一）先核對現行犯、拘提或逮捕等法定條件；搜索原則依刑訴法第128條使用搜索票。\n（二）符合第131條第1項，例如有事實足認被告或犯罪嫌疑人確實在內而執行逮捕、拘提，或追躡現行犯而有事實足認其確實在內時，得依法無票搜索住宅或其他處所；不得僅因人員逃跑就認定各項要件已足。\n（三）警察依第131條第1項或第2項執行搜索，應於執行後3日內報告該管檢察官及法院；須依法記錄事實與程序。第130條的附帶搜索限於身體、隨身物、交通工具及立即可觸及處所，不可逕作全面搜索權。\n（四）拘捕後依法告知、移送及製作紀錄；戒具、警械另審法定要件與必要性，保護當事人及其他人。\n三、案例與版本界線\n監察院113年調查樹林教堂個案，認員警追入進行移工查察、干擾宗教活動及上銬必要性均有檢討，提醒應依具體事實與比例判斷；這是監察院對該案的調查意見，不能代替所有個案的法院判斷。已取得程序包含宗教場所條款，後續最新版本及其他專屬內規仍待核。",
+        "conclusion": "綜上，勤務執行與督導均應依法行政，遵守比例原則與法定程序，並以具體紀錄及持續檢討兼顧執法效能與人民權益保障。"
+      },
+      "checklist": [
+        "行政與刑事法源分開",
+        "進入與搜索不混為一談",
+        "有宗教自由及比例原則",
+        "合法拘捕不等於全面搜查",
+        "有告知、紀錄及事後程序"
+      ],
+      "verified": false,
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 2,
+      "origin": "113年內軌四等｜警察勤務概要｜申論第2題",
+      "amendment": {
+        "status": "review",
+        "law": "警察職權行使法第3、4、6、7、29條；刑事訴訟法第88、128、130、131條",
+        "checkedAt": "2026-11-16",
+        "effectiveStatus": "unverified",
+        "note": "已取得臺北市公開路檢程序中的宗教場所條款及監察院個案；該程序後續修正與全部專屬內規仍待核。本站擬答非考選部官方配分或標準答案。",
+        "sources": [
+          {
+            "title": "警察職權行使法第3、6、7、27、29條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+          },
+          {
+            "title": "刑事訴訟法第88、128、130、131條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "title": "臺北市政府公開八頁路檢攔檢身分查證作業程序",
+            "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5Z%2B36KGM6Lev5qqi5pSU5qqi6Lqr5YiG5p%2Bl6K2J5L2c5qWt56iL5bqPLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTA2L3JlbGZpbGUvMjI5NzEvMTMyMzMvMWU2NjM0ZTItNWNiMy00YjM4LWFkYTAtYmU3ZjYwOGNkOGZiLnBkZg%3D%3D"
+          },
+          {
+            "title": "監察院113年樹林宗教場所查緝事件調查報告",
+            "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/70896"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "考選部・113年警勤原卷（申論無官方標準答案）",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "警察職權行使法第3、6、7、27、29條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        },
+        {
+          "title": "刑事訴訟法第88、128、130、131條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+        },
+        {
+          "title": "臺北市政府公開八頁路檢攔檢身分查證作業程序",
+          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5Z%2B36KGM6Lev5qqi5pSU5qqi6Lqr5YiG5p%2Bl6K2J5L2c5qWt56iL5bqPLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTA2L3JlbGZpbGUvMjI5NzEvMTMyMzMvMWU2NjM0ZTItNWNiMy00YjM4LWFkYTAtYmU3ZjYwOGNkOGZiLnBkZg%3D%3D"
+        },
+        {
+          "title": "監察院113年樹林宗教場所查緝事件調查報告",
+          "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/70896"
+        }
+      ]
+    },
+    {
+      "id": "scene112-e2",
+      "subject": "警察情境實務",
+      "paperSubject": "警察情境實務",
+      "topic": "chase",
+      "title": "黃線違停：駕駛在場與不服駛離",
+      "prompt": "都會區違規停車的情形屢見不鮮，當民眾檢舉違規停車案件，你受指派 到場處理時，對於下列所發生的現場情境，請分別說明適當的處置方式 與適用的法規。 到場時於黃線違規停車的車輛仍發動中，駕駛人亦在場。（10 分） 你將違規事由告知駕駛人時，駕駛人面露不悅，並表達因有事趕時間 且不認為自己有錯，隨後更逕行駛離。（10 分）",
+      "points": 20,
+      "minutes": 25,
+      "allocation": [
+        {
+          "title": "駕駛人與車輛均在場之處置",
+          "points": 10
+        },
+        {
+          "title": "不服違規認定並逕行駛離之處置",
+          "points": 10
+        }
+      ],
+      "allocationNote": "原卷本題共20分；原題未細分者，本表只列全題或明示分段練習建議，並非官方閱卷細目。",
+      "lawIds": [
+        "a3",
+        "a4"
+      ],
+      "model": {
+        "intro": "處理黃線停車，應先確認標線管制時間、停車事實及當事人行為；引擎發動、駕駛人在場，並不當然表示只是合法臨時停車。舉發與當場異議應依法分別處理。",
+        "basis": "依道路交通管理處罰條例第3條臨時停車、停車定義、第7條交通稽查及相關違停罰則，並依道路交通安全規則、交通標線及裁罰處理細則辦理；員警告知、異議及強制措施須有各該法源。",
+        "analysis": "一、駕駛人在場（10分）\n（一）先在安全位置接近，表明身分並告知受派及違規事由，確認黃線有效管制時間、有無另設時間標牌與法定例外，蒐集車牌、位置、標線、時間及駕駛人資料。\n（二）確認其屬停車而非未滿三分鐘且保持立即行駛狀態之臨時停車；不能僅依「車輛仍發動、駕駛在場」就排除違規。題示如確屬黃線違規停車，依法當場舉發並責令移置。\n（三）簡要明確記載違規事實、條款、應到案時間與處所，交付通知聯請其簽章；拒簽、拒收分別記錄及依規定告知、交付處理。若符合現行法定勸導範圍，始另審是否勸導，不以趕時間為當然免罰。\n二、不服並逕行駛離（10分）\n（一）說明客觀違規事實與適用法令，告知陳述意見及救濟管道，不以當事人不悅即認定妨害公務。\n（二）對拒簽或拒收，依規定記明事由、交付或告知時間，不因拒簽撤銷舉發。若駛離致當場不能或不宜攔截製單，保存車號、駕駛特徵及影像，依第7條之2等法定逕行舉發要件及送達程序辦理。\n（三）是否另涉不服合法稽查，須審查已發出何種合法明確指示及個案事實；不得將離去或爭辯一律當作犯罪。是否追車，應依違規、刑案性質與危險程度另審必要性，避免為單純停車取締造成不成比例風險。",
+        "conclusion": "綜上，應以具體事實為基礎，依法行政並遵守比例原則、正當法律程序及必要紀錄，兼顧執法效能、現場安全與人民權益保障。"
+      },
+      "checklist": [
+        "已先交代題旨及前言",
+        "已按原題配分分段",
+        "法律依據與措施未混用",
+        "已涵蓋必要要件、程序及紀錄",
+        "已檢視版本註記及待核內容"
+      ],
+      "verified": false,
+      "origin": "112年內軌四等｜警察情境實務概要｜申論第2題（本站擬答，非官方標準答案）",
+      "paperYear": 112,
+      "paperTrack": "內軌",
+      "paperNumber": 2,
+      "amendment": {
+        "status": "review",
+        "note": "黃線違停的現行罰則、得勸導項目及取締SOP可能調整；已核核心為停車定義、當場舉發、拒簽拒收與逕舉須分別審查，精確作業細節仍待核原件。 原卷及當年度官方答案已核；現行完整作業規定仍須以最新原件確認。",
+        "sources": []
+      },
+      "sources": [
+        {
+          "title": "考選部・112年四等警察情境實務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1205&q=1"
+        },
+        {
+          "title": "道路交通管理處罰條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=K0040012"
+        },
+        {
+          "title": "違反道路交通管理事件統一裁罰基準及處理細則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080029"
+        },
+        {
+          "title": "警察職權行使法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080145"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "topic": "missing",
+      "subject": "警察勤務",
+      "title": "少女失聯：緊急查尋",
+      "prompt": "15歲少女傳訊表示自殺意念後失聯，家屬至派出所報案。說明受理、緊急查尋依據及後續作為。",
+      "points": 25,
+      "minutes": 25,
+      "allocation": [
+        {
+          "title": "受理與急迫性判斷",
+          "points": 10
+        },
+        {
+          "title": "查尋措施與程序",
+          "points": 15
+        }
+      ],
+      "lawIds": [
+        "missing",
+        "a19"
+      ],
+      "model": {
+        "intro": "警察執行職務，應有法定依據並符合發動要件，兼顧勤務目的、比例原則及人民權益。茲依題示配分分述如下。",
+        "basis": "依失蹤人口查尋作業要點第3、5、6、7、8、9、12點；已核對官方完整18點，生命危害處置、資料調取及兒少保護另依各自法源。第6點第2款自殺之虞不受年齡款限制。",
+        "analysis": "一、受理及危險判斷（10分）\n不因他轄或失蹤未滿24小時拒絕報案；核對身分、製作筆錄及受理證明，記錄自殺訊息、時間、最後位置與可能去向。符合第6點第2款自殺之虞，受理時即實施緊急查尋。\n二、查尋與後續（15分）\n（一）調查身分背景、衣著、照片、交往對象與可能去向，依第5點徵詢建檔及公開協尋意願並記錄。\n（二）必要時，依第7點將筆錄及申請表併傳勤務指揮中心，依相關規定申請定位；視個案通報轄內、他轄警力，調閱及使用資料均須符合適用規定。\n（三）涉及刑案即通報刑事單位；依兒少個案要件通報主管機關，並準備救護。\n（四）尋獲後先評估生命與保護需要，依第8、9點製作訪談筆錄、登錄撤尋及通知；未成年保護、安置依個案適用規定辦理。\n（五）未尋獲時，戶籍地警勤區員警接報後立即清查比對，7日內訪問關懷，其後每3個月至少1次；失蹤滿3年以上每年1次。",
+        "conclusion": "綜上，應依法行政，依個案事實審查要件、採取必要措施並遵守法定程序，隨情勢檢討其必要性，以兼顧執法目的與人民權益保障。"
+      },
+      "checklist": [
+        "不等24小時",
+        "點出自殺之虞",
+        "寫明通報及現地查尋",
+        "資料調取另須法源",
+        "尋獲後救護及撤尋"
+      ],
+      "verified": false,
+      "amendment": {
+        "status": "review",
+        "law": "失蹤人口查尋作業要點",
+        "checkedAt": "2026-11-16",
+        "effectiveStatus": "in-force",
+        "effectiveDate": "112.12.29修正第5點並自即日生效",
+        "note": "第3、5至9、12點已對照警政署全文；獨立強制處分與保護程序仍須依各別法律審查。",
+        "sources": [
+          {
+            "title": "警政署・失蹤人口查尋作業要點全文（第3、5至10、12點）",
+            "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000200"
+          },
+          {
+            "title": "警政署・失蹤人口查尋作業要點沿革",
+            "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000200"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "警政署・失蹤人口查尋作業要點全文（第3、5至10、12點）",
+          "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000200"
+        },
+        {
+          "title": "警政署・失蹤人口查尋作業要點沿革",
+          "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000200"
+        }
+      ]
+    }
+  ],
+  "previousEssaySnapshotsSha256": "b198b111497470ae34fe56ed643ce64828f04ecb2c62fd9747e265027a0f8cd3",
+  "unchangedQuestionRawCanonicalSha256": "eaf0f0fca21aeec70f96fca12c383bec644623a997d766a6e891440353cdfdb6",
+  "unchangedLawRawCanonicalSha256": "75943218faa7cb5061e32fca31a8216d09ab7df660c038b89786a3e52ba733b1",
+  "unchangedEssayRawCanonicalSha256": "4e723deaa070362ebc2282fc8f4c2982f25ea543ed5588471f060ee7a12d6bd2",
+  "reviewResults": [
+    {
+      "targetId": "duty111_s01",
+      "kind": "essay",
+      "group": "patrol",
+      "beforeVerified": false,
+      "verified": true,
+      "amendmentStatus": "changed",
+      "sources": [
+        {
+          "title": "全國法規資料庫・警察職權行使法第3、4、6至8及29條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        },
+        {
+          "title": "全國法規資料庫・道路交通管理處罰條例第7、7條之2、45及60條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012"
+        },
+        {
+          "title": "全國法規資料庫・道路交通管理處罰條例沿革（第60條112.6.30施行）",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0040012"
+        },
+        {
+          "title": "臺灣警察專科學校公開・110.07.23執行路檢攔檢追緝車輛作業程序完整2頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=WG5maXlKUFNJdGJNcFVWNUc4ZWw0cGZPa1RWL044ZGVlaHlwZndYTENjZ2p3YWJhLzZ4UUg0dElWUjdwSkxVb0xSaFV6Y0xGWnh0S2NqYm5sbGt1S2lsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=c2dqeUErbFpLQ3dEaHUzMzl5UzdDVnY4Tzc5MHdlc0VRdzVCVDE5Nk9HM1FqTHRhK1Yyd2NBNGl4MEJWV0hDT3BYWXNzS1VkV2ZrL0R1czh0bkJldmxKckZFam5Gd3Rlc0kwSW85aEE1U3RUV09Sdm5jdFJwT3ZxNzdLOTBSblJLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+        },
+        {
+          "title": "警專公開・113.7.3執行巡邏勤務中盤查盤檢人車作業程序完整7頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRWNDVENab2hYY1l4cTJia2g2c0svemtlTnBjSWFCSUwwb2c2a2RnNmFabmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnE3UXc4OXFyOE0rYjRJRFRZbW1yRWt1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+        },
+        {
+          "title": "警專公開・113.7.3巡邏盤查程序修正總說明與新舊全文對照（前次113.3.8）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRXpSdFZpd1d5V1JaeXU4RHRhR2lCanQ3SHZMQXlFaFZ6WHVucytESFNtUWJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VmhmUUlhV2o1UXlWYXhpMTU5aGxySHN1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+        },
+        {
+          "title": "全國法規資料庫・刑事訴訟法第87、88、88條之1、89條之1及130條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+        },
+        {
+          "title": "全國法規資料庫・中華民國刑法第135條（妨害公務）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001"
+        }
+      ],
+      "closedGap": "補齊原先欠缺的另一份巡邏SOP完整7頁與113.3.8／113.7.3對照，將已取得110追緝全文逐條對讀，完成具體題設涵攝及兩程序通報、終止差異。",
+      "newContribution": "把逆向、拒停、盤查、刑事拘捕分流；補上不能或不宜攔截的逕行舉發替代方法、交通／刑事法源與持續風險判斷，完成約千字實質擬答。",
+      "originalInvariantHash": "29c4ce7ea4de97b4fecca5951bf60d55e4570b7308570c69cf6288441907e9b0"
+    },
+    {
+      "targetId": "duty115_s02",
+      "kind": "essay",
+      "group": "patrol",
+      "beforeVerified": false,
+      "verified": true,
+      "amendmentStatus": "none",
+      "sources": [
+        {
+          "title": "警專公開・113.7.3執行巡邏勤務中盤查盤檢人車作業程序完整7頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRWNDVENab2hYY1l4cTJia2g2c0svemtlTnBjSWFCSUwwb2c2a2RnNmFabmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnE3UXc4OXFyOE0rYjRJRFRZbW1yRWt1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+        },
+        {
+          "title": "警專公開・113.7.3巡邏盤查程序修正總說明與新舊全文對照（前次113.3.8）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRXpSdFZpd1d5V1JaeXU4RHRhR2lCanQ3SHZMQXlFaFZ6WHVucytESFNtUWJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VmhmUUlhV2o1UXlWYXhpMTU5aGxySHN1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+        },
+        {
+          "title": "警專公開・113.7.3警署行字第1130123885號函（即日生效）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQyttdUlMZ2ZtdllFVTAzcm9pd3lKZ0t6K1Q4Z1l0ZlBQZUxydFNFbWJuL2JUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VmppN2VGY3c3dWtCWkpaV2gwTlRSOFR6c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967"
+        },
+        {
+          "title": "全國法規資料庫・警察職權行使法第3、4、6至8及29條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        },
+        {
+          "title": "全國法規資料庫・警察勤務條例第11條第2款",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+        },
+        {
+          "title": "全國法規資料庫・刑事訴訟法第87、88、88條之1、89條之1及130條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+        },
+        {
+          "title": "全國法規資料庫・警械使用條例第4至9條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+        }
+      ],
+      "closedGap": "將原來僅為泛論架構且明載完整SOP待核的提示，改成經完整7頁原件核對的十四點執行要領；補齊M-Police、帶所時限與提審、異議、危險控制、附帶搜索及不得機車載送。",
+      "newContribution": "按指定SOP執行階段逐點作答，並交代各種強制措施及相片比對的法定條件、程序例外與圖文差異，避免拿準備階段或安全口號冒充完整答案。",
+      "originalInvariantHash": "9382de6c0e94548cfb806e6cd9c8114a9ed8967b23c4d81e95c66e10a4c25b7e"
+    },
+    {
+      "targetId": "duty113_s02",
+      "kind": "essay",
+      "group": "religion-traffic",
+      "beforeVerified": false,
+      "verified": true,
+      "amendmentStatus": "changed",
+      "sources": [
+        {
+          "title": "警察職權行使法・第3、4、6、7、26、29條（本次重新下載）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        },
+        {
+          "title": "刑事訴訟法・拘捕及搜索相關條文（115.5.13修正版）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+        },
+        {
+          "title": "警政署113.7.3警署行字第1130123885號修正函（即日生效）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQyttdUlMZ2ZtdllFVTAzcm9pd3lKZ0t6K1Q4Z1l0ZlBQZUxydFNFbWJuL2JUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VmppN2VGY3c3dWtCWkpaV2gwTlRSOFR6c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967"
+        },
+        {
+          "title": "執行巡邏勤務中盤查盤檢人車作業程序・113.7.3完整7頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRWNDVENab2hYY1l4cTJia2g2c0svemtlTnBjSWFCSUwwb2c2a2RnNmFabmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnE3UXc4OXFyOE0rYjRJRFRZbW1yRWt1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+        },
+        {
+          "title": "執行路檢攔檢身分查證作業程序・113.7.3完整8頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTVpDVW4vUTVNSm1tcGErd2xZY3loWlNwK0J3bDZQSmkzZlh1VndCRE5oVmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnZpcXVMbWNoSWs0RTJBaG1MakE5eEF1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+        },
+        {
+          "title": "巡邏盤查程序113.7.3修正總說明及新舊規定對照表",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRXpSdFZpd1d5V1JaeXU4RHRhR2lCanQ3SHZMQXlFaFZ6WHVucytESFNtUWJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VmhmUUlhV2o1UXlWYXhpMTU5aGxySHN1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+        }
+      ],
+      "closedGap": "原「最新完整內規仍待確認」缺口，現以警專公開警政署113.7.3正式函、巡邏完整7頁、路檢完整8頁及修正對照表補實，並逐一核對警職法身分查證、緊急救護進入及刑訴搜索、拘捕與陳報規定。核實範圍限本題所用條款及上述已頒全文，不宣稱所有另頒內規均已取得。",
+      "newContribution": "從完整新舊對照辨明宗教場所行政進入標準在113年考試後變動；補正刑訴131第2項發動主體，將合法進入、個別查證、拘捕、處所搜索與附帶搜索分成獨立審查，並補三日檢院雙報與夜間、在場及同意筆錄限制。",
+      "originalInvariantHash": "684b2362b63b5aeecc7218a2e348d5564bb38ff301141d36304fafc9d7572719"
+    },
+    {
+      "targetId": "scene112-e2",
+      "kind": "essay",
+      "group": "religion-traffic",
+      "beforeVerified": false,
+      "verified": true,
+      "amendmentStatus": "changed",
+      "sources": [
+        {
+          "title": "道路交通管理處罰條例・第3、7、7之2、55、56、60條及施行註記",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012"
+        },
+        {
+          "title": "違反道路交通管理事件統一裁罰基準及處理細則・第10至16條（115.10.30修正）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080029"
+        },
+        {
+          "title": "道路交通標誌標線號誌設置規則・第168條（115.3.11修正）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040014"
+        },
+        {
+          "title": "臺中市交通事件裁決處・交通執法防貪指引印刷16–21頁：111.8.30取締一般交通違規SOP完整六頁",
+          "url": "https://tcrt.taichung.gov.tw/df_ufiles/163/%E4%BA%A4%E9%80%9A%E5%9F%B7%E6%B3%95%E9%98%B2%E8%B2%AA%E6%8C%87%E5%BC%95.pdf"
+        },
+        {
+          "title": "警察職權行使法・告知及比例原則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        }
+      ],
+      "closedGap": "已逐頁實讀臺中交通事件裁決處官方指引印刷16–21頁完整六頁取締一般交通違規SOP，補實攔停、告知、核身、勸導、製單送達、異議及逃逸逕舉分流，並以現行第11、12、56、60及7之2條校準原有概括敘述。原「精確作業細節仍待核原件」就本題必要流程已補齊；未將111版所有章節冒稱115年最新全文。",
+      "newContribution": "首次明列臨時停車三要件、黃線7–20時與另設牌示、56(1)(4)600–1200元、勸導為得而非必先勸導，以及第11條拒簽與拒收各自要件；以條件式處理合法稽查逃逸，修掉見駛離就套7之2的過寬說法。",
+      "originalInvariantHash": "9489cc37cad6a623d243541532de2ad2cb53b4082db6c7b50092303fc1f6f205"
+    },
+    {
+      "targetId": "s03",
+      "kind": "essay",
+      "group": "missing",
+      "beforeVerified": false,
+      "verified": true,
+      "amendmentStatus": "none",
+      "sources": [
+        {
+          "title": "警政署・失蹤人口查尋作業要點完整18點及112.12.29修正沿革",
+          "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000200"
+        },
+        {
+          "title": "警政署・失蹤人口查尋作業要點沿革（112.12.29修正第5點）",
+          "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000200"
+        },
+        {
+          "title": "警察職權行使法第3、19、20、26、29條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        },
+        {
+          "title": "兒童及少年福利與權益保障法第53、54、56、57條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001"
+        },
+        {
+          "title": "自殺防治法第11條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020213"
+        },
+        {
+          "title": "自殺防治法施行細則第13條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020220"
+        }
+      ],
+      "closedGap": "用現行完整法律補足原先僅寫「依個案法律處理」的救護、管束、兒少通報及安置程序，說明警職24小時、兒少通報24小時、安置72小時的不同起算和主體，並限制定位流程不得擴張強制權。",
+      "newContribution": "新增警職19、20、26條個別發動要件、兒少權53至57條程序、未成年尋獲通知順序與失蹤要點24小時特殊列管不適用15歲的涵攝；不再以通用開頭結尾代替本題判斷。",
+      "originalInvariantHash": "cf1e18d1fb3f6bc701ca53aa3d9e83ec7b6fd446d34eee1ef95dba378dc9cadc"
+    }
+  ],
+  "retrievals": [
+    {
+      "key": "patrol1130703-0",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQyttdUlMZ2ZtdllFVTAzcm9pd3lKZ0t6K1Q4Z1l0ZlBQZUxydFNFbWJuL2JUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VmppN2VGY3c3dWtCWkpaV2gwTlRSOFR6c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967",
+      "retrievedAt": "2026-11-24T08:34:45.416677+00:00",
+      "response": "200 200 application/octet-stream",
+      "exitCode": 0,
+      "sha256": "f1ac3aa5afe8ce92fc54ae6e7e5900024e1da02486e6fa2bc0f1d1468e1b057c",
+      "bytes": 229784,
+      "rawPath": "/tmp/police-verify60-duty4-patrol1130703-0",
+      "textPath": "/tmp/police-verify60-duty4-patrol1130703-0.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "key": "patrol1130703-1",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRXpSdFZpd1d5V1JaeXU4RHRhR2lCanQ3SHZMQXlFaFZ6WHVucytESFNtUWJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VmhmUUlhV2o1UXlWYXhpMTU5aGxySHN1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967",
+      "retrievedAt": "2026-11-24T08:34:45.416913+00:00",
+      "response": "200 200 application/octet-stream",
+      "exitCode": 0,
+      "sha256": "fd1c3222cc97c6ca7d1356bc13e5ec25edf617778b1ff6f4b7f8d83d933efb6e",
+      "bytes": 436938,
+      "rawPath": "/tmp/police-verify60-duty4-patrol1130703-1",
+      "textPath": "/tmp/police-verify60-duty4-patrol1130703-1.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "key": "patrol1130703-2",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRWNDVENab2hYY1l4cTJia2g2c0svemtlTnBjSWFCSUwwb2c2a2RnNmFabmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnE3UXc4OXFyOE0rYjRJRFRZbW1yRWt1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967",
+      "retrievedAt": "2026-11-24T08:34:45.417095+00:00",
+      "response": "200 200 application/octet-stream",
+      "exitCode": 0,
+      "sha256": "61f4ee22b45b3c5a079ccb7fc13d65f1e93587b016e41edab497019c63f176a7",
+      "bytes": 322995,
+      "rawPath": "/tmp/police-verify60-duty4-patrol1130703-2",
+      "textPath": "/tmp/police-verify60-duty4-patrol1130703-2.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "title": "chase110",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=WG5maXlKUFNJdGJNcFVWNUc4ZWw0cGZPa1RWL044ZGVlaHlwZndYTENjZ2p3YWJhLzZ4UUg0dElWUjdwSkxVb0xSaFV6Y0xGWnh0S2NqYm5sbGt1S2lsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=c2dqeUErbFpLQ3dEaHUzMzl5UzdDVnY4Tzc5MHdlc0VRdzVCVDE5Nk9HM1FqTHRhK1Yyd2NBNGl4MEJWV0hDT3BYWXNzS1VkV2ZrL0R1czh0bkJldmxKckZFam5Gd3Rlc0kwSW85aEE1U3RUV09Sdm5jdFJwT3ZxNzdLOTBSblJLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967",
+      "retrievedAt": "2026-11-19T02:08:11.519446+00:00",
+      "response": "200 200 application/octet-stream",
+      "exitCode": 0,
+      "sha256": "094b5b3e8cfecc7747dc0cebdbe94e7963ad98ac73179acd07952fec1a877cf0",
+      "bytes": 1518568,
+      "rawPath": "/tmp/police-chase-verified-chase110",
+      "textPath": "/tmp/police-chase-1100723.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "title": "powers",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145",
+      "retrievedAt": "2026-11-19T02:08:28.815582+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "e60f4c36c85ddcaa678cb88ed4a7f13460b7ea6d2b213735a6e7d174e751828a",
+      "bytes": 67597,
+      "rawPath": "/tmp/police-chase-verified-powers",
+      "textPath": "/tmp/police-chase-verified-powers.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "title": "criminal",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001",
+      "retrievedAt": "2026-11-19T02:08:44.569999+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "b53634ef878155d8a342e68c0156c21709272c5d7df87391cf7f4bb2922d9fc0",
+      "bytes": 461222,
+      "rawPath": "/tmp/police-chase-verified-criminal",
+      "textPath": "/tmp/police-chase-verified-criminal.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "title": "traffic",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012",
+      "retrievedAt": "2026-11-19T02:08:52.208890+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "7091b6e3d1f661327fd344a79334a8c99775ecfd49e7481a152b18945ad6d987",
+      "bytes": 192320,
+      "rawPath": "/tmp/police-chase-verified-traffic",
+      "textPath": "/tmp/police-chase-verified-traffic.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "key": "traffic-history",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0040012",
+      "kind": "law",
+      "retrievedAt": "2026-11-20T09:37:30.995953+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "rawPath": "/tmp/police-existing-audit-official-traffic-history.pdf",
+      "textPath": "/tmp/police-existing-audit-official-traffic-history.pdf.txt",
+      "sha256": "7b7688363cd9a39de268abeb4f4e4cad03957202971c170f26872861310dd1b7",
+      "bytes": 77767,
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "key": "weapons",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042",
+      "retrievedAt": "2026-11-29T12:16:34.701128+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "d7aaa1bf3935ad202e7533ce453d22cccca760b41469a8261f4e62dfcf53d0f1",
+      "bytes": 53568,
+      "rawPath": "/tmp/police-next60-root-weapons",
+      "textPath": "/tmp/police-next60-root-weapons.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "key": "duty",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026",
+      "retrievedAt": "2026-11-29T12:16:37.229401+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "e73f2cc4049d52a68c8b29436675cbe1f4802a251b4446055c9d92d4ee47df6e",
+      "bytes": 59557,
+      "rawPath": "/tmp/police-next60-root-duty",
+      "textPath": "/tmp/police-next60-root-duty.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "key": "penal",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "retrievedAt": "2026-11-24T08:29:31.980291+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "7368e64facc702ce23d5b9f3001b81412fcc42681cb9c675076898c0f81e782b",
+      "bytes": 272768,
+      "rawPath": "/tmp/police-verify60-root-penal",
+      "textPath": "/tmp/police-verify60-root-penal.txt",
+      "reusedStoredArtifact": true,
+      "group": "patrol"
+    },
+    {
+      "key": "police-powers",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145",
+      "retrievedAt": "2026-12-01T18:12:49.109959+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "b0461a4e2a3a469668ac93fe448f71ebc1416957caaeb2992185a654e8fd58b9",
+      "bytes": 67765,
+      "rawPath": "/tmp/police-essay5-rt-police-powers",
+      "textPath": "/tmp/police-essay5-rt-police-powers.txt",
+      "group": "religion-traffic"
+    },
+    {
+      "key": "criminal-procedure",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001",
+      "retrievedAt": "2026-12-01T18:12:49.110403+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "0aa28407f55f180d5bc553d871cd5bc8274394910612f39c582f4da84de46757",
+      "bytes": 461388,
+      "rawPath": "/tmp/police-essay5-rt-criminal-procedure",
+      "textPath": "/tmp/police-essay5-rt-criminal-procedure.txt",
+      "group": "religion-traffic"
+    },
+    {
+      "key": "traffic-act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012",
+      "retrievedAt": "2026-12-01T18:12:49.110640+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "bad01b2d83a6d57dd8357acd62e3f53822e18c23d13308bc864fc02cfbfb91f9",
+      "bytes": 192486,
+      "rawPath": "/tmp/police-essay5-rt-traffic-act",
+      "textPath": "/tmp/police-essay5-rt-traffic-act.txt",
+      "group": "religion-traffic"
+    },
+    {
+      "key": "traffic-fines",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080029",
+      "retrievedAt": "2026-12-01T18:12:49.110802+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "f571247d68d7fb9aa6fb14739036d9deae6a2220ed39e7f4b12e0fa76e0f751f",
+      "bytes": 132340,
+      "rawPath": "/tmp/police-essay5-rt-traffic-fines",
+      "textPath": "/tmp/police-essay5-rt-traffic-fines.txt",
+      "group": "religion-traffic"
+    },
+    {
+      "key": "marking",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040014",
+      "retrievedAt": "2026-12-01T18:13:08.559118+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "891369c8404de112eb8af1c0613a682e4a55e62a2c7b17f23b88a21161a0ec33",
+      "bytes": 302754,
+      "rawPath": "/tmp/police-essay5-rt-mark-marking",
+      "textPath": "/tmp/police-essay5-rt-mark-marking.txt",
+      "group": "religion-traffic"
+    },
+    {
+      "key": "patrol1130703-3",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTkp6RzRBRUh0RTBPMTlDa3lNNmI2UCs0emV4dEVVcTJVRWhVbjFjejU4ZmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnI0NW0wdFoySUxrTXlzcHBUVjdTcUl1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967",
+      "retrievedAt": "2026-11-24T08:34:45.417255+00:00",
+      "response": "200 200 application/octet-stream",
+      "exitCode": 0,
+      "sha256": "77fd7fb9760737195062eb7815ff9cc2e08225f4b7dab533ca840b93b28a706a",
+      "bytes": 371514,
+      "rawPath": "/tmp/police-verify60-duty4-patrol1130703-3",
+      "textPath": "/tmp/police-verify60-duty4-patrol1130703-3.txt",
+      "group": "religion-traffic"
+    },
+    {
+      "key": "patrol1130703-4",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTVpDVW4vUTVNSm1tcGErd2xZY3loWlNwK0J3bDZQSmkzZlh1VndCRE5oVmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnZpcXVMbWNoSWs0RTJBaG1MakE5eEF1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967",
+      "retrievedAt": "2026-11-24T08:34:46.650924+00:00",
+      "response": "200 200 application/octet-stream",
+      "exitCode": 0,
+      "sha256": "8f431869d96201c14e4c257aa66cc698e143645f195b303ed8d0b0af80d6f84a",
+      "bytes": 249488,
+      "rawPath": "/tmp/police-verify60-duty4-patrol1130703-4",
+      "textPath": "/tmp/police-verify60-duty4-patrol1130703-4.txt",
+      "group": "religion-traffic"
+    },
+    {
+      "key": "traffic-guide",
+      "url": "https://tcrt.taichung.gov.tw/df_ufiles/163/%E4%BA%A4%E9%80%9A%E5%9F%B7%E6%B3%95%E9%98%B2%E8%B2%AA%E6%8C%87%E5%BC%95.pdf",
+      "retrievedAt": "2026-11-24T08:30:27.228342+00:00",
+      "response": "200 200 application/pdf",
+      "exitCode": 0,
+      "sha256": "27455bb5e0c6aed54c0f56251d432ad6be4172d7fb8adb19c75079d7cc3268db",
+      "bytes": 3196794,
+      "rawPath": "/tmp/v60scene-traffic-guide",
+      "textPath": "/tmp/v60scene-traffic-guide.txt",
+      "group": "religion-traffic"
+    },
+    {
+      "key": "missing",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000200",
+      "retrievedAt": "2026-12-01T18:13:07.333519+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "e667017d25c8b34046d7aaaa7652192588e3944e112065c94df5bb9c3d60acf5",
+      "bytes": 27688,
+      "rawPath": "/tmp/police-essay5-root-missing",
+      "textPath": "/tmp/police-essay5-root-missing.txt",
+      "group": "missing"
+    },
+    {
+      "key": "missing-history",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000200",
+      "retrievedAt": "2026-12-01T18:13:07.333858+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "b82fd9e78e8a150ed9888744e8756ae157e1e401e797678c7ebd5b35a6d1f16b",
+      "bytes": 11928,
+      "rawPath": "/tmp/police-essay5-root-missing-history",
+      "textPath": "/tmp/police-essay5-root-missing-history.txt",
+      "group": "missing"
+    },
+    {
+      "key": "powers",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145",
+      "retrievedAt": "2026-12-01T18:13:07.338356+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "401fdfa199e882b2eb5b1534f2d55b92183ee920635f0f98c543339924488ef5",
+      "bytes": 67765,
+      "rawPath": "/tmp/police-essay5-root-powers",
+      "textPath": "/tmp/police-essay5-root-powers.txt",
+      "group": "missing"
+    },
+    {
+      "key": "child",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001",
+      "retrievedAt": "2026-12-01T18:13:07.339985+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "13736e0f35e2956b9ad21bd2dc98c8dbb8cd7a21e09ddaf7d30f7961906cdf6b",
+      "bytes": 163904,
+      "rawPath": "/tmp/police-essay5-root-child",
+      "textPath": "/tmp/police-essay5-root-child.txt",
+      "group": "missing"
+    },
+    {
+      "key": "suicide",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020213",
+      "retrievedAt": "2026-12-01T18:13:09.017584+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "44205ea605d3cd54194a0acee9aad8cd0a22e7ce3659628e15d061ef9c07d4d2",
+      "bytes": 54239,
+      "rawPath": "/tmp/police-essay5-root-suicide",
+      "textPath": "/tmp/police-essay5-root-suicide.txt",
+      "group": "missing"
+    },
+    {
+      "key": "suicide-rules",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020220",
+      "retrievedAt": "2026-12-01T18:13:09.428874+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "295853d22fcb00bfa572b428750630fb8514d2c5900239a389a5a0856bb178f8",
+      "bytes": 54493,
+      "rawPath": "/tmp/police-essay5-root-suicide-rules",
+      "textPath": "/tmp/police-essay5-root-suicide-rules.txt",
+      "group": "missing"
+    }
+  ],
+  "sourceTexts": [
+    "legal-sources/essay5-patrol-excerpt.txt",
+    "legal-sources/essay5-religion-traffic-excerpt.txt",
+    "legal-sources/essay5-missing-excerpt.txt"
+  ],
+  "counts": {
+    "questionsNotVerified": 115,
+    "essaysNotVerified": 20,
+    "reviewFilter": 116
+  },
+  "inventory": {
+    "questions": 910,
+    "essays": 66,
+    "laws": 33,
+    "perOptionAnalyses": 910,
+    "answerKeyComparisons": 0
+  },
+  "learningDataWrites": 0,
+  "scope": "本批5申論於明列公開法源、完整SOP及適用版本範圍完成核對；本站擬答非官方評分標準，未宣稱剩餘115選擇／20申論皆完成。原題、原配分、allocation及其說明、checklist、官方選擇給分及舊事件不變；未寫入個人學習資料。正式帳號保存、跨裝置及還原未於本輪驗收。",
+  "currentLawRevisionChecks": [
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145",
+      "observedRevisionROC": "100.4.27",
+      "retrievedAt": "2026-12-01T18:13:07.338356+00:00",
+      "sha256": "401fdfa199e882b2eb5b1534f2d55b92183ee920635f0f98c543339924488ef5",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001",
+      "observedRevisionROC": "115.5.13",
+      "retrievedAt": "2026-12-01T18:12:49.110403+00:00",
+      "sha256": "0aa28407f55f180d5bc553d871cd5bc8274394910612f39c582f4da84de46757",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012",
+      "observedRevisionROC": "115.8.17",
+      "retrievedAt": "2026-12-01T18:12:49.110640+00:00",
+      "sha256": "bad01b2d83a6d57dd8357acd62e3f53822e18c23d13308bc864fc02cfbfb91f9",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080029",
+      "observedRevisionROC": "115.10.30",
+      "retrievedAt": "2026-12-01T18:12:49.110802+00:00",
+      "sha256": "f571247d68d7fb9aa6fb14739036d9deae6a2220ed39e7f4b12e0fa76e0f751f",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040014",
+      "observedRevisionROC": "115.3.11",
+      "retrievedAt": "2026-12-01T18:13:08.559118+00:00",
+      "sha256": "891369c8404de112eb8af1c0613a682e4a55e62a2c7b17f23b88a21161a0ec33",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000200",
+      "observedRevisionROC": "112.12.29",
+      "retrievedAt": "2026-12-01T18:13:07.333519+00:00",
+      "sha256": "e667017d25c8b34046d7aaaa7652192588e3944e112065c94df5bb9c3d60acf5",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000200",
+      "observedRevisionROC": "112.12.29",
+      "retrievedAt": "2026-12-01T18:13:07.333858+00:00",
+      "sha256": "b82fd9e78e8a150ed9888744e8756ae157e1e401e797678c7ebd5b35a6d1f16b",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001",
+      "observedRevisionROC": "110.1.20",
+      "retrievedAt": "2026-12-01T18:13:07.339985+00:00",
+      "sha256": "13736e0f35e2956b9ad21bd2dc98c8dbb8cd7a21e09ddaf7d30f7961906cdf6b",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020213",
+      "observedRevisionROC": "108.6.19",
+      "retrievedAt": "2026-12-01T18:13:09.017584+00:00",
+      "sha256": "44205ea605d3cd54194a0acee9aad8cd0a22e7ce3659628e15d061ef9c07d4d2",
+      "metadataMatchedFullText": true
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020220",
+      "observedRevisionROC": "109.8.6",
+      "retrievedAt": "2026-12-01T18:13:09.428874+00:00",
+      "sha256": "295853d22fcb00bfa572b428750630fb8514d2c5900239a389a5a0856bb178f8",
+      "metadataMatchedFullText": true
+    }
+  ],
+  "validation": {
+    "curatedEventsAndFiveEssayCohort": "passed",
+    "historicalCohortsPreservedWithActualBeforeSnapshots": "passed",
+    "originalPaperTranscriptionsAndFinalGrading": "passed（勤務6卷、法規12卷、情境6卷、偵查6卷）",
+    "originalAndUnselectedDataInvariants": {
+      "supplementedQuestions": 0,
+      "verifiedQuestions": 0,
+      "reviewedOptions": 0,
+      "verifiedEssays": 5,
+      "preservedQuestionOriginals": 910,
+      "preservedEssayOriginals": 66,
+      "preservedLaws": 33,
+      "preservedCuratedEvents": 56,
+      "preservedProductionEvents": 59,
+      "unselectedRawObjectsUnchanged": true,
+      "originalScoringAndAllocationUnchanged": true,
+      "sourceAndProductionHistoryConverge": true,
+      "counts": {
+        "questionsNotVerified": 115,
+        "essaysNotVerified": 20,
+        "reviewFilter": 116
+      },
+      "learningDataWrites": 0
+    },
+    "legalUpdateAnd16GradingCombinations": "passed",
+    "studyPriorityTests": 6,
+    "typescriptNoEmit": "passed",
+    "productionBuild": "passed",
+    "independentReview": "legal-review-2026-12-02-essay5-audit.json",
+    "retrievalRecords": 25,
+    "successfulLocalFilesRehashed": 25,
+    "failedRequestsPreserved": 0
+  }
+}
