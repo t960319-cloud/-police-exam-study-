@@ -1510,26 +1510,26 @@
       "options": [
         {
           "text": "警察定期實施查訪治安顧慮人口，係以維護社會治安，並防制再犯為目的",
-          "explanation": "警職法第15條第1項直接說明查訪目的為維護社會治安及防制再犯；查訪辦法第3條也限於工作、交往、生活及防制再犯必要資料。",
-          "correction": "本項無須修正；不得藉查訪蒐集與此特定目的無關的個人資料。",
+          "explanation": "警職法第15條明定維護社會治安及防制再犯；全國訪查規定第3、7點依此將治安顧慮人口納入犯罪預防工作，不是一般好奇性的生活調查。",
+          "correction": "本項方向正確，蒐集內容仍限於與法定防制目的必要相關的工作、交往、生活及其他資料。",
           "trueStatement": true
         },
         {
           "text": "治安顧慮人口係指曾犯殺人、強盜、搶奪或組織犯罪等特定犯罪，或受毒品戒治人或槍砲彈藥 等罪，經執行完畢或假釋出獄者",
-          "explanation": "第15條第1項列出特定犯罪、受毒品戒治人及毒品或槍砲彈藥犯罪類型，並以經執行完畢或假釋出獄為條件；辦法第2條再細列罪名，不是所有有前科者都可列管。",
-          "correction": "保留題述概括列舉，但實際列管須核對辦法第2條的具體罪名與例外，不可只憑涉嫌或泛稱治安顧慮。",
+          "explanation": "辦法第2條細列可查訪罪名，母法第15條另要求執行完畢或假釋出獄；全國訪查規定第2點直接援引這兩項法源，沒有自行增列所有前科者。",
+          "correction": "題述只是概括列舉；實際應逐項核對罪名、例外與期間，不能僅因涉嫌犯罪或風險印象就列管。",
           "trueStatement": true
         },
         {
           "text": "列入治安顧慮人口，應經由警察局長書面同意",
-          "explanation": "警職法第15條及查訪辦法公開全文沒有把「警察局長書面同意」列為定期查訪的法定成立要件。該明文在第11條，適用於對符合列舉犯罪風險者無合理隱私期待的行為，進行一定期間觀察及動態資料蒐集；其手段、期間與第15條查訪不同。",
-          "correction": "C為原官方錯誤項。不得把第11條的書面同意及一年期間搬到第15條；至內部列管簽核層級，仍待完整現行作業規定核實。",
+          "explanation": "警職法第11條的局長書面同意，是對無隱私合理期待行為進行一定期間觀察與動態資料蒐集的特別要件。新核訪查規定以第15條及辦法導入資格，並未把該特別要件移植到定期查訪。",
+          "correction": "應依第15條及辦法判斷列管資格，另遵守內部分類簽核；不能把第11條書面同意說成第15條共同成立要件。",
           "trueStatement": false
         },
         {
           "text": "定期查訪期間，以刑執行完畢或假釋出獄後三年內為限。但假釋經撤銷者，其假釋期間不列入 計算",
-          "explanation": "第15條第2項明定三年內，且假釋經撤銷者，假釋期間不計入。查訪辦法第2條第2項僅簡述三年，並未取消母法例外。",
-          "correction": "本項無須修正；期間計算仍須先確認刑執行完畢、假釋出獄及撤銷假釋的實際日期。",
+          "explanation": "第15條第2項為執行完畢或假釋出獄後三年，撤銷假釋期間不計入；全國訪查規定第8點每月查訪、三年期滿原則改一般人口，應依母法例外計算。",
+          "correction": "確認三年起算與撤銷假釋事實；期滿仍有性侵或家暴等記事資格者，須另依該資格處理，不能自動延長原列管。",
           "trueStatement": true
         }
       ],
@@ -1537,20 +1537,32 @@
       "lawIds": [],
       "difficulty": "進階",
       "target": "錯誤",
-      "verified": false,
+      "verified": true,
       "origin": "112年外軌四等｜警察法規概要｜第20題",
       "paperYear": 112,
       "paperTrack": "外軌",
       "paperNumber": 20,
       "answerStatus": "官方Q原卷、S初始答案已核；另核M更正。",
       "amendment": {
-        "status": "review",
-        "law": "警察職權行使法第11、15條・局長書面同意與定期查訪分流；治安顧慮人口查訪辦法第2至9條；法務部100年官方教材・查訪辦法與內部作業規定的分工",
-        "checkedAt": "2026-11-29",
-        "note": "2026-11-29（Asia/Taipei）核讀。新增警職法第11條與第15條逐條對照。第11條須具列舉犯罪之虞事實，且觀察對象的行為無隱私或秘密合理期待，每次最長一年、必要時延長一次；它不是把受訪者列管的共同要件。未取得完整現行查訪內規，不推論所有內部簽核均不存在。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "oldRule": "2026-11-20（Asia/Taipei）核讀。警職法第15條及查訪辦法現行全文均已讀；C所指列管須局長書面同意，非這兩部公開法規的要件。本輪尚未取得查訪作業規定完整現行官方本，故不對全部內部列管簽核程序作否定證明。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
-        "newRule": "局長書面同意是第11條特定觀察蒐集的要件，與第15條治安顧慮人口定期查訪分開。",
+        "status": "none",
+        "law": "考選部112年四等外軌警察法規原卷；考選部當年度初始標準答案；警察職權行使法；警察職權行使法第11、15條・局長書面同意與定期查訪分流；治安顧慮人口查訪辦法第2至9條；法務部100年官方教材・查訪辦法與內部作業規定的分工；警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）；警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表；警察勤務區訪查作業規定112.9.25第26點修正對照表",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增核讀全國訪查規定第2、7、8、26點，確認查訪資格由警職法及查訪辦法導入，內部分類作業另有分局業務承辦核定。原題要辨認的是第11條書面同意不能搬到第15條，並不要求證明所有內部簽核都不存在。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "2026-11-29（Asia/Taipei）核讀。新增警職法第11條與第15條逐條對照。第11條須具列舉犯罪之虞事實，且觀察對象的行為無隱私或秘密合理期待，每次最長一年、必要時延長一次；它不是把受訪者列管的共同要件。未取得完整現行查訪內規，不推論所有內部簽核均不存在。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "觀察蒐集的局長書面同意，與治安顧慮人口依法定資格定期查訪，須分開記。",
         "sources": [
+          {
+            "title": "考選部112年四等外軌警察法規原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=401&s=1203&q=1"
+          },
+          {
+            "title": "考選部當年度初始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=401&s=1203&q=1"
+          },
+          {
+            "title": "警察職權行使法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080145"
+          },
           {
             "title": "警察職權行使法第11、15條・局長書面同意與定期查訪分流",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
@@ -1562,10 +1574,23 @@
           {
             "title": "法務部100年官方教材・查訪辦法與內部作業規定的分工",
             "url": "https://www.moj.gov.tw/media/15075/548105717222.pdf?mediaDL=true"
+          },
+          {
+            "title": "警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+          },
+          {
+            "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+          },
+          {
+            "title": "警察勤務區訪查作業規定112.9.25第26點修正對照表",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFeit1NjYwWjVwNVNmb3NJejY2TjZ5Y2Jad05Fa25YZlZBQUpJMmtwWXdNaFJQV0VlNnRrVnZCa2phQkt4T0JUZXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WGJrWmhabURwSVBjWitDL3hOL01ncGtIejdycEdueXZ0czk4UGk3V0prUjZGNlhUSHFzUG9LM0pBbWEzTWdXVHU3T3BXUWZpTkI5c3grZWdFVXYrUDNpbXFWZVAyNU1DMWJJTitMZUthREcvUVdBeG94M2VMUjlBWE9OYzhQQkdROGNnc0JqQ0psVXRpaGZpVGRtT3FRSXNRYzJSc25SbElzQWE3SktvZEhTT3lkdjNNVDZaLzdTZnh6UnJmc3p0emUrSU5zWlpTS3VLNElMVHRVUFMxaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
           }
-        ]
+        ],
+        "effectiveStatus": "in-force"
       },
-      "takeaway": "局長書面同意是第11條特定觀察蒐集的要件，與第15條治安顧慮人口定期查訪分開。",
+      "takeaway": "觀察蒐集的局長書面同意，與治安顧慮人口依法定資格定期查訪，須分開記。",
       "checkedAt": "2026-11-10",
       "sources": [
         {
@@ -1591,9 +1616,21 @@
         {
           "title": "法務部100年官方教材・查訪辦法與內部作業規定的分工",
           "url": "https://www.moj.gov.tw/media/15075/548105717222.pdf?mediaDL=true"
+        },
+        {
+          "title": "警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+        },
+        {
+          "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+        },
+        {
+          "title": "警察勤務區訪查作業規定112.9.25第26點修正對照表",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFeit1NjYwWjVwNVNmb3NJejY2TjZ5Y2Jad05Fa25YZlZBQUpJMmtwWXdNaFJQV0VlNnRrVnZCa2phQkt4T0JUZXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WGJrWmhabURwSVBjWitDL3hOL01ncGtIejdycEdueXZ0czk4UGk3V0prUjZGNlhUSHFzUG9LM0pBbWEzTWdXVHU3T3BXUWZpTkI5c3grZWdFVXYrUDNpbXFWZVAyNU1DMWJJTitMZUthREcvUVdBeG94M2VMUjlBWE9OYzhQQkdROGNnc0JqQ0psVXRpaGZpVGRtT3FRSXNRYzJSc25SbElzQWE3SktvZEhTT3lkdjNNVDZaLzdTZnh6UnJmc3p0emUrSU5zWlpTS3VLNElMVHRVUFMxaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
         }
       ],
-      "currentAnswer": "保留官方C。第15條定期查訪沒有「警察局長書面同意」的明文成立要件；該文字實見第11條特定觀察及動態資料蒐集，不能移植為列管通則。內部列管簽核仍待完整現行作業規定。"
+      "currentAnswer": "仍為C。第11條的局長書面同意規範一定期間觀察及動態資料蒐集；第15條定期查訪依罪名、執行或假釋及三年期間辦理。"
     },
     {
       "id": "law112-outer-21",

@@ -1160,26 +1160,26 @@
       "options": [
         {
           "text": "受理一般刑事案件，應給予報案民眾報案三聯單；受理汽機車失竊案類，應給予報案民眾車輛協尋電腦輸入單，俗稱四聯單",
-          "explanation": "110年統一原表已把一般刑案及車（牌）輛協尋列在同一受（處）理案件證明單；115年答覆亦統一列出。A仍分稱舊三聯單、四聯單，不能反映這份統一表單。",
-          "correction": "依受理案類開立統一受（處）理案件證明單，不用舊俗稱取代正式表單。",
+          "explanation": "內政部官方問答明載報案二、三、四聯單自110年3月1日整合；110.7.19全國SOP亦將失車與一般刑案均列受（處）理案件證明單，A沿用兩種舊單名。",
+          "correction": "依案類製發受（處）理案件證明單；不可將舊俗稱三聯單、四聯單當作現行正式表格名稱。",
           "trueStatement": false
         },
         {
           "text": "受理兒少性剝削擅離安置案件時，應給予報案民眾受（處）理案件證明單",
-          "explanation": "官方110年原表直接印有「兒少性剝削擅離安置」勾選欄，115.8.4答覆再次將此類案件列入，B有實際表單及較新官方答覆支持。",
-          "correction": "保留B與原給分；實際案件欄位按有效表單填寫。",
+          "explanation": "110年政府公開原表已直接列有兒少性剝削擅離安置欄，完整SOP又列該受理系統及製發表單予民眾程序，因此B並非僅由答案鍵反推。",
+          "correction": "兒少性剝削擅離安置案件依案類受理並製發相關證明表單，實際填載仍應核對有效欄位及報案事實。",
           "trueStatement": true
         },
         {
           "text": "派出所開立之報案三聯單第一聯應交付報案人；第二聯應交由分局勤務指揮中心；第三聯應由實際處理單位妥存備查",
-          "explanation": "C以舊三聯單方式敘述流轉，不能由本輪取得的統一證明單推出仍應如此分送；原題不選C。兩份新來源沒有完整規範所有內部流轉層級。",
-          "correction": "勿把舊三聯分送順序套到現行證明單；完整流轉規定仍待核。",
+          "explanation": "立法院110年公開資料逐一載明舊制第一聯送警察機關勤務指揮中心、第二聯交報案人、第三聯處理單位存查；C將第一、二聯交付對象互換。",
+          "correction": "舊制報案人收第二聯；現行統一證明單另依有效案類與程序辦理，不能沿用錯置的三聯分送順序。",
           "trueStatement": false
         },
         {
           "text": "若 e 化平臺內各作業系統因天災或不可抗力等因素，無法於線上受理報案時，應以人工製單方式交予民眾，並將人工表單陳報所屬上級機關（構），不須於系統補登",
-          "explanation": "系統故障時是否人工製單及恢復後如何補登，屬e化平台作業程序，不能僅因已有紙本證明單便推論免補登。原題D不正確，但本輪兩份新原件未載完整補登條款。",
-          "correction": "保留原題判讀，不採「不須補登」作現行準則；補登時間與流程另核完整規範。",
+          "explanation": "全國e化平臺SOP頁2注意事項(二)明定，天災或不可抗力時可先人工製單；系統恢復使用後24小時內須補登，再將電腦表單併人工表單陳報。",
+          "correction": "刪除不須補登，改為系統恢復使用24小時內補登，列印電腦表單併人工表單陳報上級機關。",
           "trueStatement": false
         }
       ],
@@ -1187,31 +1187,40 @@
       "lawIds": [],
       "difficulty": "基礎",
       "target": "正確",
-      "verified": false,
+      "verified": true,
       "origin": "110年內軌四等・警察勤務概要・第15題",
       "paperYear": 110,
       "paperTrack": "內軌",
       "paperNumber": 15,
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
-        "status": "review",
-        "law": "雲林縣政府官方公開・110年受（處）理案件證明單原表；苗栗縣警察局115.8.4答覆・民眾報案是否應索取報案證明單",
-        "checkedAt": "2026-11-29",
-        "note": "新增110年官方原表及115.8.4警察局答覆，直接證明統一證明單的案類，不再只靠當年答案。兩份原件可支持A、B的表單辨識；其內容沒有完整規定三聯流轉、系統故障後補登程序，故保留待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "oldRule": "本題原卷及官方最終答案已核對；行政規則完整現行版本或爭點仍待核對，不將當年答案直接當現行執法定論。",
-        "newRule": "統一證明單已列兒少性剝削擅離安置；人工製單與後續補登要另核完整規範。",
+        "status": "changed",
+        "law": "警專公開・110.7.19警察機關受理報案e化平臺作業程序完整3頁；立法院110年公開專題・受理刑案報案三聯單分送與單一窗口制度；內政部警政問答・110.3.1報案二三四聯單整合為受（處）理案件證明單；雲林縣政府公開・110年受（處）理案件證明單原表",
+        "checkedAt": "2026-12-06",
+        "note": "首輪查核日2026-12-04，本輪2026-12-06完成複核（Asia/Taipei）。新增警專公開110.7.19全國e化平臺SOP完整3頁，已實讀頁2注意事項(二)之系統恢復後24小時補登，不再只憑紙本推測。內政部現行問答直接說明110.3.1二、三、四聯單已整合；立法院110年公開資料另具體載舊三聯單第一聯送勤指、第二聯交報案人、第三聯處理單位存查。補齊原C、D缺口；混合係原題以舊表單與統一表單比較，並非查核日又有一次修法。原題及官方B給分不變。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "新增110年官方原表及115.8.4警察局答覆，直接證明統一證明單的案類，不再只靠當年答案。兩份原件可支持A、B的表單辨識；其內容沒有完整規定三聯流轉、系統故障後補登程序，故保留待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "110.3.1起辨識統一證明單；停機先人工製單，恢復後24小時內補登，舊三聯單報案人原收第二聯。",
         "sources": [
           {
-            "title": "雲林縣政府官方公開・110年受（處）理案件證明單原表",
-            "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEwMDMwOV8xMTAwMDA0MTY2X1BBUjIucGRm&u=LzAwMS9VcGxvYWQvNTA0L3JlbGZpbGUvMTQyOTEvMzI4MDU0LzI2NWU1OGNjLTA3ZDgtNDZjOC1iYjJhLWRjN2NlMGI2ZjgyOS5wZGY%3D"
+            "title": "警專公開・110.7.19警察機關受理報案e化平臺作業程序完整3頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=OWNEZm1sS1dtSExEWVIxTlhmbCtGY1ZuOVB4d0FlVWpqM3RIMHNQQ2ZmN2Z1Mk5iSmN6WFFtSlpXV2xCd3MwckZ2cE44S0tLdzJIR05jVUFyUFNmL0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=MkRkKzFPUlJPTEUvTFRyZ1h5UlhEb0hzZllzM3Q3MTRSdllqNTQ3K3J2WUtWR3QxN0NIMDJ2dHZXTGMxNWdaRzJFTEVZaTNaaWVmeFpES1JVRnJFTkpLRUJlYzBBWXNHUm8wU2lnQ0xzYjFzQmFzdkFUUllkS1h3OXdTaWZGVGNJQUlNakRFclZPd3VwL0c3dys3TDlDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
           },
           {
-            "title": "苗栗縣警察局115.8.4答覆・民眾報案是否應索取報案證明單",
-            "url": "https://service.miaoli.gov.tw/FAQTable.aspx?n=2236"
+            "title": "立法院110年公開專題・受理刑案報案三聯單分送與單一窗口制度",
+            "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=205444"
+          },
+          {
+            "title": "內政部警政問答・110.3.1報案二三四聯單整合為受（處）理案件證明單",
+            "url": "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&n=174&page=41&sms=9015"
+          },
+          {
+            "title": "雲林縣政府公開・110年受（處）理案件證明單原表",
+            "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEwMDMwOV8xMTAwMDA0MTY2X1BBUjIucGRm&u=LzAwMS9VcGxvYWQvNTA0L3JlbGZpbGUvMTQyOTEvMzI4MDU0LzI2NWU1OGNjLTA3ZDgtNDZjOC1iYjJhLWRjN2NlMGI2ZjgyOS5wZGY%3D"
           }
-        ]
+        ],
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "統一證明單已列兒少性剝削擅離安置；人工製單與後續補登要另核完整規範。",
+      "takeaway": "110.3.1起辨識統一證明單；停機先人工製單，恢復後24小時內補登，舊三聯單報案人原收第二聯。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察勤務概要原卷",
@@ -1226,15 +1235,27 @@
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
         },
         {
-          "title": "雲林縣政府官方公開・110年受（處）理案件證明單原表",
+          "title": "雲林縣政府公開・110年受（處）理案件證明單原表",
           "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEwMDMwOV8xMTAwMDA0MTY2X1BBUjIucGRm&u=LzAwMS9VcGxvYWQvNTA0L3JlbGZpbGUvMTQyOTEvMzI4MDU0LzI2NWU1OGNjLTA3ZDgtNDZjOC1iYjJhLWRjN2NlMGI2ZjgyOS5wZGY%3D"
         },
         {
           "title": "苗栗縣警察局115.8.4答覆・民眾報案是否應索取報案證明單",
           "url": "https://service.miaoli.gov.tw/FAQTable.aspx?n=2236"
+        },
+        {
+          "title": "警專公開・110.7.19警察機關受理報案e化平臺作業程序完整3頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=OWNEZm1sS1dtSExEWVIxTlhmbCtGY1ZuOVB4d0FlVWpqM3RIMHNQQ2ZmN2Z1Mk5iSmN6WFFtSlpXV2xCd3MwckZ2cE44S0tLdzJIR05jVUFyUFNmL0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=MkRkKzFPUlJPTEUvTFRyZ1h5UlhEb0hzZllzM3Q3MTRSdllqNTQ3K3J2WUtWR3QxN0NIMDJ2dHZXTGMxNWdaRzJFTEVZaTNaaWVmeFpES1JVRnJFTkpLRUJlYzBBWXNHUm8wU2lnQ0xzYjFzQmFzdkFUUllkS1h3OXdTaWZGVGNJQUlNakRFclZPd3VwL0c3dys3TDlDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+        },
+        {
+          "title": "立法院110年公開專題・受理刑案報案三聯單分送與單一窗口制度",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=205444"
+        },
+        {
+          "title": "內政部警政問答・110.3.1報案二三四聯單整合為受（處）理案件證明單",
+          "url": "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&n=174&page=41&sms=9015"
         }
       ],
-      "currentAnswer": "保留官方答案B。雲林官方公開110年原表明列「兒少性剝削擅離安置」案類；苗栗縣警察局115.8.4官方答覆也將此案類列為可請求開立受（處）理案件證明單。本輪已補上B的表單及較新服務依據，但e化平台完整最新規範未取得，C的流轉及D的人工補登仍不作現行全套已核。"
+      "currentAnswer": "保留官方B。A使用已整合的舊三、四聯名稱；B由110年官方證明單案類欄直接支持；C連舊制也把第一、二聯對調；D違反全國SOP所定恢復後24小時補登。"
     },
     {
       "id": "duty110_16",
@@ -1909,26 +1930,26 @@
       "options": [
         {
           "text": "員警因執行公務取得之攝錄影音資料，其攝錄器材係屬私人財產者，不受本要點之規範",
-          "explanation": "公務取得影音不因器材私人所有即脫離規範。",
-          "correction": "公有或私人攝錄器材，公務取得影音均受規範。",
+          "explanation": "完整對照第2點在修正前後均規定，員警因執行公務取得的影音資料，不論器材公有或私人均受要點規範；A只因私人所有就排除適用，與直接原文相反。",
+          "correction": "改為公有及自購器材取得之公務影音均須依法建檔、保存及辦理調閱複製；財產歸屬不能取代公務資料管理義務。",
           "trueStatement": false
         },
         {
           "text": "該資料保存除法律另有規定或為維護第三人法律權益而有保存之必要者外，應保存 6 個月",
-          "explanation": "原題一般保存期間不是六個月；要點一般保存一個月並有例外。",
-          "correction": "六個月改為一個月，並保留法定必要保存例外。",
+          "explanation": "新舊第4點第3款第1目均為除法律另有規定或維護第三人法律上權益而有必要外，應保存一個月。B將一個月誤為六個月，不能與一年內銷毀上限混同。",
+          "correction": "將六個月改為一個月，並保留法律另定及第三人法律上權益必要保存的例外；保存期與最遲銷毀期限是不同規範。",
           "trueStatement": false
         },
         {
           "text": "除因調查犯罪或違法行為有保存該資料之必要者外，至遲應於資料製作完成起 1 年內銷毀",
-          "explanation": "原題規範原則最遲一年銷毀，調查犯罪或違法行為有保存必要者例外。",
-          "correction": "無須依原題修正；仍須併看110年後修正版。",
+          "explanation": "完整第4點第3款第1目新舊兩欄均直接寫，除調查犯罪嫌疑或其他違法行為有保存必要者外，至遲資料製作完成起一年內銷毀，C對應原題正確範圍。",
+          "correction": "保留一年內銷毀及必要保存例外，並於目錄清冊記載銷毀時間與銷毀人員；不能解成所有影音一律固定保存一年。",
           "trueStatement": true
         },
         {
           "text": "因執行公務取得影音資料之調閱、複製，非經派出所所長或相當職務以上長官之核准不得複製",
-          "explanation": "核准層級不是概括派出所所長；原要點規定分局長或相當職務以上長官或授權人員。",
-          "correction": "改為分局長或相當職務以上長官或其授權人員。",
+          "explanation": "原規第5點為分局長或相當職務以上長官或其授權人員核准，並非題示所長層級。110.11.8後第5點改按事由分層，偵辦刑案或辦公務等得由單位主管，民眾檢舉等仍須分局長層級。",
+          "correction": "原題依歷史規定排除D；實務核准須按有效版本及申請事由分層，不把當年錯誤讀成所長永遠不得核准，也不能把單位主管當所有用途的充分許可。",
           "trueStatement": false
         }
       ],
@@ -1936,7 +1957,7 @@
       "lawIds": [],
       "difficulty": "基礎",
       "target": "正確",
-      "verified": false,
+      "verified": true,
       "origin": "110年內軌四等・警察勤務概要・第25題",
       "paperYear": 110,
       "paperTrack": "內軌",
@@ -1944,23 +1965,24 @@
       "answerStatus": "官方最終答案已核（無更正紀錄）",
       "amendment": {
         "status": "changed",
-        "law": "警察機關執勤使用微型攝影機及影音資料保存管理要點",
-        "date": "110-11-08",
-        "oldRule": "原題已規範公務影音原則保存一個月、一年內銷毀及核准程序。",
-        "newRule": "考後110.11.08有修正公告，且112年官方決定書援引建檔規定為勤務結束後於翌日前轉入專用設備，確認備份後始得清除記憶卡。",
-        "note": "已確認原規範考後有修正；C為當年官方答案。現行保存期限與全部例外尚待完整最新版逐點核對，不能推定本次修正已將一年上限改成其他日數。",
+        "law": "警專公開・110.11.8微型攝影機及影音資料保存管理要點修正公告；警專公開・110.11.8微型攝影機管理要點完整修正總說明及七點新舊對照ODT",
+        "checkedAt": "2026-12-06",
+        "note": "本輪於2026-12-06（Asia/Taipei）實讀既存2026-12-04下載之警專110.11.8修正公告與成功ODT完整修正總說明、七點新舊對照；先前僅知修正、缺核准層級與保存期限全文的缺口已閉。第2點公私器材一體適用、第4點一個月保存及一年內銷毀原則與必要保存例外均未修正；第5點原為分局長或相當職務以上長官或其授權人員，修正後按事由區分單位主管或分局長層級。故110年原官方C保留，D的歷史判讀不能直接延伸為2026所有情境的核准層級。本題已核限原規與110.11.8所取修正版四選項核心，未宣稱已核齊後續所有沿革。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已確認原規範考後有修正；C為當年官方答案。現行保存期限與全部例外尚待完整最新版逐點核對，不能推定本次修正已將一年上限改成其他日數。",
+        "newRule": "公務影音不因自購器材而免管；一般保存一個月與一年內銷毀上限分開，調閱複製按事由核准。",
         "sources": [
           {
-            "title": "警專行政入口・110.11.08修正公告",
+            "title": "警專公開・110.11.8微型攝影機及影音資料保存管理要點修正公告",
             "url": "https://admin.tpa.edu.tw/p/404-1015-7115-1.php?Lang=zh-tw"
           },
           {
-            "title": "保訓會官方決定書援引修正後建檔程序",
-            "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=179636&KWD1=&KWD2=&KWD3=&Type="
+            "title": "警專公開・110.11.8微型攝影機管理要點完整修正總說明及七點新舊對照ODT",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MzYxYzBTVVBjVmx0am1LdjY5T29DKzNDNlNOQzNjaWMxckovMk9iaHhOeHozd3F3QmtGV2VpeDVqQmhiWHRxRTZlNHNuQUpERktPVEI0U1NLQzZTS0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=elQ2WDl1eERyYTR4bkJ0MEVXMFJkZE5lK0gvYlFGdjFUQkM1MklHMW8wK2gyenRrcVVuVXl2Y210VVBMWk1NVHlGOHRMeWR0M1F5SldOTEpoQ3JkZTZycWlGSWZxdlpWVERkTlc1QjI1Vll6aG9VTituQ0ltVmtLNlduVS91MDZHMHA2dG1tSWE4ck1rT3A3TkkyZmgyWVVXdlBlb3lSVXpUWjdFYlptRHNzWlQ3am1MTXI1bDFValpGMkJiVDFCL045KzEwY3pkdVRrTEhOcDk5Wmp2bUhGRmlOUE4xNXlLMDg2NmlwZHRIc1hxTkhEQkhYaDlRaVQ3b2MyK0lVWVhxQXl2aEd2N0JOTko1R0FPUjJ3VW53bFd5ZHFPaUdkNVZmaUM0Vjh3RzhwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
           }
-        ]
+        ],
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "原題規範原則最遲一年銷毀，調查犯罪或違法行為有保存必要者例外。",
+      "takeaway": "公務影音不因自購器材而免管；一般保存一個月與一年內銷毀上限分開，調閱複製按事由核准。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察勤務概要原卷",
@@ -1973,8 +1995,17 @@
         {
           "title": "考選部最終答案及更正清冊",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "警專公開・110.11.8微型攝影機及影音資料保存管理要點修正公告",
+          "url": "https://admin.tpa.edu.tw/p/404-1015-7115-1.php?Lang=zh-tw"
+        },
+        {
+          "title": "警專公開・110.11.8微型攝影機管理要點完整修正總說明及七點新舊對照ODT",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MzYxYzBTVVBjVmx0am1LdjY5T29DKzNDNlNOQzNjaWMxckovMk9iaHhOeHozd3F3QmtGV2VpeDVqQmhiWHRxRTZlNHNuQUpERktPVEI0U1NLQzZTS0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=elQ2WDl1eERyYTR4bkJ0MEVXMFJkZE5lK0gvYlFGdjFUQkM1MklHMW8wK2gyenRrcVVuVXl2Y210VVBMWk1NVHlGOHRMeWR0M1F5SldOTEpoQ3JkZTZycWlGSWZxdlpWVERkTlc1QjI1Vll6aG9VTituQ0ltVmtLNlduVS91MDZHMHA2dG1tSWE4ck1rT3A3TkkyZmgyWVVXdlBlb3lSVXpUWjdFYlptRHNzWlQ3am1MTXI1bDFValpGMkJiVDFCL045KzEwY3pkdVRrTEhOcDk5Wmp2bUhGRmlOUE4xNXlLMDg2NmlwZHRIc1hxTkhEQkhYaDlRaVQ3b2MyK0lVWVhxQXl2aEd2N0JOTko1R0FPUjJ3VW53bFd5ZHFPaUdkNVZmaUM0Vjh3RzhwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
         }
-      ]
+      ],
+      "currentAnswer": "保留110年歷史官方C：原則一年內銷毀，調查犯罪嫌疑或其他違法行為而有保存必要者例外。一般保存期為一個月，並非六個月；110.11.8後調閱複製核准依事由分層，不能把D所述派出所所長層級當作所有情形通用規則。"
     }
   ],
   "essays": [

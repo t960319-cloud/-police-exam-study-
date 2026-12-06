@@ -21,26 +21,26 @@
       "options": [
         {
           "text": "警察人員巡邏時使用 M-Police 盤查人車，必須是為執行勤務或是維護治安的目的才可查詢相 關資料",
-          "explanation": "A的因公查詢方向由防貪指引32頁及附錄資安規定支持；「維護治安」須是具體法定職務與必要範圍，不能是好奇查詢的空泛理由。",
-          "correction": "先有合法勤務及查證目的，再於權限必要範圍內查詢。",
+          "explanation": "115追緝SOP依110.7.2函明定，僅限警察所屬人員為執行勤務或維護治安目的，使用M-Police查證身分；與原已核防貪及資安指引的因公查詢要求相符。",
+          "correction": "保留因公查詢方向，但維護治安仍須具體法定職務及必要範圍，不能以好奇或私人交往冒作勤務理由。",
           "trueStatement": true
         },
         {
           "text": "每一位同仁都有自己的帳號密碼，凡查過必留下痕跡，各單位主管、政風與督察單位會定期或 不定期實施資安稽核，若員警查詢對象與公務、案件無關，會要求員警說明，若理由未正當合 理就會予以懲處",
-          "explanation": "B由指引附錄3第2、3點直接支持：資訊、政風、督察、業務單位與主管得依權限調閱；日誌包含作業時間、使用者、查詢條件、實際查詢者與查詢事由。第5點並定期／不定期稽核，決算61至62頁另有聯合督導實績。異常與懲處仍須查明事實，非註記異常即當然處罰。",
-          "correction": "如實登載用途及保存紀錄；查無合理公務依據時依程序調查處理。",
+          "explanation": "原已核防貪指引要求帳號責任、查詢日誌與資訊政風督察等稽核；新SOP的比對操作仍受同一資料權限與用途限制，不會因外勤急速查詢就免留痕。",
+          "correction": "如實登錄查詢目的並接受合法稽核，異常先查事實再依法處理，不把系統標示異常等同當然違法。",
           "trueStatement": true
         },
         {
           "text": "警察機關資通安全維護，依據個人資料保護法、國家機密保護法、政府資訊公開法、資通安全 管理法等相關規定辦理，違反規定致觸犯刑事法令者，依各該法令查究處理",
-          "explanation": "C列舉的個資法、國家機密保護法、政府資訊公開法、資通安全管理法，與指引附錄4第3點逐一相符；涉刑事責任仍須依各罪構成要件。個資法114.11.11新修正須分辨生效條文，不能只按公布日期套用全部新制。",
-          "correction": "分別核現行有效的個資、保密、公開及資安規範與刑事構成要件。",
+          "explanation": "資通安全維護須分別遵守個資、國家機密、政府資訊及資安規範；現行SOP增加具體影像比對操作界線，不能以工具有功能就排除各法律要件與刑事責任。",
+          "correction": "適用查核日已施行條文並依各罪要件判斷責任，公布未施行條款不得提前套用，因公名義也不當然免責。",
           "trueStatement": true
         },
         {
           "text": "M-Police 警用行動電腦具人臉辨識功能，執勤時遇有需辨別身分的案件，可隨時線上查尋，即 時確認相關人等身分，有效快速獲得進一步資訊，可快速釐清案情，是警察辦案的利器",
-          "explanation": "D的「可隨時線上查尋」欠缺因公、必要性及權限條件。新增來源沒有完整功能規格，故不將其錯誤單獨歸因於所有M-Police均無人臉辨識；原官方D保留。",
-          "correction": "改為具法定查證原因且符合授權功能及查詢權限時，才可於必要範圍內操作。",
+          "explanation": "115SOP明文相片比對是最後手段，蒐集當事人影像前須告知並經同意，法定職務必要範圍例外；無從確定受檢人身分時才得使用查證，與隨時查尋的概括敘述不同。",
+          "correction": "改為先核合法身分查證與必要性，符合最後手段條件後，依法告知、取得同意或確認法定必要例外，再於權限內使用。",
           "trueStatement": false
         }
       ],
@@ -48,20 +48,32 @@
       "lawIds": [],
       "difficulty": "進階",
       "target": "錯誤",
-      "verified": false,
+      "verified": true,
       "origin": "112年內軌四等｜警察情境實務概要｜第1題",
       "paperYear": 112,
       "paperTrack": "內軌",
       "paperNumber": 1,
       "answerStatus": "官方原卷及當年度答案已核；官方目錄未列本科更正",
       "amendment": {
-        "status": "review",
-        "law": "警政署・警政防貪指引手冊（114.11；正文32、33頁，附錄3、4完整日誌與資安規定）；警政署及所屬112至113年度前瞻基礎建設計畫第4期特別決算・立法院決議辦理情形（正文61至62頁）；全國法規資料庫・個人資料保護法（114.11.11修正部分條文施行日未定）",
-        "checkedAt": "2026-11-29",
-        "note": "新增警政署114.11防貪指引完整本及附錄3、4，正文32至33頁要求主管抽核日誌並即時通報非因公查詢；112至113年度特別決算61至62頁另列資訊、政風、督察聯合督導實績。保留114.11.11個資法部分新條文施行日未定的版本提示。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "oldRule": "114.11.11個資法修正已公布，但法規庫明示部分條文施行日未定；不得只見最後修正日即將新條文當作已生效。M-Police現行功能、查詢權限及內部稽核程序仍待最新原件，本題原卷及官方答案已核。",
-        "newRule": "具備帳號或查詢功能，不等於取得任意查詢權；因公目的、身分查證與系統權限須分別具備。",
+        "status": "none",
+        "law": "考選部・112年四等警察情境實務概要原卷；考選部・112年本科標準答案（目錄未另列更正）；個人資料保護法；警政署・警政防貪指引手冊（114.11；正文32、33頁，附錄3、4完整日誌與資安規定）；警政署及所屬112至113年度前瞻基礎建設計畫第4期特別決算・立法院決議辦理情形（正文61至62頁）；全國法規資料庫・個人資料保護法（114.11.11修正部分條文施行日未定）；警政署115.11.5執行路檢攔檢追緝車輛作業程序全文2頁",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增115.11.5路檢追緝SOP第2頁的M-Police相片比對直接規定：無從確定身分才查證，相片比對為輔助驗證的最後手段，原則先告知並同意，法定職務必要範圍例外。這閉合原先功能與操作要件原件缺口。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "新增警政署114.11防貪指引完整本及附錄3、4，正文32至33頁要求主管抽核日誌並即時通報非因公查詢；112至113年度特別決算61至62頁另列資訊、政風、督察聯合督導實績。保留114.11.11個資法部分新條文施行日未定的版本提示。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "M-Police有相片比對，不代表可任意掃臉；須有合法查證原因，並守最後手段、告知與必要範圍。",
         "sources": [
+          {
+            "title": "考選部・112年四等警察情境實務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部・112年本科標準答案（目錄未另列更正）",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "個人資料保護法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021"
+          },
           {
             "title": "警政署・警政防貪指引手冊（114.11；正文32、33頁，附錄3、4完整日誌與資安規定）",
             "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1440876834798440448&module=wg042&type=s"
@@ -73,12 +85,15 @@
           {
             "title": "全國法規資料庫・個人資料保護法（114.11.11修正部分條文施行日未定）",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+          },
+          {
+            "title": "警政署115.11.5執行路檢攔檢追緝車輛作業程序全文2頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFMGw5aTFnQU45NUtWRmFCTDFzTmhmK25PZkFKRU4yUjB2UlJDdFpxeUlmbS9lOForYm1va2lacnBKcndHcVpXN2lsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=c2dqeUErbFpLQ3dEaHUzMzl5UzdDVnY4Tzc5MHdlc0VRdzVCVDE5Nk9HM1FqTHRhK1Yyd2NBNGl4MEJWV0hDT3BYWXNzS1VkV2ZrL0R1czh0bkJldm5HSHpWVkpKUVEzS24yaHhzd2tyWVV2TXR4ZXd1ZGEyeU9iL09lQ3dteFUycE01c3ZDWFREVlBzMklUNmYzWGdjVzQreGpLeXVNWU9lWW1XTURHNk13dTltRmFadytFS3RMeGtmR3FoWHJN&cg=967"
           }
         ],
-        "effectiveDate": "114.11.11個資法修正部分條文施行日未定；本題未將未生效部分逕作現行義務",
-        "effectiveStatus": "mixed"
+        "effectiveStatus": "in-force"
       },
-      "takeaway": "具備帳號或查詢功能，不等於取得任意查詢權；因公目的、身分查證與系統權限須分別具備。",
+      "takeaway": "M-Police有相片比對，不代表可任意掃臉；須有合法查證原因，並守最後手段、告知與必要範圍。",
       "sources": [
         {
           "title": "考選部・112年四等警察情境實務概要原卷",
@@ -103,9 +118,13 @@
         {
           "title": "全國法規資料庫・個人資料保護法（114.11.11修正部分條文施行日未定）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+        },
+        {
+          "title": "警政署115.11.5執行路檢攔檢追緝車輛作業程序全文2頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFMGw5aTFnQU45NUtWRmFCTDFzTmhmK25PZkFKRU4yUjB2UlJDdFpxeUlmbS9lOForYm1va2lacnBKcndHcVpXN2lsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=c2dqeUErbFpLQ3dEaHUzMzl5UzdDVnY4Tzc5MHdlc0VRdzVCVDE5Nk9HM1FqTHRhK1Yyd2NBNGl4MEJWV0hDT3BYWXNzS1VkV2ZrL0R1czh0bkJldm5HSHpWVkpKUVEzS24yaHhzd2tyWVV2TXR4ZXd1ZGEyeU9iL09lQ3dteFUycE01c3ZDWFREVlBzMklUNmYzWGdjVzQreGpLeXVNWU9lWW1XTURHNk13dTltRmFadytFS3RMeGtmR3FoWHJN&cg=967"
         }
       ],
-      "currentAnswer": "原官方答案D保留。新資料可直接支持因公目的、日誌追查及主管稽核；仍不能由未刊載功能表就斷言M-Police全版本絕無人臉辨識。"
+      "currentAnswer": "仍為D，錯在「可隨時」省略法定查證、必要性及相片比對的最後手段限制；官方現行SOP明有相片比對功能，不能寫成完全沒有此功能。"
     },
     {
       "id": "scene112-02",
@@ -372,26 +391,26 @@
       "options": [
         {
           "text": "記事二人口",
-          "explanation": "112年第2點區分治安顧慮人口、記事人口、一般人口及諮詢對象；《警光》777期頁69—70更直接說明取消原無法源依據之記事二人口查訪，改依性侵害法及家暴法列管記事人口。",
-          "correction": "本題按官方選A；個別人是否仍屬依法得查訪者，須核其現行法令資格，不能因舊分類就全免或全查。",
+          "explanation": "新核訪查第2、7、8點使用治安顧慮、記事、一般與諮詢分類，原記事二沒有現行獨立定期查訪資格；警光官方說明亦明載取消原無法源的記事二分類。",
+          "correction": "按官方選A；個人另符合性侵、家暴或治安顧慮資格時仍依該法查訪，不能因舊記事二取消便一概免查。",
           "trueStatement": false
         },
         {
           "text": "應登記報到之性侵害犯罪加害人",
-          "explanation": "性侵害犯罪防治法第41、42條對法定登記報到人員明定登記報到期間應定期或不定期接受警察查訪；112年第2點亦配合加入第7、41、42條。",
-          "correction": "有法源但仍應核法定資格、期間與各別頻率，不把所有性侵案件人員都無期限列管。",
+          "explanation": "112.4.24修正第2點已配合性侵法第7、41、42條；新核第8點記事人口從登記或通知開始查訪，實際次數由婦幼主管規劃，並非所有人套同一無限期程。",
+          "correction": "先核適用罪名、登記報到資格及法定期間，再依有效查訪計畫執行，不能把任何性侵案件相關人均永久列管。",
           "trueStatement": true
         },
         {
           "text": "有長期連續實施家庭暴力或有違反保護令行為，或有酗酒、施用毒品或濫用藥物習慣之家庭暴 力相對人",
-          "explanation": "家暴法第48條第1項第4款列必要時查訪並告誡相對人；112年第2點亦將依法應查訪相對人列為記事人口。但題示長期家暴、保護令、酗酒藥物等分級之完整現行定期查訪內規尚缺。",
-          "correction": "法定必要保護可以確立，具體分級、查訪頻率及停止條件仍須原件，不能只依答案A把本項全部細節判作已核。",
+          "explanation": "114家暴SOP由分局家防官與警勤區員警於必要時查訪告誡相對人；訪查第8點把記事頻率交婦幼規劃。這補強執行分工，但未完整列出題述風險的定期分級及停止條件。",
+          "correction": "以個案危險評估及婦幼查訪計畫執行必要保護，C仍保留原官方非錯項，勿把部分SOP推成全國一律每月查訪。",
           "trueStatement": true
         },
         {
           "text": "治安顧慮人口",
-          "explanation": "警職法第15條及查訪辦法第2、4條明定法定治安顧慮人口於刑執行完畢或假釋出獄後3年內，戶籍地每月查訪1次，必要時得增加。",
-          "correction": "本項有直接法源；仍須是法律列舉罪名與法定期間，不得只因有前科就任意列管。",
+          "explanation": "警職法第15條及查訪辦法限定法定罪名、執行完畢或假釋出獄後三年；新核第8點原則每月一次，必要時增加，期滿原則改一般人口。",
+          "correction": "核對法定資格與起迄日期，撤銷假釋依母法排除期間；若期滿另有記事資格，須另外審認而非自動續列。",
           "trueStatement": true
         }
       ],
@@ -407,14 +426,30 @@
       "answerStatus": "官方原卷及當年度答案已核；官方目錄未列本科更正",
       "amendment": {
         "status": "review",
-        "law": "警專官方112.4.24訪查作業規定第2、16、26點修正總說明及對照表（全文6頁）；警政署《警光》777期2021年4月・頁68—70勤查系統修正重點；警察職權行使法現行全文；治安顧慮人口查訪辦法現行全文；性侵害犯罪防治法現行全文・第7、41、42條；家庭暴力防治法現行全文・第48條；考選部・112年四等警察情境實務概要原卷；考選部・112年本科標準答案（目錄未另列更正）",
-        "checkedAt": "2026-11-20",
-        "note": "已核112.4.24官方第2點人口定義及現行警職法第15條、性侵害犯罪防治法第7、41、42條與家暴法第48條；A的舊記事二分類不是現行統一查訪依據，但C列舉家暴相對人的完整定期查訪分級及期程內規仍未取得，維持待核。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
-        "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
-        "newRule": "查訪要回到個別法源與期間；舊記事分類不能自動創設查訪權限。",
+        "law": "考選部・112年四等警察情境實務概要原卷；考選部・112年本科標準答案（目錄未另列更正）；警察勤務區訪查辦法；家庭暴力防治法；警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表；警政署《警光》777期2021年4月・頁68—70勤查系統修正重點；警察職權行使法現行全文；治安顧慮人口查訪辦法現行全文；性侵害犯罪防治法現行全文・第7、41、42條；家庭暴力防治法現行全文・第48條；警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）；警察勤務區訪查作業規定112.9.25第26點修正對照表；警政署114.3.20處理家庭暴力案件作業程序全文4頁",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增核讀全國訪查第7、8點及114.3.20家暴SOP四頁。記事人口於登記或通知後查訪，次數由各警察局婦幼主管規劃；家暴SOP列必要時查訪告誡，不以一般通則代替C的特定分級與停止條件。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已核112.4.24官方第2點人口定義及現行警職法第15條、性侵害犯罪防治法第7、41、42條與家暴法第48條；A的舊記事二分類不是現行統一查訪依據，但C列舉家暴相對人的完整定期查訪分級及期程內規仍未取得，維持待核。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
+        "newRule": "現在採治安顧慮與記事資格；記事人口查訪頻率由婦幼規劃，不能把舊記事二名單直接續用。",
         "sources": [
           {
-            "title": "警專官方112.4.24訪查作業規定第2、16、26點修正總說明及對照表（全文6頁）",
+            "title": "考選部・112年四等警察情境實務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部・112年本科標準答案（目錄未另列更正）",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "警察勤務區訪查辦法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080161"
+          },
+          {
+            "title": "家庭暴力防治法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050071"
+          },
+          {
+            "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
             "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
           },
           {
@@ -438,17 +473,21 @@
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071"
           },
           {
-            "title": "考選部・112年四等警察情境實務概要原卷",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1205&q=1"
+            "title": "警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
           },
           {
-            "title": "考選部・112年本科標準答案（目錄未另列更正）",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1205&q=1"
+            "title": "警察勤務區訪查作業規定112.9.25第26點修正對照表",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFeit1NjYwWjVwNVNmb3NJejY2TjZ5Y2Jad05Fa25YZlZBQUpJMmtwWXdNaFJQV0VlNnRrVnZCa2phQkt4T0JUZXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WGJrWmhabURwSVBjWitDL3hOL01ncGtIejdycEdueXZ0czk4UGk3V0prUjZGNlhUSHFzUG9LM0pBbWEzTWdXVHU3T3BXUWZpTkI5c3grZWdFVXYrUDNpbXFWZVAyNU1DMWJJTitMZUthREcvUVdBeG94M2VMUjlBWE9OYzhQQkdROGNnc0JqQ0psVXRpaGZpVGRtT3FRSXNRYzJSc25SbElzQWE3SktvZEhTT3lkdjNNVDZaLzdTZnh6UnJmc3p0emUrSU5zWlpTS3VLNElMVHRVUFMxaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+          },
+          {
+            "title": "警政署114.3.20處理家庭暴力案件作業程序全文4頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=dGp4eXJqUTFMTWhjZXQzZHhyc2lHMHFnV3ZRU3FvVHdLZWpoMU9kQ3VRNStnMUl1RzRSTFZNc0dGTXVTckNoaDNaRjBuSkhJUXhxOXd5UnFTMGhMcVNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VDk0cVRiK1JBdyt4NTVRcUh5MU42NmN2SFFmZHU1bXR3VWU0UnhBSjVsb3lpVXl3ditMV2ZERHRrcUtlbDVueHU4dTVLNlRhRXlBOTVuL0pxR0lVTFBPaGE3UjU2WUtDaEhSazRlNUtua256c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967"
           }
         ],
-        "effectiveStatus": "unverified"
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "查訪要回到個別法源與期間；舊記事分類不能自動創設查訪權限。",
+      "takeaway": "現在採治安顧慮與記事資格；記事人口查訪頻率由婦幼規劃，不能把舊記事二名單直接續用。",
       "sources": [
         {
           "title": "考選部・112年四等警察情境實務概要原卷",
@@ -467,7 +506,7 @@
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050071"
         },
         {
-          "title": "警專官方112.4.24訪查作業規定第2、16、26點修正總說明及對照表（全文6頁）",
+          "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
           "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
         },
         {
@@ -489,9 +528,21 @@
         {
           "title": "家庭暴力防治法現行全文・第48條",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071"
+        },
+        {
+          "title": "警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+        },
+        {
+          "title": "警察勤務區訪查作業規定112.9.25第26點修正對照表",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFeit1NjYwWjVwNVNmb3NJejY2TjZ5Y2Jad05Fa25YZlZBQUpJMmtwWXdNaFJQV0VlNnRrVnZCa2phQkt4T0JUZXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WGJrWmhabURwSVBjWitDL3hOL01ncGtIejdycEdueXZ0czk4UGk3V0prUjZGNlhUSHFzUG9LM0pBbWEzTWdXVHU3T3BXUWZpTkI5c3grZWdFVXYrUDNpbXFWZVAyNU1DMWJJTitMZUthREcvUVdBeG94M2VMUjlBWE9OYzhQQkdROGNnc0JqQ0psVXRpaGZpVGRtT3FRSXNRYzJSc25SbElzQWE3SktvZEhTT3lkdjNNVDZaLzdTZnh6UnJmc3p0emUrSU5zWlpTS3VLNElMVHRVUFMxaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+        },
+        {
+          "title": "警政署114.3.20處理家庭暴力案件作業程序全文4頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=dGp4eXJqUTFMTWhjZXQzZHhyc2lHMHFnV3ZRU3FvVHdLZWpoMU9kQ3VRNStnMUl1RzRSTFZNc0dGTXVTckNoaDNaRjBuSkhJUXhxOXd5UnFTMGhMcVNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VDk0cVRiK1JBdyt4NTVRcUh5MU42NmN2SFFmZHU1bXR3VWU0UnhBSjVsb3lpVXl3ditMV2ZERHRrcUtlbDVueHU4dTVLNlRhRXlBOTVuL0pxR0lVTFBPaGE3UjU2WUtDaEhSazRlNUtua256c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967"
         }
       ],
-      "currentAnswer": "原官方答案A；現行按治安顧慮人口、依法查訪的性侵／家暴記事人口分類，不能僅以舊「記事二」名稱一概定期查訪。各類對象的查訪期間與頻率另依法令及完整分級規定。"
+      "currentAnswer": "保留官方A。記事二已取消；B、D依法定資格查訪。C的保護需求有法源，但題述整組風險一律定期查訪的完整分級原件仍未取得，整題維持待核。"
     },
     {
       "id": "scene112-06",

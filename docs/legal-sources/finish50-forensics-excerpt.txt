@@ -1,0 +1,156 @@
+完成50題選擇法源／適用版本查證：forensics
+查核日2026-12-06（Asia/Taipei）。原件擷取時間保留實際UTC，前次成功存本重用不冒稱重新請求；HTTP200仍核對實際文件。以下為實讀節錄或明示核讀摘記，資料種類與版本見逐題註記。
+本檔以中文核讀摘要呈現，不重刊整段標準、論文或無關段落；原件URL、原始檔SHA256與實際UTC另存逐題證據。
+
+【investigation112_28・ETSI交付介面】
+新增查核：新增2026-08 V3.38.1原文§1、§3.3、Annex K及修訂紀錄CR124r3：HI4、可承載HI1/HI4通知與三種通知操作均有直接證據，將舊稿只有三介面／HI2例外提升為已確認的新架構版本落差。
+涵攝摘要：112年官方A及全部給分保留；2026-08 V3.38.1已增HI4，原單選不能直接判作現行唯一答案。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  已核所列技術版本與本題考點，保留歷史官方答案。 官方法規更新來源欄的考選部原卷僅證明歷史題意；ETSI新版技術結論依題目來源列示的國際標準原件，不把標準當臺灣強制處分法源。 根代理重讀原件後確認：封面及頁首均標2026-08，修訂歷史中的CR124r3列於2026-07；修訂紀錄月份與正式版月不可混同，官方目錄另列2026-08-21。
+已補缺口：已取得最新官方標準完整PDF與版本目錄，補齊HI4原文、功能及國家協議前提。
+考選部112年犯罪偵查概要原卷（題意範圍）
+https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=112070&q=1&s=1405&t=Q
+ETSI TS 102 232-1 V3.38.1（正式版2026-08；CR紀錄2026-07）・Scope、§3.3與Annex K
+https://www.etsi.org/deliver/etsi_ts/102200_102299/10223201/03.38.01_60/ts_10223201v033801p.pdf
+ETSI TS 102 232-1官方版本目錄
+https://www.etsi.org/deliver/etsi_ts/102200_102299/10223201/
+ETSI ES 201 671 V3.2.1（歷史三介面架構）
+https://www.etsi.org/deliver/etsi_es/201600_201699/201671/03.02.01_60/es_201671v030201p.pdf
+
+【investigation112_31・錄影逐格分析】
+新增查核：新增法務部公開論文p91直接列四種完整中文術語及找人、車號、犯罪重建功能；逐項交代B/C/D與題幹的語義差異，並明示這段並非四種方法的逐一定義，不再假稱完全缺乏中文分類出處。
+涵攝摘要：保留112年官方A；四種中文名稱已由法務部公開完整論文p91直接證實，操作對應依題幹語義判讀；原分類教材的完整定義仍待核。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  已補齊官方公開資料中的四個中文分類名稱；命題教材對四法的逐一定義及原始引用〈錄影監視系統在犯罪偵查之應用〉全文仍未取得。
+已補缺口：已補齊前輪尚缺的四種中文名稱共同出處；沒有把列舉名稱誤充四種完整定義。
+仍待查證：已補齊官方公開資料中的四個中文分類名稱；命題教材對四法的逐一定義及原始引用〈錄影監視系統在犯罪偵查之應用〉全文仍未取得。
+法務部刑事政策與犯罪研究中心公開・施富山〈毒品走私犯罪與偵查模式之實證研究〉第91頁
+https://www.cprc.moj.gov.tw/media/15454/%E7%AC%AC7%E5%B1%86%E5%82%91%E5%87%BA%E5%8D%9A%E7%A2%A9%E5%A3%AB%E8%AB%96%E6%96%87%E7%8D%8E-%E5%8D%9A-%E6%96%BD%E5%AF%8C%E5%B1%B1-%E6%AF%92%E5%93%81%E8%B5%B0%E7%A7%81%E7%8A%AF%E7%BD%AA%E8%88%87%E5%81%B5%E6%9F%A5%E6%A8%A1%E5%BC%8F%E4%B9%8B%E5%AF%A6%E8%AD%89%E7%A0%94%E7%A9%B6.pdf?mediaDL=true
+
+【investigation111_06・現場觀察分類】
+新增查核：新增NIJ pp1–6、11–12、38–39初抵安全、人員控制、設備頻道、室內活動徵象與易逝性優先原文；四項由單一舊手冊清單對照擴充為可區分安全觀察與跡證紀錄的具體內容。
+涵攝摘要：原官方答案A保留，意思是A不在第16點第4款的三項特別注意清單；絕不是員警可以不注意藏匿嫌犯。第16點第2款及115手冊第54點反而明定須注意。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。 警政署官方大事記已證明114.7.11修正《刑事鑑識手冊》，因此103歷史全文不得冒稱現行專門手冊。 缺少111當期及114修正後刑事鑑識手冊對本題清單的完整原文；NIJ不能代替臺灣指定清單。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：缺少111當期及114修正後刑事鑑識手冊對本題清單的完整原文；NIJ不能代替臺灣指定清單。
+法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）
+https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊
+https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s
+NIJ/NFSTC Crime Scene Investigation: A Guide for Law Enforcement（技術原文）
+https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf
+
+【investigation114_07・勘察由外而內】
+新增查核：新增NIJ p41不同包材、pp11–12團隊初勘、pp38–40顯隱處理與外向螺旋踩踏的原文，逐項補上包材不是全套措施、核心先行的風險及外國角色不能替代臺灣職權。
+涵攝摘要：原官方答案B保留。103版是戶外逐步至戶內中心，明顯再潛伏，勘察組長先了解全場；A的保存措施須依證物性質選擇，不是每件都陰乾後冷藏。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。 警政署官方大事記已證明114.7.11修正《刑事鑑識手冊》，因此103歷史全文不得冒稱現行專門手冊。 114修正後鑑識手冊未取得；組長先行的現行完整條件與五種勘察口訣仍需直接版本核對。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：114修正後鑑識手冊未取得；組長先行的現行完整條件與五種勘察口訣仍需直接版本核對。
+法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）
+https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊
+https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s
+NIJ/NFSTC Crime Scene Investigation: A Guide for Law Enforcement（技術原文）
+https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf
+
+【investigation115_07・現場封鎖器材】
+新增查核：新增NIJ pp4–5縮小比擴大容易、全部進出紀錄、可用既有門牆及移物原位置紀錄，補齊四項操作界線；並以114.7.11實際修正事實取代原本不知是否有新版的籠統缺口。
+涵攝摘要：原官方答案C保留。A把入場許可的現場指揮官換成勘察組長，B把安全處所換成通風；D的三道在103版確有明文，115偵查手冊則依環境需要決定層數，當期鑑識手冊尚缺，須保留版本疑義。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。 警政署官方大事記已證明114.7.11修正《刑事鑑識手冊》，因此103歷史全文不得冒稱現行專門手冊。 未取得114修正後刑事鑑識手冊全文；D固定三道與115偵查手冊彈性層數的現行專門規則仍待核。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：未取得114修正後刑事鑑識手冊全文；D固定三道與115偵查手冊彈性層數的現行專門規則仍待核。
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）
+https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true
+警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊
+https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s
+NIJ/NFSTC Crime Scene Investigation: A Guide for Law Enforcement（技術原文）
+https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf
+
+【investigation115_10・跡證採取數量】
+新增查核：新增NIJ pp27、38、41原狀先拍、採證角色、標準/控制/排除樣及採後不過度接觸原文，把舊版需要量與原物處理擴充為具體的檢驗與證物鏈限制。
+涵攝摘要：原官方答案C保留。103版第24點明列報告勘察組長、重要跡證採取或製模前先照相、顧及鑑定需要量、不足註明及無法採取時妥包原物送鑑，不能任意改換角色或流程。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。 警政署官方大事記已證明114.7.11修正《刑事鑑識手冊》，因此103歷史全文不得冒稱現行專門手冊。 未取得114修正版專門手冊第24點及本題全部當期用語；國外原則不能直接證成臺灣組長角色或固定步驟。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：未取得114修正版專門手冊第24點及本題全部當期用語；國外原則不能直接證成臺灣組長角色或固定步驟。
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）
+https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true
+警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊
+https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s
+NIJ/NFSTC Crime Scene Investigation: A Guide for Law Enforcement（技術原文）
+https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf
+
+【investigation115_12・命案照相原卷用語】
+新增查核：新增NIJ pp27–28與32–34三層影像、移屍前與停屍場所分階段、感光面/鏡頭主軸幾何及瘀傷分時重拍的直接原文，四項均超出原稿僅用垂直一詞勘誤。
+涵攝摘要：原官方答案C保留。103版第30點第4款原文是無尺、有尺「垂直近攝」，原卷C寫平行近攝；須分辨鏡頭主軸與感光平面的幾何關係，不能將所有「平行」一律說成錯。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。 警政署官方大事記已證明114.7.11修正《刑事鑑識手冊》，因此103歷史全文不得冒稱現行專門手冊。 未取得114修正後鑑識手冊命案攝影完整條文；原卷平行近攝的特定用語仍保留官方給分，不另改唯一答案。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：未取得114修正後鑑識手冊命案攝影完整條文；原卷平行近攝的特定用語仍保留官方給分，不另改唯一答案。
+法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）
+https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊
+https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s
+NIJ/NFSTC Crime Scene Investigation: A Guide for Law Enforcement（技術原文）
+https://www.ojp.gov/pdffiles1/ncjrs/243598.pdf
+
+【investigation112_33・網路設備蒐證順序】
+新增查核：新增NIST§3.1.2、5.2.1及5.2.2直接指出斷網可能消滅取證機會、連線/登入易逝性與組件型號序號編目；逐項說明各排列損失何種資料，並保留緊急隔離評估界線。
+涵攝摘要：保留112年官方答案C（④②③①）。已補充先識別、記錄再處置的理由；固定排序及緊急隔離例外仍待特定手冊原件核對。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  未取得指定《刑案現場數位證物蒐證手冊》有線/無線設備四步固定排序及例外原文；NIST不是臺灣固定排序規定。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：未取得指定《刑案現場數位證物蒐證手冊》有線/無線設備四步固定排序及例外原文；NIST不是臺灣固定排序規定。
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+NIST SP 800-86 Guide to Integrating Forensic Techniques into Incident Response（技術原文）
+https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf
+
+【investigation114_09・數位蒐證紀錄格式】
+新增查核：新增NIST§5.2.1/5.2.1.1/5.2.1.3可信工具、工具雜湊、精確命令/輸出、rootkit假資料及斷網取證損失的原文，逐項補清採證完整性與臺灣表件名稱缺口的差別。
+涵攝摘要：原官方答案C保留。數位採證需兼顧不任意寫入、易逝資料及連線狀態；C涉及電腦主機專用紀錄格式的正式名稱，完整指定蒐證手冊與表件尚未取得，不能猜一個新表名代替。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  欠缺指定數位蒐證手冊及主機專用報告表完整原件，無法核清C的正確正式名稱或所有現行例外。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：欠缺指定數位蒐證手冊及主機專用報告表完整原件，無法核清C的正確正式名稱或所有現行例外。
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+NIST SP 800-86 Guide to Integrating Forensic Techniques into Incident Response（技術原文）
+https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf
+
+【investigation114_10・數位證物扣押範圍】
+新增查核：新增NIST§3.1.1–3.1.2多類來源、取證三項優先因素及雜湊驗證，§5.2.2型號/序號/描述編目，逐項補清扣押範圍、封緘效力、清點識別與初篩不同層次。
+涵攝摘要：原官方答案A保留。可扣押與案件有證據關聯或得沒收之設備、媒體，範圍不固定只剩主機；仍須依法、必要且避免過度扣押，不能反向變成全部設備一律扣走。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  缺指定現行數位蒐證手冊對封緘介面、初篩及刑事局送鑑必要性的完整專門規定；不能僅以NIST冒作全題現行內規。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：缺指定現行數位蒐證手冊對封緘介面、初篩及刑事局送鑑必要性的完整專門規定；不能僅以NIST冒作全題現行內規。
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+NIST SP 800-86 Guide to Integrating Forensic Techniques into Incident Response（技術原文）
+https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf
+
+【investigation115_45・開機電腦保全】
+新增查核：新增NIST§3.1.2資料來源選擇、四階段分工、§5.2.1 RAM密碼雜湊與§5.2.2兩種關機各自損失的原文，具體替代原稿泛稱開機電腦不宜立刻關機。
+涵攝摘要：保留115年官方答案C。不能一概立即關閉已開機設備，也不能不論必要性便整套扣押；其餘作法須依取證權限、設備現況及現行專業程序判斷。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  缺當期完整數位蒐證手冊的初篩、送刑事局及包裝程序；本稿已核技術風險，未冒稱所有臺灣指定細節均核齊。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：缺當期完整數位蒐證手冊的初篩、送刑事局及包裝程序；本稿已核技術風險，未冒稱所有臺灣指定細節均核齊。
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+NIST SP 800-86 Guide to Integrating Forensic Techniques into Incident Response（技術原文）
+https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf
+
+【investigation113_33・網路犯罪分工】
+新增查核：新增刑事局公開原文p2「以BBS恐嚇亦屬廣義網路犯罪」與犯罪場所/客體分類，逐項釐清本題專責隊分工用語和日常廣義定義；不是再次抄寫已有115第261點。
+涵攝摘要：當年度官方A；115手冊第261點已改列案類，不能逕用舊分類排除或納入C。
+版本／程序界線：查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  未取得113年專責隊協辦案類全文及其完整修訂對照；115第261點已證明當前不同列舉，但不能據此指定原題新的唯一答案。
+已補缺口：補齊本輪newContribution列出的原文與適用限制；未取得的專門內規仍列remainingGap。
+仍待查證：未取得113年專責隊協辦案類全文及其完整修訂對照；115第261點已證明當前不同列舉，但不能據此指定原題新的唯一答案。
+臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文
+https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968
+刑事警察局刑事雙月刊・科技警網VS.網路犯罪（廣義／狹義分類原文）
+https://www.cib.npa.gov.tw/ch/app/data/doc?detailNo=792999130505965568&module=wg135&type=s

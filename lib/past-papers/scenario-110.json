@@ -110,26 +110,26 @@
       "options": [
         {
           "text": "應確實保管槍械彈藥庫鑰匙，固定置放值班臺抽屜",
-          "explanation": "庫房鑰匙應依槍彈管理及交接規定由負責人妥善保管；固定留抽屜增加未授權取用風險。",
-          "correction": "刪除固定置放值班臺抽屜，改為指定人員保管並確實交接。",
+          "explanation": "111.7.25SOP出勤、退勤注意事項第1款均要求槍械彈藥庫及櫃門鎖鑰匙隨身攜帶，嚴禁任意置放；固定抽屜無法符合原文明確要求。",
+          "correction": "改為值班人員確實保管並隨身攜帶鑰匙，不能以抽屜固定位置或方便交接取代人員保管責任。",
           "trueStatement": false
         },
         {
           "text": "查核清點要檢查領槍應有領槍證，還槍時取回",
-          "explanation": "領槍以領槍證辨識領用，還槍時收回證，建立槍證對應。",
-          "correction": "本題無須修正。",
+          "explanation": "完整SOP先憑領槍證及勤務表確認配槍資格，取槍置證；退勤或訓練完畢立即繳還槍彈並取回領槍證，建立領用與現存可核對的關係。",
+          "correction": "本項可保留；應連同槍號、彈藥數量登記及繳還清點辦理，不能只看有無證件而略去實物核對。",
           "trueStatement": true
         },
         {
           "text": "不得槍與證同時存放或無槍無證",
-          "explanation": "槍、證同時在庫或兩者都不在，均破壞領還槍查核。",
-          "correction": "應維持槍證對應並即時查明異常。",
+          "explanation": "出勤注意事項第2款明文不得槍與證同時存放或無槍無證，退勤亦禁槍證並置；這是槍櫃狀態、持有人及交接可追查的基本控制。",
+          "correction": "本項有直接原文；領還槍時同步處理領槍證，異常立即查明，不能把證件交他人代放以虛應核對。",
           "trueStatement": true
         },
         {
           "text": "未列入勤務交接之裝備彈，應由所長蓋章及標示日期封存後，集中保管",
-          "explanation": "原卷將未列勤務交接的裝備彈封存集中管理列為適當；仍須依現行內部槍彈規定辦理。",
-          "correction": "封存、標記、點交均須留下紀錄，勿當作免清點。",
+          "explanation": "新取得的領繳SOP規定清點與槍彈分離，但未載未列入勤務交接裝備彈須由所長蓋章標日期封存的完整條款，不能將相關作業自行補成同一規則。",
+          "correction": "D保留原官方非錯項地位；封存人員、日期及集中保管仍依後勤專門規定核實，不以本次領繳SOP代證。",
           "trueStatement": true
         }
       ],
@@ -146,10 +146,32 @@
       "answerStatus": "原卷、官方初答及最終更正已核",
       "amendment": {
         "status": "review",
-        "note": "槍證對應與鑰匙保管的解析依原卷脈絡；現行槍彈安全管理內部規定完整原件尚待核對，封存、鑰匙及點交細節不得自行補定。",
-        "sources": []
+        "law": "考選部110年內軌四等警察情境實務概要原卷；考選部原始標準答案；考選部最終更正答案；警政署111.7.25出退勤領繳械彈作業程序全文3頁",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增核得111.7.25出退勤領繳械彈完整3頁，出勤與退勤注意事項均明定鑰匙隨身、嚴禁任意置放，並核實槍證對應及現場監督順序。原題D裝備彈封存另屬後勤管理內容，該專條仍缺。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "槍證對應與鑰匙保管的解析依原卷脈絡；現行槍彈安全管理內部規定完整原件尚待核對，封存、鑰匙及點交細節不得自行補定。",
+        "newRule": "鑰匙隨身、取槍置證、還槍取證分別落實；未交接裝備彈封存另核後勤規範。",
+        "sources": [
+          {
+            "title": "考選部110年內軌四等警察情境實務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部原始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部最終更正答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "警政署111.7.25出退勤領繳械彈作業程序全文3頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScXlZRGE1UkVNY0F5ZHhuYVd5YXFRdGQ4dG45Z3BTTVRuM1IxZjlNREtaU2h4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=TVVPa3dYb0psZFVNY0N2NWV6M1JpNVQyM3ZucUFaWFlWU1EzTUVLSFJhMGhRdFJUamhIN0tDNGpGOUh1QkdZRmRxTitHSTV1V1kvKzBhZFBKRGRrbjNGVlkrWVRFWTUremhpQ2NyQ0dQWHd1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+          }
+        ],
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "庫房鑰匙應依槍彈管理及交接規定由負責人妥善保管；固定留抽屜增加未授權取用風險。",
+      "takeaway": "鑰匙隨身、取槍置證、還槍取證分別落實；未交接裝備彈封存另核後勤規範。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察情境實務概要原卷",
@@ -162,8 +184,13 @@
         {
           "title": "考選部最終更正答案",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=110070&c=601&s=1205&q=1"
+        },
+        {
+          "title": "警政署111.7.25出退勤領繳械彈作業程序全文3頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScXlZRGE1UkVNY0F5ZHhuYVd5YXFRdGQ4dG45Z3BTTVRuM1IxZjlNREtaU2h4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=TVVPa3dYb0psZFVNY0N2NWV6M1JpNVQyM3ZucUFaWFlWU1EzTUVLSFJhMGhRdFJUamhIN0tDNGpGOUh1QkdZRmRxTitHSTV1V1kvKzBhZFBKRGRrbjNGVlkrWVRFWTUremhpQ2NyQ0dQWHd1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
         }
-      ]
+      ],
+      "currentAnswer": "原官方A不變。鑰匙須隨身保管，不能固定放值班臺抽屜；B、C有完整SOP支持，D封存及日期標示的專門管理依據仍待核。"
     },
     {
       "id": "scene110-03",
@@ -500,26 +527,26 @@
       "options": [
         {
           "text": "立即派員趕往現場，同時向上級報告，並視情況請求支援",
-          "explanation": "A的派員、必要救護支援及通報由事故處理辦法第9條第1項第2款及第4項支持；法定重大事故並須迅報警政署及通報運安會等。",
-          "correction": "依事故種類、傷亡及現場需求派遣並完成法定通報。",
+          "explanation": "事故處理辦法第9條支持派員及必要支援通報。新核規範第2點的重大門檻包括死亡三人、死傷十人或傷十五人等，不能因單一A1就直接等同重大事故。",
+          "correction": "派員後依初步傷亡、危險物品與事故性質判斷通報及支援需求，必要時持續更新，不以初次分類停止調度。",
           "trueStatement": true
         },
         {
           "text": "倘經初步了解為重大交通事故或 A1 交通事故，應立即通知刑事或鑑識人員支援現場蒐證",
-          "explanation": "B涉及何時應立即通知刑事或鑑識人員的具體內部分工。第9條可支持必要支援，但不能代替題示兩類事故一律啟動的完整SOP。",
-          "correction": "依重大／A1事故專門規定及現場蒐證需求通知，勿只憑一般通報條文宣稱完整已核。",
+          "explanation": "A1與重大事故可能重疊但不相同；新核第15點僅直接規定現場遺留物有化驗鑑定必要時請刑事鑑識收存送驗，尚不是題述兩類事故一律立即通知的全部專條。",
+          "correction": "按當前重大或A1事故分工及跡證需要通知刑事鑑識；不以部分修正條文推論完整啟動規範已齊。",
           "trueStatement": true
         },
         {
           "text": "你到現場發現負責事故處理的員警處理速度太慢，應立即指派專人接手處理",
-          "explanation": "C只用主觀速度慢決定立即接手，忽略處理連續性。新取得警政署勤休修正說明明載重大與A1事故人員有連續性及無法取代性，但不是禁止任何有因、有交接的調整。",
-          "correction": "先查明延誤原因並調度支援；必要更換須保全紀錄、明確交接。",
+          "explanation": "C只用處理速度太慢即換手，欠缺必要性與責任銜接。新核第49點對資料錯漏交辦原處理單位修補並回覆，配合勤休說明的連續性，支持應先補強原組作業。",
+          "correction": "先確認救護、交通管制或採證何處延誤，適當增派人員；確須調整承辦時，保全原始紀錄並明確交接。",
           "trueStatement": false
         },
         {
           "text": "現場若有傷者待救援時，應立即通報消防機關救護傷患",
-          "explanation": "D由第9條第1項第3款直接支持迅速通報消防救護；不得等文書蒐證完成才救人。",
-          "correction": "迅速通報及協助救護，同時維持現場安全與證據保護。",
+          "explanation": "事故處理辦法第9條要求迅速通知消防機關救護。是否符合重大門檻，不會消除現場已知有傷者應立即救援的需求，採證應與救援及安全維護並行。",
+          "correction": "立即通報消防及提供位置、傷患與現場風險資訊，同時管制安全區域與保存不妨礙救命的事故證據。",
           "trueStatement": true
         }
       ],
@@ -536,12 +563,24 @@
       "answerStatus": "原卷、官方初答及最終更正已核",
       "amendment": {
         "status": "review",
-        "law": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條；警政署・警察機關輪班輪休人員勤休實施要點部分規定修正總說明及對照表（第5點說明二）",
-        "checkedAt": "2026-11-29",
-        "note": "新增警政署勤休實施要點修正對照表第5點說明二，明述A1未必是法定重大事故，仍須積極保全現場、勘察蒐證及移送，且處理人員有連續性及無法取代性；這是C不能只因「太慢」即替換的重要補證。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "oldRule": "安全救護、指揮協調及證據連續性是本題核心；題目指定重大事故指揮及鑑識支援SOP的最新完整原件仍待核對。",
-        "newRule": "重大事故指揮須兼顧救護、現場完整及處理連續；調整承辦須有原因及交接。",
+        "law": "考選部110年內軌四等警察情境實務概要原卷；考選部原始標準答案；考選部最終更正答案；全國法規資料庫・道路交通事故處理辦法第2、9、10、11條；警政署・警察機關輪班輪休人員勤休實施要點部分規定修正總說明及對照表（第5點說明二）；警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增113.10.21道路事故規範修正第2點及第49點。重大事故的傷亡門檻與A1統計分類不相同；審核發現缺漏交辦原處理單位補正回覆，補強連續性與交接責任。B立即通知刑事鑑識的完整專條仍缺。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "新增警政署勤休實施要點修正對照表第5點說明二，明述A1未必是法定重大事故，仍須積極保全現場、勘察蒐證及移送，且處理人員有連續性及無法取代性；這是C不能只因「太慢」即替換的重要補證。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "A1是死亡時點分類，重大事故另看法定門檻；支援增加能力，換手仍須必要理由與完整交接。",
         "sources": [
+          {
+            "title": "考選部110年內軌四等警察情境實務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部原始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部最終更正答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=110070&c=601&s=1205&q=1"
+          },
           {
             "title": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
@@ -549,10 +588,15 @@
           {
             "title": "警政署・警察機關輪班輪休人員勤休實施要點部分規定修正總說明及對照表（第5點說明二）",
             "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1399548925173567488&module=wg034&type=s"
+          },
+          {
+            "title": "警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+            "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969"
           }
-        ]
+        ],
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "重大事故指揮須兼顧救護、現場完整及處理連續；調整承辦須有原因及交接。",
+      "takeaway": "A1是死亡時點分類，重大事故另看法定門檻；支援增加能力，換手仍須必要理由與完整交接。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察情境實務概要原卷",
@@ -573,9 +617,13 @@
         {
           "title": "警政署・警察機關輪班輪休人員勤休實施要點部分規定修正總說明及對照表（第5點說明二）",
           "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1399548925173567488&module=wg034&type=s"
+        },
+        {
+          "title": "警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+          "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969"
         }
       ],
-      "currentAnswer": "原官方答案C保留。第9條直接支持派員、救護及通報；新取得勤休修正說明又明載重大或A1事故處理的連續性及無法取代性，但尚未補齊刑事／鑑識支援SOP。"
+      "currentAnswer": "原官方C不變。不能只因速度慢就任意換手；先釐清延誤並調度支援。重大與A1須分別辨識，B的完整強制啟動條件仍待專門原文。"
     },
     {
       "id": "scene110-08",
@@ -1330,26 +1378,26 @@
       "options": [
         {
           "text": "製作甲之談話紀錄表或調查筆錄",
-          "explanation": "111酒駕SOP第7頁要求調查筆錄載明不能安全駕駛客觀事實；若為犯罪嫌疑人詢問，另應遵守刑訴第95條權利告知及第100條之3夜間詢問限制。",
-          "correction": "依法製作紀錄，清楚區分當事人談話與犯罪嫌疑人詢問；筆錄不得補正原先無權採血或拘捕。",
+          "explanation": "115酒駕SOP第7頁要求將不能安全駕駛客觀情事記載筆錄，並遵守刑訴夜間詢問限制；113事故規範又要求保存檢測單據，紀錄內容須與實際觀察一致。",
+          "correction": "製作談話或調查筆錄時先確認身分及權利告知，不能靠補製筆錄使原先無權的採血或拘捕變為合法。",
           "trueStatement": true
         },
         {
           "text": "請甲抽血完成後先行返家，待醫院檢驗結果再行到案",
-          "explanation": "B是當年官方所選錯誤項；111 SOP對事證明確或可依法移送者要求檢具資料處理，但刑訴第88、92、93條仍須先有現行犯或其他合法拘捕依據。題示僅有酒氣、行為正常及拒測，不能當然推出刑事逮捕。",
-          "correction": "不得概括要求抽血後一律返家，也不得概括要求一律留置；分別核拘捕要件、檢察官指示及必要安全處置。",
+          "explanation": "115SOP第6頁以刑訴第88條現行犯要件為逮捕依據，第7頁才接續刑案移送；題幹未載數值與不能安全駕駛事實，不能把等待血檢本身當成拘捕原因。",
+          "correction": "依犯罪證據、合法拘捕要件及檢察官指示判斷後續，不可一律准返家，也不可僅因拒測就一律留置。",
           "trueStatement": false
         },
         {
           "text": "製作「刑法第 185 條之 3 案件測試觀察紀錄表」",
-          "explanation": "111 SOP第6—7頁區分：已達酒精法定值且事證明確者，無需再附第185條之3第1項第2款觀察表；拒測且有客觀不能安全駕駛情事或特定肇事移送情形，則須附表及佐證。",
-          "correction": "觀察表應如實記錄，不得為配合原題而把正常行為寫成失衡；也非每一達數值案件均強制附同一表。",
+          "explanation": "115SOP第6、7頁對數值型、客觀不能安全駕駛及肇事移送分列觀察表需求；113事故規範第15點亦區分未達低標、介於標準及已達刑事數值的檢附方式。",
+          "correction": "照實記錄客觀狀態與適用款次，不得為符合舊題而把行為正常改寫失衡；也不能稱所有酒駕移送均須同一觀察表。",
           "trueStatement": true
         },
         {
           "text": "依道路交通管理處罰條例第 35 條舉發拒測",
-          "explanation": "拒測行政舉發與刑事酒駕、強制採血是不同法律效果。111 SOP第3頁及現行裁罰細則第19條之2要求拒測法律效果告知；同條經本人同意採血是客觀無法吐氣的規定，非拒測強制採血概括授權。",
-          "correction": "合法告知後依法審查拒測舉發，不以完成抽血即推定拒測處罰當然消失，也不以舉發授權採血或拘捕。",
+          "explanation": "115SOP第3頁仍要求拒測法律效果告知及舉發；113事故規範第15點要求合理必要及檢察官鑑定許可才能採血，顯示行政舉發與身體侵入措施各有依據。",
+          "correction": "先完成適法告知並核拒測處罰；強制採血另循現行許可及憲判程序，不能把本人拒絕直接視為採血同意。",
           "trueStatement": true
         }
       ],
@@ -1365,13 +1413,37 @@
       "paperNumber": 17,
       "answerStatus": "原卷、官方初答及最終更正已核",
       "amendment": {
-        "status": "review",
-        "law": "警專官方・111.12.15取締酒後駕車作業程序全文9頁；刑事訴訟法現行全文・第88、89、92、93、204條之1、205條之1等；違反道路交通管理事件統一裁罰基準及處理細則現行全文・第19條之2；法務部主管法規系統・111年憲判字第1號判決全文；行政院115.1.29院臺交字第1151002056C號函・確認113.2.25失效及過渡程序（官方附件）；道路交通管理處罰條例第35條・含115.12.31尚未施行條文與提示；考選部110年內軌四等警察情境實務概要原卷；考選部原始標準答案；考選部最終更正答案",
-        "checkedAt": "2026-11-20",
-        "note": "保留110原官方B。111年憲判字第1號判決全文及行政院115.1.29函已核：原道交35條6項113.2.25失效；判決過渡程序為原則檢察官鑑定許可，急迫先採後24小時內陳報，不應准許3日內撤銷，受測者10日內得向法院聲請撤銷。115.8.17新第6、15項定115.12.31才施行。111酒駕SOP完整9頁、刑訴鑑定及拘捕條文均已分別核對，但最新完整肇事拒測SOP及現行全部配套仍待核。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
-        "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
-        "newRule": "採血許可不等於拘捕授權；當年B保留，現行採證及人身自由各須合法依據。",
+        "status": "changed",
+        "law": "考選部110年內軌四等警察情境實務概要原卷；考選部原始標準答案；考選部最終更正答案；道路交通管理處罰條例（注意部分條文尚未生效）；刑事訴訟法現行全文・第88、89、92、93、204條之1、205條之1等；憲法法庭111年憲判字第1號；全國法規資料庫・裁罰基準及處理細則第19條之2；全國法規資料庫・刑事訴訟法第205條之1；全國法規資料庫・刑事訴訟法第204條之1；道路交通管理處罰條例第35條・含115.12.31尚未施行條文與提示；憲法法庭・111年憲判字第1號；行政院115.1.29院臺交字第1151002056C號函・確認113.2.25失效及過渡程序（官方附件）；法務部主管法規系統・111年憲判字第1號判決全文；全國法規資料庫・道路交通管理處罰條例沿革；警專官方・111.12.15取締酒後駕車作業程序全文9頁；違反道路交通管理事件統一裁罰基準及處理細則現行全文・第19條之2；警政署115.10.31取締酒後駕車作業程序全文8頁；警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增115.10.31完整酒駕SOP及113.10.21事故規範第15點。後者明定肇事拒測或不能吐氣而需採血時，須報請檢察官核發鑑定許可；新酒駕SOP另區分客觀不能安全駕駛、數值及觀察表。115.12.31新採血制度尚未施行。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "保留110原官方B。111年憲判字第1號判決全文及行政院115.1.29函已核：原道交35條6項113.2.25失效；判決過渡程序為原則檢察官鑑定許可，急迫先採後24小時內陳報，不應准許3日內撤銷，受測者10日內得向法院聲請撤銷。115.8.17新第6、15項定115.12.31才施行。111酒駕SOP完整9頁、刑訴鑑定及拘捕條文均已分別核對，但最新完整肇事拒測SOP及現行全部配套仍待核。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
+        "newRule": "拒測舉發不等於採血授權，採血也不等於可以拘留到報告出爐；每一步各有法定門檻。",
         "sources": [
+          {
+            "title": "考選部110年內軌四等警察情境實務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部原始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部最終更正答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "道路交通管理處罰條例（注意部分條文尚未生效）",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012"
+          },
+          {
+            "title": "刑事訴訟法現行全文・第88、89、92、93、204條之1、205條之1等",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "title": "憲法法庭111年憲判字第1號",
+            "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=310024&rn=11092"
+          },
           {
             "title": "全國法規資料庫・裁罰基準及處理細則第19條之2",
             "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080029&flno=19-2"
@@ -1409,30 +1481,22 @@
             "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=QjVkUGRlUmVUYVVodUFhWjBIU293QlZqdUlaUlllb1V0THYxaFcyKzczVExSNlQxbUo3ZGt6TXUxWU9nd1AxNDJnd1BqSCsvZ3B0eUc3UHVhUFVlVGlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RUYzSHZrWXVRYThNM01Mbk1wYitCeVpBamh2VEZ2RkZwZXdoUGJiMjNqTk5wNjN3V0UvSkdSTHZ1TXFxRVRxeG84S2JFVUZEbTdHN0tkcFNjWjZJK2NKeXkrT0pIc2lFdC9RZ09UKzROY0VwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
           },
           {
-            "title": "刑事訴訟法現行全文・第88、89、92、93、204條之1、205條之1等",
-            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
-          },
-          {
             "title": "違反道路交通管理事件統一裁罰基準及處理細則現行全文・第19條之2",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080029"
           },
           {
-            "title": "考選部110年內軌四等警察情境實務概要原卷",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1205&q=1"
+            "title": "警政署115.10.31取締酒後駕車作業程序全文8頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=UmgyZjQzUmFSUERoMGtTaGxBVmlWdTlySDJ0R0lHRUh1TUI2ZTF3RHlYbEZpdVZkMVlWUjJmc2F0MTlrSzlEaDM4NzFsQjFlaTUwbVBRdDNOTTN3S3lsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=bHozSHVlMjBmK1FXZVB2alFWTkwyeEJkeDc1R0xrR3ZETnpDNXpLVy9nY21RSTRiMHhieFJhWHNJVDIyOXQ0elRhZXQ4RmhQeVJrUzc3aktxaEU2c2E3dlBzVEQ4TVlNOG5vaGNjc2plVUsraVpQUTR2Z29VRm52b0hlTEVHbGxwT0NFTzBwUVg0cVJ5aUY4ckNqQVVETHB3VlZ0MW0zcmpmQW5DVGR4bDFZPQ==&cg=967"
           },
           {
-            "title": "考選部原始標準答案",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1205&q=1"
-          },
-          {
-            "title": "考選部最終更正答案",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=110070&c=601&s=1205&q=1"
+            "title": "警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+            "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969"
           }
         ],
-        "effectiveDate": "115.8.17修正道交第35條第6、15項定115.12.31施行；查核日尚未施行",
-        "effectiveStatus": "mixed"
+        "effectiveStatus": "mixed",
+        "effectiveDate": "115.8.17修正道交第35條第6、15項定115.12.31施行；查核日尚未施行"
       },
-      "takeaway": "採血許可不等於拘捕授權；當年B保留，現行採證及人身自由各須合法依據。",
+      "takeaway": "拒測舉發不等於採血授權，採血也不等於可以拘留到報告出爐；每一步各有法定門檻。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察情境實務概要原卷",
@@ -1497,9 +1561,17 @@
         {
           "title": "違反道路交通管理事件統一裁罰基準及處理細則現行全文・第19條之2",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080029"
+        },
+        {
+          "title": "警政署115.10.31取締酒後駕車作業程序全文8頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=UmgyZjQzUmFSUERoMGtTaGxBVmlWdTlySDJ0R0lHRUh1TUI2ZTF3RHlYbEZpdVZkMVlWUjJmc2F0MTlrSzlEaDM4NzFsQjFlaTUwbVBRdDNOTTN3S3lsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=bHozSHVlMjBmK1FXZVB2alFWTkwyeEJkeDc1R0xrR3ZETnpDNXpLVy9nY21RSTRiMHhieFJhWHNJVDIyOXQ0elRhZXQ4RmhQeVJrUzc3aktxaEU2c2E3dlBzVEQ4TVlNOG5vaGNjc2plVUsraVpQUTR2Z29VRm52b0hlTEVHbGxwT0NFTzBwUVg0cVJ5aUY4ckNqQVVETHB3VlZ0MW0zcmpmQW5DVGR4bDFZPQ==&cg=967"
+        },
+        {
+          "title": "警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+          "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969"
         }
       ],
-      "currentAnswer": "原題B依當年官方計分。現行先分採血、拘捕及拒測舉發三種法源：不能因拒測即當然強制採血或留人，也不能由B錯誤倒推所有人都必須扣留到檢驗完成。裁罰細則第19條之2「經本人同意」的採血規定，不是拒測強制採血授權。原肇事採樣條文113.2.25失效；115.12.31新制尚未施行。"
+      "currentAnswer": "保留110官方B；截至查核日，拒測、採血與刑事拘捕須分開審查。酒氣、行為正常及拒測，不能直接推出應逮捕留置，亦不能一律抽血後放行。"
     },
     {
       "id": "scene110-18",
@@ -1659,26 +1731,26 @@
       "options": [
         {
           "text": "測量甲車之煞車痕長度",
-          "explanation": "A可提供客觀估速線索，但2006手冊Appendix I公式還需要拖曳係數等假設，煞痕長度本身不能涵蓋碰撞後殘餘能量、道路坡度及煞車系統差異。",
-          "correction": "量測煞痕並保存路面條件，交由合格重建分析；不可只憑長度直接宣稱事故前精確速度。",
+          "explanation": "煞車痕是客觀估速線索，原已核NHTSA技術手冊指出仍須拖曳係數等條件；碰撞、坡度及煞車狀況可能改變能量關係，不能只用痕長直接報精確速度。",
+          "correction": "量測痕跡與路面狀況、保留照片及比例，交由重建分析並說明假設，不能省略摩擦條件與碰撞後運動。",
           "trueStatement": true
         },
         {
           "text": "調閱事故路口之監視器",
-          "explanation": "B原始連續影像可配合已知距離及時間差重建運動；事故處理辦法第10條第1項第6款明列合法監視器及行車紀錄證據。時間戳與畫面比例仍須校驗。",
-          "correction": "保存原檔、影格率與時間資訊，確認距離及視角後估速。",
+          "explanation": "新核113事故規範第15點第7款要求尋找周邊監視設備並保存過程影像及播放程式附卷。影像可用可校驗距離與時間作速度分析，關鍵是原檔、影格及比例可靠。",
+          "correction": "保存原始連續影像與播放方式，核對時間資訊、視角及距離，避免只截單張畫面就斷言車速。",
           "trueStatement": true
         },
         {
           "text": "測繪乙之機車倒地位置",
-          "explanation": "C的倒地最終位置是事故第10條第1項第4、5款調查資料之一；NASS CDS的Damage and Trajectory明列撞擊點、最終靜止位置、車損及摩擦等資料合用，故它有重建價值但不能單獨決定甲車速度。",
-          "correction": "測繪倒地點並連結撞擊點、移動軌跡、車損及路面條件。",
+          "explanation": "機車倒地位置有助還原撞後軌跡，但須與撞擊點、車損、車重及路面等合用；原已核NASS手冊把最終位置放在重建資料整體中，沒有說單點即可唯一反推甲車速度。",
+          "correction": "測繪倒地點及方向，連結撞擊點、滑移路徑與車損，將不確定性一併交給鑑定分析。",
           "trueStatement": true
         },
         {
           "text": "製作甲與目擊證人筆錄",
-          "explanation": "D兩人對速度的概括陳述不足獨立解決矛盾，但第10條第2項仍要求詢問當事人證人並記錄；證人的距離、觀察時間或錄影來源可能再提供可驗證線索。",
-          "correction": "照實製作筆錄、追問觀察基礎，並與客觀跡證相互比對；不得刪成無須詢問。",
+          "explanation": "甲與證人的概括速度陳述欠缺可核量測基礎，故為本題相對最難有效釐清之項；事故辦法仍要求詢問，證人可能提供距離、觀察時段與影像來源等重要線索。",
+          "correction": "照實製作筆錄並追問觀察位置、時間及依據，再與客觀證據互證，不能把官方D改解為筆錄毫無價值或不用作。",
           "trueStatement": false
         }
       ],
@@ -1687,27 +1759,48 @@
       "lawIds": [],
       "difficulty": "進階",
       "target": "錯誤",
-      "verified": false,
+      "verified": true,
       "origin": "110年內軌四等・警察情境實務概要・第20題",
       "paperYear": 110,
       "paperTrack": "內軌",
       "paperNumber": 20,
       "answerStatus": "原卷、官方初答及最終更正已核",
       "amendment": {
-        "status": "review",
-        "law": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條",
-        "checkedAt": "2026-11-29",
-        "note": "新增NHTSA官方託管2006 Colorado手冊Appendix I及2011 NASS CDS重建章節，明確補出煞痕需摩擦／拖曳係數、終止位置要與撞擊點及車損合用的限制；兩份是歷史美國技術文獻，不是臺灣現行SOP或本案鑑定結果。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "oldRule": "本題官方D針對原情境的陳述不足以有效釐清車速。不是宣告人證完全無證據價值；精確估速仍須原始影像、跡證及專業重建，現場SOP最新原件待核。",
-        "newRule": "煞痕、原始影像、碰撞與最終位置可互相校驗；不能由倒地點或一句「很快」單獨算出精確車速。",
+        "status": "none",
+        "law": "考選部110年內軌四等警察情境實務概要原卷；考選部原始標準答案；考選部最終更正答案；全國法規資料庫・道路交通事故處理辦法第2、9、10、11條；刑事訴訟法；警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增113事故規範第15點第7款，直接要求儘可能尋找周邊監視設備，保存事故過程影像及播放程式附卷。結合原已核事故辦法與NHTSA重建技術，可核本題比較的是客觀資料與概括速度印象的證明力。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "新增NHTSA官方託管2006 Colorado手冊Appendix I及2011 NASS CDS重建章節，明確補出煞痕需摩擦／拖曳係數、終止位置要與撞擊點及車損合用的限制；兩份是歷史美國技術文獻，不是臺灣現行SOP或本案鑑定結果。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "目擊筆錄仍要做，但精確估速須可驗證的距離、時間與物理跡證，不靠印象直接取代。",
         "sources": [
+          {
+            "title": "考選部110年內軌四等警察情境實務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部原始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1205&q=1"
+          },
+          {
+            "title": "考選部最終更正答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=110070&c=601&s=1205&q=1"
+          },
           {
             "title": "全國法規資料庫・道路交通事故處理辦法第2、9、10、11條",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+          },
+          {
+            "title": "刑事訴訟法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "title": "警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+            "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969"
           }
-        ]
+        ],
+        "effectiveStatus": "in-force"
       },
-      "takeaway": "煞痕、原始影像、碰撞與最終位置可互相校驗；不能由倒地點或一句「很快」單獨算出精確車速。",
+      "takeaway": "目擊筆錄仍要做，但精確估速須可驗證的距離、時間與物理跡證，不靠印象直接取代。",
       "sources": [
         {
           "title": "考選部110年內軌四等警察情境實務概要原卷",
@@ -1736,9 +1829,13 @@
         {
           "title": "NHTSA・2011 NASS CDS Coding and Editing Manual（Damage and Trajectory / Impact Speed）",
           "url": "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf"
+        },
+        {
+          "title": "警政署113.10.21道路交通事故處理規範部分規定修正全文4頁",
+          "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969"
         }
       ],
-      "currentAnswer": "原官方答案D保留。D是在本題雙方陳述矛盾且欠具體測量的情況下較難獨立有效釐清，並非筆錄沒有證據價值。"
+      "currentAnswer": "按官方D。單以「很快」與「四十幾公里」概括陳述，難獨立解決速度爭議；仍須依法作筆錄，並以煞痕、影像及位置等客觀資料交叉檢驗。"
     }
   ],
   "essays": [

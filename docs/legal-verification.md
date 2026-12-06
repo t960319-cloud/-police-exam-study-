@@ -579,3 +579,10 @@
 - 來源40c2d0b已同步GitHub及Sites並上線第52版，[發布證據](production-essay5-release-2026-12-02.json)保存原生部署成功、版本及平台再讀。
 - API兩頁60筆游標讀完，57筆整理相同、原59筆正式歷史不變；五篇新擬答及全部1009項來源重播相符，原題、配分、作答配置與官方選擇給分保持。
 - 本批五題完成，全站尚115選擇、20申論待核，綜合116另含q38；個人資料寫入0，正式帳號保存、跨裝置及還原未於本輪驗收。
+
+### 2026-12-06：50題選擇補充與公開法源／版本核對
+
+- [50題清單](legal-evidence-2026-12-06-finish50.json)共200選項，22題已核、28題新增補充後仍待核；每題列新貢獻、解除原因或剩餘缺件。原題與官方給分不變；[複核](legal-review-2026-12-06-finish50-audit.json)保存13題候選獨立審查（9題納本批）與採納修正。
+- 實讀摘記：[行政勤務](legal-sources/finish50-duty-admin-excerpt.txt)、[安全勤務](legal-sources/finish50-duty-safety-excerpt.txt)、[偵查程序](legal-sources/finish50-investigation-methods-excerpt.txt)、[鑑識技術](legal-sources/finish50-forensics-excerpt.txt)、[法規與情境](legal-sources/finish50-law-scene-excerpt.txt)。完整訪查28點與後修分開，新的酒駕／追緝程序不倒填舊考題；原件實際UTC保持，12月6日新取九部法規核版本。
+- ETSI新HI4與舊三介面命題分開；114鑑識修訂存在不表示已取得新版全文，技術研究不能替代指定臺灣內規與數值。來源已核仍可有原題文字多義，不強造當年答案唯一性。
+- 前57筆整理及60筆正式歷史保留，兩筆各25更新維持40／30上限。未改66申論與33卡，尚93選擇、20申論待核，綜合94另含q38。個人資料寫入0；正式帳號保存、跨裝置及還原未驗收。Git及正式部署另記。

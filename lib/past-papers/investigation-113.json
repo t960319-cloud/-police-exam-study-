@@ -2956,26 +2956,26 @@
       "options": [
         {
           "text": "某市政府收到於大巨蛋球場放置爆裂物之電子郵件",
-          "explanation": "僅收到爆裂物恐嚇電子郵件，未見系統遭入侵或其他第261點特別列舉要件；不能只因傳送媒介是網路就認定必屬科技犯罪專責案類。",
-          "correction": "仍應依法調查恐嚇與公共安全風險；是否請科技單位協助，與案件必然歸入第261點專責類型應分別判斷。",
+          "explanation": "刑事局公開雙月刊原文把以BBS恐嚇、誹謗等列為廣義網路犯罪，證明利用網路恐嚇仍可能符合廣義用語；原題問的則是特定科技偵查協助範圍，不應把A教成完全不是網路犯罪。",
+          "correction": "保留當年A給分；先分清廣義網路犯罪與手冊特定案類及分工，電子郵件威脅仍須依犯罪內容受理與蒐證。",
           "trueStatement": false
         },
         {
           "text": "某網路電商遭受殭屍網路（Botnet）攻擊",
-          "explanation": "殭屍網路攻擊電商系統，與115手冊第261點第2款資安駭侵案類相符，得依個案尋求科技犯罪單位協助。",
-          "correction": "保全攻擊時間、系統日誌、流量及設備資料，依法蒐證並評估專業支援。",
+          "explanation": "雙月刊將以電腦系統為攻擊客體、入侵控制系統或散播病毒列為一類；115第261點另明列資安駭侵，能把殭屍網路攻擊與單純透過網路聯絡加以區分。",
+          "correction": "依實際入侵、阻斷或控制行為判斷，保全流量與系統紀錄；不能只因名稱有Botnet便省略具體犯罪事實認定。",
           "trueStatement": true
         },
         {
           "text": "某虛擬通貨平臺業者利用平臺網路洗錢",
-          "explanation": "虛擬通貨平臺洗錢未必同時涉及個資外洩、資安駭侵或妨害電腦使用；115手冊第261點未把所有網路洗錢一律列入。當年度未選C不能代替現行分工原件。",
-          "correction": "須核犯罪態樣及現行虛擬資產／洗錢分工規定，不能單憑利用網路即宣稱一定屬此專責案類。",
+          "explanation": "115第261點不再逐字列虛擬通貨洗錢，而雙月刊的廣義定義又涵蓋網路作犯罪工具；因此技術性網路犯罪與以平台從事洗錢須分開，不能由上網二字直接決定協助分工。",
+          "correction": "現行以第261點各案類與具體行為審查，需要時依特別規定協調；不替原題另指定新的唯一錯項。",
           "trueStatement": true
         },
         {
           "text": "某醫院伺服器遭勒索軟體（Wannacry）封鎖",
-          "explanation": "勒索軟體封鎖醫院伺服器，與115手冊第261點資安駭侵及妨害電腦使用重大案件的範圍相符。",
-          "correction": "依法保全系統及揮發性資料、評估服務中斷風險，再依個案請求科技犯罪專責支援。",
+          "explanation": "雙月刊對以電腦為客體的分類，可補強勒索軟體封鎖伺服器屬攻擊系統的理由；115第261點資安駭侵及妨害電腦使用亦提供現行案類連結。",
+          "correction": "依感染、存取限制、加密及受害設備等具體證據研判，區分技術受害與後續勒贖金流，按權責協調偵辦。",
           "trueStatement": true
         }
       ],
@@ -2994,20 +2994,24 @@
       "answerStatus": "官方最終答案已核",
       "amendment": {
         "status": "changed",
-        "law": "警專公開115年新版警察偵查犯罪手冊（完整主文）",
-        "checkedAt": "2026-11-20",
-        "note": "已於2026-11-20（Asia/Taipei）補充列示官方原件可證明的內容；原題、選項及當年度初始／最終給分均維持。整題仍有下列明示缺口，未升為已核。本題有版本或現行適用落差，核對日不是修法日。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
-        "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
-        "newRule": "以網路傳送犯案訊息不當然屬科技犯罪專責分類；資安駭侵與一般利用網路犯罪應區分。115手冊已改列個資外洩、資安駭侵、重大兒少性剝削／性影像及其他重大妨害電腦等類型。",
+        "law": "臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文；刑事警察局刑事雙月刊・科技警網VS.網路犯罪（廣義／狹義分類原文）",
+        "checkedAt": "2026-12-06",
+        "note": "查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  未取得113年專責隊協辦案類全文及其完整修訂對照；115第261點已證明當前不同列舉，但不能據此指定原題新的唯一答案。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已於2026-11-20（Asia/Taipei）補充列示官方原件可證明的內容；原題、選項及當年度初始／最終給分均維持。整題仍有下列明示缺口，未升為已核。本題有版本或現行適用落差，核對日不是修法日。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
+        "newRule": "廣義網路犯罪可包括網路恐嚇；專責協辦案類則須依當期手冊與具體行為判斷。",
         "sources": [
           {
-            "title": "警專公開115年新版警察偵查犯罪手冊（完整主文）",
+            "title": "臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文",
             "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+          },
+          {
+            "title": "刑事警察局刑事雙月刊・科技警網VS.網路犯罪（廣義／狹義分類原文）",
+            "url": "https://www.cib.npa.gov.tw/ch/app/data/doc?detailNo=792999130505965568&module=wg135&type=s"
           }
         ],
         "effectiveStatus": "mixed"
       },
-      "takeaway": "以網路傳送犯案訊息不當然屬科技犯罪專責分類；資安駭侵與一般利用網路犯罪應區分。115手冊已改列個資外洩、資安駭侵、重大兒少性剝削／性影像及其他重大妨害電腦等類型。",
+      "takeaway": "廣義網路犯罪可包括網路恐嚇；專責協辦案類則須依當期手冊與具體行為判斷。",
       "sources": [
         {
           "title": "考選部・113年官方原卷",
@@ -3022,8 +3026,12 @@
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=113060&t=A"
         },
         {
-          "title": "警專公開115年新版警察偵查犯罪手冊（完整主文）",
+          "title": "臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文",
           "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+        },
+        {
+          "title": "刑事警察局刑事雙月刊・科技警網VS.網路犯罪（廣義／狹義分類原文）",
+          "url": "https://www.cib.npa.gov.tw/ch/app/data/doc?detailNo=792999130505965568&module=wg135&type=s"
         }
       ],
       "currentAnswer": "當年度官方A；115手冊第261點已改列案類，不能逕用舊分類排除或納入C。"

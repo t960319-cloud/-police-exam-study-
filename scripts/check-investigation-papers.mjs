@@ -14,8 +14,11 @@ const reviewedVersionChanges=new Map([
  ['investigation111_02','https://crime.tpa.edu.tw/'],
  ['investigation112_21','https://crime.tpa.edu.tw/'],
  ['investigation114_36','https://crime.tpa.edu.tw/'],
+ ['investigation112_28','https://wwwq.moex.gov.tw/exam/'],
+ ['investigation114_05','https://orgws.kcg.gov.tw/'],
 ]);
 const newlyReviewedVersions=new Set(['investigation111_02','investigation112_21','investigation114_36']);
+const decemberReviewedVersions=new Set(['investigation112_28','investigation114_05']);
 for(const year of years){
  const paper=JSON.parse(fs.readFileSync(new URL(`../lib/past-papers/investigation-${year}.json`,import.meta.url),'utf8'));
  const source=norm(fs.readFileSync(new URL(`../public/exam-papers/investigation/${year}/question.txt`,import.meta.url),'utf8'));
@@ -43,9 +46,13 @@ for(const year of years){
    verifiedCount++;
    if(q.amendment.status==='changed'){
     assert(reviewedVersionChanges.has(q.id),label);versionChanged++;
-    assert.equal(q.amendment.checkedAt,newlyReviewedVersions.has(q.id)?'2026-11-26':'2026-11-20',label);
-    if(newlyReviewedVersions.has(q.id))assert.equal(q.amendment.effectiveStatus,'mixed',label);
+    assert.equal(q.amendment.checkedAt,decemberReviewedVersions.has(q.id)?'2026-12-06':newlyReviewedVersions.has(q.id)?'2026-11-26':'2026-11-20',label);
+    if(newlyReviewedVersions.has(q.id)||decemberReviewedVersions.has(q.id))assert.equal(q.amendment.effectiveStatus,'mixed',label);
     assert(q.amendment.sources.some(s=>s.url.startsWith(reviewedVersionChanges.get(q.id))),label);
+    if(q.id==='investigation112_28'){
+     assert(q.sources.some(s=>s.url==='https://www.etsi.org/deliver/etsi_ts/102200_102299/10223201/03.38.01_60/ts_10223201v033801p.pdf'),`${label}: exact revised technical source`);
+     assert(q.currentAnswer.includes('HI4')&&q.currentAnswer.includes('官方A'),`${label}: new interface and historic grading stay distinct`);
+    }
    }else{stable++;assert.equal(q.amendment.status,'none',label);}
   }
  }

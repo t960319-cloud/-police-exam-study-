@@ -23,26 +23,26 @@
       "options": [
         {
           "text": "因為輪休，不宜執勤，婉轉告知店家",
-          "explanation": "A因輪休直接婉拒，漏失對正在發生暴力案件的即時通報；第22條設有統一調度體系，輪休並不妨礙將案情傳給可派遣機關。",
-          "correction": "立即通報所在地派出所及分局勤務指揮中心，提供人數、位置、武器及傷亡等已知資訊。",
+          "explanation": "警察勤務條例設有統一調度機制，輪休不妨礙立即通報。新核裝備規定第8點將糾紛、事故列為須配置警力與裝備的勤務，更不能以自己未排班便中斷報案資訊。",
+          "correction": "立即通報已知位置、人數、是否有武器及傷亡，讓機關派遣可用警力，而非直接婉拒正在發生的暴力案件。",
           "trueStatement": false
         },
         {
           "text": "雖然輪休，但係勤區內案件，立即自行前往疏處",
-          "explanation": "B僅因在自己勤區就單獨到場處置，沒有使用第22條統一調度及第17條機動支援機制；8至10人鬥毆須依危險程度配置警力。",
-          "correction": "先通報並依指揮分工、裝備及安全狀況採取必要措施。",
+          "explanation": "自己勤區並不使一名輪休員警自動具備處理八至十人鬥毆的力量；第8點原則至少雙警並配防護裝備，具體危害更可能需要增援。",
+          "correction": "先由指揮中心調度足夠警力及裝備，依合法指揮與現場安全採必要協助，不以勤區責任作單獨介入理由。",
           "trueStatement": false
         },
         {
           "text": "打架雖非屬重大刑案，仍請甲陪同前往疏處",
-          "explanation": "C找另一輪休員警同往，仍未完成機關通報、支援調度及勤前風險判斷；也不能先以「非重大刑案」降低正在發生暴力的風險。",
-          "correction": "將掌握案情交由勤務指揮中心調度，必要協助須服從合法指揮。",
+          "explanation": "找另一輪休員警同行只增加一人，仍未完成通報、勤務分工與裝備配置；是否重大刑案也不能取代現場暴力人數及武器風險評估。",
+          "correction": "先通報請求支援，提供現場可安全掌握的資訊；兩人若依法協助，也須配合指揮與必要防護。",
           "trueStatement": false
         },
         {
           "text": "立即通報派出所及分局勤務指揮中心",
-          "explanation": "D由第22條「統一調度、指揮、管制所屬警力」直接補強，比自行帶一人前往更能整合多人鬥毆的支援。",
-          "correction": "即時通報並持續更新可安全掌握的資訊，勿因通報完成即忽略急迫人命危險。",
+          "explanation": "D符合勤務條例第22條統一調度指揮管制；新核第8點讓指揮機關可依糾紛與事故性質配置雙警以上及防護裝備，較能整合八至十人鬥毆的需求。",
+          "correction": "通報後保持聯繫並更新傷亡及危險資訊；若有人命急迫危險，仍依合法權限與自身能力採必要保護行動。",
           "trueStatement": true
         }
       ],
@@ -51,27 +51,48 @@
       "lawIds": [],
       "difficulty": "進階",
       "target": "正確",
-      "verified": false,
+      "verified": true,
       "origin": "111年內軌四等・警察情境實務概要・第1題",
       "paperYear": 111,
       "paperTrack": "內軌",
       "paperNumber": 1,
       "answerStatus": "原卷、官方初答及最終更正已核",
       "amendment": {
-        "status": "review",
-        "law": "全國法規資料庫・警察勤務條例第11、17、21、22、23條",
-        "checkedAt": "2026-11-29",
-        "note": "新增警察勤務條例第17、21、22條完整法源：保持機動警力、依上級命令變更特別勤務、勤務指揮中心統一調度。此為D的指揮體系依據，不延伸成未有特別規定的休假強制出勤義務。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "oldRule": "原卷以休假接獲多人鬥毆時的安全及通報優先性命題；現行防制聚眾鬥毆與勤務指揮SOP完整原件待核。",
-        "newRule": "輪休接獲多人群毆，先迅速通報準確案情，交由勤務指揮中心整合適當警力。",
+        "status": "none",
+        "law": "考選部111年內軌四等警察情境實務概要原卷；考選部原始標準答案；考選部最終更正答案；全國法規資料庫・警察勤務條例第11、17、21、22、23條；警察機關執行勤務之警力數編配及應勤裝備攜行規定全文10點（113.1.1生效）；警專轉載警政署112.12.15裝備規定及113.1.1生效公告",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增核讀113.1.1生效裝備規定第8點，糾紛與緊急事故原則雙警、攜相關裝備並穿防彈衣；這使輪休兩人徒手前往與正式派遣的風險差異具有直接原件。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "新增警察勤務條例第17、21、22條完整法源：保持機動警力、依上級命令變更特別勤務、勤務指揮中心統一調度。此為D的指揮體系依據，不延伸成未有特別規定的休假強制出勤義務。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "輪休接獲多人鬥毆，先把案情送進指揮體系，支援人數與裝備由危險程度決定。",
         "sources": [
+          {
+            "title": "考選部111年內軌四等警察情境實務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1105&q=1"
+          },
+          {
+            "title": "考選部原始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1105&q=1"
+          },
+          {
+            "title": "考選部最終更正答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=111070&c=601&s=1105&q=1"
+          },
           {
             "title": "全國法規資料庫・警察勤務條例第11、17、21、22、23條",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+          },
+          {
+            "title": "警察機關執行勤務之警力數編配及應勤裝備攜行規定全文10點（113.1.1生效）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+          },
+          {
+            "title": "警專轉載警政署112.12.15裝備規定及113.1.1生效公告",
+            "url": "https://admin.tpa.edu.tw/p/405-1015-8349%2Cc967.php?Lang=zh-tw"
           }
-        ]
+        ],
+        "effectiveStatus": "in-force"
       },
-      "takeaway": "輪休接獲多人群毆，先迅速通報準確案情，交由勤務指揮中心整合適當警力。",
+      "takeaway": "輪休接獲多人鬥毆，先把案情送進指揮體系，支援人數與裝備由危險程度決定。",
       "sources": [
         {
           "title": "考選部111年內軌四等警察情境實務概要原卷",
@@ -88,9 +109,17 @@
         {
           "title": "全國法規資料庫・警察勤務條例第11、17、21、22、23條",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+        },
+        {
+          "title": "警察機關執行勤務之警力數編配及應勤裝備攜行規定全文10點（113.1.1生效）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+        },
+        {
+          "title": "警專轉載警政署112.12.15裝備規定及113.1.1生效公告",
+          "url": "https://admin.tpa.edu.tw/p/405-1015-8349%2Cc967.php?Lang=zh-tw"
         }
       ],
-      "currentAnswer": "原官方答案D保留。警察勤務條例第22條直接定位勤務指揮中心為統一調度機關，補強多人群毆先通報整合警力的理由。"
+      "currentAnswer": "仍為D。先向派出所及勤務指揮中心通報，由正式勤務依人數、裝備及危險程度整合支援；現場有急迫人命危險時另依法採必要措施。"
     },
     {
       "id": "scene111-02",

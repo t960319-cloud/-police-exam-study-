@@ -1195,26 +1195,26 @@
       "options": [
         {
           "text": "警勤區之劃設，應考量整體情況，由警察分局定期檢討調整",
-          "explanation": "勤務條例第6條第2項要求參酌治安、地區特性、警力、工作、面積、交通電信與未來發展適當調整，支持整體檢討方向；分局「定期」檢討的行政規則原文尚缺。",
-          "correction": "A按官方答案保留；定期檢討權責不能只用第6條概括敘述替代完整點次。",
+          "explanation": "全國訪查作業規定第4點第1項明定分局每年依警力配置與轄區狀況檢討劃分，經警察局核定；A的定期整體檢討由直接條點補足。",
+          "correction": "保留分局定期檢討，具體按每年依警力與轄區狀況檢討，並依法定因素調整及報警察局核定實施。",
           "trueStatement": true
         },
         {
           "text": "警勤區的劃設，依人口疏密，以1千口或5百戶以下劃設一警勤區",
-          "explanation": "第6條第1項第2款明定「二千人口或五百戶以下」，並非一千人口。",
-          "correction": "將一千改二千；仍須併看第2項適當調整因素。",
+          "explanation": "勤務條例第6條第1項第2款為依人口疏密以2000人口或500戶以下劃設，B誤為1000人口；同條第2項另要求配合治安與地區等因素調整。",
+          "correction": "將1000改為2000人口，並記住500戶以下及治安、地區特性、警力、交通電信等適當調整因素。",
           "trueStatement": false
         },
         {
           "text": "警勤區的劃設，以一鄰里劃設一警勤區",
-          "explanation": "第6條第1項第1款以「一村里」劃設為原則，過小可合併二以上村里，過大可將一村里分設二以上警勤區；C不但使用鄰里字樣，亦過度單一化。",
-          "correction": "改為一村里為原則並保留過小合併、過大分設的法定例外。",
+          "explanation": "勤務條例第6條以一村里為原則，村里過小可合併、過大可分設；C不但改成一鄰里，也省略法律明定的分合例外。",
+          "correction": "改為原則以一村里劃設，村里過小得合併二以上村里，過大得分設二以上警勤區，並綜合因素調整。",
           "trueStatement": false
         },
         {
           "text": "警勤區員警缺額逾一年未能派補時，分局應於三個月內重新辦理警勤區劃分，檢討合併警勤區事宜",
-          "explanation": "勤務條例第6條沒有缺額逾1年後須3個月內重劃的期限；本輪局部訪查修正表也未包含該點，不能自行引用原題114_22的A當作規範原件。",
-          "correction": "缺額期間與重劃期限待完整訪查作業規定，不把3個月列為已核現行數字。",
+          "explanation": "全國完整第4點第3項直接規定缺額逾一年未補時，分局應於一個月內重新劃分檢討合併；D三個月數字已有原件可直接排除。",
+          "correction": "將三個月改為一個月內；缺額期間仍依規定指定代理並核備，每一員警以代理一缺額為限。",
           "trueStatement": false
         }
       ],
@@ -1222,40 +1222,40 @@
       "lawIds": [],
       "difficulty": "進階",
       "target": "正確",
-      "verified": false,
+      "verified": true,
       "origin": "115年內軌四等｜警察勤務概要｜第17題",
       "paperYear": 115,
       "paperTrack": "內軌",
       "paperNumber": 17,
       "answerStatus": "官方最終答案已核",
       "amendment": {
-        "status": "review",
-        "law": "警察勤務條例現行全文；警專官方112.4.24訪查作業規定第2、16、26點修正總說明及對照表（全文6頁）；考選部115年警察勤務概要原卷；考選部標準答案",
-        "checkedAt": "2026-11-20",
-        "note": "已核勤務條例第5至7條；第6條明定自治區域與2000人口或500戶基準，且依治安、警力等適當調整。分局定期檢討及缺額1年後重劃期限的作業規定全文仍未取得。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
-        "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
-        "newRule": "勤區原則按村里、2000人口或500戶並適當調整；缺額重劃期限須另查作業規定。",
+        "status": "none",
+        "law": "警專公開・警察勤務區訪查作業規定111.12.14完整28點及沿革（6頁）；警專公開・112.4.24訪查作業規定第2、16、26點修正總說明及對照表；警專公開・112.9.25訪查作業規定第26點修正總說明及對照表；全國法規資料庫・警察勤務條例第5、6、11條",
+        "checkedAt": "2026-12-06",
+        "note": "首輪查核日2026-12-04，本輪2026-12-06完成複核（Asia/Taipei）。新增全國完整訪查作業規定第4點及沿革，直接補足分局每年檢討與缺額逾一年、一個月內重劃兩項原缺口；並與勤務條例第5、6條交叉核對村里、2000人口或500戶基準。原先只得地方或局部修正的限制已解除，本題四項核心均具直接全國條點。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已核勤務條例第5至7條；第6條明定自治區域與2000人口或500戶基準，且依治安、警力等適當調整。分局定期檢討及缺額1年後重劃期限的作業規定全文仍未取得。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
+        "newRule": "分局每年檢討；村里及2000人口或500戶為原則；缺額逾一年後一個月內重劃檢討合併。",
         "sources": [
           {
-            "title": "警察勤務條例現行全文",
-            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+            "title": "警專公開・警察勤務區訪查作業規定111.12.14完整28點及沿革（6頁）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
           },
           {
-            "title": "警專官方112.4.24訪查作業規定第2、16、26點修正總說明及對照表（全文6頁）",
+            "title": "警專公開・112.4.24訪查作業規定第2、16、26點修正總說明及對照表",
             "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
           },
           {
-            "title": "考選部115年警察勤務概要原卷",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+            "title": "警專公開・112.9.25訪查作業規定第26點修正總說明及對照表",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFeit1NjYwWjVwNVNmb3NJejY2TjZ5Y2Jad05Fa25YZlZBQUpJMmtwWXdNaFJQV0VlNnRrVnZCa2phQkt4T0JUZXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WGJrWmhabURwSVBjWitDL3hOL01ncGtIejdycEdueXZ0czk4UGk3V0prUjZGNlhUSHFzUG9LM0pBbWEzTWdXVHU3T3BXUWZpTkI5c3grZWdFVXYrUDNpbXFWZVAyNU1DMWJJTitMZUthREcvUVdBeG94M2VMUjlBWE9OYzhQQkdROGNnc0JqQ0psVXRpaGZpVGRtT3FRSXNRYzJSc25SbElzQWE3SktvZEhTT3lkdjNNVDZaLzdTZnh6UnJmc3p0emUrSU5zWlpTS3VLNElMVHRVUFMxaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
           },
           {
-            "title": "考選部標準答案",
-            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+            "title": "全國法規資料庫・警察勤務條例第5、6、11條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
           }
         ],
-        "effectiveStatus": "unverified"
+        "effectiveStatus": "in-force"
       },
-      "takeaway": "勤區原則按村里、2000人口或500戶並適當調整；缺額重劃期限須另查作業規定。",
+      "takeaway": "分局每年檢討；村里及2000人口或500戶為原則；缺額逾一年後一個月內重劃檢討合併。",
       "sources": [
         {
           "title": "考選部115年警察勤務概要原卷",
@@ -1266,15 +1266,23 @@
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
         },
         {
-          "title": "警察勤務條例現行全文",
+          "title": "全國法規資料庫・警察勤務條例第5、6、11條",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
         },
         {
-          "title": "警專官方112.4.24訪查作業規定第2、16、26點修正總說明及對照表（全文6頁）",
+          "title": "警專公開・112.4.24訪查作業規定第2、16、26點修正總說明及對照表",
           "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+        },
+        {
+          "title": "警專公開・警察勤務區訪查作業規定111.12.14完整28點及沿革（6頁）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+        },
+        {
+          "title": "警專公開・112.9.25訪查作業規定第26點修正總說明及對照表",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFeit1NjYwWjVwNVNmb3NJejY2TjZ5Y2Jad05Fa25YZlZBQUpJMmtwWXdNaFJQV0VlNnRrVnZCa2phQkt4T0JUZXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WGJrWmhabURwSVBjWitDL3hOL01ncGtIejdycEdueXZ0czk4UGk3V0prUjZGNlhUSHFzUG9LM0pBbWEzTWdXVHU3T3BXUWZpTkI5c3grZWdFVXYrUDNpbXFWZVAyNU1DMWJJTitMZUthREcvUVdBeG94M2VMUjlBWE9OYzhQQkdROGNnc0JqQ0psVXRpaGZpVGRtT3FRSXNRYzJSc25SbElzQWE3SktvZEhTT3lkdjNNVDZaLzdTZnh6UnJmc3p0emUrSU5zWlpTS3VLNElMVHRVUFMxaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
         }
       ],
-      "currentAnswer": "原官方答案A；B的1000人應為2000人，C把村里誤作鄰里且漏分合例外。D的三個月期限與缺額行政規則需再核，不能由當年A自行換算。"
+      "currentAnswer": "保留官方A。全國第4點為分局每年依警力配置及轄區狀況檢討；B人口應2000，C原則是一村里且可分合，D期限應一個月而非三個月。"
     },
     {
       "id": "duty115_18",

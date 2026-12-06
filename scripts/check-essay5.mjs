@@ -6,11 +6,13 @@ import {applyLegalEvents,validateLegalEvent} from '../lib/legal-updates.ts';
 import {needsLegalReview} from '../lib/study-priorities.ts';
 
 const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url),'utf8'));
+const finishEvidence=read('../docs/legal-evidence-2026-12-06-finish50.json');
+const finishPrevious=new Map(finishEvidence.previousQuestionSnapshots.map(q=>[q.id,q]));
 const evidence=read('../docs/legal-evidence-2026-12-02-essay5.json');
-const events=read('../lib/curated-updates.json');
+const events=read('../lib/curated-updates.json').filter(e=>!finishEvidence.eventIds.includes(e.eventId));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
-const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)],essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
+const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)].map(q=>finishPrevious.get(q.id)??q),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
 const canonical=v=>JSON.stringify(v,(_k,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,x[k]])):x);
 const hash=v=>createHash('sha256').update(canonical(v)).digest('hex');
 const original=e=>Object.fromEntries(Object.entries(e).filter(([k])=>!['model','verified','amendment','sources'].includes(k)));

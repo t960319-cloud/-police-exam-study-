@@ -1,0 +1,517 @@
+{
+  "checkedAt": "2026-12-06",
+  "scope": "本批50題200選項分組實讀與根代理整合核對，另13題行政勤務由不同研究者獨立複核；補充與解除待核分別計數。",
+  "independentDutyReview": {
+    "reviewedAt": "2026-12-06",
+    "reviewedTimezone": "Asia/Taipei",
+    "mode": "independent-local-source-review",
+    "input": "/tmp/police-finish50-draft-duty-admin.json",
+    "summary": {
+      "items": 13,
+      "inputVerifiedTrue": 9,
+      "inputVerifiedFalse": 4,
+      "retrievals": 22,
+      "uniqueRetrievalUrls": 21,
+      "allRawHashesAndBytesMatch": true,
+      "confirmedHardLegalRuleErrors": 0,
+      "requiredSourceAttributionFixes": 1,
+      "semanticReviewItems": [
+        "duty114_22"
+      ],
+      "newDownloads": 0
+    },
+    "scope": "獨立實讀本稿22筆retrievals所指本地textPath的相關段落，對全部raw重算hash及bytes；既存下載多為2026-12-04，兩筆2026-11-27。這是2026-12-06本地複核，沒有把舊下載冒稱今日新下載，也沒有核齊各行政規則112年9月以後所有沿革。完整訪查28點加111.12.14第9點及112.4.24、112.9.25對照，足以核本批指定題目與其明示版本；不可擴大為2026全規範已核。",
+    "requiredChanges": [
+      {
+        "id": "duty112_08",
+        "severity": "source-attribution",
+        "fields": [
+          "amendmentNote",
+          "sources[0].title",
+          "options[0..3].explanation"
+        ],
+        "finding": "wanli-ly112實際為立法院網站第10屆游毓蘭委員動態〈處分嚴重失衡，國軍的尊嚴在哪裡？〉。本地頁面沒有可核的112年發表日期；內文連結含20211030。不能僅依檔名wanli-ly112稱為立法院112年公開資料。其確實寫副總統賴清德的萬里警衛室，可作賴副總統任內名稱佐證，卻不是立法院機關正式認定或特勤代號全集。",
+        "replacementSourceTitle": "立法院網站第10屆游毓蘭委員動態・賴副總統萬里警衛室（發表日期未核）",
+        "replacementNote": "本題現任限定112年考試時點。立法院網站所載第10屆立委動態直接提及時任副總統賴清德的萬里警衛室；該頁發表日期本輪未核，不稱112年發布。司法院115年公開判決新聞稿另記載113.5.20後賴清德總統的萬里警衛室，總統府現任副總統頁為蕭美琴。這些來源支持人物、任期及名稱須分開，不能把歷史C擴張為2026現任副總統代號。",
+        "verifiedRecommendation": "歷史題可維持true，但上述日期及機關層級描述必須修正；現任蕭副代號仍不得認證。",
+        "evidence": [
+          {
+            "textPath": "/tmp/police-next60-duty-a4-wanli-ly112.txt",
+            "lines": "78-90",
+            "quote": "第10屆 (2020/02/01至2024/01/31)；游毓蘭委員；委員動態；去年年底，副總統賴清德的萬里警衛室主任……"
+          },
+          {
+            "rawPath": "/tmp/police-next60-duty-a4-wanli-ly112",
+            "line": 444,
+            "quote": "https://tw.appledaily.com/local/20211030/…"
+          }
+        ]
+      },
+      {
+        "id": "duty114_22",
+        "severity": "semantic-boundary",
+        "finding": "D包含誠信、尊重權益、平等、必要範圍，實質上並未否定比例；完整作業規定第14點確實寫比例原則，行政程序法第6、7、8條則要求平等、比例、誠信。現有稿已誠實承認這一點，因此不能再用「D為錯」作無條件現行法律結論。",
+        "replacementCurrentAnswer": "依指定行政規則第14點的文字比對保留官方A；D把原文比例寫成平等，與原文不一致，但平等本身仍是有效法律要求。故本題歷史計分與D實質合法性的語義爭點應分開看待。",
+        "verifiedRecommendation": "若verified意指四項的原文依據與判讀邊界已查明，可維持true並強制保留語義說明；若介面將verified呈現為四項正誤或唯一答案毫無爭議，應降false/review。這不是缺原件，而是題文多義，不應為湊數掩去。",
+        "recommendedConservativePatch": {
+          "verified": false,
+          "amendmentStatus": "review",
+          "effectiveStatus": "mixed",
+          "remainingGap": "原件已齊，但D平等原則具上位法依據，仍有原題字面比對與實質正確性的語義爭點；保留官方A，不改原選項trueStatement或給分。"
+        },
+        "evidence": [
+          {
+            "textPath": "/tmp/police-finish50-primary-tpa-visit1111214-attachment2.txt",
+            "point": "14(1)",
+            "quote": "符合比例原則，不得逾越訪查目的之必要範圍"
+          },
+          {
+            "textPath": "/tmp/police-finish50-root-procedure.txt",
+            "article": "6-8",
+            "quote": "行政行為，非有正當理由，不得為差別待遇；比例三原則；誠實信用。"
+          }
+        ]
+      }
+    ],
+    "itemReviews": [
+      {
+        "id": "duty110_15",
+        "decision": "keep-true",
+        "evidenceFinding": "110.7.19全國e化SOP第2頁注意事項(二)直接支持恢復24小時補登；110年證明單原表有兒少性剝削擅離安置欄；立法院專題確列舊三聯第一勤指、第二報案人、第三實際處理單位。四項核心可核。",
+        "requiredBoundaryOrSuggestion": "只稱110年制度及本輪已取版本；內政部問答的110.3.1整合日期無誤。"
+      },
+      {
+        "id": "duty111_11",
+        "decision": "keep-true",
+        "evidenceFinding": "完整28點第17、19、22點分別支持A、D、C；沿革109改3/8/10/26、111.8改5/16，未改17/19/22。第9點對照明載舊12、新16、基準均由分局定。",
+        "requiredBoundaryOrSuggestion": "B以109歷史12小時核，不可用111.12.14後16小時否定109題。文案「現行」宜改「本輪取得111.12.14及112兩次修正所能核之版本」。"
+      },
+      {
+        "id": "duty111_12",
+        "decision": "keep-true",
+        "evidenceFinding": "一圖二表三簿冊確在第6點；第12點確為應勤裝備及資料攜帶。第6點未列於所取109/111/112修正清單，可回溯本題109定義。",
+        "requiredBoundaryOrSuggestion": "維持正確點次第6，不恢復第12錯引；不要擴大宣稱後續全部沿革已核。"
+      },
+      {
+        "id": "duty113_03",
+        "decision": "keep-true",
+        "evidenceFinding": "第3(3)2、5(1)(8)、14(2)-(4)分別直接支持社會調查、聯繫卡、保全訪客登記及拒訪與犯罪區別。所取112修正只改2/16/26，不改這些題目核心。",
+        "requiredBoundaryOrSuggestion": "拒訪不當然犯罪的說明已保留特別法律義務例外，恰當。"
+      },
+      {
+        "id": "duty114_13",
+        "decision": "keep-true",
+        "evidenceFinding": "第8(3)逐字為村里鄰長每月聯繫拜訪一次以上；其他諮詢對象及一般人口才視需要。",
+        "requiredBoundaryOrSuggestion": "當前頻率說法限本輪完整原件與112修正對照範圍。"
+      },
+      {
+        "id": "duty114_17",
+        "decision": "keep-true",
+        "evidenceFinding": "112.10.26及113.11.19全文第11(2)均明定期間逾三個月，查明日期地點起迄後得暫停，事由消失即恢復；沿革113僅改第2條。四項只爭門檻，可直接用法規命令核定。",
+        "requiredBoundaryOrSuggestion": "未取得113.3.5計畫完整內部分工，不影響四個月數選項之核心；維持這個明示邊界。"
+      },
+      {
+        "id": "duty114_22",
+        "decision": "semantic-review",
+        "evidenceFinding": "第4點缺額一年／一個月重劃、第8(1)每月、第10日誌表、第14比例原則均有直接原件；D仍有平等法律上有效的語義爭點。",
+        "requiredBoundaryOrSuggestion": "詳requiredChanges；保留原官方A及D原false標記，不把平等說成不適用。"
+      },
+      {
+        "id": "duty115_17",
+        "decision": "keep-true",
+        "evidenceFinding": "第4點分局每年檢討及缺額一年後一個月重劃；勤務條例第6條2000人或500戶、一村里與分合例外均直接支持。",
+        "requiredBoundaryOrSuggestion": "「定期」由第4點每年支持；「現行」範圍限已取版本。"
+      },
+      {
+        "id": "duty112_08",
+        "decision": "keep-true-after-source-label-fix",
+        "evidenceFinding": "賴副總統與萬里警衛室的歷史關係確有政府網站所載資料；113.5.20後賴任總統仍用萬里之新聞稿與現任蕭副總統頁明確阻止跨任期套用。",
+        "requiredBoundaryOrSuggestion": "必修立委動態112發表日未核的來源標題；警衛室與勤務代號映射仍以原官方歷史C給分處理。"
+      },
+      {
+        "id": "duty111_24",
+        "decision": "keep-false",
+        "evidenceFinding": "考試院公報確引第7點專業機關督察主管按旬與駐分區、機動含專案、聯合督導方式；A分局規劃權責、D越級原文與後續全文未得。",
+        "requiredBoundaryOrSuggestion": "維持false，不能因B直接引文便宣布全題或2026制度全核。"
+      },
+      {
+        "id": "duty110_06",
+        "decision": "keep-false",
+        "evidenceFinding": "第13點修正僅獎懲額度；警政署115.4大事記確有4.9/1150089842修正紀律要點。四行為規範未由第13點補齊。",
+        "requiredBoundaryOrSuggestion": "維持false，附件命名discipline115不能代證完整115行為規範。"
+      },
+      {
+        "id": "duty111_22",
+        "decision": "keep-false",
+        "evidenceFinding": "官方學報第7頁支持我國集中散在併用，以散在為主、集中為輔；不足以證明英國、新加坡、日本完整比較組合。",
+        "requiredBoundaryOrSuggestion": "維持false，尤其不可由D答案倒推英國必然集中。"
+      },
+      {
+        "id": "duty114_07",
+        "decision": "keep-false",
+        "evidenceFinding": "e化SOP與內政部問答可補C舊三四聯版本問題，但不載A/B完整複查編組與D督察時效；全國第8點113.7.3全文缺。",
+        "requiredBoundaryOrSuggestion": "維持false，官方最終B或C均給分必須保留。"
+      }
+    ],
+    "retrievalLocalRevalidation": [
+      {
+        "key": "moi-form-date",
+        "originalRetrievedAt": "2026-12-04T03:09:39.739299+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b9-moi-form-date",
+        "textPath": "/tmp/police-finish50-duty-b9-moi-form-date.txt",
+        "actualBytes": 140854,
+        "actualSha256": "e58c5ebb53c054258c03ec3c7d82e044b4062c059b8cd8c534d77ec1ab38cca7",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "wanli-court",
+        "originalRetrievedAt": "2026-12-04T03:09:39.739638+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b9-wanli-court",
+        "textPath": "/tmp/police-finish50-duty-b9-wanli-court.txt",
+        "actualBytes": 56044,
+        "actualSha256": "dbfd2f4472b875c5c17c50687ff48b7712fb4af7d7a07acb9d2017f2c1717a1b",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "vice-president",
+        "originalRetrievedAt": "2026-12-04T03:09:39.739982+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b9-vice-president",
+        "textPath": "/tmp/police-finish50-duty-b9-vice-president.txt",
+        "actualBytes": 162931,
+        "actualSha256": "8f2b145af2a86db1533d61dd90a6d8fb16be444de4aafaf522f08be858630781",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "tpa-theory",
+        "originalRetrievedAt": "2026-12-04T03:09:39.741292+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b9-tpa-theory",
+        "textPath": "/tmp/police-finish50-duty-b9-tpa-theory.txt",
+        "actualBytes": 1380109,
+        "actualSha256": "52dd6eadcd3c8f91c3adf7e4a07fde6812076e5f7b4bf90c8c4719b294319807",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "sex-old112",
+        "originalRetrievedAt": "2026-12-04T03:06:23.899914+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b4-sex-old112",
+        "textPath": "/tmp/police-finish50-duty-b4-sex-old112.txt",
+        "actualBytes": 50069,
+        "actualSha256": "84300c3471ccd80e085e938918aa2b7f6ead1042967f67e7842794e4b9bfe9c6",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "sex-current",
+        "originalRetrievedAt": "2026-12-04T03:05:09.146232+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b2-sex-current",
+        "textPath": "/tmp/police-finish50-duty-b2-sex-current.txt",
+        "actualBytes": 60092,
+        "actualSha256": "2ec2d0f84c5d9a5dac6e3786b5153b8d51b542e742984d865527a98ba2bad6ec",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "sex-history",
+        "originalRetrievedAt": "2026-12-04T03:05:09.146584+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b2-sex-history",
+        "textPath": "/tmp/police-finish50-duty-b2-sex-history.txt",
+        "actualBytes": 41424,
+        "actualSha256": "511045c2204e6f1eaa09af419acfc258f4a08de9bf704c3e6f741c7f227e4bca",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "discipline115",
+        "originalRetrievedAt": "2026-12-04T03:05:09.147101+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b2-discipline115",
+        "textPath": "/tmp/police-finish50-duty-b2-discipline115.txt",
+        "actualBytes": 236725,
+        "actualSha256": "9a21fe3545c4b02bcaab20d42a1f98515462bab4d7f43d5a8a8d8476a0a27d0b",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "npa-events11504",
+        "originalRetrievedAt": "2026-12-04T03:05:09.763601+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b2-npa-events11504",
+        "textPath": "/tmp/police-finish50-duty-b2-npa-events11504.txt",
+        "actualBytes": 283672,
+        "actualSha256": "7da3f793e91805fcc3763384d82e8e6efe9d865ac9469bc4c18eb09ab98a3f30",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "report-ly110",
+        "originalRetrievedAt": "2026-12-04T03:08:47.131439+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b8-report-ly110",
+        "textPath": "/tmp/police-finish50-duty-b8-report-ly110.txt",
+        "actualBytes": 81653,
+        "actualSha256": "2e1c96b4c92ba3827dee0934cafe3ced5f41d58bb4c7d9f70823336956160565",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "inspect-exam",
+        "originalRetrievedAt": "2026-12-04T03:08:47.131689+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b8-inspect-exam",
+        "textPath": "/tmp/police-finish50-duty-b8-inspect-exam.txt",
+        "actualBytes": 3184934,
+        "actualSha256": "aac756970c36f39048d45e644e8997eefcbeec10ffe2b1b0fee6da4e7b979619",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "ep-0",
+        "originalRetrievedAt": "2026-12-04T03:07:58.702500+00:00",
+        "rawPath": "/tmp/police-finish50-duty-b7-ep-0",
+        "textPath": "/tmp/police-finish50-duty-b7-ep-0.txt",
+        "actualBytes": 206576,
+        "actualSha256": "12a64cbfe26ff291637f7b13a130023c137d303351a6055b59c131f3ae34a197",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "tpa-visit1111214-attachment1",
+        "originalRetrievedAt": "2026-12-04T03:06:20.435142+00:00",
+        "rawPath": "/tmp/police-finish50-primary-tpa-visit1111214-attachment1",
+        "textPath": "/tmp/police-finish50-primary-tpa-visit1111214-attachment1.txt",
+        "actualBytes": 70099,
+        "actualSha256": "919eabff4dde199c15717ed1a3bc74f77628875a3eb63dbc37446a8901efb42f",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "tpa-visit1111214-attachment2",
+        "originalRetrievedAt": "2026-12-04T03:06:20.435519+00:00",
+        "rawPath": "/tmp/police-finish50-primary-tpa-visit1111214-attachment2",
+        "textPath": "/tmp/police-finish50-primary-tpa-visit1111214-attachment2.txt",
+        "actualBytes": 348846,
+        "actualSha256": "7baec53391e8ef93a0c0ac5de407361ec6e889998c647a622c507ed587465595",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "tpa-visit1120424-attachment1",
+        "originalRetrievedAt": "2026-12-04T03:06:20.435802+00:00",
+        "rawPath": "/tmp/police-finish50-primary-tpa-visit1120424-attachment1",
+        "textPath": "/tmp/police-finish50-primary-tpa-visit1120424-attachment1.txt",
+        "actualBytes": 111852,
+        "actualSha256": "111ff6fbedaeb9cb5f43bcf3298610f0bd4924a5cad289fb8b43a005fa3d95c1",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "tpa-visit1120925-attachment1",
+        "originalRetrievedAt": "2026-12-04T03:06:20.435971+00:00",
+        "rawPath": "/tmp/police-finish50-primary-tpa-visit1120925-attachment1",
+        "textPath": "/tmp/police-finish50-primary-tpa-visit1120925-attachment1.txt",
+        "actualBytes": 85134,
+        "actualSha256": "33e92106d1f2c02f10e1119217521348b3278818e8a76dd4d08675a50d7fd76e",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "powers",
+        "originalRetrievedAt": "2026-12-04T03:02:59.581222+00:00",
+        "rawPath": "/tmp/police-finish50-root-powers",
+        "textPath": "/tmp/police-finish50-root-powers.txt",
+        "actualBytes": 67767,
+        "actualSha256": "4cf966af4600242d534ab26260de2809a4824898f340a3ab28c6c9bbfce16170",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "duty",
+        "originalRetrievedAt": "2026-12-04T03:02:59.581979+00:00",
+        "rawPath": "/tmp/police-finish50-root-duty",
+        "textPath": "/tmp/police-finish50-root-duty.txt",
+        "actualBytes": 59548,
+        "actualSha256": "fb2033af2289636fe154ac54be0b5b8dde8d305c3843da6634925560839e9c41",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "procedure",
+        "originalRetrievedAt": "2026-12-04T03:03:05.489771+00:00",
+        "rawPath": "/tmp/police-finish50-root-procedure",
+        "textPath": "/tmp/police-finish50-root-procedure.txt",
+        "actualBytes": 150540,
+        "actualSha256": "eb178b686d3947f751e09a5a1210c08f512044be3b2744e45bf5c6ec9faac018",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "wanli-ly112",
+        "originalRetrievedAt": "2026-11-27T04:05:54.327821+00:00",
+        "rawPath": "/tmp/police-next60-duty-a4-wanli-ly112",
+        "textPath": "/tmp/police-next60-duty-a4-wanli-ly112.txt",
+        "actualBytes": 34707,
+        "actualSha256": "4242598353e5656c96d9e7652c7487e069fc0b3009b33abc08762d1816dd1894",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "report-form110",
+        "originalRetrievedAt": "2026-11-27T04:06:24.607786+00:00",
+        "rawPath": "/tmp/police-next60-duty-a5-report-form110",
+        "textPath": "/tmp/police-next60-duty-a5-report-form110.txt",
+        "actualBytes": 352450,
+        "actualSha256": "72f0a4f14a7cf8d253c76f27e1ce9ea3cd04d19a8c0dd793e5f7443f21f18f90",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      },
+      {
+        "key": "discipline-summary",
+        "originalRetrievedAt": "2026-11-27T04:06:26.356124+00:00",
+        "rawPath": "/tmp/police-next60-duty-a5-discipline-summary",
+        "textPath": "/tmp/police-next60-duty-a5-discipline-summary.txt",
+        "actualBytes": 236725,
+        "actualSha256": "9a21fe3545c4b02bcaab20d42a1f98515462bab4d7f43d5a8a8d8476a0a27d0b",
+        "matchesStoredBytes": true,
+        "matchesStoredHash": true,
+        "textPresent": true
+      }
+    ],
+    "doNotChange": [
+      "原題stem",
+      "原四選項text",
+      "原trueStatement",
+      "官方初始答案",
+      "官方最終答案",
+      "官方特殊給分",
+      "各筆既存retrievedAt"
+    ],
+    "notes": [
+      "retrievals確為22筆；discipline115與discipline-summary同一URL同hash，故21個不同URL。早先短訊稱21 retrievals為計數口誤，以本檔22為準。",
+      "無僅憑標準答案反推所有選項已核的新增硬錯。原4題false都仍有關鍵法源／條點缺口，不能升true。"
+    ]
+  },
+  "independentlyReviewedSelectedQuestions": [
+    "duty110_15",
+    "duty111_11",
+    "duty111_12",
+    "duty113_03",
+    "duty114_13",
+    "duty114_17",
+    "duty114_22",
+    "duty115_17",
+    "duty112_08"
+  ],
+  "appliedCorrections": {
+    "checkedAt": "2026-12-06",
+    "applied": [
+      "duty112_08政府網站委員動態發表日期未核，不再標112年發布或機關正式認定",
+      "duty114_22保留原文比對與實質法律兩層說明，平等不排除比例；已核來源而不宣稱唯一答案無爭議",
+      "investigation112_28沿用官方原卷僅證歷史命題；新版ETSI另存技術來源，未放寬法規事件白名單。",
+      "根代理實讀ETSI封面/頁首為2026-08；歷史CR列2026-07，已修正兩個月份角色，不把修訂紀錄月當版月。",
+      "law114-inner-13改用檢察機關官網刊載之作者論文，不把學理當法院判決，也不以錯誤地檢署地名增添權威。",
+      "原始擷取紀錄缺退出碼的兩筆保留原樣，HTTP200且本地SHA/bytes重驗，不補造exitCode。"
+    ],
+    "preservedOriginalGrading": true,
+    "unresolvedOriginalFalseItemsRetained": [
+      "duty111_24",
+      "duty110_06",
+      "duty111_22",
+      "duty114_07"
+    ]
+  },
+  "rootReviewedQuestions": [
+    "duty110_15",
+    "duty111_11",
+    "duty111_12",
+    "duty113_03",
+    "duty114_13",
+    "duty114_17",
+    "duty114_22",
+    "duty115_17",
+    "duty112_08",
+    "duty113_04",
+    "duty110_25",
+    "investigation110_08",
+    "investigation110_11",
+    "investigation110_18",
+    "investigation110_26",
+    "investigation112_04",
+    "investigation112_20",
+    "investigation112_24",
+    "investigation114_05",
+    "investigation115_02",
+    "investigation115_17",
+    "investigation115_18",
+    "investigation112_28",
+    "investigation112_31",
+    "investigation111_06",
+    "investigation114_07",
+    "investigation115_07",
+    "investigation115_10",
+    "investigation115_12",
+    "investigation112_33",
+    "investigation114_09",
+    "investigation114_10",
+    "investigation115_45",
+    "investigation113_33",
+    "law112-inner-21",
+    "law112-outer-20",
+    "law113-inner-19",
+    "law114-inner-13",
+    "scene110-02",
+    "scene110-07",
+    "scene110-17",
+    "scene110-20",
+    "scene111-01",
+    "scene112-01",
+    "scene112-05",
+    "scene113-03",
+    "scene114-06",
+    "scene115-02",
+    "scene115-15",
+    "scene115-18"
+  ],
+  "invariants": {
+    "supplementedQuestions": 50,
+    "verifiedQuestions": 22,
+    "retainedReview": 28,
+    "reviewedOptions": 200,
+    "verifiedEssays": 0,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 57,
+    "preservedProductionEvents": 60,
+    "unselectedRawObjectsUnchanged": true,
+    "originalScoringAndAllocationUnchanged": true,
+    "sourceAndProductionHistoryConverge": true,
+    "counts": {
+      "questionsNotVerified": 93,
+      "essaysNotVerified": 20,
+      "reviewFilter": 94
+    },
+    "learningDataWrites": 0
+  },
+  "learningDataWrites": 0
+}

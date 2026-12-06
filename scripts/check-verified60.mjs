@@ -6,16 +6,18 @@ import {applyLegalEvents,validateLegalEvent} from '../lib/legal-updates.ts';
 import {needsLegalReview} from '../lib/study-priorities.ts';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'));
+const finishEvidence=read('../docs/legal-evidence-2026-12-06-finish50.json');
+const finishPrevious=new Map(finishEvidence.previousQuestionSnapshots.map(q=>[q.id,q]));
 // Preserve the actual earlier source snapshot for historical cohort assertions.
 const essayEvidence=read('../docs/legal-evidence-2026-12-02-essay5.json');
 const previousEssays=new Map(essayEvidence.previousEssaySnapshots.map(e=>[e.id,e]));
 const evidence=read('../docs/legal-evidence-2026-11-26-verify60.json');
-const events=read('../lib/curated-updates.json').filter(e=>!e.eventId.startsWith('legal-review-20261129-next60-')&&!essayEvidence.eventIds.includes(e.eventId));
+const events=read('../lib/curated-updates.json').filter(e=>!e.eventId.startsWith('legal-review-20261129-next60-')&&!essayEvidence.eventIds.includes(e.eventId)&&!finishEvidence.eventIds.includes(e.eventId));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
 const nextEvidence=read('../docs/legal-evidence-2026-11-29-next60.json');
 const previousQuestions=new Map(nextEvidence.previousQuestionSnapshots.map(q=>[q.id,q]));
-const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)].map(q=>previousQuestions.get(q.id)??q),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)].map(e=>previousEssays.get(e.id)??e),laws:LAWS};
+const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)].map(q=>previousQuestions.get(q.id)??finishPrevious.get(q.id)??q),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)].map(e=>previousEssays.get(e.id)??e),laws:LAWS};
 const result=applyLegalEvents(raw.questions,raw.essays,events,raw.laws);
 const allIds=new Set([...raw.questions,...raw.essays,...raw.laws].map(q=>q.id));
 const canonical=value=>JSON.stringify(value,(_key,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);

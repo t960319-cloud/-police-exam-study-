@@ -153,26 +153,26 @@
       "options": [
         {
           "text": "奉命以警備車解送人犯乙，由你單警開車載送乙，警員甲騎警用機車在後戒護",
-          "explanation": "A牽涉解送至少人數及同車戒護分工。第11條的備勤定義無法證明單警開車、另一人騎車跟隨即可符合完整解送規範。",
-          "correction": "依有效解送規定配置隨車戒護；不得以後方機車在場等同車內戒護。",
+          "explanation": "A把另一人安排騎車在後，不能確保警備車內對人犯持續戒護。新核第8點要求緊急案件原則雙警及防護配裝，該最低組合也不等於任意解送分工均合格。",
+          "correction": "奉派解送須依人犯解送與車輛安全專門規定配置隨車戒護；不能用一人開車、另一車跟隨替代實際戒護需求。",
           "trueStatement": false
         },
         {
           "text": "排解糾紛應由值班處理，你和警員甲毋須介入",
-          "explanation": "B排解糾紛不能一律交值班。第11條第5款值班以通訊聯絡、傳令及受理報告為主，第6款備勤則供突發事件機動使用及臨時派遣。",
-          "correction": "由值班受理、通報並依指揮派遣適當警力處理。",
+          "explanation": "勤務條例第11條以值班通訊聯絡、受理與傳令為主，備勤用於突發事件與臨時派遣；新核第8點又明列處理糾紛緊急案件的人力與裝備，不能一概推給值班。",
+          "correction": "由值班受理通報並依指揮派遣適當人員；備勤受派後應按糾紛或事故性質攜行必要裝備及防護。",
           "trueStatement": false
         },
         {
           "text": "保持機動，未奉派執勤時，應精神抖擻端坐備勤區，依規定不得整理文書簿冊",
-          "explanation": "C的不得整理文書及必須端坐，並非第11條第6款所定備勤內容；關鍵是機構內整裝待命、保持可立即機動。",
-          "correction": "在不影響整裝待命及受派能力前提下，依機關作業規定辦理。",
+          "explanation": "備勤定義是機構內整裝待命，重點在機動能力與受派準備；法律及新裝備規定均沒有題述一律精神抖擻端坐、不得整理簿冊的具體命令。",
+          "correction": "在不妨礙整裝待命及立即受派的前提，依機關有效作業規定辦理文書，不把保持機動誤解為固定坐姿。",
           "trueStatement": false
         },
         {
           "text": "以不配帶槍彈為原則，但突發事故受命機動出勤或臨時勤務之派遣，則依所服勤務性質配帶",
-          "explanation": "D是原官方正答，但第23條僅規定裝備按需要配備及由警政署訂標準；現有巡簽SOP明指112.12.15專門裝備函，尚不能據此證實所有備勤不配槍原則及每種例外。",
-          "correction": "保留原題D，實勤按勤務性質及有效裝備、領槍規定，不概括套用不配槍。",
+          "explanation": "第7點現行明定主管長官依勤務性質、地點與實際需要律定警力及裝備，突發事件或臨時勤務再依擔服項目攜行；原題的不配槍原則不能取代這份已113.1.1施行的原文。",
+          "correction": "保留原官方D作歷史給分；現行作答改述按第7點主管律定，出勤按任務攜裝，勿稱所有備勤必須或必定不得配槍。",
           "trueStatement": true
         }
       ],
@@ -180,20 +180,28 @@
       "lawIds": [],
       "difficulty": "進階",
       "target": "正確",
-      "verified": false,
+      "verified": true,
       "origin": "113年內軌四等｜警察情境實務概要｜第3題",
       "paperYear": 113,
       "paperTrack": "內軌",
       "paperNumber": 3,
       "answerStatus": "官方原卷及當年度答案已核；官方目錄未列本科更正",
       "amendment": {
-        "status": "review",
-        "law": "全國法規資料庫・警察勤務條例第11、17、21、22、23條；內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
-        "checkedAt": "2026-11-29",
-        "note": "新增警察勤務條例第11條第6款及第23條，直接校正備勤定義與裝備授權層級；113.4.26巡簽完整SOP第5點又明引112.12.15應勤裝備函，可確認裝備另有專門規範，但不能倒推其未取得全文內容。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "oldRule": "備勤配槍及解送戒護細節須核當日有效攜行與解送SOP；不能由原題直接推論現行一切備勤均不配槍。 原卷及當年度官方答案已核；現行完整作業規定仍須以最新原件確認。",
-        "newRule": "備勤應能受派出勤，不能僵化為只能端坐；槍彈攜行須按當日勤務及有效專門規定。",
+        "status": "changed",
+        "law": "考選部・113年四等警察情境實務概要原卷；考選部・113年本科標準答案（目錄未另列更正）；全國法規資料庫・警察勤務條例第11、17、21、22、23條；內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）；警察機關執行勤務之警力數編配及應勤裝備攜行規定全文10點（113.1.1生效）；警專轉載警政署112.12.15裝備規定及113.1.1生效公告；警政署113.7.3執行巡邏勤務中盤查盤檢人車作業程序全文7頁",
+        "checkedAt": "2026-12-06",
+        "note": "2026-12-06（Asia/Taipei）核讀。新增完整裝備規定第7、8點及113.1.1生效公告。第7點已依勤務性質、服勤地點及需要由主管長官律定備勤警力及裝備，未明文保留題述一律不配槍原則；第8點緊急糾紛另有配裝。此處保留歷史D給分，現行另作說明。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已核限於所列法源、技術或指定適用版本，不表示原題無缺漏或官方答案唯一。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "新增警察勤務條例第11條第6款及第23條，直接校正備勤定義與裝備授權層級；113.4.26巡簽完整SOP第5點又明引112.12.15應勤裝備函，可確認裝備另有專門規範，但不能倒推其未取得全文內容。 本輪保留原題、四個選項原文、trueStatement及當年度官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "備勤重點是可機動受派；裝備由主管依需要律定，出勤再依任務類別配置，不能套固定不配槍。",
         "sources": [
+          {
+            "title": "考選部・113年四等警察情境實務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0905&q=1"
+          },
+          {
+            "title": "考選部・113年本科標準答案（目錄未另列更正）",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0905&q=1"
+          },
           {
             "title": "全國法規資料庫・警察勤務條例第11、17、21、22、23條",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
@@ -201,10 +209,23 @@
           {
             "title": "內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
             "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+          },
+          {
+            "title": "警察機關執行勤務之警力數編配及應勤裝備攜行規定全文10點（113.1.1生效）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+          },
+          {
+            "title": "警專轉載警政署112.12.15裝備規定及113.1.1生效公告",
+            "url": "https://admin.tpa.edu.tw/p/405-1015-8349%2Cc967.php?Lang=zh-tw"
+          },
+          {
+            "title": "警政署113.7.3執行巡邏勤務中盤查盤檢人車作業程序全文7頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRWNDVENab2hYY1l4cTJia2g2c0svemtlTnBjSWFCSUwwb2c2a2RnNmFabmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnE3UXc4OXFyOE0rYjRJRFRZbW1yRWt1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
           }
-        ]
+        ],
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "備勤應能受派出勤，不能僵化為只能端坐；槍彈攜行須按當日勤務及有效專門規定。",
+      "takeaway": "備勤重點是可機動受派；裝備由主管依需要律定，出勤再依任務類別配置，不能套固定不配槍。",
       "sources": [
         {
           "title": "考選部・113年四等警察情境實務概要原卷",
@@ -221,9 +242,21 @@
         {
           "title": "內政部警政署・執行巡邏簽章作業程序（113.4.26修正；完整2頁）",
           "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+        },
+        {
+          "title": "警察機關執行勤務之警力數編配及應勤裝備攜行規定全文10點（113.1.1生效）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+        },
+        {
+          "title": "警專轉載警政署112.12.15裝備規定及113.1.1生效公告",
+          "url": "https://admin.tpa.edu.tw/p/405-1015-8349%2Cc967.php?Lang=zh-tw"
+        },
+        {
+          "title": "警政署113.7.3執行巡邏勤務中盤查盤檢人車作業程序全文7頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMRWNDVENab2hYY1l4cTJia2g2c0svemtlTnBjSWFCSUwwb2c2a2RnNmFabmJUWGR0Y3hweXB5K1Y2NDdBWDZRdXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VXBRQ0wwdkl1YTZ2WGVhL0lMMmQ4bi9SYmZFSytCQUZCeVlWU3RaNzM0Q3IwSmJlU3g3cGkrVkVMbGUrdUNDWU10ZnhFM3ljZlE3SmFpTDZ4TUtkNWx5cXY4WlVYY1R4Y0wxS1JIWEt5YUJYdE1PZDBHQmlnSWNLVGRoRk40SUZhVnBqdCtjbkpsbGtUNTY1eHlHbkFIYWVRcExWaUhNZUhqYTlYRUtvVTB5UW9vRU5rejJnMkZxT0JHVlkwbkcwTVNHRGdYMVU3UzZ0RVk3WU1RemY0cG96QmNWaU14QkpBdEFqMUgwTzEwNXlScWVLMmpVUDNFNDlYSjZMb0JrcXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnE3UXc4OXFyOE0rYjRJRFRZbW1yRWt1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
         }
       ],
-      "currentAnswer": "原官方答案D保留。備勤的法定內容是機構內整裝待命供機動使用；配槍與解送細節仍依專門有效規定。"
+      "currentAnswer": "保留113官方D；現行不能只背「備勤原則不配槍」，應按第7點由主管長官律定，受派出勤依所服勤務攜裝。A至C亦不能當現行適當作法。"
     },
     {
       "id": "scene113-04",
