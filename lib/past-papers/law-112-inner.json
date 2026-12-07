@@ -1734,8 +1734,8 @@
         },
         {
           "text": "受查訪之治安顧慮人口，縱經警察人員考試錄取，經查核後仍不得任用",
-          "explanation": "人事條例第10條之1將曾列警職法第15條特定治安顧慮人口列為不得任用事由；考試錄取與警察機關任用資格查核，是不同階段的法律問題。",
-          "correction": "須確認確有法定不得任用事實及合法列管資料，並依資格查核程序處理，不能只憑未查證名單排除任用。",
+          "explanation": "人事條例第10條之1第一項第三款使用「曾列」治安顧慮人口的文字；內政部102年解釋令並就毒品戒治明認包括觀察勒戒及強制戒治，並非只有考試錄取後仍在三年查訪期才審查。",
+          "correction": "應核實是否確有法定曾列管事實與適用資格，不能把目前查訪期滿誤當任用限制當然消失，也不得只憑未查證名單拒絕任用。",
           "trueStatement": true
         }
       ],
@@ -1751,10 +1751,10 @@
       "answerStatus": "官方Q原卷及S答案已核；官方目錄未列本科M更正。",
       "amendment": {
         "status": "review",
-        "law": "考選部112年四等內軌警察法規原卷；考選部當年度初始標準答案；警察職權行使法；治安顧慮人口查訪辦法第2至9條；警察人員人事條例第6、10條之1；森林法第50、52條；最高法院93年度台上字第860號刑事判決全文；內政部常見問答：治安顧慮人口資料不得任意提供里長；警察職權行使法第14、15、17條・查訪、到場及資料利用；內政部FAQ第679題・不得任意提供治安顧慮人口資料給里長；警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）；警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
-        "checkedAt": "2026-12-06",
-        "note": "2026-12-06（Asia/Taipei）核讀。新增核對全國訪查作業規定第11、14、18點：進入住居須同意引導，拒訪可側訪但應受目的及個資限制。這份警勤區通則不是治安顧慮人口專門作業規定，不能將其冒充禁止所有中性轉達的直接原文。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "oldRule": "2026-11-29（Asia/Taipei）核讀。追加實讀內政部FAQ第679題及警職法第14、15、17條，將「提供治安顧慮人口資料給里長」與「受訪人不在家時轉達聯繫」分開。第14條通知到場須有防止具體危害等法定事由，不能從第15條定期查訪自動導出到場義務。查訪作業規定完整現行本仍缺，整題保留待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "law": "考選部112年四等內軌警察法規原卷；考選部當年度初始標準答案；警察職權行使法；治安顧慮人口查訪辦法第2至9條；警察人員人事條例第6、10條之1；森林法第50、52條；最高法院93年度台上字第860號刑事判決全文；內政部常見問答：治安顧慮人口資料不得任意提供里長；警察職權行使法第14、15、17條・查訪、到場及資料利用；內政部FAQ第679題・不得任意提供治安顧慮人口資料給里長；警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）；警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表；內政部102.4.24台內警字10208715663號令・治安顧慮人口不得任用範圍",
+        "checkedAt": "2026-12-07",
+        "note": "2026-12-07（Asia/Taipei）核讀。新增實讀內政部102.4.24台內警字10208715663號解釋令，明確說明受毒品戒治人包括觀察勒戒及強制戒治，並援引曾列治安顧慮人口的不得任用事由；這只補D的身分查核，不證成C禁止所有中性轉達。 保留原題、四選項文字、真偽標記及當年度最終官方給分；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "2026-12-06（Asia/Taipei）核讀。新增核對全國訪查作業規定第11、14、18點：進入住居須同意引導，拒訪可側訪但應受目的及個資限制。這份警勤區通則不是治安顧慮人口專門作業規定，不能將其冒充禁止所有中性轉達的直接原文。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
         "newRule": "拒訪時可依法側訪，不代表可把受訪人的前科、列管身分或查訪紀錄透露鄰居。",
         "sources": [
           {
@@ -1804,6 +1804,10 @@
           {
             "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
             "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+          },
+          {
+            "title": "內政部102.4.24台內警字10208715663號令・治安顧慮人口不得任用範圍",
+            "url": "https://glrs.moi.gov.tw/LawContent.aspx?id=GL000504"
           }
         ],
         "effectiveStatus": "mixed"
@@ -1858,6 +1862,10 @@
         {
           "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
           "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+        },
+        {
+          "title": "內政部102.4.24台內警字10208715663號令・治安顧慮人口不得任用範圍",
+          "url": "https://glrs.moi.gov.tw/LawContent.aspx?id=GL000504"
         }
       ],
       "currentAnswer": "保留官方C。透露前科或列管身分的鄰居轉達會侵害名譽與個資；未透露身分的單純聯繫是否一律禁止，仍欠專門內規，維持待核。"

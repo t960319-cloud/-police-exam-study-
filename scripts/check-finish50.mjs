@@ -1,3 +1,4 @@
+import {questionsBeforeCompleteReview} from './legal-review-history.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -11,7 +12,7 @@ const evidence=read('../docs/legal-evidence-2026-12-06-finish50.json');
 const events=read('../lib/curated-updates.json').filter(e=>e.checkedAt<='2026-12-06');
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
-const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)],essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
+const raw={questions:questionsBeforeCompleteReview([...QUESTIONS,...papers.flatMap(p=>p.questions)]),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
 const canonical=value=>JSON.stringify(value,(_key,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 const hash=value=>createHash('sha256').update(canonical(value)).digest('hex');
 const omit=(obj,keys)=>Object.fromEntries(Object.entries(obj).filter(([key])=>!keys.includes(key)));

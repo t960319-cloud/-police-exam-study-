@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-07",
+  "scope": "全93題由四個有界研究分組逐項核讀，整合時逐題核查新增貢獻與版本、來源及給分界線；不將本整合稱為另一輪獨立雙盲審核。",
+  "researchCoverage": {
+    "duty": 30,
+    "lawAndScenario": 19,
+    "forensics": 20,
+    "investigation": 24
+  },
+  "rootEditorialReview": {
+    "reviewedQuestions": 93,
+    "substantiveCandidates": 33,
+    "appliedCorrections": [
+      {
+        "targetId": "duty115_25",
+        "decision": "維持整題待核；CPU109歷史清單早於已知112.6.19新SOP，沒有以舊清單證成115題指定版本。歷史分類新增補核保留。"
+      },
+      {
+        "targetId": "law115-inner-11",
+        "decision": "依現行第6條直接核機關類型核心；狀態none及mixed，原題100公尺過度概括、實際公告與許可例外明示另核，不假稱三機關公告已得。"
+      },
+      {
+        "targetId": "investigation115_11",
+        "decision": "題目僅問距離，官方直接資料160公里足核半徑與直徑4項比較；不把完整計畫其餘未問題目一併聲稱已核。"
+      },
+      {
+        "targetId": "law113-inner-19",
+        "decision": "將解說與原已存在的最終B或C均給分同步，原始及最終評分欄位保持。"
+      },
+      {
+        "targetId": "scene114-03",
+        "decision": "只刪一個已證明題旨不符的臨檢FAQ誤引，其餘來源與歷史事件保持。"
+      },
+      {
+        "targetId": "all-updated",
+        "decision": "本輪新貢獻與既有成功存本重用分開記；校正新取得措辭，讀者詳解採中文狀態說明。"
+      }
+    ]
+  },
+  "invariants": {
+    "supplementedQuestions": 33,
+    "verifiedQuestions": 2,
+    "retainedReview": 91,
+    "updatedOptions": 132,
+    "reviewedQuestions": 93,
+    "reviewedOptions": 372,
+    "unchangedAfterReview": 60,
+    "verifiedEssays": 0,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 60,
+    "preservedProductionEvents": 63,
+    "unselectedRawObjectsUnchanged": true,
+    "originalScoringAndAllocationUnchanged": true,
+    "sourceAndProductionHistoryConverge": true,
+    "counts": {
+      "questionsNotVerified": 91,
+      "essaysNotVerified": 20,
+      "reviewFilter": 92
+    },
+    "learningDataWrites": 0
+  },
+  "learningDataWrites": 0
+}

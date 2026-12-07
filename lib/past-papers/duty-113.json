@@ -1535,26 +1535,26 @@
       "options": [
         {
           "text": "直轄市警察分局警備隊負責執行第二層巡邏網，應配合分駐（派出）所轄區實施點線巡邏或集 中機動派遣",
-          "explanation": "原題將不同層巡邏的規劃方式混寫；不能僅以配合派出所點線巡邏概括第二層任務。",
-          "correction": "依第一、二、三層巡邏網各自的範圍、任務與管制分工確認。",
+          "explanation": "A在當年非正解，但不能將所有文字一概判錯。臺北細則17條把分局警備隊列第二層、18條列組合警力車巡並由分局統規劃，顯示層級、編組及規劃方式應拆開逐句核。",
+          "correction": "保留原給分；A真正不符全國手冊的位置仍待原件，不把地方條文相符的第二層層級也說成錯誤。",
           "trueStatement": false
         },
         {
           "text": "派出所執行第一層巡邏勤務員警於任務目標區實施小區域步巡時，通常以每秒走 1.5 步至 2 步 為原則",
-          "explanation": "本題所據步巡規範以每秒1.5至2步為通常速度，供警戒觀察與移動兼顧。",
-          "correction": "當年答案無須修正；具體安全情況可調整。",
+          "explanation": "B是113官方答案，每秒1.5至2步屬該題步巡教材數值。臺北第19條只規定含守望時間步行二小時往復一週，未規定每秒步數，不能用巡線總長規則證明步頻。",
+          "correction": "原B保留；具體步速須配合觀察與安全，學習時分清楚每秒步數、勤務時段及巡線往復尺度。",
           "trueStatement": true
         },
         {
           "text": "直轄市警察局之第三層巡邏網係由交通警察大隊負責，應依地區特性及治安、交通事故資料分 析，劃分巡邏區，並配合分駐（派出）所轄區規劃巡邏網，選定巡邏要點",
-          "explanation": "第三層巡邏網不是只由交通警察大隊負責。",
-          "correction": "應依警察局各專業大隊、隊及治安交通任務整體規劃。",
+          "explanation": "C把第三層全歸交通警察大隊過窄。臺北第17條第3款是本局各警察大隊、隊，第18條第3項另由各隊協調局勤指中心規劃，可直接顯示交通大隊非唯一參與者。",
+          "correction": "依適用地區確認局各專業大隊、隊之巡邏任務與管制；不要把第三層誤成交通警察大隊的專屬勤務。",
           "trueStatement": false
         },
         {
           "text": "巡邏員警出勤時應向勤務指揮中心試通無線電，並向該中心報告「出網」列管，巡邏途中約每 20 分鐘定時報告一次，收勤時應報告經允許後始可關閉電台收勤，並將巡邏車開回駐地停放， 結束巡邏勤務",
-          "explanation": "原題把開始巡邏與收勤的無線電報告用語混淆，不能將「出網」作開始巡邏列管。",
-          "correction": "依規定報告入網、巡邏狀態及收勤，不混用出網時點。",
+          "explanation": "D將出勤報告入網寫成出網，又先關台才返駐地，兩處都與原題脈絡衝突。每20分鐘的頻率尚無本輪完整全國原件，不因同項其他錯字而假稱該數字已核。",
+          "correction": "分別核出勤口令、途中定報與返駐離網三時點；原題保留D非正確項，精確定報頻率仍待巡邏手冊。",
           "trueStatement": false
         }
       ],
@@ -1570,10 +1570,28 @@
       "answerStatus": "官方最終答案已核",
       "amendment": {
         "status": "review",
-        "note": "保留113官方答案B；巡邏網分工、無線電報告術語及步巡規定屬行政SOP，完整最新版仍待核，不能任意套用舊題所有數值。",
-        "sources": []
+        "law": "考選部・113年警勤原卷；考選部・113年標準答案；臺北市政府警察局勤務實施細則（110.2.9訂定）",
+        "checkedAt": "2026-12-07",
+        "note": "本輪使用既存成功存本的實質補充：以完整地方細則重整A的過度概括判錯，並以第17、18條明確支持C並非交通大隊專屬，另分離步頻與巡線尺度。 全國巡邏手冊完整現行原件尚缺，A精確錯誤及B步頻、D定報頻率未真閉。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "保留113官方答案B；巡邏網分工、無線電報告術語及步巡規定屬行政SOP，完整最新版仍待核，不能任意套用舊題所有數值。",
+        "newRule": "巡邏層級、管制機關、步頻與巡線尺度是四個問題；一句有錯不能把其中相符部分也抹去。",
+        "sources": [
+          {
+            "title": "考選部・113年警勤原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+          },
+          {
+            "title": "考選部・113年標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+          },
+          {
+            "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          }
+        ],
+        "effectiveStatus": "unverified"
       },
-      "takeaway": "本題所據步巡規範以每秒1.5至2步為通常速度，供警戒觀察與移動兼顧。",
+      "takeaway": "巡邏層級、管制機關、步頻與巡線尺度是四個問題；一句有錯不能把其中相符部分也抹去。",
       "sources": [
         {
           "title": "考選部・113年警勤原卷",
@@ -1582,8 +1600,13 @@
         {
           "title": "考選部・113年標準答案",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
         }
-      ]
+      ],
+      "currentAnswer": "保留當年官方B。新增臺北17–19條逐句拆A、C：分局警備隊列第二層有地方明文，第三層由各大隊隊參與；步頻不能由二小時巡線尺度推算。"
     },
     {
       "id": "duty113_21",
@@ -1707,26 +1730,26 @@
       "options": [
         {
           "text": "依規定，督導所見情形，應填寫督導報告，於督導完畢一週內陳報",
-          "explanation": "本題原規定不是允許督導完畢一週後才概括陳報。",
-          "correction": "依督導報告的正式期限及流程即時辦理；完整現行時限待核。",
+          "explanation": "A的一週期限不能用另一種督導作業直接代證。1111214警勤區訪查規定第23點確有督導後七日內送達業務單位，但規範對象是該項訪查督導，非本題一般勤務督察報告。",
+          "correction": "保留原題A非正確項；一般勤務督察的正式期限待核，警勤區訪查專屬七日期限只在其適用範圍內使用。",
           "trueStatement": false
         },
         {
           "text": "勤務督導所發現之具體優缺點，應以督導通報，交予被督導單位主官（管）處理",
-          "explanation": "優缺點的具體處理不能僅用此項通報交主官方式概括代替所有規定。",
-          "correction": "依優缺點通知、報告、陳核及追蹤程序分別辦理，表單名稱待原件核對。",
+          "explanation": "B關於督導通報及交主官處理的寫法非當年正解。訪查規定第21點是業務單位即時通知相關單位、第23點是報告送業務單位，均不能反推一般督察的表單正式名稱。",
+          "correction": "區分報告陳送、具體事項通知與後續處理追蹤；沒有一般規定原文前，不擅把通知單、通報或報告互換。",
           "trueStatement": false
         },
         {
           "text": "刑事警察局由督察主管按旬實施勤務督導之規劃，將臺灣地區劃分為若干督導區，指派督察分 區專責督導包括拘留所管理之勤（業）務",
-          "explanation": "本題官方答案C，刑事警察局督導規劃依其專責分工按旬辦理並劃區督導。",
-          "correction": "當年答案無須修正；實際督導範圍及全文現行版本仍待原件核對。",
+          "explanation": "C是官方答案，由刑事警察局督察主管按旬規劃、劃區專責督導。訪查規定的分局承辦與督帶勤規劃，以及地方勤教安排，都不是刑事局專業督察週期的法源。",
+          "correction": "原C保留；主管、週期、轄區劃分及拘留所業務範圍應以同一完整版本核對，不拼貼不同規則證成。",
           "trueStatement": true
         },
         {
           "text": "警察分局依轄區單位、地區、工作等，劃分為若干督導區，派督察駐區督導，各級督察人員之 督勤次數，每月每人不得少於 6 次，每次不得少於 2 小時",
-          "explanation": "本項把查勤區、督察配置及每月次數時數概括混寫，非本題正確規範。",
-          "correction": "應依分局查勤分工與各級最低督勤次數、時數分別核對，不能逕背6次2小時。",
+          "explanation": "D的每月6次、每次2小時不能由訪查規定22點每人每月抽訪一或二警勤區推出。抽訪數量、查勤次數、每次時數各是不同計量，且特定訪查尚有偏遠或特殊治安調整。",
+          "correction": "分開核查勤人員範圍、最低次數與時數；不可把訪查抽訪數量換算為一般督勤6次2小時。",
           "trueStatement": false
         }
       ],
@@ -1742,10 +1765,28 @@
       "answerStatus": "官方最終答案已核",
       "amendment": {
         "status": "review",
-        "note": "本題官方答案C已核；督導陳報期限、用表及各級督勤頻率、時數須依完整現行規定重新查核，不將原題未選的數值反推為現行標準。",
-        "sources": []
+        "law": "考選部・113年警勤原卷；考選部・113年標準答案；警專公開・1111214警察勤務區訪查作業規定完整28點（特定督導報告七日期限）",
+        "checkedAt": "2026-12-07",
+        "note": "本輪使用既存成功存本的實質補充：新增完整訪查規定，獨立阻止七日期限與抽訪數量被錯套至一般勤務督察，補明兩種程序分流。 一般勤務督察實施規定完整最新版仍缺，四項精確規劃、表單及頻率未全面核齊。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "本題官方答案C已核；督導陳報期限、用表及各級督勤頻率、時數須依完整現行規定重新查核，不將原題未選的數值反推為現行標準。",
+        "newRule": "報告期限須先辨規則；訪查抽訪數、一般督勤次數與每次時數不可互換。",
+        "sources": [
+          {
+            "title": "考選部・113年警勤原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+          },
+          {
+            "title": "考選部・113年標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+          },
+          {
+            "title": "警專公開・1111214警察勤務區訪查作業規定完整28點（特定督導報告七日期限）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+          }
+        ],
+        "effectiveStatus": "unverified"
       },
-      "takeaway": "本題官方答案C，刑事警察局督導規劃依其專責分工按旬辦理並劃區督導。",
+      "takeaway": "報告期限須先辨規則；訪查抽訪數、一般督勤次數與每次時數不可互換。",
       "sources": [
         {
           "title": "考選部・113年警勤原卷",
@@ -1754,8 +1795,13 @@
         {
           "title": "考選部・113年標準答案",
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "警專公開・1111214警察勤務區訪查作業規定完整28點（特定督導報告七日期限）",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
         }
-      ]
+      ],
+      "currentAnswer": "保留原官方C。新以完整訪查規定第21–23點說明：同為督導的七日期限、業務單位處理及每月抽訪數量，均屬特定訪查流程，不能移作本題一般勤務督察規範。"
     },
     {
       "id": "duty113_23",

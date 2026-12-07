@@ -2967,26 +2967,26 @@
       "options": [
         {
           "text": "對於立即破獲之案件，可以不必開立三聯單",
-          "explanation": "案件立即破獲，不會使最初受理與處理的事實消失。手冊第7、8、10點仍要求受理、詳實記錄及即時處置，不能以已破案當作省略受理程序的理由。",
-          "correction": "發給何種受理證明及其例外，仍應依報案單一窗口等專門規定；本次未核齊原件，不另推定立即破案可不開證明。",
+          "explanation": "114.1.13單一窗口要點第3點第1款要求立即受理、詳實記錄，第4點第1款規定親自或電話報案依e化作業開具受（處）理案件證明單；其中沒有以已立即破獲作為一般免開證明的條件。",
+          "correction": "現行應依受理方式及e化規定開具證明；三聯單是原題歷史用語，不把新制證明單名稱倒寫成110年原文，也不因立即破案跳過受理。",
           "trueStatement": false
         },
         {
           "text": "無刑案現場致不能勘察確認所報案情是否成案，而報案人堅持索取報案三聯單時，得以書函答覆",
-          "explanation": "是否存在可勘察現場，與告訴、告發是否應受理記錄，是不同問題；手冊第8、10點仍要求記錄並處置，不能只因沒有現場就把案件視為沒有發生。",
-          "correction": "書函可用於說明處理情況，能否取代應給的受理證明須依專門規定。未核齊前，不把「報案人堅持才用書函回覆」教成既定作法。",
+          "explanation": "單一窗口第3點第1、4款與第4點第1款將受理、記錄及開具證明連結於報案事實，並非以有實體現場可勘察為限；第4點第3款也要求詢明涉及網際網路或電信通訊之相關時間地點。",
+          "correction": "不能把沒有現場直接當成不開受理證明而僅書函答覆的理由；其他方式來文另依第4點第2項掛號登記，須與親自、電話報案分開。原110特殊例外原文仍待核。",
           "trueStatement": false
         },
         {
           "text": "派出所員警負責刑案基本資料之建立及上傳，上傳後，若發現錯誤，應於 7 日內更正",
-          "explanation": "刑案資料錯誤應依權責及系統程序處理，但「7日內」是精確期限命題，必須有該系統或受理作業的直接規定支持，不能用一般報告原則推得。",
-          "correction": "本次已讀手冊沒有直接證成此七日更正期間；不自行另填其他日數，待完整單一窗口及資料維護規定補核。",
+          "explanation": "114.12.17刑案紀錄表第17點以產生表號、案件移送或收到確定管轄函文等事件分別起算120小時；第27點另按建檔前、建檔後二週內、逾二週及逾二月，區分自行、更上級或刑事局更正權責。這些不是統一7日更正。",
+          "correction": "C應分清受理資料上傳與刑案紀錄更正；二週內由原填輸機關線上更正並通報，逾二週書面說明由直接上級於二月內處理，逾二月報或層報刑事局；不得把其中任一期限倒推為110年原規格。",
           "trueStatement": false
         },
         {
           "text": "重大刑案發生或破獲逾 1 小時通報偵防中心及警政署勤務指揮中心者，為遲報",
-          "explanation": "手冊第18、19、21及288點要求刑案發生、發現及破獲按階段迅速或立即逐級通報，並將匿報、遲報、虛報連到專門紀律規定；這與本項及時通報的方向一致。",
-          "correction": "本題一小時及兩個通報單位的完整門檻，仍需讀《各級警察機關處理刑案逐級報告紀律規定》原件；保留當年D給分，不冒稱已核該精確時限。",
+          "explanation": "115手冊第18至21、288點要求立即逐級通報並區分初報、續報、結報；紀錄表第57點第3款的遲報則是未依其第17點期限填輸，與重大刑案通報偵防中心及署勤指中心是不同義務。",
+          "correction": "保留原D給分；未取得原110逐級報告規定第6點完整一小時條文前，不以120小時、普通刑案72小時或紀錄更正期限代替它，亦不宣稱D兩窗口精確門檻已齊。",
           "trueStatement": true
         }
       ],
@@ -3005,19 +3005,40 @@
       "answerStatus": "官方最終答案已核",
       "amendment": {
         "status": "review",
-        "law": "警察偵查犯罪手冊（臺灣警察專科學校公開115年版）",
-        "checkedAt": "2026-11-23",
-        "note": "已核手冊受理詳實記錄、即時處置與立即逐級報告原則；但報案證明的完整作業要點、資料錯誤更正時限及逐級報告紀律規定一小時條文，均未取得完整官方原件，不能改列全題已核。 本輪補齊A～D逐項說明，保留原題、原選項及官方初始與最終給分；補充詳解與已核範圍分開，查核日不是修法日。",
-        "oldRule": "原資料僅為官方答案對照與短考點，完整A～D逐項詳解及適用依據未齊。",
-        "newRule": "破案速度、是否已有現場與是否發證明，是不同程序問題；通報時限與資料更正期限也不可互相替代。",
+        "law": "考選部・110年官方原卷；考選部・原始標準答案；考選部・最終答案清冊；警專公開115年《警察偵查犯罪手冊》完整主文；警專公開《警察機關受理刑事案件報案單一窗口實施要點》114.1.13全文，第3至5點；警專公開《刑案紀錄表作業規定》114.12.17全文，第17至19、27、57點",
+        "checkedAt": "2026-12-07",
+        "note": "新增直接原件114.1.13單一窗口要點第3、4點及114.12.17刑案紀錄表規定第17至19、27、57點，具體區分受理證明、填輸期限、更正權責與逐級通報。現行紀錄表的遲報另指第17點，不能拿其120小時代替題D重大刑案1小時；原110逐級報告第6點完整原件仍缺。本次為解析及查核範圍補正，查核日2026-12-07（Asia/Taipei）不是修法日；原題、四個選項文字、真偽標記、官方初始及最終答案與特殊給分均保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "已核手冊受理詳實記錄、即時處置與立即逐級報告原則；但報案證明的完整作業要點、資料錯誤更正時限及逐級報告紀律規定一小時條文，均未取得完整官方原件，不能改列全題已核。 本輪補齊A～D逐項說明，保留原題、原選項及官方初始與最終給分；補充詳解與已核範圍分開，查核日不是修法日。",
+        "newRule": "受理證明、120小時領表填輸、建檔後更正及重大刑案逐級通報是不同程序，期間與起算點不可互換。",
         "sources": [
           {
-            "title": "警察偵查犯罪手冊（臺灣警察專科學校公開115年版）",
+            "title": "考選部・110年官方原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=110070&q=1&s=1405&t=Q"
+          },
+          {
+            "title": "考選部・原始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=110070&q=1&s=1405&t=S"
+          },
+          {
+            "title": "考選部・最終答案清冊",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+          },
+          {
+            "title": "警專公開115年《警察偵查犯罪手冊》完整主文",
             "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+          },
+          {
+            "title": "警專公開《警察機關受理刑事案件報案單一窗口實施要點》114.1.13全文，第3至5點",
+            "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiOVBCM01Tcno0ZE1RYnplQk5aZ3d0RU4vSmVVaDFJTUVtdXIvV1M4bmJ2cDI5a3VZQlhQVjU3REZaNzJ0VWpHQlNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkbUJCQ05oYVJnYU1rVi9KZFR3VHVqSEwwbE5pWXRmTHBoTE1yQXpMdEl0eFFCL3pKQXhOV3hTU1NvL1liQ290U2xpcVRuaVpSNzhqVEg4bzNydmJON2o0ckpVbUZ0d09RZ2JTWGdDd1lVeTNLTWo1dTVnRHJNTjh3U292NEJDTGJqTHB3VlZ0MW0zcmpmQW5DVGR4bDFZPQ==&cg=968"
+          },
+          {
+            "title": "警專公開《刑案紀錄表作業規定》114.12.17全文，第17至19、27、57點",
+            "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJieVRQaS9sVXN2Z3FjczdNRlVDUTZpei9UWEJqQ014NG1pdUlubHFlSkhNYkpIN21xT2l3c1I2bEt0RVB4NzFDZ1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QUpQaUlmTmpYR2xEV3kzRmNQVU9zQ3RWaXl0VHVKMllPalJiN1NTbGExWkdRRDdhSTgxNVMxeHpaOUt1RXRmZW9HbGZoNDlTZ0N3TE9SV3hXam9JOWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&cg=968"
           }
-        ]
+        ],
+        "effectiveStatus": "mixed"
       },
-      "takeaway": "破案速度、是否已有現場與是否發證明，是不同程序問題；通報時限與資料更正期限也不可互相替代。",
+      "takeaway": "受理證明、120小時領表填輸、建檔後更正及重大刑案逐級通報是不同程序，期間與起算點不可互換。",
       "sources": [
         {
           "title": "考選部・110年官方原卷",
@@ -3032,11 +3053,19 @@
           "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
         },
         {
-          "title": "警察偵查犯罪手冊（臺灣警察專科學校公開115年版）",
+          "title": "警專公開115年《警察偵查犯罪手冊》完整主文",
           "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+        },
+        {
+          "title": "警專公開《警察機關受理刑事案件報案單一窗口實施要點》114.1.13全文，第3至5點",
+          "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiOVBCM01Tcno0ZE1RYnplQk5aZ3d0RU4vSmVVaDFJTUVtdXIvV1M4bmJ2cDI5a3VZQlhQVjU3REZaNzJ0VWpHQlNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkbUJCQ05oYVJnYU1rVi9KZFR3VHVqSEwwbE5pWXRmTHBoTE1yQXpMdEl0eFFCL3pKQXhOV3hTU1NvL1liQ290U2xpcVRuaVpSNzhqVEg4bzNydmJON2o0ckpVbUZ0d09RZ2JTWGdDd1lVeTNLTWo1dTVnRHJNTjh3U292NEJDTGJqTHB3VlZ0MW0zcmpmQW5DVGR4bDFZPQ==&cg=968"
+        },
+        {
+          "title": "警專公開《刑案紀錄表作業規定》114.12.17全文，第17至19、27、57點",
+          "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJieVRQaS9sVXN2Z3FjczdNRlVDUTZpei9UWEJqQ014NG1pdUlubHFlSkhNYkpIN21xT2l3c1I2bEt0RVB4NzFDZ1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QUpQaUlmTmpYR2xEV3kzRmNQVU9zQ3RWaXl0VHVKMllPalJiN1NTbGExWkdRRDdhSTgxNVMxeHpaOUt1RXRmZW9HbGZoNDlTZ0N3TE9SV3hXam9JOWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&cg=968"
         }
       ],
-      "currentAnswer": "保留110年官方答案D。手冊已確認立即逐級報告的原則；D一小時、C更正日數及A、B報案證明細節仍待專門規定逐項核對。"
+      "currentAnswer": "保留110年官方D。A、B現行須依單一窗口第3、4點受理並開具受（處）理案件證明單；C不能概括成7日更正，114.12.17紀錄表第27點按建檔前、二週內、逾二週及逾二月分權責。D原110一小時門檻仍待原紀律規定。"
     },
     {
       "id": "investigation110_33",

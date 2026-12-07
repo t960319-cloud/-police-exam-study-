@@ -1,3 +1,4 @@
+import {questionsBeforeCompleteReview} from './legal-review-history.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {QUESTIONS,ESSAYS,LAWS} from '../lib/study-data.ts';
@@ -11,7 +12,7 @@ const finishEvidence=JSON.parse(fs.readFileSync(new URL('../docs/legal-evidence-
 const finishPrevious=new Map(finishEvidence.previousQuestionSnapshots.map(q=>[q.id,q]));
 const essayEvidence=JSON.parse(fs.readFileSync(new URL('../docs/legal-evidence-2026-12-02-essay5.json',import.meta.url),'utf8'));
 const previousEssays=new Map(essayEvidence.previousEssaySnapshots.map(e=>[e.id,e]));
-const ALL_QUESTIONS=[...QUESTIONS,...papers.flatMap(p=>p.questions)].map(q=>previousQuestions.get(q.id)??finishPrevious.get(q.id)??q),ALL_ESSAYS=[...ESSAYS,...papers.flatMap(p=>p.essays)].map(e=>previousEssays.get(e.id)??e);
+const ALL_QUESTIONS=questionsBeforeCompleteReview([...QUESTIONS,...papers.flatMap(p=>p.questions)]).map(q=>previousQuestions.get(q.id)??finishPrevious.get(q.id)??q),ALL_ESSAYS=[...ESSAYS,...papers.flatMap(p=>p.essays)].map(e=>previousEssays.get(e.id)??e);
 const ids=new Set([...ALL_QUESTIONS,...ALL_ESSAYS,...LAWS].map(x=>x.id));
 const eventIds=new Set();let previous=0;
 for(const e of events){
@@ -737,3 +738,5 @@ await import('./check-essay5.mjs');
 await import('./check-finish50.mjs');
 
 await import('./check-procedure4.mjs');
+
+await import('./check-complete93.mjs');

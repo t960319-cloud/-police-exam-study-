@@ -1,3 +1,4 @@
+import {questionsBeforeCompleteReview} from './legal-review-history.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -6,7 +7,7 @@ import {applyLegalEvents,validateLegalEvent} from '../lib/legal-updates.ts';
 const read=url=>JSON.parse(fs.readFileSync(new URL(url,import.meta.url),'utf8'));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
-const questions=[...QUESTIONS,...papers.flatMap(p=>p.questions)];
+const questions=questionsBeforeCompleteReview([...QUESTIONS,...papers.flatMap(p=>p.questions)]);
 const essays=[...ESSAYS,...papers.flatMap(p=>p.essays)];
 const evidence=read('../docs/legal-evidence-2026-12-07-procedure4.json');
 const events=read('../lib/curated-updates.json');
