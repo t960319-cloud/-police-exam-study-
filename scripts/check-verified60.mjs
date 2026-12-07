@@ -12,7 +12,8 @@ const finishPrevious=new Map(finishEvidence.previousQuestionSnapshots.map(q=>[q.
 const essayEvidence=read('../docs/legal-evidence-2026-12-02-essay5.json');
 const previousEssays=new Map(essayEvidence.previousEssaySnapshots.map(e=>[e.id,e]));
 const evidence=read('../docs/legal-evidence-2026-11-26-verify60.json');
-const events=read('../lib/curated-updates.json').filter(e=>!e.eventId.startsWith('legal-review-20261129-next60-')&&!essayEvidence.eventIds.includes(e.eventId)&&!finishEvidence.eventIds.includes(e.eventId));
+// This audit replays the corpus at the close of its documented batch.
+const events=read('../lib/curated-updates.json').filter(e=>e.checkedAt<='2026-12-06'&&!e.eventId.startsWith('legal-review-20261129-next60-')&&!essayEvidence.eventIds.includes(e.eventId)&&!finishEvidence.eventIds.includes(e.eventId));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
 const nextEvidence=read('../docs/legal-evidence-2026-11-29-next60.json');

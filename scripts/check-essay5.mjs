@@ -9,7 +9,8 @@ const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url),'utf8'));
 const finishEvidence=read('../docs/legal-evidence-2026-12-06-finish50.json');
 const finishPrevious=new Map(finishEvidence.previousQuestionSnapshots.map(q=>[q.id,q]));
 const evidence=read('../docs/legal-evidence-2026-12-02-essay5.json');
-const events=read('../lib/curated-updates.json').filter(e=>!finishEvidence.eventIds.includes(e.eventId));
+// This audit replays the corpus at the close of its documented batch.
+const events=read('../lib/curated-updates.json').filter(e=>e.checkedAt<='2026-12-06'&&!finishEvidence.eventIds.includes(e.eventId));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
 const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)].map(q=>finishPrevious.get(q.id)??q),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};

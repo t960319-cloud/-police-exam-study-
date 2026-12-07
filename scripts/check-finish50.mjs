@@ -7,7 +7,8 @@ import {needsLegalReview} from '../lib/study-priorities.ts';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'));
 const evidence=read('../docs/legal-evidence-2026-12-06-finish50.json');
-const events=read('../lib/curated-updates.json');
+// This audit replays the corpus at the close of its documented batch.
+const events=read('../lib/curated-updates.json').filter(e=>e.checkedAt<='2026-12-06');
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
 const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)],essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};

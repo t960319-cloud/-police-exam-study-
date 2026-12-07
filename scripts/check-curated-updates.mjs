@@ -22,7 +22,7 @@ for(const e of events){
 const event=events.find(e=>e.eventId==='legal-correction-20261110-thirdparty-12');assert(event);
 // Keep the previous batch assertions on their historical event snapshot.
 // The new batch has its own source hashes, grading invariants and current counts below.
-const historicalEvents=events.filter(e=>!e.eventId.startsWith('legal-review-20261126-verify60-')&&!e.eventId.startsWith('legal-review-20261129-next60-')&&!essayEvidence.eventIds.includes(e.eventId)&&!finishEvidence.eventIds.includes(e.eventId));
+const historicalEvents=events.filter(e=>e.checkedAt<='2026-12-06'&&!e.eventId.startsWith('legal-review-20261126-verify60-')&&!e.eventId.startsWith('legal-review-20261129-next60-')&&!essayEvidence.eventIds.includes(e.eventId)&&!finishEvidence.eventIds.includes(e.eventId));
 const result=applyLegalEvents(ALL_QUESTIONS,ALL_ESSAYS,historicalEvents,LAWS);
 const corrected=result.questions.find(q=>q.id==='scene114-12');assert(corrected);
 assert(corrected.options[1].correction.includes('警察分局長'));assert(corrected.options[2].correction.includes('1次'));
@@ -735,3 +735,5 @@ await import('./check-next60.mjs');
 await import('./check-essay5.mjs');
 
 await import('./check-finish50.mjs');
+
+await import('./check-procedure4.mjs');

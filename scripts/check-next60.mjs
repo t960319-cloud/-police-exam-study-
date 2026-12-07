@@ -13,7 +13,8 @@ const essayEvidence=read('../docs/legal-evidence-2026-12-02-essay5.json');
 const previousEssays=new Map(essayEvidence.previousEssaySnapshots.map(e=>[e.id,e]));
 const evidence=read('../docs/legal-evidence-2026-11-29-next60.json');
 const earlier=read('../docs/legal-evidence-2026-11-26-verify60.json');
-const events=read('../lib/curated-updates.json').filter(e=>!essayEvidence.eventIds.includes(e.eventId)&&!finishEvidence.eventIds.includes(e.eventId));
+// This audit replays the corpus at the close of its documented batch.
+const events=read('../lib/curated-updates.json').filter(e=>e.checkedAt<='2026-12-06'&&!essayEvidence.eventIds.includes(e.eventId)&&!finishEvidence.eventIds.includes(e.eventId));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
 const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)].map(q=>finishPrevious.get(q.id)??q),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)].map(e=>previousEssays.get(e.id)??e),laws:LAWS};
