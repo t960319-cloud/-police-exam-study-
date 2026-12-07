@@ -48167,5 +48167,465 @@
         ]
       }
     ]
+  },
+  {
+    "eventId": "legal-review-20261208-nextlegal",
+    "kind": "update",
+    "checkedAt": "2026-12-08",
+    "createdAt": 1796684501815,
+    "summary": "續查21題選擇，7題有實質補正、12個選項更新，14題無新依據而維持既有詳解。新取得115年保訓會接觸交往引文、113與115年法院收狀日裁定，以及槍證、印記、噴霧及酒後服勤特則原件。2題核心於明示法源及版本範圍已核，其他完整規則或當期沿革仍待核。原題、真假標記、全部官方給分、63筆既有整理、申論及法條卡保持；學習資料寫入0。",
+    "sources": [
+      {
+        "title": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+        "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182"
+      },
+      {
+        "title": "保訓會113公審決字第000792號復審決定書（113.12.24；後勤業務要則第36點及槍械彈藥查核清點作業程序）",
+        "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=183997"
+      },
+      {
+        "title": "警專行政警察科公開警政署111.7.25出退勤領繳械彈作業程序全文3頁",
+        "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScXlZRGE1UkVNY0F5ZHhuYVd5YXFRdGQ4dG45Z3BTTVRuM1IxZjlNREtaU2h4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=TVVPa3dYb0psZFVNY0N2NWV6M1JpNVQyM3ZucUFaWFlWU1EzTUVLSFJhMGhRdFJUamhIN0tDNGpGOUh1QkdZRmRxTitHSTV1V1kvKzBhZFBKRGRrbjNGVlkrWVRFWTUremhpQ2NyQ0dQWHd1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+      },
+      {
+        "title": "警專行政警察科公開111.7.25出退勤領繳械彈作業程序修正總說明及規定對照表",
+        "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScFNPVExzbVZMNlFtWTl2SHBrU01yTmExSnNkMytyRkNWSEttaUpyb1JvTWh4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dC9FeXdVOEkyOFlCdGRBOGQ3UmdPLzZrYzN1U0VwVVJhZ0FvSHRiOU90NVJTR0d3WStPb0lXVzFHY3ZYRFp0QUFzZzd4ZlFiNWNrNzZacmxsMk5mN2FCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+      },
+      {
+        "title": "保訓會114公審決字第000311號復審決定書（114.5.27；只核數量仍須核對彈藥印記）",
+        "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=184273"
+      },
+      {
+        "title": "保訓會111公審決字第000689號復審決定書（111.11.15；禁止服勤規定第4點醫療、公務必要及核准）",
+        "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=170745"
+      },
+      {
+        "title": "保訓會105公申決字第0251號再申訴決定書（105.10.6；101.4.12函列冊者第一班勤前酒測）",
+        "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=42021"
+      },
+      {
+        "title": "考選部・115年官方原卷",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=Q"
+      },
+      {
+        "title": "考選部・原始標準答案",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=S"
+      },
+      {
+        "title": "考選部・最終答案清冊",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A"
+      },
+      {
+        "title": "考選部・更正答案",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=M"
+      },
+      {
+        "title": "臺中市警察局刑事警察勤務實施要領第9點第2款",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002535&media=print"
+      },
+      {
+        "title": "警專公開115年《警察偵查犯罪手冊》完整主文",
+        "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+      },
+      {
+        "title": "監察院115年糾正案文・鳳山員警越轄查緝案（引注意事項第2、3點；工具完整段落存本）",
+        "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/73585#page=2"
+      },
+      {
+        "title": "保訓會103公申決字第0017號（103.2.18）理由二・直接引越區注意事項第3點跨警察局通報程序",
+        "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=26973&KWD1=&KWD2=&KWD3="
+      },
+      {
+        "title": "全國法規資料庫・社會秩序維護法第31、32、43至45條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067"
+      },
+      {
+        "title": "全國法規資料庫・違反社會秩序維護法案件處理辦法第42、43、56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080070"
+      },
+      {
+        "title": "臺灣宜蘭地方法院 115 年度 秩 字第 43 號刑事裁定（依實際收狀日判斷移送是否逾期）",
+        "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=ILDM%2c115%2c%e7%a7%a9%2c43%2c20260914%2c1&ot=in"
+      },
+      {
+        "title": "臺灣宜蘭地方法院 113 年度 秩 字第 4 號刑事裁定（依實際收狀日判斷移送是否逾期）",
+        "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=ILDM%2c113%2c%e7%a7%a9%2c4%2c20240325%2c1&ot=in"
+      },
+      {
+        "title": "保訓會115公審決字第000038號・直接引用112.5.2修正接觸交往規定第4、8點",
+        "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=185925&KWD1=&KWD2=&KWD3="
+      },
+      {
+        "title": "保訓會115公審決字第000420號・第4點類型及第5點三日陳核",
+        "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=187367&KWD1=&KWD2=&KWD3="
+      },
+      {
+        "title": "保訓會115公審決字第000182號・知情後及身分有疑慮的報告程序",
+        "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186817&KWD1=&KWD2=&KWD3="
+      },
+      {
+        "title": "全國法規資料庫・個人資料保護法第15條公務機關蒐集處理要件",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+      },
+      {
+        "title": "警政署109年11月警政防貪指引附錄5・完整歷史第4點（舊期限不作現行）",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=806723019929055232&module=wg042&type=s"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "duty110_20",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+          "checkedAt": "2026-12-08",
+          "effectiveStatus": "unverified",
+          "note": "新增114.12.2保訓會決定原件，對讀113年使用噴霧後的實際處置：原懲處錯列未報告被撤改，救護與警告違失仍各自成立，補上第5點並列義務的實例。未取得注意要點115年完整全文及沿革，維持待核；不是把105年附錄重新計數。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+          "oldRule": "新增可逐項對讀的105.11.10完整6點原文（警專學報附錄四頁31），不是僅引用學理主文。補出第4點地形地物、呼吸、風向及原因消滅停用四項限制，使「即得使用」不能被讀成任意使用；後續修正沿革仍缺，維持待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "先警告、必要救護與事後報告分別履行；已報告不會補正未救護。",
+          "sources": [
+            {
+              "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+              "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+            },
+            {
+              "title": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+              "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182"
+            }
+          ]
+        },
+        "currentAnswer": "保留官方答案D。官方警專學報附錄四完整刊載105.11.10注意要點：使用時機由依法執勤遇強暴、脅迫、抗拒或其他事實需要且認使用適當等要件決定，沒有一律先經所長准許；用後才有向該管長官報告義務。完整最新沿革仍未取得，故不宣稱105版就是2026全部現行規範。 新增114公審000981的實際涵攝：報告與必要救護是並列義務，當日已報告可排除該項違失，不能補正未救護。該決定只證明所引條點在該113年個案的適用，並未提供115年完整沿革。",
+        "takeaway": "先警告、必要救護與事後報告分別履行；已報告不會補正未救護。",
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "第5點明定必要救護或醫療協助及將經過報告該管長官；第4點另要求原因消滅立即停用，制止或上銬後避免臉部接觸地面影響呼吸。 保訓會114公審000981就113年個案認定，員警事發當日已向主管報告，原「未報告」懲處事由因此撤改；但相對人明顯不適仍未提供必要救護，仍獨立違反第5點。",
+            "correction": "保留救護及報告義務；控制相對人後仍須顧及呼吸並停止不再必要的使用。 已報告不等於完成救護義務，應依相對人實際不適分別處理。",
+            "trueStatement": true
+          }
+        ]
+      },
+      {
+        "targetId": "duty112_10",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+          "checkedAt": "2026-12-08",
+          "effectiveStatus": "unverified",
+          "note": "新增114.12.2官方決定對第3點第2項的具體適用，補明一般要求離開、噴霧前警告與事後報告不能概括混同；僅新增D，其他選項維持原文。完整當期注意要點及沿革仍缺，維持待核。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+          "oldRule": "原先只有官方答案；本輪新增完整注意要點附錄，核清第2點的「等」不會抹去「非瓦斯」限制；並補上第4點不只風向，還有他人風險、呼吸及停止使用要求。105版與111.6學報出版時間分列。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "非瓦斯是定義界線；風向及先警告是不同層次的使用要求。",
+          "sources": [
+            {
+              "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+              "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+            },
+            {
+              "title": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+              "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182"
+            }
+          ]
+        },
+        "currentAnswer": "保留官方答案B。完整105.11.10注意要點附錄四第2點限定辣椒精、胡椒、芥末等非瓦斯化學成分，B把瓦斯成分納入，與該版定義相反；第3、4點分別明定警告及急迫例外、風向注意。已補歷史全文，最新版及後續沿革仍待核。 新增114公審000981所作113年具體涵攝，確認用前警告與事後報告是不同義務；該案數度要求離開仍經認定未事先警告。該決定沒有核對第2點非瓦斯定義或第4點全部內容，不升整題已核。",
+        "takeaway": "非瓦斯是定義界線；風向及先警告是不同層次的使用要求。",
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "第3點原則先口頭警告，仍不聽從才使用，情況急迫時例外。即便免先警告，仍須符合法定執勤及適當使用條件。 114公審000981對113年事件逐一核認：雖數度請相對人離開，該案仍未先行警告即噴灑，構成第3點第2項的獨立違失；事後報告不能代替用前警告。",
+            "correction": "保留D；急迫例外不免除必要性及原因消滅即停用等要求。 在非急迫情形，應確實履行使用噴霧前的警告，不能只以現場曾要求離開或事後已報告概括代替。",
+            "trueStatement": true
+          }
+        ]
+      },
+      {
+        "targetId": "duty113_11",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "保訓會113公審決字第000792號復審決定書（113.12.24；後勤業務要則第36點及槍械彈藥查核清點作業程序）；警專行政警察科公開警政署111.7.25出退勤領繳械彈作業程序全文3頁；警專行政警察科公開111.7.25出退勤領繳械彈作業程序修正總說明及規定對照表；保訓會114公審決字第000311號復審決定書（114.5.27；只核數量仍須核對彈藥印記）",
+          "checkedAt": "2026-12-08",
+          "effectiveStatus": "unverified",
+          "note": "新增113、114年保訓會原件與111.7.25領繳SOP完整原件：A原先欠完整槍證文字，現有直接條點；B補總數與印記必須分別查核；D補111版本人登記及值班交接的不同流程。C原解析原樣保留，不能將領繳SOP混稱查核清點SOP，亦不將較舊每日上下午頻率移作115年規定。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+          "oldRule": "本次實讀考試院公報第37卷第12期所收107公申決字第0028號（印刷108至110頁）及第0032號（125至128頁）。前者直接引槍械彈藥查核清點SOP第2點專用簿冊並否定「非值班人員就免登記」；後者引歷史每日上、下午清點及高雄地方法規適用，不能移作今日全國頻率。此外臺北110年細則第31條有值班裝備移交使用電子系統之規定，顯示「移交」與「本人領還」須分開核對。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "取槍存證、還槍收證；本人領還與值班交接分開登記，彈藥總數和印記都要核對。",
+          "sources": [
+            {
+              "title": "考試院公報第37卷第12期・保訓會107公申決字第0028號及第0032號（歷史槍彈登記／清點案例）",
+              "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=ODYyODE5MzI2NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2OTUvOTlmZjVjNTEtZDYzMS00ODM0LWE2NmItYzBmMmJiZDE3OTk3LnBkZg%3D%3D"
+            },
+            {
+              "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "保訓會113公審決字第000792號復審決定書（113.12.24；後勤業務要則第36點及槍械彈藥查核清點作業程序）",
+              "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=183997"
+            },
+            {
+              "title": "警專行政警察科公開警政署111.7.25出退勤領繳械彈作業程序全文3頁",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScXlZRGE1UkVNY0F5ZHhuYVd5YXFRdGQ4dG45Z3BTTVRuM1IxZjlNREtaU2h4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=TVVPa3dYb0psZFVNY0N2NWV6M1JpNVQyM3ZucUFaWFlWU1EzTUVLSFJhMGhRdFJUamhIN0tDNGpGOUh1QkdZRmRxTitHSTV1V1kvKzBhZFBKRGRrbjNGVlkrWVRFWTUremhpQ2NyQ0dQWHd1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+            },
+            {
+              "title": "警專行政警察科公開111.7.25出退勤領繳械彈作業程序修正總說明及規定對照表",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScFNPVExzbVZMNlFtWTl2SHBrU01yTmExSnNkMytyRkNWSEttaUpyb1JvTWh4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dC9FeXdVOEkyOFlCdGRBOGQ3UmdPLzZrYzN1U0VwVVJhZ0FvSHRiOU90NVJTR0d3WStPb0lXVzFHY3ZYRFp0QUFzZzd4ZlFiNWNrNzZacmxsMk5mN2FCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+            },
+            {
+              "title": "保訓會114公審決字第000311號復審決定書（114.5.27；只核數量仍須核對彈藥印記）",
+              "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=184273"
+            }
+          ]
+        },
+        "currentAnswer": "保留當年官方D。新增113公審000792及111.7.25完整領繳SOP，直接補足A取槍存證、還槍收證與槍證狀態；111版仍分本人專用簿冊與值班交接。114公審000311另確認只核數量、已填登記簿，不能免除彈藥印記查核。C所長清點頻率及整份查核清點SOP最新全文仍缺，維持待核。",
+        "takeaway": "取槍存證、還槍收證；本人領還與值班交接分開登記，彈藥總數和印記都要核對。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "113公審000792直接引後勤業務要則第36點及槍械彈藥查核清點作業程序注意事項，確認取槍存證、還槍收證及禁止槍證同存。111.7.25領繳SOP第1頁四（二）另完整明定不得槍與證同存或無槍無證，第2頁退勤亦要求立即取回領槍證，補足原先107個案只見置取證片段的缺口。",
+            "correction": "A有上述直接條點支持；領還同步處理槍證，不以113年個案片段宣稱全部115年槍彈清點SOP均已核。",
+            "trueStatement": true
+          },
+          {
+            "index": 1,
+            "explanation": "0028號直接引SOP：領用及歸還人員應於「員警出入及領用槍彈無線電手提電腦登記簿」登記槍號、彈藥數量；值班人員核對與本人登記是不同責任，該再申訴決定不採本人以非值班或領用管制人員為由免責的主張。 114公審000311再明認，員警已填槍號、彈藥數量且只核數量，仍不能免除印記查核與領用人保管責任；第37、50點所管的印記不同，不能以總數相同掩蓋。",
+            "correction": "保留值班核對與本人登記的分工；B所列印記、勤務派遣核對全部細節仍須完整SOP，不用本案片段包辦。 數量與印記分別核對；該案是領用人的責任，並未完整代證B值班人員核對勤務派遣的全條。",
+            "trueStatement": true
+          },
+          {
+            "index": 3,
+            "explanation": "111.7.25領繳SOP第1頁出勤流程一與第2頁退勤流程三，直接分別要求領用、歸還本人於專用「員警出入及領用槍彈無線電手提電腦登記簿」登記槍號及數量；值班人員則另於「值班人員交接登記簿」即時登錄。該SOP雖以值勤臺應勤簿冊電子化系統作業規定為依據，並未因此將本人領還改寫成僅登電子系統；原題D仍依官方給分。",
+            "correction": "依111.7.25全文分清本人領還專簿與值班交接責任；該版未授權的取代方式，不能由其「依據」出現電子化規定自行推出，也不推論全國永遠禁止電子登記。",
+            "trueStatement": false
+          }
+        ]
+      },
+      {
+        "targetId": "duty110_17",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "保訓會111公審決字第000689號復審決定書（111.11.15；禁止服勤規定第4點醫療、公務必要及核准）；保訓會105公申決字第0251號再申訴決定書（105.10.6；101.4.12函列冊者第一班勤前酒測）",
+          "checkedAt": "2026-12-08",
+          "effectiveStatus": "unverified",
+          "note": "新增兩件官方原件，不重複103公申0087的減輕論述：105公申0251補②歷史第一班勤前酒測來源，並區分拒測與酒後服勤；111公審000689補第4點醫療／公務必要飲酒的特定核准規則，限制既有「主管同意」論述的適用範圍。未取得完整當期禁止服勤規定及③佩槍考核，不升已核。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+          "oldRule": "本輪使用既存成功存本的實質補充：補入官方歷史再申訴個案，獨立說明主管同意及辦案功績不能消除違紀，處分得否減輕另行審查。 103公申0087引用歷史第7點，不是115年完整禁止服勤規定；②③全部現行細節仍待原件。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+          "newRule": "列冊勤前酒測、禁止服勤與醫療／公務必要飲酒核准要分開；佩槍考核仍須完整當期原件。",
+          "sources": [
+            {
+              "title": "考選部110年內軌四等警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部最終答案及更正清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+            },
+            {
+              "title": "考試院公報第33卷第14期・103公申決字第0087號（酒後服勤之構成與減輕審查）",
+              "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=NjExMTE4NDcyNjcxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2MDEvMGJiMzEzMzgtMTQ3ZC00YjM2LTg5YWItMWNkMTFmN2ZjMjQ5LnBkZg%3D%3D"
+            },
+            {
+              "title": "保訓會111公審決字第000689號復審決定書（111.11.15；禁止服勤規定第4點醫療、公務必要及核准）",
+              "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=170745"
+            },
+            {
+              "title": "保訓會105公申決字第0251號再申訴決定書（105.10.6；101.4.12函列冊者第一班勤前酒測）",
+              "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=42021"
+            }
+          ]
+        },
+        "currentAnswer": "原官方C保留。新增105公申0251所引101.4.12函，直接補②列冊者每日第一班勤前酒測的歷史制度；另111公審000689直接引第4點醫療或公務必要飲酒經核准之規則，修正「主管同意一概無效」的過廣讀法。①只有酒容、酒味後報請調整勤務，仍不能套用這項特例；完整當期規定及③佩槍考核仍待原件。",
+        "takeaway": "列冊勤前酒測、禁止服勤與醫療／公務必要飲酒核准要分開；佩槍考核仍須完整當期原件。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "②符合原題對特定未撤銷列管員警每日第一班出勤前酒測之敘述，但本組合漏列同樣受官方肯認的③，不能只因②正確就選A。 105公申0251直接引警政署101.4.12函，核列酗酒習性加強輔導者應每日第一班勤務前酒測；該案拒測與先前酒後服勤是不同違失，不能混為一事。此補足②的歷史直接原件，並非115年完整規定。",
+            "correction": "原題應選②③；列管身分、每日第一班及未撤銷條件均須保留，勿擴張為所有員警每日均依同一規定酒測。 歷史列冊酒測案例可支持②制度來源，但仍須另外核對原題未撤銷列管與③佩槍考核的完整當期規定。",
+            "trueStatement": false
+          },
+          {
+            "index": 1,
+            "explanation": "①把仍有酒容或酒味改為報請調整項目，並未解除原題禁止服勤問題。103公申0087更顯示主管同意領槍出勤及偵破案件功績，也不當然使酒後服勤行為合法。 但不應把前述個案擴張成任何情況主管核准都無效：111公審000689直接引第4點，醫療或公務所需而有必要於服勤期間飲酒，須經主官、主管或代理人核准；該案未報准仍受懲處。這項特定必要性與核准規則，不是①泛稱有酒容、酒味後只調整勤務。",
+            "correction": "排除①並納入③；單純主管同意領槍、辦案績效或改派另一勤務，不能代替禁止服勤要求。另須保留第4點醫療或公務必要且經核准的特別規則，不能寫成所有核准一律無效。",
+            "trueStatement": false
+          }
+        ]
+      },
+      {
+        "targetId": "investigation115_02",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・115年官方原卷；考選部・原始標準答案；考選部・最終答案清冊；考選部・更正答案；臺中市警察局刑事警察勤務實施要領第9點第2款；警專公開115年《警察偵查犯罪手冊》完整主文；監察院115年糾正案文・鳳山員警越轄查緝案（引注意事項第2、3點；工具完整段落存本）；保訓會103公申決字第0017號（103.2.18）理由二・直接引越區注意事項第3點跨警察局通報程序",
+          "checkedAt": "2026-12-08",
+          "effectiveStatus": "mixed",
+          "note": "新增保訓會103公申決字第0017號理由二直接引文，具體補強B跨警察局的勤指中心、局長及目的地轉報路徑，修正原解析仍稱此路徑完全沒有官方直接引文的查核範圍。該決定係103年案件之歷史引文，未取得115年指定注意事項完整版本及沿革，故不升整題已核。D急迫補報及未攜槍情報探訪例外已有115手冊第31點核證，本輪不重算為新貢獻。原題、選項文字、trueStatement、官方原始及最終答案與特殊給分均保留；查核日不是修法日。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+          "oldRule": "直接以115手冊第31點核D：急迫時得逕通報當地警察局或分局勤指中心，但事後應補辦通報；原稿仍稱急迫後補報原文全缺不準確，現移除此項缺口。第31點亦規定地點變更通知原會同與變更地機關、受請求機關即轉知所屬並派員協同，例外限未攜槍之情報蒐集或探訪。A至C精確機關通報層級仍須指定注意事項原件。本次為解析及查核範圍補正，查核日2026-12-07（Asia/Taipei）不是修法日；原題、四個選項文字、真偽標記、官方初始及最終答案與特殊給分均保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+          "newRule": "急迫可先逕通報，事後仍補辦；未攜槍的純情報蒐集或探訪例外，與搜捕無成果不同。",
+          "sources": [
+            {
+              "title": "考選部・115年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A"
+            },
+            {
+              "title": "考選部・更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=M"
+            },
+            {
+              "title": "臺中市警察局刑事警察勤務實施要領第9點第2款",
+              "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002535&media=print"
+            },
+            {
+              "title": "警專公開115年《警察偵查犯罪手冊》完整主文",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "監察院115年糾正案文・鳳山員警越轄查緝案（引注意事項第2、3點；工具完整段落存本）",
+              "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/73585#page=2"
+            },
+            {
+              "title": "保訓會103公申決字第0017號（103.2.18）理由二・直接引越區注意事項第3點跨警察局通報程序",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=26973&KWD1=&KWD2=&KWD3="
+            }
+          ]
+        },
+        "currentAnswer": "保留115年官方D。115手冊第31點已直接證明急迫逕通報後仍須補辦，無查獲績效不是例外。B另新增103年保訓會直接引文，確認當時跨局由勤務指揮中心受理、即報局長並轉報目的地中心；這是歷史官方佐證，A、C精確機關路徑及A至C的115年指定版本仍待專項全文及沿革核對。",
+        "takeaway": "急迫可先逕通報，事後仍補辦；未攜槍的純情報蒐集或探訪例外，與搜捕無成果不同。",
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "保訓會103公申決字第0017號理由二直接引當時《警察機關通報越區辦案應行注意事項》第3點第2款：跨越警察局轄區，通報警察局勤務指揮中心；中心受理後即報告局長，並轉報前往辦案地之警察局或專業警察機關勤務指揮中心知照或請求派員會同。這與B的具體路徑一致，已非僅由同局跨分局或協力目的推論。",
+            "correction": "B保留原給分。補入的是103年官方決定所引歷史文字，不能據此宣稱已取得115年指定規則完整版本；現行及考試當期有無再修正，仍應核對專項全文及沿革。",
+            "trueStatement": true
+          }
+        ]
+      },
+      {
+        "targetId": "law114-outer-14",
+        "verified": true,
+        "amendment": {
+          "status": "none",
+          "law": "全國法規資料庫・社會秩序維護法第31、32、43至45條；全國法規資料庫・違反社會秩序維護法案件處理辦法第42、43、56條；臺灣宜蘭地方法院 115 年度 秩 字第 43 號刑事裁定（依實際收狀日判斷移送是否逾期）；臺灣宜蘭地方法院 113 年度 秩 字第 4 號刑事裁定（依實際收狀日判斷移送是否逾期）",
+          "checkedAt": "2026-12-08",
+          "effectiveStatus": "mixed",
+          "note": "本輪新取得宜蘭地院113年度秩字第4號及115年度秩字第43號裁定，直接核對二個月移送期間的到院終點。前者在期限末日發文、次日收狀仍認逾期，後者也以收狀戳章日期為據。已核限於A至D的法律分流、期間及所列裁判效果；章戳的全國樣式另不作認定。保留原題A用語及官方B給分，不把發文等同完成移送。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 已核限於詳解明示的核心及引據版本，未代核未取得的整編全文。",
+          "oldRule": "新增核對處理辦法第33、42、43、56條。錯誤分流有不同處理：警察誤裁由簡易庭撤銷並通知重行移送；不應移送簡易庭的逾期或警察自行處分案件則退回原移送機關。收狀戳的精確表件與時間戳認定仍待核實，保留當年B。 保留原題、原選項及當年官方給分，查核日期不是修法日。",
+          "newRule": "移送期間要查實際到院日，期限內發文不保證及時；警察自行處分、簡易庭移送、罰鍰執行與查禁物單獨沒入分別核對。",
+          "sources": [
+            {
+              "title": "全國法規資料庫・社會秩序維護法第31、32、43至45條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067"
+            },
+            {
+              "title": "全國法規資料庫・違反社會秩序維護法案件處理辦法第42、43、56條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080070"
+            },
+            {
+              "title": "法務部81年6月12日（81）法律字第08668號函",
+              "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076579&media=print&type=E"
+            },
+            {
+              "title": "社會秩序維護法第23、31、32、43、44、45條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080067"
+            },
+            {
+              "title": "臺灣宜蘭地方法院 115 年度 秩 字第 43 號刑事裁定（依實際收狀日判斷移送是否逾期）",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=ILDM%2c115%2c%e7%a7%a9%2c43%2c20260914%2c1&ot=in"
+            },
+            {
+              "title": "臺灣宜蘭地方法院 113 年度 秩 字第 4 號刑事裁定（依實際收狀日判斷移送是否逾期）",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=ILDM%2c113%2c%e7%a7%a9%2c4%2c20240325%2c1&ot=in"
+            }
+          ]
+        },
+        "currentAnswer": "官方B不變。第43、45條要求先分流，並非訊問後一律自行處分；A二個月移送以法院實際收狀為準，已得113、115年直接裁定。C仍有分期遲繳的特別起算；D限查禁物之單獨宣告沒入。",
+        "takeaway": "移送期間要查實際到院日，期限內發文不保證及時；警察自行處分、簡易庭移送、罰鍰執行與查禁物單獨沒入分別核對。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "社維法第31條的二個月，自行為成立日起算，連續或繼續行為則自行為終了日起算。宜蘭地院113年度秩字第4號實際認定：期限末日113年2月26日發文、2月27日法院才收狀，仍屬逾期；115年度秩字第43號也依法院收狀戳章日期審查。移送書的製作或發文日不能代替到院日。",
+            "correction": "以法院實際收狀之日期時間等到院紀錄確認移送是否及時，不因警察已在期限內發文即算完成。這兩件裁定直接補足收狀日的法律效果；本次沒有另行制定全國收文章戳的外觀、尺寸或表單規格。 這些原件未證明各法院一律必須同時蓋收狀章戳並另加日期時間戳，該形式要求仍未核。",
+            "trueStatement": true
+          }
+        ]
+      },
+      {
+        "targetId": "scene115-02",
+        "verified": true,
+        "amendment": {
+          "status": "changed",
+          "law": "保訓會115公審決字第000038號・直接引用112.5.2修正接觸交往規定第4、8點；保訓會115公審決字第000420號・第4點類型及第5點三日陳核；保訓會115公審決字第000182號・知情後及身分有疑慮的報告程序；全國法規資料庫・個人資料保護法第15條公務機關蒐集處理要件；警政署109年11月警政防貪指引附錄5・完整歷史第4點（舊期限不作現行）",
+          "checkedAt": "2026-12-08",
+          "effectiveStatus": "mixed",
+          "note": "本輪新讀115公審000038、000420及000182；000038明列所引接觸交往規定於112.5.2修正，000420直接引第4、5點，000182引第8點。補足較近個案的類型及三日陳核依據，修正先前僅能援109一日／十二小時舊期限的不足。已核限本題四類行為及引據程序，不聲稱取得所有最新整編與掃黑特別規定全文。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 已核限於詳解明示的核心及引據版本，未代核未取得的整編全文。",
+          "oldRule": "2026-12-06（Asia/Taipei）核讀。新增完整實讀警政署109年11月防貪指引附錄5全文10點。除定義外，第5點明定事前書面、實施後一日內報告，緊急電話報准後十二小時內報告；第8點不知情者知情後即報。此為當時全文，不冒稱115年最新整編。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "分清資料查詢與聯繫交際；報准、事後三日陳核及不知情者知情後立即報告是不同程序。原題B不表示個資可因私任意查用。",
+          "sources": [
+            {
+              "title": "考選部115年四等警察情境實務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0905&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0905&q=1"
+            },
+            {
+              "title": "警政署109年11月警政防貪指引附錄5・完整歷史第4點（舊期限不作現行）",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=806723019929055232&module=wg042&type=s"
+            },
+            {
+              "title": "保訓會115公審決字第000038號・直接引用112.5.2修正接觸交往規定第4、8點",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=185925&KWD1=&KWD2=&KWD3="
+            },
+            {
+              "title": "保訓會115公審決字第000420號・第4點類型及第5點三日陳核",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=187367&KWD1=&KWD2=&KWD3="
+            },
+            {
+              "title": "保訓會115公審決字第000182號・知情後及身分有疑慮的報告程序",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186817&KWD1=&KWD2=&KWD3="
+            },
+            {
+              "title": "全國法規資料庫・個人資料保護法第15條公務機關蒐集處理要件",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+            }
+          ]
+        },
+        "currentAnswer": "保留官方B。單純依法調查個資，未與對象聯繫交際，不當然屬接觸交往；仍須有因公權限、必要目的及範圍。A、C、D則按特定對象及接觸行為判斷。115年決定直接引用的因公接觸程序為事前報准、實施後三日內陳核，舊109期限另作歷史比較。",
+        "takeaway": "分清資料查詢與聯繫交際；報准、事後三日陳核及不知情者知情後立即報告是不同程序。原題B不表示個資可因私任意查用。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "109年警政署完整附錄第4點將書面、電信通訊列為聯繫交際方式；115公審000038又明確引用112年5月2日修正規定第4點的電信通訊。A所指與特定對象的聯繫，與單純依法調查既存個資不同。",
+            "correction": "先確認對方為第3點特定對象及行為是否為聯繫交際，再適用報准程序；不能將任何一般公文往返，未經判斷就當作私人不當交往。",
+            "trueStatement": true
+          },
+          {
+            "index": 2,
+            "explanation": "115公審000420直接引用第4點，聚會、婚喪喜慶及飲宴應酬均屬聯繫交際方式。該決定引第5點，因公必要原則事前書面報准；緊急得以電話、即時通訊軟體等先報准，實施後三日內填報陳核。",
+            "correction": "本題C不屬免申請陳報項。109附錄的一日／緊急十二小時只作歷史比較，不再把舊期限當作本輪現行說明；掃黑專責人員的事前程序例外另依其規定判斷，並非免除事後陳核。",
+            "trueStatement": true
+          },
+          {
+            "index": 3,
+            "explanation": "115公審000420所引第4點直接列婚喪喜慶；115公審000182並引第8點，原不知對方身分者，知情後仍須立即填報陳核。身分有疑慮應避免或不主動接觸，無法避免時也有相應書面報告義務。",
+            "correction": "婚喪喜慶不是概括免報場合；先分明知、不知情及身分有疑慮的情況，再依其程序辦理，不能以一般人情或起初不知情為由永久免除報告。",
+            "trueStatement": true
+          }
+        ]
+      }
+    ]
   }
 ]

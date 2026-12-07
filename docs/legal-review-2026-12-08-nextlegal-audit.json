@@ -1,0 +1,147 @@
+{
+  "checkedAt": "2026-12-08",
+  "researchCoverage": {
+    "duty": 8,
+    "investigation": 6,
+    "forensics": 5,
+    "rootLawAndScenario": 2
+  },
+  "coreSourceIndependentReview": {
+    "verdict": "PASS",
+    "reviewedAtUtc": "2026-12-07T22:58:44.192388Z",
+    "scope": "3分鐘有界原件複核；僅讀指定本機原件及原題，未搜尋、未改repo或題目。PASS限擬稿明列的核心法律效果與引據範圍，不表示取得所引全部內規最新版。",
+    "artifacts": [
+      {
+        "path": "/tmp/police-nextlegal-draft-root.json",
+        "sha256": "3ee4d04679f7708c6c85e389577f95850ef5fc92cb8fac5a3a9d30fba8bab452",
+        "bytes": 9909
+      },
+      {
+        "path": "/tmp/police-nextlegal-merged-before.json",
+        "sha256": "5fbb6fe31e40644a981e5d9901aacbb1a8d6599c67d6061e52ee703704c15a3e",
+        "bytes": 5026399
+      },
+      {
+        "path": "/tmp/police-nextlegal-root-social-case0.txt",
+        "sha256": "df25c77088f165d96c0ad2c77a81f278b503c86fe49ca7e6861e7509cbd42253",
+        "bytes": 5458
+      },
+      {
+        "path": "/tmp/police-nextlegal-root-social-case1.txt",
+        "sha256": "ca8690a8c66c67addc01e25b6ebf4fe9c90478c19c205ecd2e76047e2ebc6e2a",
+        "bytes": 5390
+      },
+      {
+        "path": "/tmp/police-nextlegal-root-contact-115038.txt",
+        "sha256": "b7d6829cd556c3d99737d8eef96b19f535699057d1e536f7a1858e5c1ccd2af9",
+        "bytes": 15786
+      },
+      {
+        "path": "/tmp/police-nextlegal-root-contact-115182.txt",
+        "sha256": "93ada18a6744a61b9847061c1a4026350d82c5192891867c46f3e9ab30597555",
+        "bytes": 9941
+      },
+      {
+        "path": "/tmp/police-nextlegal-inv-case-3-11.txt",
+        "sha256": "abbe84ec3bc15a25e92923698721d2e160c42e98a1585214129100d1708d49e7",
+        "bytes": 12129
+      }
+    ],
+    "items": [
+      {
+        "id": "law114-outer-14",
+        "verdict": "PASS",
+        "coreVerified": true,
+        "directlyRead": [
+          {
+            "path": "/tmp/police-nextlegal-root-social-case0.txt",
+            "locator": "理由二至四，並讀主文及裁定日期",
+            "finding": "115秩43依7月1日起算、8月31日屆滿、9月1日收狀及收狀戳章日期，認移送逾期並駁回退回。"
+          },
+          {
+            "path": "/tmp/police-nextlegal-root-social-case1.txt",
+            "locator": "事實及理由二至四，並讀主文及裁定日期",
+            "finding": "113秩4於2月26日期限末日備函，法院2月27日才收狀仍認逾期，直接排除以備函／發文日代替到院日。"
+          }
+        ],
+        "rationale": "A的實質爭點是二個月期間的到院終點，113個案正面處理期限末日備函、次日收狀。原題保留、官方B保留，而詳解不宣稱章戳全國格式已核，核心界線合理。B至D沿用既有法條與函釋，本次沒有藉個案擴張它們。",
+        "limits": [
+          "兩件均為宜蘭簡易庭裁定，不能稱最高法院統一見解或一般拘束所有法院的法規。",
+          "判決直接證明法院收狀戳章之日期及逾期效果；沒有證明另加獨立日期時間戳是完成移送的必要形式，也未證明所有法院的章戳樣式。",
+          "PASS是法律效果核心的核實，不是對原選項每一章戳用語的程序表單規格認證。"
+        ],
+        "nonblockingWordingSuggestion": {
+          "field": "remainingGap或A.correction",
+          "text": "建議將只說「樣式」的限制再寫明：本次未證明必須同時蓋收狀章戳與另具日期時間戳，已核限實際到院收狀日的法律效果。這比單說外觀、尺寸或樣式更精確。"
+        },
+        "blockingIssues": []
+      },
+      {
+        "id": "scene115-02",
+        "verdict": "PASS",
+        "coreVerified": true,
+        "directlyRead": [
+          {
+            "path": "/tmp/police-nextlegal-root-contact-115038.txt",
+            "locator": "理由三（一）及三（三），並讀前後原處分與結論",
+            "finding": "115公審000038明示112.5.2修正發布版本；第4點引電信通訊及聯繫交際，第8點完整引知情後立即陳核及身分有疑慮時的避免接觸／無法避免時書面報告。實案並否定以事後調查才揭露為當然免報理由。"
+          },
+          {
+            "path": "/tmp/police-nextlegal-root-contact-115182.txt",
+            "locator": "理由一、三、四",
+            "finding": "115公審000182引第4點面晤聚會、第5點因公事前報准及緊急方式、第8點不知情後立即報告；理由三實際適用知情後報告義務。"
+          },
+          {
+            "path": "/tmp/police-nextlegal-inv-case-3-11.txt",
+            "locator": "理由一、四至六",
+            "finding": "115公審000420第4點列面晤、聚會、婚喪、飲宴；第5點引事前書面、緊急適當方式先報准、實施後三日內填報陳核。"
+          }
+        ],
+        "rationale": "新原件確能取代把109一日／緊急十二小時當本輪期限的舊敘述。擬稿把B限於未與對象聯繫交際的單純合法資料查詢，且保留因公權限、目的與範圍，沒有將B擴為任意個資查用豁免；A、C、D的行為類型與報告義務均有對應直接引據。",
+        "limits": [
+          "000038直接指明112.5.2版本，但000420與000182沒有在本次讀到的段落再次逐一列出完整沿革；只能說115決定所引用的規定，不能聲稱已取得115整編全文或排除之後所有修正。",
+          "單純資料查詢的結論是依聯繫交際定義作區分，這三件決定並未直接宣布一般個資調查豁免。擬稿使用「不當然」且另受個資法約束，界線適當。",
+          "A的書面二字在本輪新決定摘引中未逐字列出；擬稿如實援109全文作歷史直接支持，112版本電信通訊與聯繫交際定義已有新引文，不應再改寫成取得112第4點全文。",
+          "三日係實施後陳核；知情後立即報告是第8點另一程序，不得把所有情形都概括為三日內。",
+          "掃黑專責特別程序全文未列入本次核實，原題核心與此例外分開處理合理。"
+        ],
+        "blockingIssues": []
+      }
+    ],
+    "summary": "兩題核心已核的界線可以成立，未發現須撤回核心核實的過度推論。社維章戳限制建議明列「另加日期時間戳之必要形式未核」，以免讀者把法律效果已核誤解為精確表單規格亦已核。"
+  },
+  "adoptedClarification": "社維只核法院實際收狀日法律效果；未證明全國一律須同時蓋收狀章並另加日期時間戳，已於A修正文及remainingGap明示。",
+  "invariants": {
+    "allStaticObjectsUnchanged": true,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 63,
+    "preservedProductionEvents": 65,
+    "proposedNewEventIds": [
+      "legal-review-20261207-duty-followup5",
+      "legal-review-20261208-nextlegal"
+    ],
+    "proposedNewEventPatchCounts": [
+      5,
+      7
+    ],
+    "proposedPublicationQuestions": 12,
+    "proposedPublicationOptionOverrides": 32,
+    "reviewedQuestions": 21,
+    "newlySupplementedQuestions": 7,
+    "newlyUpdatedOptions": 12,
+    "newlyVerified": 2,
+    "unchangedAfterReview": 14,
+    "sourceAndPriorProductionPlusNewEventsConverge": true,
+    "counts": {
+      "questionsNotVerified": 89,
+      "essaysNotVerified": 20,
+      "reviewFilter": 90
+    },
+    "learningDataWrites": 0,
+    "proposedPublicationActuallyChangedOptions": 23
+  },
+  "researchResult": "7題12選項實質更新，14題無新證據維持；2核心已核、5新增後仍待核。另有先前main的5題11選項需隨本次發布，傳輸20覆寫不當成20項實質新增。",
+  "learningDataWrites": 0
+}
