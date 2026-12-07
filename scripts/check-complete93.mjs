@@ -21,7 +21,8 @@ function originalHash(q){
 }
 const history=events.slice(0,evidence.preservedCuratedEvents);
 assert.equal(history.length,60);assert.equal(hash(history),evidence.preservedCuratedCanonicalSha256);
-const added=events.slice(history.length);
+const through=events.slice(0,history.length+evidence.eventIds.length);
+const added=through.slice(history.length);
 assert.deepEqual(added.map(e=>e.eventId),evidence.eventIds);
 assert.deepEqual(added.map(e=>e.patches.length),evidence.eventPatchCounts);
 const ids=new Set([...raw.questions,...raw.essays,...raw.laws].map(q=>q.id));
@@ -40,7 +41,7 @@ const pending=baseline.questions.filter(q=>!q.verified).map(q=>q.id).sort();
 assert.equal(pending.length,93);assert.deepEqual(evidence.reviewedTargets.toSorted(),pending);
 assert.deepEqual(evidence.reviewResults.map(r=>r.targetId).sort(),pending);
 assert.equal(new Set(evidence.reviewResults.map(r=>r.targetId)).size,93);
-const result=applyLegalEvents(raw.questions,raw.essays,events,raw.laws);
+const result=applyLegalEvents(raw.questions,raw.essays,through,raw.laws);
 for(const review of evidence.reviewResults){
  const q=result.questions.find(q=>q.id===review.targetId),old=before.get(q.id),prior=baseline.questions.find(p=>p.id===q.id),patch=selected.get(q.id);
  assert.equal(prior.verified,false);assert.equal(review.beforeVerified,false);assert.equal(review.reviewedOptions,4);

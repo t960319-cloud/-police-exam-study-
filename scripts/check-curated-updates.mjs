@@ -740,3 +740,5 @@ await import('./check-finish50.mjs');
 await import('./check-procedure4.mjs');
 
 await import('./check-complete93.mjs');
+
+await import('./check-duty-followup5.mjs');

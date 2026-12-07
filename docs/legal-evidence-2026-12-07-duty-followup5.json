@@ -1,0 +1,97 @@
+{
+  "eventId": "legal-review-20261207-duty-followup5",
+  "checkedAt": "2026-12-07T12:49:11.301Z",
+  "preservedCuratedEvents": 62,
+  "preservedCuratedSha256": "8efbc1169ea8c3ec061965c30248e6dfed5d873c565f97223b065e17e4f5ae27",
+  "counts": {
+    "updatedQuestions": 5,
+    "updatedOptions": 11,
+    "newlyVerified": 0,
+    "questionsNotVerified": 91,
+    "essaysNotVerified": 20
+  },
+  "sources": [
+    {
+      "title": "考試院公報第32卷第1期・保訓會決定理由二（印刷頁67、73）",
+      "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=MzExNzE0MTE4NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI1NjQvZmQ0YjZiMDAtNzliNi00ZDYyLTkyMTYtNWJhMGU1ZDRlYmJhLnBkZg%3D%3D#page=69"
+    },
+    {
+      "title": "考試院公報第36卷第7期・105公申決字第0255號（印刷頁190–191）",
+      "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=NzQxNDEwMzcyODcxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2NjYvMGUwODUyNTQtMGY1ZS00NWM3LTk1YzAtZjgxNzJlZWNmNDFmLnBkZg%3D%3D#page=199"
+    },
+    {
+      "title": "警政署114年2月大事紀要・2月10日警署督字第1140066458號",
+      "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1351810773965344768&module=events&type=s#page=1"
+    },
+    {
+      "title": "警政署114年5月大事紀要・5月12日警署督字第1140103441號",
+      "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1385502367507550208&module=events&type=s#page=1"
+    },
+    {
+      "title": "拘留所設置管理辦法第14條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080086"
+    },
+    {
+      "title": "臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+      "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+    }
+  ],
+  "targets": {
+    "duty111_24": {
+      "updatedOptionIndexes": [
+        0,
+        1
+      ],
+      "newSources": [
+        "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=MzExNzE0MTE4NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI1NjQvZmQ0YjZiMDAtNzliNi00ZDYyLTkyMTYtNWJhMGU1ZDRlYmJhLnBkZg%3D%3D#page=69",
+        "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=NzQxNDEwMzcyODcxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2NjYvMGUwODUyNTQtMGY1ZS00NWM3LTk1YzAtZjgxNzJlZWNmNDFmLnBkZg%3D%3D#page=199"
+      ],
+      "remainingGap": "A、B宜按機關別及規劃責任分開。新增官方決定對歷史局級、分局的直接引文；專業機關按旬仍以111年官方答案確認給分，督導分類與越級督導原文未齊。"
+    },
+    "duty113_12": {
+      "updatedOptionIndexes": [
+        0,
+        1
+      ],
+      "newSources": [
+        "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=MzExNzE0MTE4NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI1NjQvZmQ0YjZiMDAtNzliNi00ZDYyLTkyMTYtNWJhMGU1ZDRlYmJhLnBkZg%3D%3D#page=69",
+        "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1351810773965344768&module=events&type=s#page=1",
+        "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1385502367507550208&module=events&type=s#page=1"
+      ],
+      "remainingGap": "補核警政署114年兩次函頒紀錄，明確分開兩份不同名稱的規定；114大事紀只證實訂定及修正，不能證明113版第7點或督察層級的條文。"
+    },
+    "duty113_22": {
+      "updatedOptionIndexes": [
+        0,
+        2,
+        3
+      ],
+      "newSources": [
+        "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=MzExNzE0MTE4NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI1NjQvZmQ0YjZiMDAtNzliNi00ZDYyLTkyMTYtNWJhMGU1ZDRlYmJhLnBkZg%3D%3D#page=69",
+        "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=NzQxNDEwMzcyODcxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2NjYvMGUwODUyNTQtMGY1ZS00NWM3LTk1YzAtZjgxNzJlZWNmNDFmLnBkZg%3D%3D#page=199",
+        "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080086"
+      ],
+      "remainingGap": "新增考試院公報兩處歷史條文及拘留所專門督導條文。分類、規劃主體、個人次數和專項收容勤務，是不同問題；尚缺113年一般勤務督察完整條文。"
+    },
+    "duty114_21": {
+      "updatedOptionIndexes": [
+        0,
+        2
+      ],
+      "newSources": [
+        "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+      ],
+      "remainingGap": "補臺中市公開原文的三個不同程序。112年全國備勤SOP尚未取得，尤其警戒類型、聯絡對象和特定公文傳送程序未全核。"
+    },
+    "duty115_25": {
+      "updatedOptionIndexes": [
+        1,
+        3
+      ],
+      "newSources": [
+        "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+      ],
+      "remainingGap": "臺中市細則第2條限定本局，僅用第28、32條說明值班收發、備勤整理和其他交辦的區別；未取得112年全國備勤SOP的題用工作清單。"
+    }
+  }
+}

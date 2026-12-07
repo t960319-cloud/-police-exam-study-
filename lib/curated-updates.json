@@ -47806,5 +47806,366 @@
         ]
       }
     ]
+  },
+  {
+    "eventId": "legal-review-20261207-duty-followup5",
+    "kind": "update",
+    "checkedAt": "2026-12-07",
+    "createdAt": 1796647751302,
+    "summary": "勤務督察與備勤五題：補歷史督察條文、114分層督導沿革及地方備勤對照，保留尚缺的全國版本待核。",
+    "sources": [
+      {
+        "title": "考試院公報第32卷第1期・保訓會決定理由二（印刷頁67、73）",
+        "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=MzExNzE0MTE4NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI1NjQvZmQ0YjZiMDAtNzliNi00ZDYyLTkyMTYtNWJhMGU1ZDRlYmJhLnBkZg%3D%3D#page=69"
+      },
+      {
+        "title": "考試院公報第36卷第7期・105公申決字第0255號（印刷頁190–191）",
+        "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=NzQxNDEwMzcyODcxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2NjYvMGUwODUyNTQtMGY1ZS00NWM3LTk1YzAtZjgxNzJlZWNmNDFmLnBkZg%3D%3D#page=199"
+      },
+      {
+        "title": "警政署114年2月大事紀要・2月10日警署督字第1140066458號",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1351810773965344768&module=events&type=s#page=1"
+      },
+      {
+        "title": "警政署114年5月大事紀要・5月12日警署督字第1140103441號",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1385502367507550208&module=events&type=s#page=1"
+      },
+      {
+        "title": "拘留所設置管理辦法第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080086"
+      },
+      {
+        "title": "臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "duty111_24",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部111年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊；保訓會115公審決字第000243號・引警察機關勤務督察實施規定第2、3點；考試院公報第32卷第1期・保訓會決定理由二（印刷頁67、73）；考試院公報第36卷第7期・105公申決字第0255號（印刷頁190–191）",
+          "checkedAt": "2026-12-07",
+          "note": "A、B宜按機關別及規劃責任分開。新增官方決定對歷史局級、分局的直接引文；專業機關按旬仍以111年官方答案確認給分，督導分類與越級督導原文未齊。",
+          "oldRule": "考試院公報第32卷第1期的保訓會決定引用當時第7點：分局由分局長按週規劃，變更或減免督導次數須事前核准。第36卷第7期另引局級由督察長按週。兩件均早於111年原題，不能代替該年全文。",
+          "newRule": "先分督導責任、規劃週期、分類版本及越級程序；不同條款不能相互代證。",
+          "sources": [
+            {
+              "title": "考選部111年內軌四等警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+            },
+            {
+              "title": "考選部最終答案及更正清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+            },
+            {
+              "title": "保訓會115公審決字第000243號・引警察機關勤務督察實施規定第2、3點",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186417&KWD1=&KWD2=&KWD3="
+            },
+            {
+              "title": "考試院公報第32卷第1期・保訓會決定理由二（印刷頁67、73）",
+              "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=MzExNzE0MTE4NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI1NjQvZmQ0YjZiMDAtNzliNi00ZDYyLTkyMTYtNWJhMGU1ZDRlYmJhLnBkZg%3D%3D#page=69"
+            },
+            {
+              "title": "考試院公報第36卷第7期・105公申決字第0255號（印刷頁190–191）",
+              "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=NzQxNDEwMzcyODcxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2NjYvMGUwODUyNTQtMGY1ZS00NWM3LTk1YzAtZjgxNzJlZWNmNDFmLnBkZg%3D%3D#page=199"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "currentAnswer": "保留111年官方B。歷史公報所見分局是分局長按週，與A所寫的督察組長不同；現未取得111年完整適用版本，不將按日列作已證實的更正。",
+        "takeaway": "先分督導責任、規劃週期、分類版本及越級程序；不同條款不能相互代證。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A把按週規劃交給督察組長。考試院公報所載歷史案件引用第7點，分局的按週規劃由分局長負責；兩者差在規劃人員，不可把週期自行改成按日。",
+            "correction": "當年考試A不選；以公報引文解釋歷史版本的主體差異，不冒認業務幕僚等同核定者。",
+            "trueStatement": false
+          },
+          {
+            "index": 1,
+            "explanation": "B是111年官方正解。歷史公報引用的按週安排對象是警察局、分局；不能拿這兩級的週期排除題目所述專業機關督察主管按旬。",
+            "correction": "分清局級、分局與專業機關。B照原官方給分，111年全國規劃條文仍需原件。",
+            "trueStatement": true
+          },
+          {
+            "index": 2,
+            "explanation": "C的三類名稱不是原題正確敘述；113考題另問四類新架構，表示考試引用的時間脈絡也需分列，不能以113用語逕回填111原卷。",
+            "correction": "保留兩年題目原文及給分；三類到四類的名稱與生效沿革須核正式修正原件，不能只靠兩張答案鍵推定修法。",
+            "trueStatement": false
+          },
+          {
+            "index": 3,
+            "explanation": "D把逐級原則寫成不得越級的絕對限制。115公審000243認駐區督察對分局所屬人員風紀有實質監督管理責任；但該案不是所有越級督導程序的完整授權依據。",
+            "correction": "排除不得越級的絕對背誦；具體督導應核權責範圍與指定程序，不因屬上級或督察身分就推定任何查考均可。",
+            "trueStatement": false
+          }
+        ]
+      },
+      {
+        "targetId": "duty113_12",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "保訓會115公審決字第000243號・引警察機關勤務督察實施規定第2、3點；考試院公報第32卷第1期・保訓會決定理由二（印刷頁67、73）；警政署114年2月大事紀要・2月10日警署督字第1140066458號；警政署114年5月大事紀要・5月12日警署督字第1140103441號",
+          "checkedAt": "2026-12-07",
+          "note": "補核警政署114年兩次函頒紀錄，明確分開兩份不同名稱的規定；114大事紀只證實訂定及修正，不能證明113版第7點或督察層級的條文。",
+          "oldRule": "考試院公報所引歷史第7點，分局由分局長按週規劃；114年另外有強化分層勤務督導要點於2月10日訂定、5月12日修正。",
+          "newRule": "督察規定的責任主體有精確用語；官方裁決引用能證成所引點次，不能替代未引用的分類、頻率及層級全文。",
+          "sources": [
+            {
+              "title": "保訓會115公審決字第000243號・引警察機關勤務督察實施規定第2、3點",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186417&KWD1=&KWD2=&KWD3="
+            },
+            {
+              "title": "考試院公報第32卷第1期・保訓會決定理由二（印刷頁67、73）",
+              "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=MzExNzE0MTE4NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI1NjQvZmQ0YjZiMDAtNzliNi00ZDYyLTkyMTYtNWJhMGU1ZDRlYmJhLnBkZg%3D%3D#page=69"
+            },
+            {
+              "title": "警政署114年2月大事紀要・2月10日警署督字第1140066458號",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1351810773965344768&module=events&type=s#page=1"
+            },
+            {
+              "title": "警政署114年5月大事紀要・5月12日警署督字第1140103441號",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1385502367507550208&module=events&type=s#page=1"
+            }
+          ]
+        },
+        "currentAnswer": "保留113年官方A。113題的四類是命題內容；114年另訂、另修的分層督導要點不能回填113年題意。",
+        "takeaway": "督察規定的責任主體有精確用語；官方裁決引用能證成所引點次，不能替代未引用的分類、頻率及層級全文。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A是113年原卷對督導分類的官方正解。駐區、分層、專案及聯合是本題分類；分層裡含機動，不把機動另算第五類。",
+            "correction": "114年另訂及修正的是分層督導專門要點；不用較晚的要點反推113年一般規定的完整條文。",
+            "trueStatement": true
+          },
+          {
+            "index": 1,
+            "explanation": "B將分局規劃者寫為督察組長。考試院公報引用歷史第7點時，分局是由分局長按週規劃；不是只要頻率寫對，人員就可以互換。",
+            "correction": "分局長與督察組長不可混用；歷史公報只能當對照，不能代替113年完整週／旬條款。",
+            "trueStatement": false
+          },
+          {
+            "index": 2,
+            "explanation": "115公審決字000243號理由一直接引第2點：「勤務督察（導）為各級主官（管）及督察人員之責任」，與C寫業務人員不同。",
+            "correction": "將業務人員改為督察人員；此用語已有官方決定直接支持，但不能因核實一項就把整題標已核。",
+            "trueStatement": false
+          },
+          {
+            "index": 3,
+            "explanation": "該決定雖涉及警察局及分局督察員監督責任，並未列全國勤務督察三級或將派出所列第三級；實際任職事實不等同法定督察層級條文。",
+            "correction": "D非原題正確項；另核督察層級與警勤區／刑責區考查分工，不由案例任職層級反推。",
+            "trueStatement": false
+          }
+        ]
+      },
+      {
+        "targetId": "duty113_22",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・113年警勤原卷；考選部・113年標準答案；警專公開・1111214警察勤務區訪查作業規定完整28點（特定督導報告七日期限）；考試院公報第32卷第1期・保訓會決定理由二（印刷頁67、73）；考試院公報第36卷第7期・105公申決字第0255號（印刷頁190–191）；拘留所設置管理辦法第14條",
+          "checkedAt": "2026-12-07",
+          "note": "新增考試院公報兩處歷史條文及拘留所專門督導條文。分類、規劃主體、個人次數和專項收容勤務，是不同問題；尚缺113年一般勤務督察完整條文。",
+          "oldRule": "考試院公報引用歷史第10點曾用督導完畢後2日陳報；105年決定引歷史第7點曾有每人每月6次、每次至少2小時。",
+          "newRule": "報告期限須先辨規則；訪查抽訪數、一般督勤次數與每次時數不可互換。",
+          "sources": [
+            {
+              "title": "考選部・113年警勤原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+            },
+            {
+              "title": "考選部・113年標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+            },
+            {
+              "title": "警專公開・1111214警察勤務區訪查作業規定完整28點（特定督導報告七日期限）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+            },
+            {
+              "title": "考試院公報第32卷第1期・保訓會決定理由二（印刷頁67、73）",
+              "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=MzExNzE0MTE4NzEucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI1NjQvZmQ0YjZiMDAtNzliNi00ZDYyLTkyMTYtNWJhMGU1ZDRlYmJhLnBkZg%3D%3D#page=69"
+            },
+            {
+              "title": "考試院公報第36卷第7期・105公申決字第0255號（印刷頁190–191）",
+              "url": "https://ws.exam.gov.tw/Download.ashx?icon=.pdf&n=NzQxNDEwMzcyODcxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzkzMjUvMjI2NjYvMGUwODUyNTQtMGY1ZS00NWM3LTk1YzAtZjgxNzJlZWNmNDFmLnBkZg%3D%3D#page=199"
+            },
+            {
+              "title": "拘留所設置管理辦法第14條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080086"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "currentAnswer": "保留官方C。歷史公報確有2日陳報及6次／2小時文字，但不據此認定113版原題A或D成立。",
+        "takeaway": "報告期限須先辨規則；訪查抽訪數、一般督勤次數與每次時數不可互換。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A寫一週。考試院公報所載歷史第10點是督導完畢後2日陳報，和警勤區訪查另有的7日規則不同；目前不足以確認113年版本確切天數。",
+            "correction": "分清一般勤務督導報告與警勤區訪查報告，答題不以訪查7日套用。",
+            "trueStatement": false
+          },
+          {
+            "index": 1,
+            "explanation": "B關於督導通報及交主官處理的寫法非當年正解。訪查規定第21點是業務單位即時通知相關單位、第23點是報告送業務單位，均不能反推一般督察的表單正式名稱。",
+            "correction": "區分報告陳送、具體事項通知與後續處理追蹤；沒有一般規定原文前，不擅把通知單、通報或報告互換。",
+            "trueStatement": false
+          },
+          {
+            "index": 2,
+            "explanation": "C是官方答案。拘留所設置管理辦法第14條另規定拘留所專項督導責任與要求，並不規定刑事警察局每旬的區域督導如何規劃。",
+            "correction": "按原題C計分；拘留所專項的每日人次，不能用來替代刑事警察局按旬規劃的依據。",
+            "trueStatement": true
+          },
+          {
+            "index": 3,
+            "explanation": "D的6次／2小時不是毫無根據：105公申決字第0255號所引歷史第7點確有該門檻，但舊規數字不能證明113年仍有效，更不能單憑數字證成選項的分局劃區主體。",
+            "correction": "D不選；頻率、時數及劃區主體分別核對，105年引文只作舊版對照。",
+            "trueStatement": false
+          }
+        ]
+      },
+      {
+        "targetId": "duty114_21",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）；考選部114年警察勤務概要原卷；考選部標準答案；考選部更正答案；臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點；臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+          "checkedAt": "2026-12-07",
+          "note": "補臺中市公開原文的三個不同程序。112年全國備勤SOP尚未取得，尤其警戒類型、聯絡對象和特定公文傳送程序未全核。",
+          "oldRule": "臺中市細則第11條一般未了事故由接勤者接續；第32條專門處理備勤奉派出勤、完成後返所記錄及續任備勤。兩條是地方規定，均不是112年全國備勤SOP原文。",
+          "newRule": "備勤的續辦、警戒、臨時出勤攜裝及重要公文傳遞，應各核其條件。",
+          "sources": [
+            {
+              "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "考選部114年警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+            },
+            {
+              "title": "臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+              "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "currentAnswer": "保留114年官方A。分清本題問的原執勤人員跨班續辦、地方一般事故交接、以及完成臨派後返回備勤三件事。",
+        "takeaway": "備勤的續辦、警戒、臨時出勤攜裝及重要公文傳遞，應各核其條件。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A為原題官方答案。臺中市細則第11條的一般未了事故是交接給接勤者；第32條是臨時任務完成後返回記錄並續任備勤，兩者都不能改寫本題問的跨班續辦。",
+            "correction": "保留A；看題目是全國備勤續辦、地方一般交接，還是臨派完成後回所，不把任一規則一律套到三種情境。",
+            "trueStatement": true
+          },
+          {
+            "index": 1,
+            "explanation": "B的明哨不是原正解。113.1.1完整裝備規定第7點另要求備勤警力及裝備按勤務性質、地點與需要由主管律定，臨時出勤改按所服勤務攜裝，不能僅由明哨名稱決定警戒配置。",
+            "correction": "原題不選B；警戒方式、帶槍及其他裝備應分別核適用規定，113裝備第7點不代證全國備勤SOP的明暗哨原句。",
+            "trueStatement": false
+          },
+          {
+            "index": 2,
+            "explanation": "C誤把勤務派遣聯繫對象寫成負責人事行政的單位。臺中市細則另將當日勤務掌握與緊急處置分給勤務指揮中心，可作地方對照，仍不是這道題指定程序的精確用語。",
+            "correction": "答題不把人事單位當派遣管制單位；本題要求的全國指定聯繫對象仍等原文。",
+            "trueStatement": false
+          },
+          {
+            "index": 3,
+            "explanation": "D把機密封緘視為可交工友傳送的充分條件。CPU109釋疑舊規列傳達重要公文為備勤項目，但並未因此授權工友承辦，也未取代機密、時效及送達安全的專屬規範。",
+            "correction": "重要、時效及機密公文各按合法傳遞人員與保密程序處理；封緘與人員資格分別核對，不以封緘代替整套要求。",
+            "trueStatement": false
+          }
+        ]
+      },
+      {
+        "targetId": "duty115_25",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "全國法規資料庫・警察勤務條例第11、22、28條；臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）；考選部115年警察勤務概要原卷；考選部標準答案；臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點；臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+          "checkedAt": "2026-12-07",
+          "note": "臺中市細則第2條限定本局，僅用第28、32條說明值班收發、備勤整理和其他交辦的區別；未取得112年全國備勤SOP的題用工作清單。",
+          "oldRule": "臺中市細則第28條將收發公文列入值班工作；第32條則列出備勤未受臨派時可整理文書簿冊或處理交辦事項。",
+          "newRule": "列入備勤工作不表示可任意做；重要公文、武器保養與臨時出勤仍各有程序限制。",
+          "sources": [
+            {
+              "title": "全國法規資料庫・警察勤務條例第11、22、28條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+            },
+            {
+              "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "考選部115年警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+            },
+            {
+              "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+            },
+            {
+              "title": "臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+              "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "currentAnswer": "保留115年官方B。一般公文傳達沒列為本題所問的備勤類目，不等於備勤不得整理文書簿冊。",
+        "takeaway": "列入備勤工作不表示可任意做；重要公文、武器保養與臨時出勤仍各有程序限制。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A符合原題備勤項目。CPU109釋疑第35題引用歷史備勤SOP明列替補缺勤之派遣；中央勤務條例第11條第6款則提供機動待命及臨時派遣目的，兩者層次不同。",
+            "correction": "保留原題A；替補缺勤仍須依法派遣與登錄，不能從工作項目清單推成員警可自行變更他人或自己的勤務。",
+            "trueStatement": true
+          },
+          {
+            "index": 1,
+            "explanation": "B是115年官方應選項。臺中市細則有實例可區分：第28條把收發公文列於值班，第32條允許備勤整理文書簿冊，兩者不是同一工作。",
+            "correction": "原題B保留；不能把不是備勤的一般公文傳達項目，擴大理解為備勤不得碰任何一般文書。",
+            "trueStatement": false
+          },
+          {
+            "index": 2,
+            "explanation": "C有勤務條例第11條第6款臨時勤務派遣目的，CPU109引文亦明列。113.1.1裝備第7點更把奉派後按所擔勤務攜裝與待命時主管律定裝備分開。",
+            "correction": "接受臨時派遣依實際勤務攜裝並完成出入及工作紀錄；不能沿用備勤待命狀態裝備就推定足以執行任何外勤。",
+            "trueStatement": true
+          },
+          {
+            "index": 3,
+            "explanation": "D和109年警大釋疑的歷史清單相符。臺中市細則第32條第4款也列未受臨派時辦理交辦事項，僅能證明臺中市的地方規則，不能單靠它核定112年全國版。",
+            "correction": "其他交辦仍以合法、符合備勤待命為前提；不把地方細則當作全國命題版本原文。",
+            "trueStatement": true
+          }
+        ]
+      }
+    ]
   }
 ]
