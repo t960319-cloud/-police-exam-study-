@@ -19,4 +19,4 @@
 
 [逐題證據與真實下載紀錄](legal-evidence-2026-12-08-finishupload.json)、[整合複核](legal-review-2026-12-08-finishupload-audit.json)、[校卷實讀節錄](legal-sources/finishupload-cpu-excerpt.txt)、[所引版本原文與界線](legal-sources/finishupload-scope-excerpt.txt)保存原UTC、雜湊、頁碼、涵攝及未結範圍。歷史回歸使用本批改來源前的3份實際原始快照，所有舊雜湊、期望值及斷言保持。
 
-法規事件及各歷史批次、30份原卷、16組特殊給分、6項排序、全1009項來源／既有正式歷史加新事件重播、TypeScript及建置檢查通過。正式發布與讀回另記。正式帳號保存、跨裝置及還原未於本輪驗收。
+法規事件及各歷史批次、30份原卷、16組特殊給分、6項排序、全1009項來源／既有正式歷史加新事件重播、TypeScript及建置檢查通過。已上線第58版，[正式發布與讀回證據](production-finishupload-release-2026-12-08.json)確認69筆事件及全部1009項教材與來源一致。正式帳號保存、跨裝置及還原未於本輪驗收。

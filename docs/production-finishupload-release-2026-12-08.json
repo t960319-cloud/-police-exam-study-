@@ -1,0 +1,166 @@
+{
+  "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+  "liveUrl": "https://police-exam-study.middlelapwing4.chatgpt.site",
+  "sourceCommit": "47ac314c5a00aec2c5786f3971d7941be1d09715",
+  "version": 58,
+  "versionId": "appgprj_6af12822277881919dd2fcce0d109104~appgver_33d9a5e16a8c8191a1c457c2ad208a2a",
+  "deploymentId": "appgdep_6b17e43e68948191ab65bc77a5b6a094",
+  "status": "succeeded",
+  "deployedAt": "2026-12-08T11:04:44.300098+00:00",
+  "recordedDateAsiaTaipei": "2026-12-08",
+  "archiveStorage": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000905c8206946d9a37ba1005de",
+    "content_hash": "sha256:3f1a3fefc7d439d789d8d4dbb9286fb2aeb27f7c0bcc707632c05f2bb36be5ae",
+    "size_bytes": 23234560,
+    "file_count": 188
+  },
+  "localArchive": {
+    "archive": "/tmp/police-release-47ac314.tar",
+    "sha256": "bb986a96143764fdd8b806d0607231d823f3707e52502db23d9dc2e1b2686070",
+    "fileCount": 188,
+    "bytes": 23418880,
+    "sourceSha": "47ac314c5a00aec2c5786f3971d7941be1d09715",
+    "databaseBinding": "DB",
+    "eventCompiledIn": [
+      "dist/server/_next/static/route-DQXyiHhn.js"
+    ]
+  },
+  "archiveHashScope": "本機tar與平台存檔分別記錄雜湊，不宣稱封裝位元相同。",
+  "platformReadback": {
+    "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+    "version": 58,
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "access": "public"
+  },
+  "access": "public",
+  "databaseBinding": "DB",
+  "sourceBranchesReadback": {
+    "githubMain": "47ac314c5a00aec2c5786f3971d7941be1d09715",
+    "sitesMain": "47ac314c5a00aec2c5786f3971d7941be1d09715",
+    "sitesPreviousMain": "c6af841c889653f16746214a025f851c406a617c"
+  },
+  "sourceForcePush": false,
+  "preservedCuratedEvents": 65,
+  "preservedProductionEvents": 68,
+  "newEventIds": [
+    "legal-review-20261208-finishupload"
+  ],
+  "newEventPatchCounts": [
+    6
+  ],
+  "reviewedQuestions": 6,
+  "reviewedOptions": 24,
+  "supplementedQuestions": 3,
+  "updatedOptions": 4,
+  "versionAcceptanceOnlyQuestions": 3,
+  "newlyFullyCurrentVerifiedQuestions": 0,
+  "removedFromReviewFilter": 0,
+  "retainedReviewAmongTargets": 6,
+  "rawSourceArraysAddedOnly": 3,
+  "newSupplementalLinks": 6,
+  "unchangedEssays": 66,
+  "unchangedLaws": 33,
+  "counts": {
+    "questionsVerified": 824,
+    "questionsNotVerified": 86,
+    "essaysNotVerified": 20,
+    "reviewFilter": 90
+  },
+  "countSemantics": "3題已核布林限所引105版本完整四選項對照；均保留amendment.status=review及mixed，故綜合複查90不減。不能將86未標已核說成全站只有86題現行法待核。",
+  "inventory": {
+    "questions": 910,
+    "essays": 66,
+    "laws": 33,
+    "fourOptionExplanations": 910,
+    "answerKeyComparisons": 0
+  },
+  "readback": {
+    "checkedAt": "2026-12-08T11:05:13.599627+00:00",
+    "api": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+    "method": "GET",
+    "pages": [
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+        "response": "200 200",
+        "events": 50,
+        "sha256": "c3895bac0bbdfa0989b59cb08186f5a8e5995a3ba6992b2ce9ab7a4ff44ba091"
+      },
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates?cursor=eyJ0aW1lIjoxNzk1MTY2Mzk0Njg1LCJpZCI6ImxlZ2FsLXJldmlldy0yMDI2MTEyMC1wbHVzNTAtYiJ9",
+        "response": "200 200",
+        "events": 19,
+        "sha256": "9a0dc593a69e65219fa273ed1010f598d9fc03c72b5cd23d13fefd6b06ba7fa9"
+      }
+    ],
+    "eventCount": 69,
+    "curatedCount": 66,
+    "allCuratedEventsMatch": true,
+    "preservedPreviousEvents": 68,
+    "previousEventsUnchanged": true,
+    "newEventIds": [
+      "legal-review-20261208-finishupload"
+    ],
+    "newEventPatchCounts": [
+      6
+    ],
+    "publishedQuestions": 6,
+    "publishedActuallyChangedOptions": 4,
+    "transmittedOptionOverrides": 4,
+    "newlySupplementedQuestions": 3,
+    "newlyUpdatedOptions": 4,
+    "versionAcceptanceOnlyQuestions": 3,
+    "newlyFullyCurrentVerifiedQuestions": 0,
+    "removedFromReviewFilter": 0,
+    "hasNextCursor": false,
+    "fullReplay": {
+      "all1009ContentsMatchSource": true,
+      "questions": 910,
+      "essays": 66,
+      "laws": 33,
+      "questionsVerified": 824,
+      "questionsNotVerified": 86,
+      "essaysNotVerified": 20,
+      "reviewFilterQuestions": 90,
+      "perOptionAnalyses": 910,
+      "answerKeyComparisons": 0
+    },
+    "learningDataWrites": 0
+  },
+  "invariants": {
+    "allOriginalTextTruthAndCreditPreserved": true,
+    "rawSourceArraysAddedOnly": 3,
+    "newSupplementalLinks": 6,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 65,
+    "preservedProductionEvents": 68,
+    "proposedNewEventIds": [
+      "legal-review-20261208-finishupload"
+    ],
+    "proposedNewEventPatchCounts": [
+      6
+    ],
+    "proposedPublicationQuestions": 6,
+    "proposedPublicationOptionOverrides": 4,
+    "reviewedQuestions": 6,
+    "newlySupplementedQuestions": 3,
+    "newlyUpdatedOptions": 4,
+    "versionAcceptanceOnlyQuestions": 3,
+    "newlyFullyCurrentVerifiedQuestions": 0,
+    "removedFromReviewFilter": 0,
+    "sourceAndPriorProductionPlusNewEventsConverge": true,
+    "counts": {
+      "questionsVerified": 824,
+      "questionsNotVerified": 86,
+      "essaysNotVerified": 20,
+      "reviewFilter": 90
+    },
+    "learningDataWrites": 0
+  },
+  "evidence": "legal-evidence-2026-12-08-finishupload.json",
+  "reviewReport": "choice-review-2026-12-08-finishupload.md",
+  "learningRecordsModified": false,
+  "accountAcceptance": "本輪未執行正式帳號保存、跨裝置或還原驗收；匿名教材與歷史讀回不代替帳號驗收。"
+}
