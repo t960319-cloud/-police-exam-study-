@@ -1,0 +1,114 @@
+{
+  "checkedAt": "2026-12-08",
+  "scope": "全89題分組續查，僅14題18個選項有真正新依據或適用辨析；75題保留既有內容，不作日期或同義改寫。",
+  "researchCoverage": {
+    "duty": 30,
+    "investigation": 23,
+    "forensics": 20,
+    "lawAndScenario": 16
+  },
+  "sourcePeerReview": {
+    "id": "law113-inner-10",
+    "reviewedAt": "2026-12-08",
+    "reviewMethod": "僅核讀指定兩份既有法院原件及候選題，未網搜、未重下原件、未改repo/Git/Sites。",
+    "recommendation": {
+      "verified": false,
+      "amendmentStatus": "review",
+      "effectiveStatus": "mixed",
+      "allowScopedStatement": "可以寫『現行CS/CN等成分的條件式法律分類、涉嫌社維法第63條案件的簡易庭移送程序已有直接依據』；不宜把這句當成全題verified=true。",
+      "reason": "兩份裁定補到了法院對81查禁公告、113.7.8警械種類表及CS/CN等催淚成分的明確援用，足以實質更新解析；但原題僅記道路上攜帶『瓦斯噴霧器』，欠成分、許可及其他成立事實，仍不能推出所有該名稱器物都應裁罰。新證據反而直接示範：確為CS查禁物仍可能因主觀要件證明不足而不罰。若網站verified是整題標誌，將其升true會把尚未釐清的原題條件不足、113當期公告適用一併標為完成，與仍留的缺口矛盾。"
+    },
+    "closedGap": [
+      "法院自己的理由直接援用81.5.22及81.4.29查禁公告，並連結113.7.8種類表所列瓦斯器械；不再只有『配備警械表有列』而沒有任何法院對查禁依據的說明。",
+      "法院明確區分CS/CN等催淚成分的受管制噴霧器與無該成分器物，並要求證據支持行為人明知或可得而知成分。",
+      "法院明確示範人不罰與查禁物單獨沒入可並存，足以實改A及D解析中過於簡化的處罰／沒入關係。"
+    ],
+    "remainingGap": [
+      "兩案為進口運輸，不是原題道路臨檢發現攜帶；分類原則可參照，個案主觀認知及攜帶處罰結果不能直接移植。",
+      "113.7.8種類表晚於113年原考試，不能倒填為命題當時依據；81公告及函文的完整歷史版本仍未由公告原件直接核對。法院部分函號亦遮蔽為0，不得補造。",
+      "原題未交代成分、是否屬公告器械及有無許可；若改依63條第1項第1款危險物，還須分別確認殺傷力與無正當理由。此處不是要求查本題未問的無限流程，而是判斷『僅攜帶該名稱器物』能否一律移送的直接前提。"
+    ],
+    "quotes": [
+      {
+        "case": "臺灣基隆地方法院115年度基秩字第26號裁定（115.3.30）",
+        "path": "/tmp/police-select89-root-spray-notice-case1.txt",
+        "location": "理由二",
+        "quote": "防狼噴霧器如確實含有「CS」及「CN」等催淚瓦斯成分，則係「警察機關配備警械種類」所列「瓦斯器械」類之「瓦斯噴霧器（罐）」；如無該催淚瓦斯成分，則非警察機關管制物品",
+        "why": "這是法院援引主管機關函覆的分類標準，並非法院僅重述移送機關指控。須寫成該裁定所採條件式標準，不概括成所有防狼噴霧皆屬查禁物。"
+      },
+      {
+        "case": "臺灣基隆地方法院115年度基秩字第26號裁定（115.3.30）",
+        "path": "/tmp/police-select89-root-spray-notice-case1.txt",
+        "location": "理由三",
+        "quote": "移送機關並未提出其他積極證據足資證明被移送人於進口扣案防狼噴霧器50罐前，主觀上明知或可得而知含有催淚瓦斯「CS」成分之事實",
+        "why": "法院以主觀明知或可得而知之證據不足認定不罰，故不能把檢出CS或有運輸行為直接等同必須裁罰。"
+      },
+      {
+        "case": "臺灣基隆地方法院115年度基秩字第13號裁定（115.1.13）",
+        "path": "/tmp/police-select89-root-spray-notice-case2.txt",
+        "location": "理由三",
+        "quote": "被移送人表示其有向賣家確認噴霧成分，賣家未告知含有催淚瓦斯「CS」成分，應非子虛，可以採信",
+        "why": "法院審查具體對話證據，不能把名稱或購買、運輸事實當作主觀可歸責的推定。"
+      },
+      {
+        "case": "臺灣基隆地方法院115年度基秩字第26號裁定（115.3.30）",
+        "path": "/tmp/police-select89-root-spray-notice-case1.txt",
+        "location": "理由四",
+        "quote": "被移送人雖經本院認定應諭知不罰，然扣案防狼噴霧器50罐既為警察機關管制物品，自應屬依法令禁止製造、運輸、販賣、攜帶或公然陳列之主管機關公告查禁之器械，應依前開規定均予以沒入",
+        "why": "人不罰與法院單獨宣告查禁物沒入並存；A『由警察機關處分沒入』不能因此成為本題社維程序正解，D也不能解釋成不罰即返還物品。"
+      }
+    ],
+    "suggestedCurrentAnswer": "保留113年官方B。經調查認涉嫌社維法第63條且依第45條應移送者，由警察移送簡易庭；兩份115年裁定直接說明CS/CN等催淚成分及查禁依據，但也認知悉或可得而知成分的證據不足可不罰，查禁物仍可由法院單獨沒入。原題僅稱攜帶瓦斯噴霧器，不能據名稱推定所有要件；113.7.8表及運輸案例不倒填為原試題的全部事實或當期依據。",
+    "draftingPoints": [
+      "不要把『成立違序才移送』寫成警察必須先確定可罰；兩案正是移送簡易庭後裁定不罰。可寫『經調查認涉嫌第63條，依第45條移送審理』，並與發現名稱即裁罰區分。",
+      "第63條第1項第8款的公告查禁／許可分析，與第1款危險物的殺傷力／無正當理由分開；正當防身理由不宜被寫成第8款的當然豁免。",
+      "『無CS/CN等成分則非該類警械管制品』不等於所有OC或辣椒噴霧在所有使用方式均無社維責任，仍依具體案情判斷。",
+      "不要從case2末尾不服期間或抗告機關提取一般社維救濟規則；該段與本題無關，且與case1記載不一致。C選項程序仍以已核社維法第45、58條為據。",
+      "若產品另設欄位可標『現行分類與程序核心已核』，可在欄位明示上述範圍；整題verified仍false，mixed保留版本與事實條件的界線。"
+    ]
+  },
+  "rootDecisions": [
+    {
+      "targetId": "investigation115_41",
+      "decision": "111／112法院可補國內採樣實務及超窗解釋，但已知114手冊改版，不能只改核定範圍就宣稱115當期數值未變；維持整題待核。"
+    },
+    {
+      "targetId": "law113-inner-10",
+      "decision": "新案例補公告、CS/CN、許可及主觀責任，仍不能代證原題未述事實，維持待核。只取與本題相關理由，不從裁定末尾可能誤植的救濟文字推一般期間或管轄。"
+    },
+    {
+      "targetId": "duty114_21,duty115_25",
+      "decision": "CPU109歷史釋疑保留為補充來源，原始資料已有該連結；不放入只允官方法規網域的事件來源，也未放寬白名單。"
+    }
+  ],
+  "invariants": {
+    "allStaticObjectsUnchanged": true,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 64,
+    "preservedProductionEvents": 67,
+    "proposedNewEventIds": [
+      "legal-review-20261208-select89"
+    ],
+    "proposedNewEventPatchCounts": [
+      14
+    ],
+    "proposedPublicationQuestions": 14,
+    "proposedPublicationOptionOverrides": 18,
+    "reviewedQuestions": 89,
+    "newlySupplementedQuestions": 14,
+    "newlyUpdatedOptions": 18,
+    "newlyVerified": 0,
+    "unchangedAfterReview": 75,
+    "sourceAndPriorProductionPlusNewEventsConverge": true,
+    "counts": {
+      "questionsNotVerified": 89,
+      "essaysNotVerified": 20,
+      "reviewFilter": 90
+    },
+    "learningDataWrites": 0
+  },
+  "newlyVerifiedQuestions": 0,
+  "learningDataWrites": 0
+}
