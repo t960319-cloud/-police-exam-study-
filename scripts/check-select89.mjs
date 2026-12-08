@@ -1,3 +1,4 @@
+import {questionsBeforeFinishUpload} from './legal-review-finishupload-history.mjs';
 import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';
 import {QUESTIONS,ESSAYS,LAWS} from '../lib/study-data.ts';
 import {applyLegalEvents,validateLegalEvent} from '../lib/legal-updates.ts';
@@ -5,7 +6,7 @@ import {needsLegalReview} from '../lib/study-priorities.ts';
 const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url),'utf8'));
 const e=read('../docs/legal-evidence-2026-12-08-select89.json'),events=read('../lib/curated-updates.json');
 const dir=new URL('../lib/past-papers/',import.meta.url),papers=fs.readdirSync(dir).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,dir),'utf8')));
-const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)],essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
+const raw={questions:questionsBeforeFinishUpload([...QUESTIONS,...papers.flatMap(p=>p.questions)]),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
 const canonical=v=>JSON.stringify(v,(_k,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,x[k]])):x),hash=v=>createHash('sha256').update(canonical(v)).digest('hex');
 assert.equal(hash(raw),e.rawCorpusCanonicalSha256,'all original source objects unchanged');
 const at=events.findIndex(v=>v.eventId===e.eventId);assert.equal(at,64);assert.equal(at,e.historyEventCount);

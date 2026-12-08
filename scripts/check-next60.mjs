@@ -1,3 +1,4 @@
+import {questionsBeforeFinishUpload} from './legal-review-finishupload-history.mjs';
 import {questionsBeforeCompleteReview} from './legal-review-history.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -18,7 +19,7 @@ const earlier=read('../docs/legal-evidence-2026-11-26-verify60.json');
 const events=read('../lib/curated-updates.json').filter(e=>e.checkedAt<='2026-12-06'&&!essayEvidence.eventIds.includes(e.eventId)&&!finishEvidence.eventIds.includes(e.eventId));
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
-const raw={questions:questionsBeforeCompleteReview([...QUESTIONS,...papers.flatMap(p=>p.questions)]).map(q=>finishPrevious.get(q.id)??q),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)].map(e=>previousEssays.get(e.id)??e),laws:LAWS};
+const raw={questions:questionsBeforeCompleteReview(questionsBeforeFinishUpload([...QUESTIONS,...papers.flatMap(p=>p.questions)])).map(q=>finishPrevious.get(q.id)??q),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)].map(e=>previousEssays.get(e.id)??e),laws:LAWS};
 const canonical=value=>JSON.stringify(value,(_key,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 const hash=value=>createHash('sha256').update(canonical(value)).digest('hex');
 const omit=(obj,keys)=>Object.fromEntries(Object.entries(obj).filter(([key])=>!keys.includes(key)));

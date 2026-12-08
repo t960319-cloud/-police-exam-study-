@@ -1,0 +1,263 @@
+{
+  "checkedAt": "2026-12-08T11:02:21.282958+00:00",
+  "baselineGit": "b2f418ce3459dcec73c6b8c775a625766e29ebca",
+  "eventId": "legal-review-20261208-finishupload",
+  "reviewedQuestions": 6,
+  "supplementedQuestions": 3,
+  "updatedOptions": 4,
+  "versionAcceptanceOnlyQuestions": 3,
+  "newlyFullyCurrentVerifiedQuestions": 0,
+  "removedFromReviewFilter": 0,
+  "decisions": [
+    {
+      "targetId": "duty110_22",
+      "changeKind": "version-acceptance-only",
+      "acceptedScope": "110年原題四選項，依105.8.4《警察人員使用槍械規範》第7點完整清單核對，保留官方答案B。可標示限定版本已核／mixed；不宣稱2026所有用槍配套均已核。111.10.19《警械使用條例》變動另按已取得歷史與現行法律對照，不倒填為110年條號。",
+      "newContribution": "驗收既有完整105版本的四選項對照，不重計新增詳解或解除現行適用複查。",
+      "remainingGaps": [
+        "《警察人員使用槍械規範》本身105年以後完整沿革及2026最新版未取得；此未核範圍仍須明示。",
+        "已知111.10.19法律增訂第10條之1至之3，不得關閉或抹掉既有修法提示；它不是本題第7點清單存在與否的缺證。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "verified": true,
+      "amendmentStatus": "review",
+      "effectiveStatus": "mixed"
+    },
+    {
+      "targetId": "duty110_20",
+      "changeKind": "version-acceptance-only",
+      "acceptedScope": "110年原題四選項，限105.11.10《警察人員使用防護型應勤裝備注意要點》第2至5點完整原文及114公審000981實際適用的第3、5點，保留官方答案D；可標示限定版本已核／mixed，不等於本要點2026全部現行條點已核。",
+      "newContribution": "驗收既有完整105版本的四選項對照，不重計新增詳解或解除現行適用複查。",
+      "remainingGaps": [
+        "本要點完整後續沿革與2026最新版仍未取得，不能稱105版必為2026完整現行規範。",
+        "114公審000981只補強113個案第3、5點，不足以獨立核第2、4點或2026全版；第2、4點的本次證據仍是完整105附錄。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "verified": true,
+      "amendmentStatus": "review",
+      "effectiveStatus": "mixed"
+    },
+    {
+      "targetId": "duty112_10",
+      "changeKind": "version-acceptance-only",
+      "acceptedScope": "112年原題四選項，限105.11.10完整附錄第2、3、4點逐項核對，保留官方答案B；114公審000981只作第3點用前警告的個案補充。可標示限定版本已核／mixed，不能寫成已取得112年或2026年整份最新命令及完整沿革。",
+      "newContribution": "驗收既有完整105版本的四選項對照，不重計新增詳解或解除現行適用複查。",
+      "remainingGaps": [
+        "未獨立取得105至112逐次沿革及112考試當日整份命令；因此不得額外宣稱105後完全無改或整份112版本已核。本次足夠的是明示105原文範圍的四選項對照。",
+        "第2點非瓦斯與第4點風向未由114公審000981重新證明，應繼續明示其原據為105完整附錄，不能把114決定冒充2026全文。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "verified": true,
+      "amendmentStatus": "review",
+      "effectiveStatus": "mixed"
+    },
+    {
+      "targetId": "duty115_25",
+      "changeKind": "new-exam-side-evidence",
+      "acceptedScope": "官方校卷及最終答案的有限旁證，非整份行政規則。",
+      "newContribution": "113年官方學校考題已晚於112.6.19。B臨時勤務之派遣、C替補缺勤之派遣、D傳達重要公文、E解送戒護人犯均列為正確工作項目；可新增duty115_25選項A替補缺勤及選項C臨時派遣的113年直接官方考試旁證，取代只有109年歷史清單的時間缺口。對選項B一般公文僅可呈現「重要公文」的官方字面對照，不能稱為全類清單的直接排除證明。",
+      "remainingGaps": [
+        "原卷未明示112.6.19函號或修正版，也未列「其他指定或交辦事項」。未取得五類工作清單完整新版SOP，不能標整題已核；不以校題答案推定最新全文。"
+      ],
+      "verified": false,
+      "amendmentStatus": "review",
+      "effectiveStatus": "mixed"
+    },
+    {
+      "targetId": "duty111_21",
+      "changeKind": "new-exam-side-evidence",
+      "acceptedScope": "官方校卷及最終答案的有限旁證，非整份行政規則。",
+      "newContribution": "官方115年校卷將E「聯合勤前教育舉行時，基層勤前教育，得免予舉行」列為正確，可補全國規定題材的官方學校直接考試旁證；C「以每月上下旬各舉行1次為原則」未列正確。與既有臺北地方全文分開標示。",
+      "remainingGaps": [
+        "不公布釋義，沒有直接寫出「每月1次」正確全文；4–6人隔日、離島勤務單純次數、暗語暗記考詢分類均未出現在本題，不能由BE推得完整規定。duty113_25的D為複合選項，僅後段「當日可免基層」有本源支持。"
+      ],
+      "verified": false,
+      "amendmentStatus": "review",
+      "effectiveStatus": "mixed"
+    },
+    {
+      "targetId": "duty113_25",
+      "changeKind": "new-exam-side-evidence",
+      "acceptedScope": "官方校卷及最終答案的有限旁證，非整份行政規則。",
+      "newContribution": "官方115年校卷將E「聯合勤前教育舉行時，基層勤前教育，得免予舉行」列為正確，可補全國規定題材的官方學校直接考試旁證；C「以每月上下旬各舉行1次為原則」未列正確。與既有臺北地方全文分開標示。",
+      "remainingGaps": [
+        "不公布釋義，沒有直接寫出「每月1次」正確全文；4–6人隔日、離島勤務單純次數、暗語暗記考詢分類均未出現在本題，不能由BE推得完整規定。duty113_25的D為複合選項，僅後段「當日可免基層」有本源支持。"
+      ],
+      "verified": false,
+      "amendmentStatus": "review",
+      "effectiveStatus": "mixed"
+    }
+  ],
+  "sourcePolicy": "警大原卷及答案加入題目sources作補充，未加入法規事件來源白名單；白名單、事件40更新／30來源上限保持。",
+  "researchChecks": {
+    "schoolRawAndExtractedFilesRehashed": 43,
+    "existingScopeSources": [
+      {
+        "rawPath": "/tmp/police-plus50-duty-scene-gun-regulation.raw",
+        "sha256": "129c217ebacd58c3ae98fe05d5a3969b5cde51955b1fe65b4ab4d116c2e8e8f4",
+        "bytes": 993686,
+        "readAt": "2026-12-08T10:58:44.663493+00:00",
+        "scope": "既存原件重新閱讀及重核雜湊，不改寫原始下載UTC，非本輪新下載。"
+      },
+      {
+        "rawPath": "/tmp/police-nextlegal-duty-pepper114",
+        "sha256": "8f3945985208a9e04a5ed7c1dd12e1d4981beb15f10dd51b5d1846b4b057beee",
+        "bytes": 24260,
+        "readAt": "2026-12-08T10:58:44.663845+00:00",
+        "scope": "既存原件重新閱讀及重核雜湊，不改寫原始下載UTC，非本輪新下載。"
+      }
+    ]
+  },
+  "scopeIndependentReview": [
+    {
+      "id": "duty110_22",
+      "verdict": "sufficient-scoped",
+      "why": "105.8.4完整9點附錄的第7點是封閉三項清單，直接覆蓋原題A、C、D，沒有B追捕其他嫌犯；毋須為證明第7點列舉再擴查規範所有未問流程。111.6正文以當時現行規範介紹此版，110原卷三個正項亦逐字相符。既有待核理由僅剩規範完整最新沿革，對限定105版的本題驗收門檻過廣。",
+      "preciseScope": "110年原題四選項，依105.8.4《警察人員使用槍械規範》第7點完整清單核對，保留官方答案B。可標示限定版本已核／mixed；不宣稱2026所有用槍配套均已核。111.10.19《警械使用條例》變動另按已取得歷史與現行法律對照，不倒填為110年條號。",
+      "unresolved": [
+        "《警察人員使用槍械規範》本身105年以後完整沿革及2026最新版未取得；此未核範圍仍須明示。",
+        "已知111.10.19法律增訂第10條之1至之3，不得關閉或抹掉既有修法提示；它不是本題第7點清單存在與否的缺證。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "sourceTitle": "警專學報111.6〈警察使用強制力合法化之研究〉正文頁15及附錄二105.8.4《警察人員使用槍械規範》全文頁27—28",
+      "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf",
+      "rawPath": "/tmp/police-plus50-duty-scene-gun-regulation.raw",
+      "textPath": "/tmp/police-plus50-duty-scene-gun-regulation.txt",
+      "publicationContext": "警專學報111.6第七卷第七期〈警察使用強制力合法化之研究〉正文頁15明稱「茲就現行警察使用強制力之相關規範，臚列如下」，列105.8.4槍械規範及105.11.10噴霧注意要點；同頁另列電擊器110.11.19及警銬110.9.24修正。附錄二、四只標公發布／函頒日期，沒有標作已廢止或純歷史規範。這是111年出版當時的現行介紹，不是2026現行狀態證明。",
+      "evidenceExcerpts": [
+        "正文頁15：「茲就現行警察使用強制力之相關規範，臚列如下」；警槍項列105.8.4警署刑司字第1050005258號。",
+        "第7點：「應於用槍現場為下列之即時處置」；（一）迅速通報救護或送醫並保護戒護；（二）通報並協助保全現場及蒐集證據；（三）將經過報告該管長官。",
+        "第8點另以「用槍致人傷亡時，所屬警察機關」為主體，與第7點現場處置分列。"
+      ],
+      "optionCoverage": {
+        "A": "第7點（三）",
+        "B": "第7點完整三項均無追捕其他嫌犯；不包括不等於禁止依法追捕",
+        "C": "第7點（二）",
+        "D": "第7點（一）"
+      },
+      "knownAmendmentHandling": "已讀/tmp/police-finish50-root-weapons.txt第10至10-3條，並核docs/legal-evidence-2026-11-29-next60.json所記91.6.26歷史全文及111.10.19沿革。須保留現場救護、機關接報調查輔助、死亡重傷爭議小組的主體與觸發條件差異。"
+    },
+    {
+      "id": "duty110_20",
+      "verdict": "sufficient-scoped",
+      "why": "完整6點105.11.10附錄直接提供第2點定義、第3點使用時機與先警告、第5點用後救護及報告，四選項全部可實質核對；第3點沒有一律先經所長准許的要件，並非只憑官方答案排D。111.6正文將此版列作當時現行；114決定再對113事件直接適用相同第3及第5點。要求115年全版沿革才驗收這份限定版本對照，超出原題已引範圍。",
+      "preciseScope": "110年原題四選項，限105.11.10《警察人員使用防護型應勤裝備注意要點》第2至5點完整原文及114公審000981實際適用的第3、5點，保留官方答案D；可標示限定版本已核／mixed，不等於本要點2026全部現行條點已核。",
+      "unresolved": [
+        "本要點完整後續沿革與2026最新版仍未取得，不能稱105版必為2026完整現行規範。",
+        "114公審000981只補強113個案第3、5點，不足以獨立核第2、4點或2026全版；第2、4點的本次證據仍是完整105附錄。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "sourceTitle": "警專學報111.6〈警察使用強制力合法化之研究〉正文頁15及附錄四105.11.10《警察人員使用防護型應勤裝備注意要點》完整6點頁31",
+      "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf",
+      "rawPath": "/tmp/police-plus50-duty-scene-gun-regulation.raw",
+      "textPath": "/tmp/police-plus50-duty-scene-gun-regulation.txt",
+      "publicationContext": "警專學報111.6第七卷第七期〈警察使用強制力合法化之研究〉正文頁15明稱「茲就現行警察使用強制力之相關規範，臚列如下」，列105.8.4槍械規範及105.11.10噴霧注意要點；同頁另列電擊器110.11.19及警銬110.9.24修正。附錄二、四只標公發布／函頒日期，沒有標作已廢止或純歷史規範。這是111年出版當時的現行介紹，不是2026現行狀態證明。",
+      "evidenceExcerpts": [
+        "第2點：「辣椒精、胡椒及芥末等非瓦斯化學成分」製造之噴霧器及其他防護型應勤裝備。",
+        "第3點：「認為以使用防護型噴霧器制止為適當時，即得使用」；先口頭警告，不聽從才使用，急迫例外。",
+        "第5點：「應提供必要之救護或醫療協助，並將使用經過情形報告該管長官」。",
+        "114公審000981理由三（二）：事發當日已向主管報告，撤改原處分；未警告及未救護另行成立。"
+      ],
+      "optionCoverage": {
+        "A": "第2點",
+        "B": "第3點第2項，連同第1項要件",
+        "C": "第5點",
+        "D": "第3點第1項未設所長一律事前准許；第5點另規定用後報告"
+      },
+      "supplementarySources": [
+        {
+          "sourceTitle": "保訓會114公審決字第000981號復審決定書（114.12.2，適用113.8.12事件）",
+          "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182",
+          "rawPath": "/tmp/police-nextlegal-duty-pepper114",
+          "textPath": "/tmp/police-nextlegal-duty-pepper114.txt",
+          "scope": "理由三（一）逐字引第3點兩項及第5點；三（二）（三）分別審認未警告、未救護及已報告。不提供第2點或第4點全文，也不證明115年完整版本。"
+        }
+      ]
+    },
+    {
+      "id": "duty112_10",
+      "verdict": "sufficient-scoped",
+      "why": "原題四項分別落在完整附錄第2點非瓦斯定義、第4點（三）風向及第3點第2項警告／急迫例外，無一項需要用未問條點的新版全文補足。111.6出版正文把105版列作當時現行而非歷史選編；114決定又確認相同警告文字在113事件的適用。沒有發現105至112間本題條點已修正的具體證據，但本判定不把這個未發現當成從未修正的證明。",
+      "preciseScope": "112年原題四選項，限105.11.10完整附錄第2、3、4點逐項核對，保留官方答案B；114公審000981只作第3點用前警告的個案補充。可標示限定版本已核／mixed，不能寫成已取得112年或2026年整份最新命令及完整沿革。",
+      "unresolved": [
+        "未獨立取得105至112逐次沿革及112考試當日整份命令；因此不得額外宣稱105後完全無改或整份112版本已核。本次足夠的是明示105原文範圍的四選項對照。",
+        "第2點非瓦斯與第4點風向未由114公審000981重新證明，應繼續明示其原據為105完整附錄，不能把114決定冒充2026全文。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "sourceTitle": "警專學報111.6〈警察使用強制力合法化之研究〉正文頁15及附錄四105.11.10《警察人員使用防護型應勤裝備注意要點》完整6點頁31",
+      "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf",
+      "rawPath": "/tmp/police-plus50-duty-scene-gun-regulation.raw",
+      "textPath": "/tmp/police-plus50-duty-scene-gun-regulation.txt",
+      "publicationContext": "警專學報111.6第七卷第七期〈警察使用強制力合法化之研究〉正文頁15明稱「茲就現行警察使用強制力之相關規範，臚列如下」，列105.8.4槍械規範及105.11.10噴霧注意要點；同頁另列電擊器110.11.19及警銬110.9.24修正。附錄二、四只標公發布／函頒日期，沒有標作已廢止或純歷史規範。這是111年出版當時的現行介紹，不是2026現行狀態證明。",
+      "evidenceExcerpts": [
+        "第2點所列「芥末等非瓦斯化學成分」，同時支持A並排除B；「等」未取消非瓦斯限制。",
+        "第4點（三）：「應注意風向及其他足以影響他人之情事」。",
+        "第3點第2項：「應先口頭警告相對人……但情況急迫時，不在此限」。",
+        "114公審000981理由三（三）另認未先警告違反第3點第2項，未將事後報告視為補正。"
+      ],
+      "optionCoverage": {
+        "A": "第2點芥末例示",
+        "B": "第2點非瓦斯限定，故瓦斯成分錯誤",
+        "C": "第4點（三）",
+        "D": "第3點第2項"
+      },
+      "supplementarySources": [
+        {
+          "sourceTitle": "保訓會114公審決字第000981號復審決定書（114.12.2，適用113.8.12事件）",
+          "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182",
+          "rawPath": "/tmp/police-nextlegal-duty-pepper114",
+          "textPath": "/tmp/police-nextlegal-duty-pepper114.txt",
+          "scope": "理由三（一）逐字引第3點兩項及第5點；三（二）（三）分別審認未警告、未救護及已報告。不提供第2點或第4點全文，也不證明115年完整版本。"
+        }
+      ]
+    }
+  ],
+  "invariants": {
+    "allOriginalTextTruthAndCreditPreserved": true,
+    "rawSourceArraysAddedOnly": 3,
+    "newSupplementalLinks": 6,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 65,
+    "preservedProductionEvents": 68,
+    "proposedNewEventIds": [
+      "legal-review-20261208-finishupload"
+    ],
+    "proposedNewEventPatchCounts": [
+      6
+    ],
+    "proposedPublicationQuestions": 6,
+    "proposedPublicationOptionOverrides": 4,
+    "reviewedQuestions": 6,
+    "newlySupplementedQuestions": 3,
+    "newlyUpdatedOptions": 4,
+    "versionAcceptanceOnlyQuestions": 3,
+    "newlyFullyCurrentVerifiedQuestions": 0,
+    "removedFromReviewFilter": 0,
+    "sourceAndPriorProductionPlusNewEventsConverge": true,
+    "counts": {
+      "questionsVerified": 824,
+      "questionsNotVerified": 86,
+      "essaysNotVerified": 20,
+      "reviewFilter": 90
+    },
+    "learningDataWrites": 0
+  },
+  "checkResults": {
+    "curatedAndHistoricalRegressions": "passed; previous hashes and expectations unchanged",
+    "thirtyOriginalPapers": "passed",
+    "gradingCombinations": 16,
+    "studyPriorityTests": 6,
+    "typecheck": "passed",
+    "build": "passed"
+  },
+  "counts": {
+    "questionsVerified": 824,
+    "questionsNotVerified": 86,
+    "essaysNotVerified": 20,
+    "reviewFilter": 90
+  },
+  "learningDataWrites": 0,
+  "accountAcceptance": "本輪未執行正式帳號保存、跨裝置及還原驗收。"
+}

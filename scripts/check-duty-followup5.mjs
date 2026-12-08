@@ -1,3 +1,4 @@
+import {questionsBeforeFinishUpload} from './legal-review-finishupload-history.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -13,7 +14,7 @@ const previous=events.slice(0,at), event=events[at];
 assert.equal(createHash('sha256').update(JSON.stringify(previous)).digest('hex'),evidence.preservedCuratedSha256);
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder))));
-const questions=[...QUESTIONS,...papers.flatMap(p=>p.questions)], essays=[...ESSAYS,...papers.flatMap(p=>p.essays)];
+const questions=questionsBeforeFinishUpload([...QUESTIONS,...papers.flatMap(p=>p.questions)]), essays=[...ESSAYS,...papers.flatMap(p=>p.essays)];
 const ids=new Set([...questions,...essays,...LAWS].map(x=>x.id));
 assert(validateLegalEvent(event,ids));
 const before=applyLegalEvents(questions,essays,previous,LAWS);

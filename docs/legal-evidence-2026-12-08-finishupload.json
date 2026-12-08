@@ -1,0 +1,1937 @@
+{
+  "checkedAt": "2026-12-08",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "b2f418ce3459dcec73c6b8c775a625766e29ebca",
+  "previousDeployment": 57,
+  "eventId": "legal-review-20261208-finishupload",
+  "historyEventCount": 65,
+  "historyCanonicalSha256": "13ada9a93dfb24f2b192d15a6dfe1b87b75c3ec523277079a6f1fcb700a74bbc",
+  "targets": [
+    "duty110_22",
+    "duty110_20",
+    "duty112_10",
+    "duty115_25",
+    "duty111_21",
+    "duty113_25"
+  ],
+  "reviewedQuestions": 6,
+  "reviewedOptions": 24,
+  "supplementedQuestions": 3,
+  "updatedOptions": 4,
+  "versionAcceptanceOnlyQuestions": 3,
+  "newlyVersionCheckedQuestions": 3,
+  "newlyFullyCurrentVerifiedQuestions": 0,
+  "removedFromReviewFilter": 0,
+  "retainedReviewAmongTargets": 6,
+  "reviewResults": [
+    {
+      "targetId": "duty110_22",
+      "changeKind": "version-acceptance-only",
+      "beforeVerified": false,
+      "verified": true,
+      "reviewRetained": true,
+      "updatedOptionIndexes": [],
+      "acceptedScope": "110年原題四選項，依105.8.4《警察人員使用槍械規範》第7點完整清單核對，保留官方答案B。可標示限定版本已核／mixed；不宣稱2026所有用槍配套均已核。111.10.19《警械使用條例》變動另按已取得歷史與現行法律對照，不倒填為110年條號。",
+      "remainingGaps": [
+        "《警察人員使用槍械規範》本身105年以後完整沿革及2026最新版未取得；此未核範圍仍須明示。",
+        "已知111.10.19法律增訂第10條之1至之3，不得關閉或抹掉既有修法提示；它不是本題第7點清單存在與否的缺證。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "optionCoverage": {
+        "A": "第7點（三）",
+        "B": "第7點完整三項均無追捕其他嫌犯；不包括不等於禁止依法追捕",
+        "C": "第7點（二）",
+        "D": "第7點（一）"
+      },
+      "newContribution": "驗收既有完整105版本的四選項對照，不重計新增詳解或解除現行適用複查。",
+      "sources": [
+        {
+          "title": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+        },
+        {
+          "title": "全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）",
+          "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080042&lnndate=20020626&lser=001"
+        },
+        {
+          "title": "全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+        },
+        {
+          "title": "全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080042"
+        }
+      ],
+      "originalInvariantSha256": "15624bb21d849ec2d0c6b64e0cd3bf0d71088168c42abc474dd2c30e8a689624"
+    },
+    {
+      "targetId": "duty110_20",
+      "changeKind": "version-acceptance-only",
+      "beforeVerified": false,
+      "verified": true,
+      "reviewRetained": true,
+      "updatedOptionIndexes": [],
+      "acceptedScope": "110年原題四選項，限105.11.10《警察人員使用防護型應勤裝備注意要點》第2至5點完整原文及114公審000981實際適用的第3、5點，保留官方答案D；可標示限定版本已核／mixed，不等於本要點2026全部現行條點已核。",
+      "remainingGaps": [
+        "本要點完整後續沿革與2026最新版仍未取得，不能稱105版必為2026完整現行規範。",
+        "114公審000981只補強113個案第3、5點，不足以獨立核第2、4點或2026全版；第2、4點的本次證據仍是完整105附錄。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "optionCoverage": {
+        "A": "第2點",
+        "B": "第3點第2項，連同第1項要件",
+        "C": "第5點",
+        "D": "第3點第1項未設所長一律事前准許；第5點另規定用後報告"
+      },
+      "newContribution": "驗收既有完整105版本的四選項對照，不重計新增詳解或解除現行適用複查。",
+      "sources": [
+        {
+          "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+        },
+        {
+          "title": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+          "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182"
+        }
+      ],
+      "originalInvariantSha256": "2685ec5f791a069f27730d2659a5141b6c1b89b2de39bd9919b4cde4619fcb17"
+    },
+    {
+      "targetId": "duty112_10",
+      "changeKind": "version-acceptance-only",
+      "beforeVerified": false,
+      "verified": true,
+      "reviewRetained": true,
+      "updatedOptionIndexes": [],
+      "acceptedScope": "112年原題四選項，限105.11.10完整附錄第2、3、4點逐項核對，保留官方答案B；114公審000981只作第3點用前警告的個案補充。可標示限定版本已核／mixed，不能寫成已取得112年或2026年整份最新命令及完整沿革。",
+      "remainingGaps": [
+        "未獨立取得105至112逐次沿革及112考試當日整份命令；因此不得額外宣稱105後完全無改或整份112版本已核。本次足夠的是明示105原文範圍的四選項對照。",
+        "第2點非瓦斯與第4點風向未由114公審000981重新證明，應繼續明示其原據為105完整附錄，不能把114決定冒充2026全文。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "optionCoverage": {
+        "A": "第2點芥末例示",
+        "B": "第2點非瓦斯限定，故瓦斯成分錯誤",
+        "C": "第4點（三）",
+        "D": "第3點第2項"
+      },
+      "newContribution": "驗收既有完整105版本的四選項對照，不重計新增詳解或解除現行適用複查。",
+      "sources": [
+        {
+          "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+        },
+        {
+          "title": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+          "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182"
+        }
+      ],
+      "originalInvariantSha256": "1af84c73644737d70f18d18b0dfcc462dd4397ea952c721ba673336a9aef4db1"
+    },
+    {
+      "targetId": "duty115_25",
+      "changeKind": "new-exam-side-evidence",
+      "beforeVerified": false,
+      "verified": false,
+      "reviewRetained": true,
+      "updatedOptionIndexes": [
+        0,
+        2
+      ],
+      "newContribution": "113年官方學校考題已晚於112.6.19。B臨時勤務之派遣、C替補缺勤之派遣、D傳達重要公文、E解送戒護人犯均列為正確工作項目；可新增duty115_25選項A替補缺勤及選項C臨時派遣的113年直接官方考試旁證，取代只有109年歷史清單的時間缺口。對選項B一般公文僅可呈現「重要公文」的官方字面對照，不能稱為全類清單的直接排除證明。",
+      "remainingGaps": [
+        "原卷未明示112.6.19函號或修正版，也未列「其他指定或交辦事項」。未取得五類工作清單完整新版SOP，不能標整題已核；不以校題答案推定最新全文。"
+      ],
+      "sources": [
+        {
+          "title": "全國法規資料庫・警察勤務條例第11、22、28條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+        },
+        {
+          "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        },
+        {
+          "title": "考選部115年警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+        },
+        {
+          "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+        },
+        {
+          "title": "臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+          "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+        },
+        {
+          "title": "保訓會113公審決字第000038號完整決定書",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=180506"
+        }
+      ],
+      "supplementalSources": [
+        {
+          "title": "中央警察大學113學年度二技警察勤務第40題及113.5.20修正答案・原卷ZIP（解出警察勤務PDF）",
+          "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM2YrQk1mNllUcmU0ZHN1cDdOanF0ck1HMUlkVFRUcVJjcHc2U0ZLS1FUSHc2VU5uU29TTHhmSGlCZjcwRk5JSHpHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTYzlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0="
+        },
+        {
+          "title": "中央警察大學113學年度二技警察勤務第40題及113.5.20修正答案・最終修正答案PDF",
+          "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RTA0YlpEUVMrZ0xPZGRKTFFqWFArVVdQMXdnV0ZEMlhnb204Sy8xVnFweFFKK2Q5YVY5MzFOVFpRcmpsc0ZIdHlOQ2ZqWWhpeVIwTW05WkRQeENUY0RMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTVTE1SWtPdm4yK1hvbHJNUE1Cam8zM29mVGhFNDYzR05vbnJZd0l4WlBKQUV6VmFXVG1zek51U2l2cjNFc2xZbEFvTGJMYzc4MngxcHMrS2lSSEo5OTN6c3h1dnFrZlBoVXRHa005TGdmMEU="
+        }
+      ],
+      "originalInvariantSha256": "d63d302124d946bc2dbe5ff880b306d2f8ecdf6b0269812d2c9b09dd56cd1a48"
+    },
+    {
+      "targetId": "duty111_21",
+      "changeKind": "new-exam-side-evidence",
+      "beforeVerified": false,
+      "verified": false,
+      "reviewRetained": true,
+      "updatedOptionIndexes": [
+        3
+      ],
+      "newContribution": "官方115年校卷將E「聯合勤前教育舉行時，基層勤前教育，得免予舉行」列為正確，可補全國規定題材的官方學校直接考試旁證；C「以每月上下旬各舉行1次為原則」未列正確。與既有臺北地方全文分開標示。",
+      "remainingGaps": [
+        "不公布釋義，沒有直接寫出「每月1次」正確全文；4–6人隔日、離島勤務單純次數、暗語暗記考詢分類均未出現在本題，不能由BE推得完整規定。duty113_25的D為複合選項，僅後段「當日可免基層」有本源支持。"
+      ],
+      "sources": [
+        {
+          "title": "考選部111年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        },
+        {
+          "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        },
+        {
+          "title": "保訓會110公審決字第000718號完整決定書",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=165420"
+        }
+      ],
+      "supplementalSources": [
+        {
+          "title": "中央警察大學115學年度二技警察勤務第24題及115.5.20修正答案・原卷ZIP（解出警察勤務PDF）",
+          "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQ0tsMVE5bDR1NEgrUDk0QnY2eHdicmZRVi9zT1dTTkpxV2pTRGZ3TERvOGdqUG9PUzhmMGM0ZzFsdFBoa09YNkRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPODlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0="
+        },
+        {
+          "title": "中央警察大學115學年度二技警察勤務第24題及115.5.20修正答案・最終修正答案PDF",
+          "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VnZFaUptQkx6NGZSdjE5aW4weEwxbHNtbmRrL2hZVUxERVpCbFJrbWoyaGRSK1gwaEEyVk4zc2R0VGNkb3FQQlhUZjZRemJJOUx2OG42RHpPZzVjY3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPMDE1SWtPdm4yK1hvbHJNUE1Cam8zMzhIQjErcVhTenZRb3JWVkhxOUc2V1ZYRWZNdGJwWUFoWEkvNU90SGF1SzVmZ3ZuT284d0lXYmtqdzR4N1BUbm42V09mYjMxUlM0ejlJUG5wcHN1Mkk4bmF1YWhheE5oT0k5ZHhoQ0c0Wndta3dLYUhBQjNVaU1waXpGdHI0dEo0eTZjRlZiZFp0NjQzd0p3azNjWmRX"
+        }
+      ],
+      "originalInvariantSha256": "a5056c501df77e0eeb68b85dfd0b6778cb48a5c1b2f3cf6d28c7d4575e183010"
+    },
+    {
+      "targetId": "duty113_25",
+      "changeKind": "new-exam-side-evidence",
+      "beforeVerified": false,
+      "verified": false,
+      "reviewRetained": true,
+      "updatedOptionIndexes": [
+        3
+      ],
+      "newContribution": "官方115年校卷將E「聯合勤前教育舉行時，基層勤前教育，得免予舉行」列為正確，可補全國規定題材的官方學校直接考試旁證；C「以每月上下旬各舉行1次為原則」未列正確。與既有臺北地方全文分開標示。",
+      "remainingGaps": [
+        "不公布釋義，沒有直接寫出「每月1次」正確全文；4–6人隔日、離島勤務單純次數、暗語暗記考詢分類均未出現在本題，不能由BE推得完整規定。duty113_25的D為複合選項，僅後段「當日可免基層」有本源支持。"
+      ],
+      "sources": [
+        {
+          "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        },
+        {
+          "title": "考選部・113年警勤原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "考選部・113年標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "保訓會110公審決字第000718號完整決定書",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=165420"
+        }
+      ],
+      "supplementalSources": [
+        {
+          "title": "中央警察大學115學年度二技警察勤務第24題及115.5.20修正答案・原卷ZIP（解出警察勤務PDF）",
+          "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQ0tsMVE5bDR1NEgrUDk0QnY2eHdicmZRVi9zT1dTTkpxV2pTRGZ3TERvOGdqUG9PUzhmMGM0ZzFsdFBoa09YNkRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPODlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0="
+        },
+        {
+          "title": "中央警察大學115學年度二技警察勤務第24題及115.5.20修正答案・最終修正答案PDF",
+          "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VnZFaUptQkx6NGZSdjE5aW4weEwxbHNtbmRrL2hZVUxERVpCbFJrbWoyaGRSK1gwaEEyVk4zc2R0VGNkb3FQQlhUZjZRemJJOUx2OG42RHpPZzVjY3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPMDE1SWtPdm4yK1hvbHJNUE1Cam8zMzhIQjErcVhTenZRb3JWVkhxOUc2V1ZYRWZNdGJwWUFoWEkvNU90SGF1SzVmZ3ZuT284d0lXYmtqdzR4N1BUbm42V09mYjMxUlM0ejlJUG5wcHN1Mkk4bmF1YWhheE5oT0k5ZHhoQ0c0Wndta3dLYUhBQjNVaU1waXpGdHI0dEo0eTZjRlZiZFp0NjQzd0p3azNjWmRX"
+        }
+      ],
+      "originalInvariantSha256": "82624332c7f81992ddcc336885ab57998af333cfc46172b46592e5f8d2e74e14"
+    }
+  ],
+  "previousRawSourceSnapshots": [
+    {
+      "id": "duty115_25",
+      "subject": "警察勤務",
+      "topic": "theory",
+      "title": "備勤非一般公文傳達",
+      "stem": "依執行備勤勤務作業程序規定，下列何者非備勤之工作項目？",
+      "options": [
+        {
+          "text": "替補缺勤之派遣",
+          "explanation": "A符合原題備勤項目。CPU109釋疑第35題引用歷史備勤SOP明列替補缺勤之派遣；中央勤務條例第11條第6款則提供機動待命及臨時派遣目的，兩者層次不同。",
+          "correction": "保留原題A；替補缺勤仍須依法派遣與登錄，不能從工作項目清單推成員警可自行變更他人或自己的勤務。",
+          "trueStatement": true
+        },
+        {
+          "text": "傳達一般公文",
+          "explanation": "B是115原官方應選項。CPU109引用清單寫傳達重要公文，沒有把一般公文傳達列為該項；這補上一般與重要的直接歷史對照，但不能證明112新版從未更動。",
+          "correction": "原B保留；不得擴張成備勤一概不能整理文書或接觸公文，重要、機密與有時效公文另按傳遞及保密規則。",
+          "trueStatement": false
+        },
+        {
+          "text": "臨時勤務之派遣",
+          "explanation": "C有勤務條例第11條第6款臨時勤務派遣目的，CPU109引文亦明列。113.1.1裝備第7點更把奉派後按所擔勤務攜裝與待命時主管律定裝備分開。",
+          "correction": "接受臨時派遣依實際勤務攜裝並完成出入及工作紀錄；不能沿用備勤待命狀態裝備就推定足以執行任何外勤。",
+          "trueStatement": true
+        },
+        {
+          "text": "其他指定或交辦事項",
+          "explanation": "D在CPU109歷史清單有直接文字，並舉整理文具、裝具檢查與指定武器保養。該例同時要求武器保養前確認彈匣無子彈，未經指定不得自行保養，顯示兜底項目仍受程序限制。",
+          "correction": "其他交辦須合法並符合勤務目的；武器保養須依指定與安全程序，不能把其他交辦事項當成無限制授權。",
+          "trueStatement": true
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "錯誤",
+      "verified": false,
+      "origin": "115年內軌四等｜警察勤務概要｜第25題",
+      "paperYear": 115,
+      "paperTrack": "內軌",
+      "paperNumber": 25,
+      "answerStatus": "官方最終答案已核",
+      "amendment": {
+        "status": "review",
+        "law": "全國法規資料庫・警察勤務條例第11、22、28條；臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）；考選部115年警察勤務概要原卷；考選部標準答案；臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+        "checkedAt": "2026-12-07",
+        "note": "本輪補入CPU109官方完整歷史引文，核對五類備勤工作與重要／一般公文之差別，並分清奉派後裝備及合法指定武器保養的限制。109引文早於已知112.6.19新全國備勤SOP；因新版本的題用清單未取得，整題仍待核，不以舊引文及原官方B給分推定新版均相同。原題、選項及全部官方給分保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "本次以勤務條例第11條第6款及臺北細則第31、33、34條交叉核對。中央法律直接定備勤為在機構內整裝待命，供突發事件機動使用或臨時派遣；臺北將簿冊公文收發列值班工作，備勤完成臨時任務後即返所，無臨時勤務時可保養裝備、整理文書簿冊。這補足原題「非列舉工作」與「全面禁止公文」的差別；仍欠原題全國備勤SOP工作項目全文。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "列入備勤工作不表示可任意做；重要公文、武器保養與臨時出勤仍各有程序限制。",
+        "sources": [
+          {
+            "title": "全國法規資料庫・警察勤務條例第11、22、28條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+          },
+          {
+            "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          },
+          {
+            "title": "考選部115年警察勤務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+          },
+          {
+            "title": "考選部標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+          },
+          {
+            "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+          }
+        ],
+        "effectiveStatus": "mixed"
+      },
+      "takeaway": "列入備勤工作不表示可任意做；重要公文、武器保養與臨時出勤仍各有程序限制。",
+      "sources": [
+        {
+          "title": "考選部115年警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+        },
+        {
+          "title": "全國法規資料庫・警察勤務條例第11、22、28條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+        },
+        {
+          "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        },
+        {
+          "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+        },
+        {
+          "title": "中央警察大學109學年度二技各科標準答案釋疑結果・備勤工作項目（歷史教材）",
+          "url": "https://se.cpu.edu.tw/var/file/6/1006/attach/71/pta_31790_4081573_43840.pdf"
+        }
+      ],
+      "currentAnswer": "保留115官方B。CPU109官方歷史引文可逐項核五類工作，明列重要公文而非一般公文；但112.6.19已另有新全國備勤SOP，未取得該版完整清單，尚不能由109引文證成115當期每項均未變。"
+    },
+    {
+      "id": "duty111_21",
+      "subject": "警察勤務",
+      "topic": "theory",
+      "title": "勤前教育的時間與頻率",
+      "stem": "依據警察機關勤前教育實施規定，有關勤前教育的實施，下列敘述何者正確？",
+      "options": [
+        {
+          "text": "基層勤前教育時間以不超過 20 分鐘為度",
+          "explanation": "A的20分鐘不是原題給分規則。臺北細則第48條直接規定基層勤教以不超過30分鐘為度，且起訖時間須由所長依實情律定並報上級核定，可作地方完整對照。",
+          "correction": "原題20改30分鐘；對臺北並須留意起訖核定、分配表標示與時間變更程序，不能只背分鐘數。",
+          "trueStatement": false
+        },
+        {
+          "text": "派出所警力為 5 人者，隔日實施基層勤前教育",
+          "explanation": "B為當年官方答案。臺北第48條對實有人數4至6人得隔日實施，且明定不包括所長；因此5人分類不能逕把主管算入後改判其他級距。",
+          "correction": "依原題保留B；實務先依適用規定確認實有員額及排除所長，再認定逐日、隔日或彈性每週方式。",
+          "trueStatement": true
+        },
+        {
+          "text": "離島派出所，勤務單純者，每星期實施 1 次基層勤前教育",
+          "explanation": "C的離島勤務單純每週一次不符原題。臺北第48條只明定3人以下得不拘形式每週二次，並未包含離島勤務單純的特別條件，不能拿地方人數條款代證離島規則。",
+          "correction": "原題不選C；離島勤務單純的精確要件與次數仍須全國規定，不以臺北3人以下規則直接取代。",
+          "trueStatement": false
+        },
+        {
+          "text": "分局每月舉行 2 次聯合勤前教育為原則",
+          "explanation": "D寫每月二次非當年正解；臺北第49條明定分局每月一次聯合勤教，且舉行當日基層勤教得免予舉行，頻率與替代效果是兩項不同規則。",
+          "correction": "原題每月二次改一次；同時核對當日免基層、實施日期報備及紀錄上網要求，勿推成整月均免基層勤教。",
+          "trueStatement": false
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "基礎",
+      "target": "正確",
+      "verified": false,
+      "origin": "111年內軌四等・警察勤務概要・第21題",
+      "paperYear": 111,
+      "paperTrack": "內軌",
+      "paperNumber": 21,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "review",
+        "law": "考選部111年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊；臺北市政府警察局勤務實施細則（110.2.9訂定）",
+        "checkedAt": "2026-12-07",
+        "note": "本輪使用既存成功存本的實質補充：補足既有說明的地方明文對照，並補員額排除所長及時程核定的獨立程序。 臺北細則限本局適用，尚缺全國勤前教育實施規定現行完整原件，尤其離島特別條件。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
+        "newRule": "勤教先算適用員額，再查頻率、時間、核定與當日免辦效果。",
+        "sources": [
+          {
+            "title": "考選部111年內軌四等警察勤務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+          },
+          {
+            "title": "考選部標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+          },
+          {
+            "title": "考選部最終答案及更正清冊",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+          },
+          {
+            "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          }
+        ],
+        "effectiveStatus": "unverified"
+      },
+      "takeaway": "勤教先算適用員額，再查頻率、時間、核定與當日免辦效果。",
+      "sources": [
+        {
+          "title": "考選部111年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        },
+        {
+          "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        }
+      ],
+      "currentAnswer": "原官方B保留。新補臺北第48、49條：5人級距先排除所長；30分鐘尚有起訖核定及分配表標示程序；聯合勤教當日免基層不等於整月免辦。"
+    },
+    {
+      "id": "duty113_25",
+      "subject": "警察勤務",
+      "topic": "theory",
+      "title": "基層與聯合勤前教育",
+      "stem": "依據警察機關勤前教育實施規定，下列有關勤前教育之敘述何者正確？",
+      "options": [
+        {
+          "text": "實施單位實有員警人數（不包括主管在內）為 5 人者，每週實施 2 次基層勤前教育",
+          "explanation": "臺北第48條直接以不含所長之實有人數分級；5人在4至6人範圍，地方條文寫得隔日實施，每週2次屬3人以下。",
+          "correction": "就本次臺北依據，A將5人頻率錯放至3人以下類型；全國命題版仍須另核，不把「得」擅改成一律必須。",
+          "trueStatement": false
+        },
+        {
+          "text": "原則上每次基層勤前教育之實施時間，以不超過 20 分鐘為度",
+          "explanation": "臺北第48條施教時間為不超過30分鐘，支持原解析20分鐘有誤的交叉檢查，並須由所長律定起訖及陳報核定。",
+          "correction": "本次地方核對值為30分鐘；不將臺北所長律定程序自動宣稱各地全國完全相同。",
+          "trueStatement": false
+        },
+        {
+          "text": "實施聯合勤前教育時，主持人應考詢勤務守則、暗語、暗記及有關狀況與規定",
+          "explanation": "臺北第51條第2款專案勤前教育第5、8目列識別暗語暗記及主持人考詢；基層與聯合另列第1款，支持C混入專案特定內容的分析。",
+          "correction": "將本次所核暗語暗記考詢歸入專案內容；不把考詢本身說成聯合勤教永遠不得進行。",
+          "trueStatement": false
+        },
+        {
+          "text": "聯合勤前教育每月舉行 1 次為原則，另外，舉行聯合勤教時，基層勤前教育，得免予舉行",
+          "explanation": "臺北第49條直接明定各分局每月聯合勤教1次，舉行時當日基層得免，提供D兩段命題的官方地方原文。",
+          "correction": "D保留原題官方答案；此來源直接支持臺北制度，待全國規定原件齊備再升整題已核。",
+          "trueStatement": true
+        }
+      ],
+      "answer": 3,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "正確",
+      "verified": false,
+      "origin": "113年內軌四等｜警察勤務概要｜第25題",
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 25,
+      "answerStatus": "官方最終答案已核",
+      "amendment": {
+        "status": "review",
+        "law": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+        "checkedAt": "2026-11-29",
+        "note": "原資料只對聯合每月一次與當日免基層作一般地方交叉核對。本次加入另一官方地方完整規定：臺北市110.2.9細則第48條直接載7人以上逐日、4至6人得隔日、3人以下每週2次且不含所長、30分鐘；49條載聯合每月一次及當日基層得免；51條將暗語暗記與考詢列專案。地方文字可補強分析，不能直接取代全國現行警察機關勤前教育實施規定。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "聯合每月一次及當日基層得免原則與官方地方勤務細則可交叉核對；警政署勤前教育規定完整現行原件及人數、時間細節仍待核。",
+        "newRule": "勤前教育須區分基層、聯合、專案；人數影響基層頻率，暗語暗記考詢在本次臺北原文屬專案內容。",
+        "sources": [
+          {
+            "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          }
+        ]
+      },
+      "takeaway": "勤前教育須區分基層、聯合、專案；人數影響基層頻率，暗語暗記考詢在本次臺北原文屬專案內容。",
+      "sources": [
+        {
+          "title": "考選部・113年警勤原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "考選部・113年標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        }
+      ],
+      "currentAnswer": "保留當年官方D。新補臺北市勤務細則第48至51條全文，四項涉及人數、時間、內容與當日免基層勤教均有地方原文交叉支持；全國警政署指定規定版本仍待核。"
+    }
+  ],
+  "previousRawSourceSnapshotsSha256": "c1fa4afa9d2217a6ce41e801ffad9a30098bb6d00f326598e2a6c9c3b87e89c5",
+  "beforeMergedSnapshots": [
+    {
+      "id": "duty110_22",
+      "subject": "警察勤務",
+      "topic": "weapons",
+      "title": "用槍後現場即時處置",
+      "stem": "依警察人員使用槍械規範規定，警察人員使用槍械後，應於用槍現場採取之即時處置，不包括下列何者？",
+      "options": [
+        {
+          "text": "將經過情形報告該管長官",
+          "explanation": "105規範第7點第3款要求將經過報告該管長官；歷史與現行警械使用條例第10條亦要求用械後即時報告，警棍指揮例外與本題槍械不同。這不是等機關調查結束才報告。",
+          "correction": "保留A；用槍經過即時報告，後續調查義務由相應機關依規定辦理。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "即時追捕其他嫌犯並通報相關單位",
+          "explanation": "105規範第7點三項沒有「即時追捕其他嫌犯」；B是本題不包括項。這不是禁止依法追捕。第8點及現行法律另規範機關調查輔助，亦不能取代現場救護保全。",
+          "correction": "保留B；追捕須另依權限、風險及分工，不能用它替代明定的現場處置。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "通報並協助保全現場及蒐集證據",
+          "explanation": "105規範第7點第2款直接列通報並協助保全現場及蒐集證據。現場保全與現行第10條之1死亡或重傷爭議調查、第10條之3所屬機關調查，是不同層次，不能等爭議成立才保全。",
+          "correction": "保留C；立即保全可供事後調查，兩者不能互相替代。",
+          "trueStatement": true,
+          "index": 2
+        },
+        {
+          "text": "現場有人員傷亡時，應迅速通報救護或送醫，並作必要之保護或戒護",
+          "explanation": "105規範第7點第1款及現行法律第10條之2均要求迅速救護或送醫及必要保護戒護。第10條之3要求所屬機關接報後調查並提供涉訟輔助與諮商，並未以先認定用械違法為前提。",
+          "correction": "保留D；任何符合條文的現場傷亡先辦救護，不等待死亡重傷爭議調查或違法判定。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [
+        "w6"
+      ],
+      "difficulty": "基礎",
+      "target": "錯誤",
+      "verified": false,
+      "origin": "110年內軌四等・警察勤務概要・第22題",
+      "paperYear": 110,
+      "paperTrack": "內軌",
+      "paperNumber": 22,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "changed",
+        "law": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）；全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）；全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3；全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+        "checkedAt": "2026-11-29",
+        "note": "本題既有105規範與現行救護條文，本輪新增91.6.26歷史全文及111.10.19沿革對照，並補第10條之1的死亡／重傷爭議門檻與第10條之3機關接獲通報後義務，避免把所有調查都解成同一觸發條件。法律修正不改110給分；槍械規範本身最新全文及沿革仍未齊。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已逐項核對警專學報正式附錄所載105.8.4槍械規範全文第7點，並核現行警械使用條例第10條之2、第10條之3。原規範完整最新沿革尚未齊備，保留待核；111.10.19法律增訂救護及機關調查輔助不改當年B給分。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
+        "newRule": "現場救護報告、所屬機關調查輔助、死亡重傷爭議調查，各有不同主體及門檻。",
+        "sources": [
+          {
+            "title": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）",
+            "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+          },
+          {
+            "title": "全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）",
+            "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080042&lnndate=20020626&lser=001"
+          },
+          {
+            "title": "全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+          },
+          {
+            "title": "全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+            "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080042"
+          }
+        ]
+      },
+      "takeaway": "現場救護報告、所屬機關調查輔助、死亡重傷爭議調查，各有不同主體及門檻。",
+      "sources": [
+        {
+          "title": "考選部110年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+        },
+        {
+          "title": "全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+        },
+        {
+          "title": "全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）",
+          "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080042&lnndate=20020626&lser=001"
+        },
+        {
+          "title": "全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080042"
+        }
+      ],
+      "currentAnswer": "保留官方答案B。105.8.4槍械規範第7點的現場三項為救護及保護戒護、現場證據保全、向長官報告。新增對讀91.6.26歷史法律與111.10.19修法沿革，釐清現行第10條之2為現場救護、第10條之3為所屬機關調查及輔助，第10條之1另限死亡或重傷爭議的專家調查機制；不能把這三個層次混成警員必須先追捕或先等調查才救護。"
+    },
+    {
+      "id": "duty110_20",
+      "subject": "警察勤務",
+      "topic": "weapons",
+      "title": "防護型噴霧器使用時機",
+      "stem": "依警察人員使用防護型應勤裝備注意要點之規定，關於使用防護型應勤裝備之敘述，下列何者錯誤？",
+      "options": [
+        {
+          "text": "該要點所稱防護型應勤裝備，指以辣椒精、胡椒及芥末等非瓦斯化學成分製造之防護型噴霧器及其他防護型應勤裝備",
+          "explanation": "附錄四第2點逐字列辣椒精、胡椒、芥末等非瓦斯化學成分製成的防護型噴霧器及其他防護型應勤裝備，A符合該版定義。",
+          "correction": "保留非瓦斯成分及其他防護裝備的文字，不擴張為任何成分噴霧均屬此要點。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "使用防護型噴霧器應先口頭警告相對人，仍不聽從時，即得使用。但情況急迫時，不在此限",
+          "explanation": "第3點第2項原則要求先口頭警告，仍不聽從才使用；情況急迫為例外。並須先有前項依法執勤及使用適當的基礎，不是只要警告未從就可無條件噴灑。",
+          "correction": "連同前項使用要件與必要性判斷閱讀；急迫例外限警告程序。",
+          "trueStatement": true,
+          "index": 1
+        },
+        {
+          "text": "使用防護型噴霧器後，應提供必要之救護或醫療協助，並將使用經過情形報告該管長官",
+          "explanation": "第5點明定必要救護或醫療協助及將經過報告該管長官；第4點另要求原因消滅立即停用，制止或上銬後避免臉部接觸地面影響呼吸。 保訓會114公審000981就113年個案認定，員警事發當日已向主管報告，原「未報告」懲處事由因此撤改；但相對人明顯不適仍未提供必要救護，仍獨立違反第5點。",
+          "correction": "保留救護及報告義務；控制相對人後仍須顧及呼吸並停止不再必要的使用。 已報告不等於完成救護義務，應依相對人實際不適分別處理。",
+          "trueStatement": true,
+          "index": 2
+        },
+        {
+          "text": "警察人員依法執行職務遭受強暴、脅迫、抗拒或其他事實需要，經報告派出所所長准許後，即得使用",
+          "explanation": "第3點沒有以派出所所長事前准許作為一律必要條件。D把事後報告與事前核准混在一起，且核准本身不能取代法定使用要件。",
+          "correction": "按依法執勤、客觀事實需要、使用適當及警告規則判斷；用後依第5點報告。",
+          "trueStatement": false,
+          "index": 3
+        }
+      ],
+      "answer": 3,
+      "lawIds": [
+        "w6"
+      ],
+      "difficulty": "基礎",
+      "target": "錯誤",
+      "verified": false,
+      "origin": "110年內軌四等・警察勤務概要・第20題",
+      "paperYear": 110,
+      "paperTrack": "內軌",
+      "paperNumber": 20,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "review",
+        "law": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+        "checkedAt": "2026-12-08",
+        "effectiveStatus": "unverified",
+        "note": "新增114.12.2保訓會決定原件，對讀113年使用噴霧後的實際處置：原懲處錯列未報告被撤改，救護與警告違失仍各自成立，補上第5點並列義務的實例。未取得注意要點115年完整全文及沿革，維持待核；不是把105年附錄重新計數。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+        "oldRule": "新增可逐項對讀的105.11.10完整6點原文（警專學報附錄四頁31），不是僅引用學理主文。補出第4點地形地物、呼吸、風向及原因消滅停用四項限制，使「即得使用」不能被讀成任意使用；後續修正沿革仍缺，維持待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "先警告、必要救護與事後報告分別履行；已報告不會補正未救護。",
+        "sources": [
+          {
+            "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+            "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+          },
+          {
+            "title": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+            "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182"
+          }
+        ]
+      },
+      "takeaway": "先警告、必要救護與事後報告分別履行；已報告不會補正未救護。",
+      "sources": [
+        {
+          "title": "考選部110年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+        }
+      ],
+      "currentAnswer": "保留官方答案D。官方警專學報附錄四完整刊載105.11.10注意要點：使用時機由依法執勤遇強暴、脅迫、抗拒或其他事實需要且認使用適當等要件決定，沒有一律先經所長准許；用後才有向該管長官報告義務。完整最新沿革仍未取得，故不宣稱105版就是2026全部現行規範。 新增114公審000981的實際涵攝：報告與必要救護是並列義務，當日已報告可排除該項違失，不能補正未救護。該決定只證明所引條點在該113年個案的適用，並未提供115年完整沿革。"
+    },
+    {
+      "id": "duty112_10",
+      "subject": "警察勤務",
+      "topic": "weapons",
+      "title": "防護型噴霧器注意事項",
+      "stem": "依據「警察人員使用防護型應勤裝備注意要點」，下列敘述何者錯誤？",
+      "options": [
+        {
+          "text": "芥末成分製造之防護型噴霧器係屬本要點之防護型應勤裝備",
+          "explanation": "第2點直接列芥末為非瓦斯化學成分的例示，A符合該版明文。其「等」可包括同類非瓦斯成分，並不把瓦斯成分也納入。",
+          "correction": "保留A；例示開放性仍受非瓦斯定義限制。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "瓦斯成分製造之防護型噴霧器係屬本要點之防護型應勤裝備",
+          "explanation": "B把瓦斯成分說成第2點所稱防護型應勤裝備，直接違反該版「非瓦斯化學成分」文字，故為錯誤選項。",
+          "correction": "依所引版本改為非瓦斯化學成分；本題仍選B。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "使用防護型應勤裝備時，應該注意風向",
+          "explanation": "第4點第3款要求注意風向及其他足以影響他人的情事，C符合明文。它同時要求考量地形地物與避免其他傷害，不只看風向一項。",
+          "correction": "保留C並連同環境、旁人及傷害風險評估。",
+          "trueStatement": true,
+          "index": 2
+        },
+        {
+          "text": "除情況急迫，使用防護型噴霧器應先口頭警告相對人",
+          "explanation": "第3點原則先口頭警告，仍不聽從才使用，情況急迫時例外。即便免先警告，仍須符合法定執勤及適當使用條件。 114公審000981對113年事件逐一核認：雖數度請相對人離開，該案仍未先行警告即噴灑，構成第3點第2項的獨立違失；事後報告不能代替用前警告。",
+          "correction": "保留D；急迫例外不免除必要性及原因消滅即停用等要求。 在非急迫情形，應確實履行使用噴霧前的警告，不能只以現場曾要求離開或事後已報告概括代替。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "錯誤",
+      "verified": false,
+      "origin": "112年內軌四等｜警察勤務概要｜第10題",
+      "paperYear": 112,
+      "paperTrack": "內軌",
+      "paperNumber": 10,
+      "answerStatus": "官方最終答案已核",
+      "amendment": {
+        "status": "review",
+        "law": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+        "checkedAt": "2026-12-08",
+        "effectiveStatus": "unverified",
+        "note": "新增114.12.2官方決定對第3點第2項的具體適用，補明一般要求離開、噴霧前警告與事後報告不能概括混同；僅新增D，其他選項維持原文。完整當期注意要點及沿革仍缺，維持待核。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+        "oldRule": "原先只有官方答案；本輪新增完整注意要點附錄，核清第2點的「等」不會抹去「非瓦斯」限制；並補上第4點不只風向，還有他人風險、呼吸及停止使用要求。105版與111.6學報出版時間分列。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "非瓦斯是定義界線；風向及先警告是不同層次的使用要求。",
+        "sources": [
+          {
+            "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+            "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+          },
+          {
+            "title": "保訓會114公審決字第000981號復審決定書（114.12.2；先警告、必要救護與報告分別審認）",
+            "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182"
+          }
+        ]
+      },
+      "takeaway": "非瓦斯是定義界線；風向及先警告是不同層次的使用要求。",
+      "sources": [
+        {
+          "title": "考選部・112年警勤原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部・112年標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "警專學報111年6月第7卷第7期・附錄四105.11.10防護型應勤裝備注意要點全文（頁31）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+        }
+      ],
+      "currentAnswer": "保留官方答案B。完整105.11.10注意要點附錄四第2點限定辣椒精、胡椒、芥末等非瓦斯化學成分，B把瓦斯成分納入，與該版定義相反；第3、4點分別明定警告及急迫例外、風向注意。已補歷史全文，最新版及後續沿革仍待核。 新增114公審000981所作113年具體涵攝，確認用前警告與事後報告是不同義務；該案數度要求離開仍經認定未事先警告。該決定沒有核對第2點非瓦斯定義或第4點全部內容，不升整題已核。"
+    },
+    {
+      "id": "duty115_25",
+      "subject": "警察勤務",
+      "topic": "theory",
+      "title": "備勤非一般公文傳達",
+      "stem": "依執行備勤勤務作業程序規定，下列何者非備勤之工作項目？",
+      "options": [
+        {
+          "text": "替補缺勤之派遣",
+          "explanation": "A符合原題備勤項目。CPU109釋疑第35題引用歷史備勤SOP明列替補缺勤之派遣；中央勤務條例第11條第6款則提供機動待命及臨時派遣目的，兩者層次不同。",
+          "correction": "保留原題A；替補缺勤仍須依法派遣與登錄，不能從工作項目清單推成員警可自行變更他人或自己的勤務。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "傳達一般公文",
+          "explanation": "B是115年官方應選項。臺中市細則有實例可區分：第28條把收發公文列於值班，第32條允許備勤整理文書簿冊，兩者不是同一工作。",
+          "correction": "原題B保留；不能把不是備勤的一般公文傳達項目，擴大理解為備勤不得碰任何一般文書。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "臨時勤務之派遣",
+          "explanation": "C的臨時勤務派遣新增112年6月之後的具體SOP適用資料。113公審000038理由一、三就112年8月28日備勤員警未受命出勤案，直接引備勤SOP工作「臨時任務之派遣」及遇派遣應迅速準時出勤、不得藉詞推託；不是僅重引109年警大釋疑舊清單。該案並認勤指經代理主管以電話傳達已完成合法派遣。",
+          "correction": "C保留為備勤工作項目。接獲合法臨時派遣應迅速出勤；不能僅因未經110電腦派案就拒絕。但本件只引臨時派遣，沒有列出A、B、D所在完整五項清單，不據此核定全部選項。",
+          "trueStatement": true,
+          "index": 2
+        },
+        {
+          "text": "其他指定或交辦事項",
+          "explanation": "D和109年警大釋疑的歷史清單相符。臺中市細則第32條第4款也列未受臨派時辦理交辦事項，僅能證明臺中市的地方規則，不能單靠它核定112年全國版。",
+          "correction": "其他交辦仍以合法、符合備勤待命為前提；不把地方細則當作全國命題版本原文。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "錯誤",
+      "verified": false,
+      "origin": "115年內軌四等｜警察勤務概要｜第25題",
+      "paperYear": 115,
+      "paperTrack": "內軌",
+      "paperNumber": 25,
+      "answerStatus": "官方最終答案已核",
+      "amendment": {
+        "status": "review",
+        "law": "考選部115年警察勤務概要原卷；考選部標準答案；全國法規資料庫・警察勤務條例第11、22、28條；臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）；臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點；保訓會113公審決字第000038號完整決定書",
+        "checkedAt": "2026-12-08",
+        "effectiveStatus": "unverified",
+        "note": "新增113公審000038的112.8.28備勤實際適用與工作項目直接引文，補強C超過109舊清單的適用證據。 決定未明示112.6.19修正版文號，也未引完整五類清單，A、B、D分類仍未用新版直接原件核齊；未以未問流程擋核。 原題、原選項文字、真偽標記、初始及官方最終給分均保留；所引個案的條點適用不等於證成整份規則現行沿革。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+        "oldRule": "臺中市細則第2條限定本局，僅用第28、32條說明值班收發、備勤整理和其他交辦的區別；未取得112年全國備勤SOP的題用工作清單。",
+        "newRule": "備勤包含臨時派遣；電話經主管傳達可以是合法勤務派遣。",
+        "sources": [
+          {
+            "title": "全國法規資料庫・警察勤務條例第11、22、28條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+          },
+          {
+            "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          },
+          {
+            "title": "考選部115年警察勤務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+          },
+          {
+            "title": "考選部標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+          },
+          {
+            "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+          },
+          {
+            "title": "臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+            "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+          },
+          {
+            "title": "保訓會113公審決字第000038號完整決定書",
+            "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=180506"
+          }
+        ]
+      },
+      "takeaway": "備勤包含臨時派遣；電話經主管傳達可以是合法勤務派遣。",
+      "sources": [
+        {
+          "title": "考選部115年警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+        },
+        {
+          "title": "全國法規資料庫・警察勤務條例第11、22、28條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+        },
+        {
+          "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        },
+        {
+          "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+        },
+        {
+          "title": "中央警察大學109學年度二技各科標準答案釋疑結果・備勤工作項目（歷史教材）",
+          "url": "https://se.cpu.edu.tw/var/file/6/1006/attach/71/pta_31790_4081573_43840.pdf"
+        }
+      ],
+      "currentAnswer": "保留115年官方B。新增113公審000038針對112.8.28事件直接適用備勤SOP，核實C臨時任務派遣；A替補缺勤、B一般／重要公文及D其他交辦仍缺112版完整工作分類直接文字。"
+    },
+    {
+      "id": "duty111_21",
+      "subject": "警察勤務",
+      "topic": "theory",
+      "title": "勤前教育的時間與頻率",
+      "stem": "依據警察機關勤前教育實施規定，有關勤前教育的實施，下列敘述何者正確？",
+      "options": [
+        {
+          "text": "基層勤前教育時間以不超過 20 分鐘為度",
+          "explanation": "20分鐘與全國規定直接引文不同。110公審000718理由一引「警察機關勤前教育實施規定」第3點第2款，實施時間以不超過三十分鐘為度，起訖由實施單位按實情自行律定並陳報上級核定；同點第4款另明定實有人數不包括主管、七人以上逐日實施。此處取得的是全國規定引文，已不限臺北地方對照。",
+          "correction": "本項20分鐘應改30分鐘。實施時間、員額計算及次數屬不同條款；已取得7人以上逐日的直接文字，不據此補造未引出的4至6人、離島或聯合勤教全部規則。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "派出所警力為 5 人者，隔日實施基層勤前教育",
+          "explanation": "B為當年官方答案。臺北第48條對實有人數4至6人得隔日實施，且明定不包括所長；因此5人分類不能逕把主管算入後改判其他級距。",
+          "correction": "依原題保留B；實務先依適用規定確認實有員額及排除所長，再認定逐日、隔日或彈性每週方式。",
+          "trueStatement": true,
+          "index": 1
+        },
+        {
+          "text": "離島派出所，勤務單純者，每星期實施 1 次基層勤前教育",
+          "explanation": "C的離島勤務單純每週一次不符原題。臺北第48條只明定3人以下得不拘形式每週二次，並未包含離島勤務單純的特別條件，不能拿地方人數條款代證離島規則。",
+          "correction": "原題不選C；離島勤務單純的精確要件與次數仍須全國規定，不以臺北3人以下規則直接取代。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "分局每月舉行 2 次聯合勤前教育為原則",
+          "explanation": "D寫每月二次非當年正解；臺北第49條明定分局每月一次聯合勤教，且舉行當日基層勤教得免予舉行，頻率與替代效果是兩項不同規則。",
+          "correction": "原題每月二次改一次；同時核對當日免基層、實施日期報備及紀錄上網要求，勿推成整月均免基層勤教。",
+          "trueStatement": false,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "基礎",
+      "target": "正確",
+      "verified": false,
+      "origin": "111年內軌四等・警察勤務概要・第21題",
+      "paperYear": 111,
+      "paperTrack": "內軌",
+      "paperNumber": 21,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "review",
+        "law": "考選部111年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊；臺北市政府警察局勤務實施細則（110.2.9訂定）；保訓會110公審決字第000718號完整決定書",
+        "checkedAt": "2026-12-08",
+        "effectiveStatus": "unverified",
+        "note": "新增110公審000718理由一所引全國第3點第2、4款，將20分鐘錯誤的依據由地方對照補為全國直接條點。 5人頻率、離島勤務單純特例及聯合勤教頻率的全國條點尚未完整取得，不能只由7人以上規則推出。 原題、原選項文字、真偽標記、初始及官方最終給分均保留；所引個案的條點適用不等於證成整份規則現行沿革。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+        "oldRule": "本輪使用既存成功存本的實質補充：補足既有說明的地方明文對照，並補員額排除所長及時程核定的獨立程序。 臺北細則限本局適用，尚缺全國勤前教育實施規定現行完整原件，尤其離島特別條件。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "newRule": "基層勤教全國條點直接引文為不超過30分鐘；不含主管7人以上逐日。",
+        "sources": [
+          {
+            "title": "考選部111年內軌四等警察勤務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+          },
+          {
+            "title": "考選部標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+          },
+          {
+            "title": "考選部最終答案及更正清冊",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+          },
+          {
+            "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          },
+          {
+            "title": "保訓會110公審決字第000718號完整決定書",
+            "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=165420"
+          }
+        ]
+      },
+      "takeaway": "基層勤教全國條點直接引文為不超過30分鐘；不含主管7人以上逐日。",
+      "sources": [
+        {
+          "title": "考選部111年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        },
+        {
+          "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        }
+      ],
+      "currentAnswer": "原官方B保留。新補臺北第48、49條：5人級距先排除所長；30分鐘尚有起訖核定及分配表標示程序；聯合勤教當日免基層不等於整月免辦。 新增110公審000718所引全國第3點，直接核實30分鐘及不含主管7人以上逐日；不再僅以地方細則支撐本項分鐘數。"
+    },
+    {
+      "id": "duty113_25",
+      "subject": "警察勤務",
+      "topic": "theory",
+      "title": "基層與聯合勤前教育",
+      "stem": "依據警察機關勤前教育實施規定，下列有關勤前教育之敘述何者正確？",
+      "options": [
+        {
+          "text": "實施單位實有員警人數（不包括主管在內）為 5 人者，每週實施 2 次基層勤前教育",
+          "explanation": "臺北第48條直接以不含所長之實有人數分級；5人在4至6人範圍，地方條文寫得隔日實施，每週2次屬3人以下。",
+          "correction": "就本次臺北依據，A將5人頻率錯放至3人以下類型；全國命題版仍須另核，不把「得」擅改成一律必須。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "原則上每次基層勤前教育之實施時間，以不超過 20 分鐘為度",
+          "explanation": "20分鐘與全國規定直接引文不同。110公審000718理由一引「警察機關勤前教育實施規定」第3點第2款，實施時間以不超過三十分鐘為度，起訖由實施單位按實情自行律定並陳報上級核定；同點第4款另明定實有人數不包括主管、七人以上逐日實施。此處取得的是全國規定引文，已不限臺北地方對照。",
+          "correction": "本項20分鐘應改30分鐘。實施時間、員額計算及次數屬不同條款；已取得7人以上逐日的直接文字，不據此補造未引出的4至6人、離島或聯合勤教全部規則。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "實施聯合勤前教育時，主持人應考詢勤務守則、暗語、暗記及有關狀況與規定",
+          "explanation": "臺北第51條第2款專案勤前教育第5、8目列識別暗語暗記及主持人考詢；基層與聯合另列第1款，支持C混入專案特定內容的分析。",
+          "correction": "將本次所核暗語暗記考詢歸入專案內容；不把考詢本身說成聯合勤教永遠不得進行。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "聯合勤前教育每月舉行 1 次為原則，另外，舉行聯合勤教時，基層勤前教育，得免予舉行",
+          "explanation": "臺北第49條直接明定各分局每月聯合勤教1次，舉行時當日基層得免，提供D兩段命題的官方地方原文。",
+          "correction": "D保留原題官方答案；此來源直接支持臺北制度，待全國規定原件齊備再升整題已核。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 3,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "正確",
+      "verified": false,
+      "origin": "113年內軌四等｜警察勤務概要｜第25題",
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 25,
+      "answerStatus": "官方最終答案已核",
+      "amendment": {
+        "status": "review",
+        "law": "考選部・113年警勤原卷；考選部・113年標準答案；臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）；保訓會110公審決字第000718號完整決定書",
+        "checkedAt": "2026-12-08",
+        "effectiveStatus": "unverified",
+        "note": "新增110公審000718理由一所引全國第3點第2、4款，將20分鐘錯誤的依據由地方對照補為全國直接條點。 5人頻率、暗語暗記考詢分類及聯合每月一次／當日免基層的全國條點仍未齊，整題仍待核。 原題、原選項文字、真偽標記、初始及官方最終給分均保留；所引個案的條點適用不等於證成整份規則現行沿革。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+        "oldRule": "原資料只對聯合每月一次與當日免基層作一般地方交叉核對。本次加入另一官方地方完整規定：臺北市110.2.9細則第48條直接載7人以上逐日、4至6人得隔日、3人以下每週2次且不含所長、30分鐘；49條載聯合每月一次及當日基層得免；51條將暗語暗記與考詢列專案。地方文字可補強分析，不能直接取代全國現行警察機關勤前教育實施規定。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "基層勤教全國條點直接引文為不超過30分鐘；不含主管7人以上逐日。",
+        "sources": [
+          {
+            "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          },
+          {
+            "title": "考選部・113年警勤原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+          },
+          {
+            "title": "考選部・113年標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+          },
+          {
+            "title": "保訓會110公審決字第000718號完整決定書",
+            "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=165420"
+          }
+        ]
+      },
+      "takeaway": "基層勤教全國條點直接引文為不超過30分鐘；不含主管7人以上逐日。",
+      "sources": [
+        {
+          "title": "考選部・113年警勤原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "考選部・113年標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        }
+      ],
+      "currentAnswer": "保留當年官方D。新補臺北市勤務細則第48至51條全文，四項涉及人數、時間、內容與當日免基層勤教均有地方原文交叉支持；全國警政署指定規定版本仍待核。 新增110公審000718所引全國第3點，直接核實30分鐘及不含主管7人以上逐日；不再僅以地方細則支撐本項分鐘數。"
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "b90a3e90ec379e64560e8b819a2de9912fa9dc95f1f08385ca1c13bcc42aa924",
+  "beforeRawCorpusCanonicalSha256": "e8750ef0b018c42717a32bf0657c8fd3e6e481ef91ed0590fdf0952b0815f9fd",
+  "beforeMergedCanonicalSha256": "d48e5cb59f688ee18dc2716a83e6f1787df5cfcaf546e7117211a74c9bbf046b",
+  "counts": {
+    "questionsVerified": 824,
+    "questionsNotVerified": 86,
+    "essaysNotVerified": 20,
+    "reviewFilter": 90
+  },
+  "countSemantics": "3題已核布林限所引105版本完整四選項對照；均保留amendment.status=review及mixed，故綜合複查90不減。不能將86未標已核說成全站只有86題現行法待核。",
+  "inventory": {
+    "questions": 910,
+    "essays": 66,
+    "laws": 33,
+    "fourOptionExplanations": 910,
+    "answerKeyComparisons": 0
+  },
+  "cpuResearch": {
+    "generatedAt": "2026-12-08T10:48:58.627006+00:00",
+    "timezone": "UTC",
+    "scope": "CPU官方112–115二技招生與學校公開教材線索；只讀/tmp，未動repo/Git/Sites/Browser",
+    "status": "partial_supplement_only",
+    "mainGapsClosed": false,
+    "httpRequestCount": 39,
+    "requestCountNote": "39次主curl請求；curl -L包含少數官方ZIP一次轉向，仍低於80；保留原TLS/CA/proxy。",
+    "listingPagesRead": 10,
+    "findingSummary": "找到113備勤工作四項及115聯合勤教當日免基層的官方原卷+最終答案旁證；沒有取得新版五類SOP或勤教完整人數/離島/頻率原件。",
+    "findings": [
+      {
+        "targetIds": [
+          "duty115_25"
+        ],
+        "title": "中央警察大學113學年度二技警察勤務第40題及113.5.20修正答案",
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM2YrQk1mNllUcmU0ZHN1cDdOanF0ck1HMUlkVFRUcVJjcHc2U0ZLS1FUSHc2VU5uU29TTHhmSGlCZjcwRk5JSHpHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTYzlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "relatedUrls": [
+          "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RTA0YlpEUVMrZ0xPZGRKTFFqWFArVVdQMXdnV0ZEMlhnb204Sy8xVnFweFFKK2Q5YVY5MzFOVFpRcmpsc0ZIdHlOQ2ZqWWhpeVIwTW05WkRQeENUY0RMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTVTE1SWtPdm4yK1hvbHJNUE1Cam8zM29mVGhFNDYzR05vbnJZd0l4WlBKQUV6VmFXVG1zek51U2l2cjNFc2xZbEFvTGJMYzc4MngxcHMrS2lSSEo5OTN6c3h1dnFrZlBoVXRHa005TGdmMEU=",
+          "https://se.cpu.edu.tw/p/404-1006-42676.php",
+          "https://se.cpu.edu.tw/p/404-1006-42708.php"
+        ],
+        "whatRead": "原卷PDF第6頁第40題；113.5.20修正答案PDF第2頁警察勤務第40題BCDE。實際下載原卷ZIP、解出警察勤務PDF，並下載最終修正答案。",
+        "newContribution": "113年官方學校考題已晚於112.6.19。B臨時勤務之派遣、C替補缺勤之派遣、D傳達重要公文、E解送戒護人犯均列為正確工作項目；可新增duty115_25選項A替補缺勤及選項C臨時派遣的113年直接官方考試旁證，取代只有109年歷史清單的時間缺口。對選項B一般公文僅可呈現「重要公文」的官方字面對照，不能稱為全類清單的直接排除證明。",
+        "remainingGap": "原卷未明示112.6.19函號或修正版，也未列「其他指定或交辦事項」。未取得五類工作清單完整新版SOP，不能標整題已核；不以校題答案推定最新全文。",
+        "evidenceGrade": "官方原題加官方修正答案，歷史考試旁證；非行政規則全文",
+        "suggestedOptionIndexes": [
+          0,
+          2
+        ]
+      },
+      {
+        "targetIds": [
+          "duty111_21",
+          "duty113_25"
+        ],
+        "title": "中央警察大學115學年度二技警察勤務第24題及115.5.20修正答案",
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQ0tsMVE5bDR1NEgrUDk0QnY2eHdicmZRVi9zT1dTTkpxV2pTRGZ3TERvOGdqUG9PUzhmMGM0ZzFsdFBoa09YNkRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPODlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "relatedUrls": [
+          "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VnZFaUptQkx6NGZSdjE5aW4weEwxbHNtbmRrL2hZVUxERVpCbFJrbWoyaGRSK1gwaEEyVk4zc2R0VGNkb3FQQlhUZjZRemJJOUx2OG42RHpPZzVjY3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPMDE1SWtPdm4yK1hvbHJNUE1Cam8zMzhIQjErcVhTenZRb3JWVkhxOUc2V1ZYRWZNdGJwWUFoWEkvNU90SGF1SzVmZ3ZuT284d0lXYmtqdzR4N1BUbm42V09mYjMxUlM0ejlJUG5wcHN1Mkk4bmF1YWhheE5oT0k5ZHhoQ0c0Wndta3dLYUhBQjNVaU1waXpGdHI0dEo0eTZjRlZiZFp0NjQzd0p3azNjWmRX",
+          "https://se.cpu.edu.tw/p/404-1006-45795.php",
+          "https://se.cpu.edu.tw/p/404-1006-45836.php"
+        ],
+        "whatRead": "原卷PDF第4頁第24題；最終答案PDF第2頁警察勤務第24題BE。",
+        "newContribution": "官方115年校卷將E「聯合勤前教育舉行時，基層勤前教育，得免予舉行」列為正確，可補全國規定題材的官方學校直接考試旁證；C「以每月上下旬各舉行1次為原則」未列正確。與既有臺北地方全文分開標示。",
+        "remainingGap": "不公布釋義，沒有直接寫出「每月1次」正確全文；4–6人隔日、離島勤務單純次數、暗語暗記考詢分類均未出現在本題，不能由BE推得完整規定。duty113_25的D為複合選項，僅後段「當日可免基層」有本源支持。",
+        "evidenceGrade": "官方原題加官方修正答案，歷史考試旁證；非全國條點全文",
+        "suggestedOptionIndexes": [
+          3
+        ]
+      },
+      {
+        "targetIds": [
+          "duty114_21",
+          "duty115_25",
+          "duty111_21",
+          "duty113_25"
+        ],
+        "title": "中央警察大學113、114、115學年度二技修正答案附註：113起不再公布釋義內容",
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VnZFaUptQkx6NGZSdjE5aW4weEwxbHNtbmRrL2hZVUxERVpCbFJrbWoyaGRSK1gwaEEyVk4zc2R0VGNkb3FQQlhUZjZRemJJOUx2OG42RHpPZzVjY3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPMDE1SWtPdm4yK1hvbHJNUE1Cam8zMzhIQjErcVhTenZRb3JWVkhxOUc2V1ZYRWZNdGJwWUFoWEkvNU90SGF1SzVmZ3ZuT284d0lXYmtqdzR4N1BUbm42V09mYjMxUlM0ejlJUG5wcHN1Mkk4bmF1YWhheE5oT0k5ZHhoQ0c0Wndta3dLYUhBQjNVaU1waXpGdHI0dEo0eTZjRlZiZFp0NjQzd0p3azNjWmRX",
+        "relatedUrls": [
+          "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RTA0YlpEUVMrZ0xPZGRKTFFqWFArVVdQMXdnV0ZEMlhnb204Sy8xVnFweFFKK2Q5YVY5MzFOVFpRcmpsc0ZIdHlOQ2ZqWWhpeVIwTW05WkRQeENUY0RMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTVTE1SWtPdm4yK1hvbHJNUE1Cam8zM29mVGhFNDYzR05vbnJZd0l4WlBKQUV6VmFXVG1zek51U2l2cjNFc2xZbEFvTGJMYzc4MngxcHMrS2lSSEo5OTN6c3h1dnFrZlBoVXRHa005TGdmMEU=",
+          "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=U0RjOFE0akZ3OVFCUURYKzVOTFBlcExlcUxVZkZFQTE0S2NvYkpMeFp6TmZYNjEycFRLYkR6cEdIT3Ayb0VmR3ZzVUZ3VHphR2RqZUh5UGVRSFRWMXpMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=N01WTHVBQVJPMmdRaG5ndW1lU09VeTdTTzZ6TDVFQUNsREt2U2s2c05McmNzYUd4eEMvUWFiQzRQMExsd1NCQUhkUXhNZ2VzQ251WGFKTkROUVhuTUZzb0NlSVM0aWtvM3BtSHBBVm9laHlnTnIxV0Y3c3JNczcxd3FLc3ZGNllxcGlsbFpwbkg0ZTlLS2x1MzZDZGhoZDZ2OFBLRkpGbWJPYW5RUHdNV2hKeTc5aStNamFaeEhrK1JpMWNyTUZ0U20rRk1KR0VMSExrdGJKbDJld3QwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0="
+        ],
+        "whatRead": "三年度修正答案PDF第1、2頁附註第2點，三件均載相同政策。113公告2024-05-23；114公告2025-05-22；115公告2026-05-20。",
+        "newContribution": "具體確認113至115新的釋疑理由未公開是學校公布政策限制，不將未搜得來源描述成沒有修正；這項僅作查核路徑限制，不計為選項補正。",
+        "remainingGap": "需另找警政署或警專112.6.19新版SOP完整附件，以及勤前教育實施規定完整正式原件。"
+      },
+      {
+        "targetIds": [
+          "duty114_21",
+          "duty115_25",
+          "duty111_21",
+          "duty113_25"
+        ],
+        "title": "中央警察大學112學年度二技各科試題標準答案釋疑結果及說明112.5.24",
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=dEE1K20rTUUxZjMvcjNwREFUMXc2bUlnNjNBZURwUGNVWTBKWHVuZlNjZ2o2YjZhSW4vd05kVVJTVlh1S0lGZHdqWXprSnY4dXZLU09sS2JnSnY0RFRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VzRCSzhTSTZSa1h5UHZtV1VDY042QzdTTzZ6TDVFQUNsREt2U2s2c05McmNzYUd4eEMvUWFiQzRQMExsd1NCQUNGYXV1cC8wRHNRSG5mUEhOcUJtM2YrYXZlYmUyc2dPbVFYcTliM1hWTmFhZzFlNGNxVUhVTTlpZDV0cHVEOExNcUtKSWE2TFBEVTNGaUkxdG44QVRUaGhJZjdERU5YUW9ZbU9HYTUyY1Npa294aHAvdkcvNjNGZ0hoMU5mamxvaW52Qnpma1k5dVpBY1EvdmczSW51U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+        "relatedUrls": [
+          "https://se.cpu.edu.tw/p/404-1006-41054.php"
+        ],
+        "whatRead": "整份文字搜尋並閱讀行政警察學系「警察勤務」釋疑：只有第10題，內容為警職法應得用字、管束24小時及秘密蒐集。",
+        "newContribution": "沒有本次備勤五類或勤教頻率資料；未把查核日、下載日充作修法日或112.6.19後證據。",
+        "remainingGap": "文件112.5.24早於112.6.19備勤修正版；不計任何本次選項補正。"
+      },
+      {
+        "targetIds": [
+          "duty111_21",
+          "duty113_25"
+        ],
+        "title": "中央警察大學112年警佐班、消佐班及海佐班試題釋疑結果112.3.23",
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=MHhIVFQrNWxQYmRxSTV5VjFDSThsYzBabjROYWpoTk8xckJnNFg5VVV0NDJveFFKd3B0VVQwMXlJM29RWEswYjZVSHhyZzl3YW82K0xyRkRiMTNsUERMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=aHdOUnIyaDhwT3Q1NEpnd3EzL3o5aGwyTnI2b1Rydi9DRTRrRFRTUVJjSlhibVFpYjJFczVWbklJcE5rU2JtdW1YTi9abDZMQVhTYzkwb0ZpamNoQ0ZnK3hFMFBhZDVrMGtLVnR6S2ZyK2t5b29raHJvczhOVGNXSWpXMmZ3Qk5oRU5GWHBJQmtBMWM2b2VJK0U5eFRHNkhQTnJwTDJPem43N3dwRTVZRzJzYVJ1QzVyQW5yRzBjdCs0M21SckE4S1ZRZjRoTmhjRHBrOG5FQWNmVmtHUT09",
+        "relatedUrls": [
+          "https://se.cpu.edu.tw/p/404-1006-40765.php"
+        ],
+        "whatRead": "警察勤務第23題釋疑引104.8.5警署行字第1040131191號函第3點「實施單位」：分局、警察局、專業警察機關單位清單；未引頻率款。",
+        "newContribution": "確認104全國規定文號及112年學校引用，惟「實施單位」不是本次原題所問的頻率；不計為選項補正。",
+        "remainingGap": "4–6人隔日、離島、聯合每月一次的條點全文仍缺。"
+      },
+      {
+        "targetIds": [
+          "duty114_21",
+          "duty115_25",
+          "duty111_21",
+          "duty113_25"
+        ],
+        "title": "中央警察大學112–115二技原卷限定查核及行政警察學系公開入口",
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005.php?Lang=zh-tw",
+        "whatRead": "招生列表自適應10頁（1、4、5、10、11、16、21、22、23、30），由列表真連結找112–115四年原卷、修正答案及112釋義。另讀行政警察學系首頁與學生園地，未見本次勤務SOP教材附件。",
+        "newContribution": "112警勤第39題為備勤準備，早於112.6.19且不含工作五類；114原卷未見本次勤前/備勤題；113勤教第16題未含人數或離島。沒有為湊數採用無關條文。",
+        "remainingGap": "仍未找到112.6.19後五類工作項目完整行政規則或勤教完整頻率原件。"
+      }
+    ],
+    "retrievals": [
+      {
+        "url": "https://se.cpu.edu.tw/",
+        "retrievedAt": "2026-12-08T10:41:56.141062+00:00",
+        "retrievalTimeBasis": "完成下載後檔案mtime；當次curl已回HTTP200",
+        "response": "200 text/html",
+        "exitCode": 0,
+        "sha256": "4b8fca2912db8f49954c463d855a5c63be0e16ed15b4e951d40304910377fa95",
+        "bytes": 38528,
+        "rawPath": "/tmp/police-finishupload-cpu-home.html",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/",
+        "retrievedAt": "2026-12-08T10:42:26.951602+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/",
+        "exitCode": 0,
+        "sha256": "daeb7a8e2afd6ef08205db04dfcd6981515b520f7e49d6f3347cf7140f1e4b2e",
+        "bytes": 86010,
+        "rawPath": "/tmp/police-finishupload-cpu-cpuhome",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://daa.cpu.edu.tw/",
+        "retrievedAt": "2026-12-08T10:42:38.723299+00:00",
+        "response": "200 text/html; charset=UTF-8 https://daa.cpu.edu.tw/",
+        "exitCode": 0,
+        "sha256": "4acfd1afed78016e348b341a43e80d51d96ef0ccbd8489a94fce4e366e929b7f",
+        "bytes": 39388,
+        "rawPath": "/tmp/police-finishupload-cpu-daa",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:42:40.136926+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "126dea1202f7ee43839ce8d062861b53b0f08d62dba067e67872bc8e9d85017b",
+        "bytes": 68002,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://daa.cpu.edu.tw/app/index.php?Action=mobileloadmod&Type=mobile_rcg_mstr&Nbr=782",
+        "retrievedAt": "2026-12-08T10:42:56.823981+00:00",
+        "response": "404 text/html; charset=UTF-8 https://daa.cpu.edu.tw/app/index.php?Action=mobileloadmod&Type=mobile_rcg_mstr&Nbr=782",
+        "exitCode": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "rawPath": "/tmp/police-finishupload-cpu-daareg",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-4.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:43:12.088456+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-4.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "a5fe0f96ca85707edbcf8f66037a6dd519607ea4a2acae513c9c9785a135b5fb",
+        "bytes": 70474,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions4",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-16.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:43:13.346729+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-16.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "de8639d700818aeac950cff0b6dce7c6feaab0e888db96e4da246968de7b3a8f",
+        "bytes": 70695,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions16",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-30.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:43:14.318079+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-30.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "83392d3b035ed2ebe08e0490b2771b3d2cb19de2b18bc59630d9ba62a54c17b4",
+        "bytes": 70841,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions30",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-42708.php",
+        "retrievedAt": "2026-12-08T10:43:28.786692+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-42708.php",
+        "exitCode": 0,
+        "sha256": "efe5a343834de79070d077832d68da55afd3001572ecf4253d72cd98ec128939",
+        "bytes": 25925,
+        "rawPath": "/tmp/police-finishupload-cpu-answer113",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-5.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:43:29.858584+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-5.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "da45d0e6c6c3d16f254777d06bef0d4d2d19bcc99f7e9654d3f6885b68a7f4bd",
+        "bytes": 68806,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions5",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-10.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:43:31.204072+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-10.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "41b9f12010bf174fe4902285c8b9dfff7c0ef7a876325e7e881f9cc29b3b743e",
+        "bytes": 70662,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions10",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-21.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:43:32.115209+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-21.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "5b6b63dc9da823cb85d4fba869ef0253ebd8339095c0ab5961fbbdeb8dc1afd3",
+        "bytes": 70699,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions21",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-45836.php",
+        "retrievedAt": "2026-12-08T10:43:45.779551+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-45836.php",
+        "exitCode": 0,
+        "sha256": "9738dfb34be75be94733cfc5ed5a97379ad639c565df8726e124f8748038478a",
+        "bytes": 27248,
+        "rawPath": "/tmp/police-finishupload-cpu-answer115",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-44396.php",
+        "retrievedAt": "2026-12-08T10:43:46.806174+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-44396.php",
+        "exitCode": 0,
+        "sha256": "6dfbbf6625160fd629c3196a861da23df6dee774179630ba1d878f6d81f8dd0d",
+        "bytes": 27325,
+        "rawPath": "/tmp/police-finishupload-cpu-answer114",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-23.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:43:47.340906+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-23.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "76dc7617f61e4e81b5c063987bd33d1415d84831f213f9356f7242ea2eb8f01f",
+        "bytes": 70727,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions23",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RTA0YlpEUVMrZ0xPZGRKTFFqWFArVVdQMXdnV0ZEMlhnb204Sy8xVnFweFFKK2Q5YVY5MzFOVFpRcmpsc0ZIdHlOQ2ZqWWhpeVIwTW05WkRQeENUY0RMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTVTE1SWtPdm4yK1hvbHJNUE1Cam8zM29mVGhFNDYzR05vbnJZd0l4WlBKQUV6VmFXVG1zek51U2l2cjNFc2xZbEFvTGJMYzc4MngxcHMrS2lSSEo5OTN6c3h1dnFrZlBoVXRHa005TGdmMEU=",
+        "retrievedAt": "2026-12-08T10:44:01.059586+00:00",
+        "response": "200 application/pdf https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RTA0YlpEUVMrZ0xPZGRKTFFqWFArVVdQMXdnV0ZEMlhnb204Sy8xVnFweFFKK2Q5YVY5MzFOVFpRcmpsc0ZIdHlOQ2ZqWWhpeVIwTW05WkRQeENUY0RMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTVTE1SWtPdm4yK1hvbHJNUE1Cam8zM29mVGhFNDYzR05vbnJZd0l4WlBKQUV6VmFXVG1zek51U2l2cjNFc2xZbEFvTGJMYzc4MngxcHMrS2lSSEo5OTN6c3h1dnFrZlBoVXRHa005TGdmMEU=",
+        "exitCode": 0,
+        "sha256": "2d55715f167ecfbebc5503f6343db08ecb3f2acad9ee73f79b245b2248d20bc5",
+        "bytes": 118411,
+        "rawPath": "/tmp/police-finishupload-cpu-answer113.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-answer113.pdf.txt",
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=OO54RPWXICKKCDYTVS04IGWTIGDGFGLO&type=1",
+        "retrievedAt": "2026-12-08T10:44:02.099681+00:00",
+        "response": "200 application/zip https://se.cpu.edu.tw/var/file/6/1006/attach/28/zip/%e4%b8%ad%e5%a4%ae%e8%ad%a6%e5%af%9f%e5%a4%a7%e5%ad%b8113%e5%ad%b8%e5%b9%b4%e5%ba%a6%e4%ba%8c%e5%b9%b4%e5%88%b6%e6%8a%80%e8%a1%93%e7%b3%bb%e5%85%a5%e5%ad%b8%e8%80%83%e8%a9%a6%e7%ad%94%e6%a1%88%e4%bf%ae%e6%ad%a3%e7%89%88.zip",
+        "exitCode": 0,
+        "sha256": "137675622724aeb35b2fd3753f55c4b2b1eb2e2c4b288feee192a8092fdbf051",
+        "bytes": 112541,
+        "rawPath": "/tmp/police-finishupload-cpu-answer113.zip",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=U0RjOFE0akZ3OVFCUURYKzVOTFBlcExlcUxVZkZFQTE0S2NvYkpMeFp6TmZYNjEycFRLYkR6cEdIT3Ayb0VmR3ZzVUZ3VHphR2RqZUh5UGVRSFRWMXpMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=N01WTHVBQVJPMmdRaG5ndW1lU09VeTdTTzZ6TDVFQUNsREt2U2s2c05McmNzYUd4eEMvUWFiQzRQMExsd1NCQUhkUXhNZ2VzQ251WGFKTkROUVhuTUZzb0NlSVM0aWtvM3BtSHBBVm9laHlnTnIxV0Y3c3JNczcxd3FLc3ZGNllxcGlsbFpwbkg0ZTlLS2x1MzZDZGhoZDZ2OFBLRkpGbWJPYW5RUHdNV2hKeTc5aStNamFaeEhrK1JpMWNyTUZ0U20rRk1KR0VMSExrdGJKbDJld3QwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+        "retrievedAt": "2026-12-08T10:44:02.850089+00:00",
+        "response": "200 application/pdf https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=U0RjOFE0akZ3OVFCUURYKzVOTFBlcExlcUxVZkZFQTE0S2NvYkpMeFp6TmZYNjEycFRLYkR6cEdIT3Ayb0VmR3ZzVUZ3VHphR2RqZUh5UGVRSFRWMXpMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=N01WTHVBQVJPMmdRaG5ndW1lU09VeTdTTzZ6TDVFQUNsREt2U2s2c05McmNzYUd4eEMvUWFiQzRQMExsd1NCQUhkUXhNZ2VzQ251WGFKTkROUVhuTUZzb0NlSVM0aWtvM3BtSHBBVm9laHlnTnIxV0Y3c3JNczcxd3FLc3ZGNllxcGlsbFpwbkg0ZTlLS2x1MzZDZGhoZDZ2OFBLRkpGbWJPYW5RUHdNV2hKeTc5aStNamFaeEhrK1JpMWNyTUZ0U20rRk1KR0VMSExrdGJKbDJld3QwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+        "exitCode": 0,
+        "sha256": "e0ad3a84c6d1bfc69ffd81f410e8628e5dfcb0b0872da3698a71240072a36864",
+        "bytes": 121099,
+        "rawPath": "/tmp/police-finishupload-cpu-answer114.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-answer114.pdf.txt",
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=OO54RPWXRKCCYXHHA4TWNKWTMO30FGLO&type=1",
+        "retrievedAt": "2026-12-08T10:44:03.584803+00:00",
+        "response": "200 application/zip https://se.cpu.edu.tw/var/file/6/1006/attach/67/zip/%e4%b8%ad%e5%a4%ae%e8%ad%a6%e5%af%9f%e5%a4%a7%e5%ad%b8114%e5%ad%b8%e5%b9%b4%e5%ba%a6%e4%ba%8c%e5%b9%b4%e5%88%b6%e6%8a%80%e8%a1%93%e7%b3%bb%e5%85%a5%e5%ad%b8%e8%80%83%e8%a9%a6%e7%ad%94%e6%a1%88%e4%bf%ae%e6%ad%a3%e7%89%88.zip",
+        "exitCode": 0,
+        "sha256": "7fb748693977dd2afa14ef72f1cae343bb68655c4554831c2babd6cec6ae57ba",
+        "bytes": 115834,
+        "rawPath": "/tmp/police-finishupload-cpu-answer114.zip",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VnZFaUptQkx6NGZSdjE5aW4weEwxbHNtbmRrL2hZVUxERVpCbFJrbWoyaGRSK1gwaEEyVk4zc2R0VGNkb3FQQlhUZjZRemJJOUx2OG42RHpPZzVjY3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPMDE1SWtPdm4yK1hvbHJNUE1Cam8zMzhIQjErcVhTenZRb3JWVkhxOUc2V1ZYRWZNdGJwWUFoWEkvNU90SGF1SzVmZ3ZuT284d0lXYmtqdzR4N1BUbm42V09mYjMxUlM0ejlJUG5wcHN1Mkk4bmF1YWhheE5oT0k5ZHhoQ0c0Wndta3dLYUhBQjNVaU1waXpGdHI0dEo0eTZjRlZiZFp0NjQzd0p3azNjWmRX",
+        "retrievedAt": "2026-12-08T10:44:04.176885+00:00",
+        "response": "200 application/pdf https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VnZFaUptQkx6NGZSdjE5aW4weEwxbHNtbmRrL2hZVUxERVpCbFJrbWoyaGRSK1gwaEEyVk4zc2R0VGNkb3FQQlhUZjZRemJJOUx2OG42RHpPZzVjY3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPMDE1SWtPdm4yK1hvbHJNUE1Cam8zMzhIQjErcVhTenZRb3JWVkhxOUc2V1ZYRWZNdGJwWUFoWEkvNU90SGF1SzVmZ3ZuT284d0lXYmtqdzR4N1BUbm42V09mYjMxUlM0ejlJUG5wcHN1Mkk4bmF1YWhheE5oT0k5ZHhoQ0c0Wndta3dLYUhBQjNVaU1waXpGdHI0dEo0eTZjRlZiZFp0NjQzd0p3azNjWmRX",
+        "exitCode": 0,
+        "sha256": "5c556ac60c892d6ad8267f366342a87952718d1eee7946252e2045faa704e73f",
+        "bytes": 146321,
+        "rawPath": "/tmp/police-finishupload-cpu-answer115.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-answer115.pdf.txt",
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=OO54RPWXNPPOVXKKED04NKGDMO30FGLO&type=1",
+        "retrievedAt": "2026-12-08T10:44:04.754004+00:00",
+        "response": "200 application/zip https://se.cpu.edu.tw/var/file/6/1006/attach/52/zip/%e4%b8%ad%e5%a4%ae%e8%ad%a6%e5%af%9f%e5%a4%a7%e5%ad%b8115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e4%ba%8c%e5%b9%b4%e5%88%b6%e6%8a%80%e8%a1%93%e7%b3%bb%e5%85%a5%e5%ad%b8%e8%80%83%e8%a9%a6%e7%ad%94%e6%a1%88%e4%bf%ae%e6%ad%a3%e7%89%88.zip",
+        "exitCode": 0,
+        "sha256": "012b0d51e59648e2938772537c0eb7835f2c407cbb4abb06210a7dea8007a481",
+        "bytes": 139650,
+        "rawPath": "/tmp/police-finishupload-cpu-answer115.zip",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-22.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:44:05.747992+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-22.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "c82ec62918406e367ec429db28aac484356cc05c4033da56d7164a34714c4795",
+        "bytes": 70669,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions22",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-41054.php",
+        "retrievedAt": "2026-12-08T10:44:36.830222+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-41054.php",
+        "exitCode": 0,
+        "sha256": "2595857a6a2ef5faf4a7738afd5fc1a2b4f0c8f2059cad277185dfadb64e8fb9",
+        "bytes": 27902,
+        "rawPath": "/tmp/police-finishupload-cpu-answer112",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-45795.php",
+        "retrievedAt": "2026-12-08T10:44:37.656378+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-45795.php",
+        "exitCode": 0,
+        "sha256": "20d350bc6fcd3b08ae720741411e9458e94b9099817a4afc4e00e9aa99eccab0",
+        "bytes": 27443,
+        "rawPath": "/tmp/police-finishupload-cpu-paper115",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-44360.php",
+        "retrievedAt": "2026-12-08T10:44:38.011566+00:00",
+        "response": "404 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-44360.php",
+        "exitCode": 0,
+        "sha256": "583407b082cc9a1bb085d287aa1c6c7a2fe3d5927f1d0718f6f22df1bcb0b848",
+        "bytes": 808,
+        "rawPath": "/tmp/police-finishupload-cpu-paper114",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=dEE1K20rTUUxZjMvcjNwREFUMXc2bUlnNjNBZURwUGNVWTBKWHVuZlNjZ2o2YjZhSW4vd05kVVJTVlh1S0lGZHdqWXprSnY4dXZLU09sS2JnSnY0RFRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VzRCSzhTSTZSa1h5UHZtV1VDY042QzdTTzZ6TDVFQUNsREt2U2s2c05McmNzYUd4eEMvUWFiQzRQMExsd1NCQUNGYXV1cC8wRHNRSG5mUEhOcUJtM2YrYXZlYmUyc2dPbVFYcTliM1hWTmFhZzFlNGNxVUhVTTlpZDV0cHVEOExNcUtKSWE2TFBEVTNGaUkxdG44QVRUaGhJZjdERU5YUW9ZbU9HYTUyY1Npa294aHAvdkcvNjNGZ0hoMU5mamxvaW52Qnpma1k5dVpBY1EvdmczSW51U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+        "retrievedAt": "2026-12-08T10:44:51.214808+00:00",
+        "response": "200 application/pdf https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=dEE1K20rTUUxZjMvcjNwREFUMXc2bUlnNjNBZURwUGNVWTBKWHVuZlNjZ2o2YjZhSW4vd05kVVJTVlh1S0lGZHdqWXprSnY4dXZLU09sS2JnSnY0RFRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VzRCSzhTSTZSa1h5UHZtV1VDY042QzdTTzZ6TDVFQUNsREt2U2s2c05McmNzYUd4eEMvUWFiQzRQMExsd1NCQUNGYXV1cC8wRHNRSG5mUEhOcUJtM2YrYXZlYmUyc2dPbVFYcTliM1hWTmFhZzFlNGNxVUhVTTlpZDV0cHVEOExNcUtKSWE2TFBEVTNGaUkxdG44QVRUaGhJZjdERU5YUW9ZbU9HYTUyY1Npa294aHAvdkcvNjNGZ0hoMU5mamxvaW52Qnpma1k5dVpBY1EvdmczSW51U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+        "exitCode": 0,
+        "sha256": "69b1fcf7acc4220badb54c51777be6c1ec89168a4e06258ac3e48405d39d7551",
+        "bytes": 367784,
+        "rawPath": "/tmp/police-finishupload-cpu-notes112.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-notes112.pdf.txt",
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://www.cpu.edu.tw/p/422-1000-1005-11.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-08T10:44:52.817189+00:00",
+        "response": "200 text/html; charset=UTF-8 https://www.cpu.edu.tw/p/422-1000-1005-11.php?Lang=zh-tw",
+        "exitCode": 0,
+        "sha256": "bc53e7d0df86d3ea7e83d7f8db39b82b59076ecba68df1b8f86c045f3a96cae2",
+        "bytes": 70736,
+        "rawPath": "/tmp/police-finishupload-cpu-admissions11",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-40765.php",
+        "retrievedAt": "2026-12-08T10:45:11.129735+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-40765.php",
+        "exitCode": 0,
+        "sha256": "4bcba66335e3c53e89f2360f7e3c41ced67ac546be583ceb935a7826ac56d5c1",
+        "bytes": 27970,
+        "rawPath": "/tmp/police-finishupload-cpu-zs112",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-44317.php",
+        "retrievedAt": "2026-12-08T10:45:11.948400+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-44317.php",
+        "exitCode": 0,
+        "sha256": "c89397b30390d6f3dbd6692433f2530b42a4197d6c9a82fb4ff1dbe9ce7ddae6",
+        "bytes": 27444,
+        "rawPath": "/tmp/police-finishupload-cpu-paper114real",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-42676.php",
+        "retrievedAt": "2026-12-08T10:45:12.289943+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-42676.php",
+        "exitCode": 0,
+        "sha256": "d80cb5ebcc971582be0a68856b8409816c310b52fdcd4221be0aed7410526ff8",
+        "bytes": 27444,
+        "rawPath": "/tmp/police-finishupload-cpu-paper113",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://pa.cpu.edu.tw/",
+        "retrievedAt": "2026-12-08T10:45:12.640149+00:00",
+        "response": "200 text/html; charset=UTF-8 https://pa.cpu.edu.tw/",
+        "exitCode": 0,
+        "sha256": "7e39127120dd4d3287b6579eea1019830ca866c293a5b0a87a5b839a2c559a1e",
+        "bytes": 40814,
+        "rawPath": "/tmp/police-finishupload-cpu-pahome",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=MHhIVFQrNWxQYmRxSTV5VjFDSThsYzBabjROYWpoTk8xckJnNFg5VVV0NDJveFFKd3B0VVQwMXlJM29RWEswYjZVSHhyZzl3YW82K0xyRkRiMTNsUERMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=aHdOUnIyaDhwT3Q1NEpnd3EzL3o5aGwyTnI2b1Rydi9DRTRrRFRTUVJjSlhibVFpYjJFczVWbklJcE5rU2JtdW1YTi9abDZMQVhTYzkwb0ZpamNoQ0ZnK3hFMFBhZDVrMGtLVnR6S2ZyK2t5b29raHJvczhOVGNXSWpXMmZ3Qk5oRU5GWHBJQmtBMWM2b2VJK0U5eFRHNkhQTnJwTDJPem43N3dwRTVZRzJzYVJ1QzVyQW5yRzBjdCs0M21SckE4S1ZRZjRoTmhjRHBrOG5FQWNmVmtHUT09",
+        "retrievedAt": "2026-12-08T10:45:27.972485+00:00",
+        "response": "200 application/pdf https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=MHhIVFQrNWxQYmRxSTV5VjFDSThsYzBabjROYWpoTk8xckJnNFg5VVV0NDJveFFKd3B0VVQwMXlJM29RWEswYjZVSHhyZzl3YW82K0xyRkRiMTNsUERMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=aHdOUnIyaDhwT3Q1NEpnd3EzL3o5aGwyTnI2b1Rydi9DRTRrRFRTUVJjSlhibVFpYjJFczVWbklJcE5rU2JtdW1YTi9abDZMQVhTYzkwb0ZpamNoQ0ZnK3hFMFBhZDVrMGtLVnR6S2ZyK2t5b29raHJvczhOVGNXSWpXMmZ3Qk5oRU5GWHBJQmtBMWM2b2VJK0U5eFRHNkhQTnJwTDJPem43N3dwRTVZRzJzYVJ1QzVyQW5yRzBjdCs0M21SckE4S1ZRZjRoTmhjRHBrOG5FQWNmVmtHUT09",
+        "exitCode": 0,
+        "sha256": "ede38db844841d79dfa946f0b02850a534190776d88f8932e338c6f4a64d2783",
+        "bytes": 547817,
+        "rawPath": "/tmp/police-finishupload-cpu-zsnotes112.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-zsnotes112.pdf.txt",
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM2YrQk1mNllUcmU0ZHN1cDdOanF0ck1HMUlkVFRUcVJjcHc2U0ZLS1FUSHc2VU5uU29TTHhmSGlCZjcwRk5JSHpHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTYzlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "retrievedAt": "2026-12-08T10:45:29.821839+00:00",
+        "response": "200 application/zip https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM2YrQk1mNllUcmU0ZHN1cDdOanF0ck1HMUlkVFRUcVJjcHc2U0ZLS1FUSHc2VU5uU29TTHhmSGlCZjcwRk5JSHpHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTYzlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "exitCode": 0,
+        "sha256": "7cfa96f63dd2198c7db82e30740b0595728c503d7e43970d1e3116215f2a0997",
+        "bytes": 4351368,
+        "rawPath": "/tmp/police-finishupload-cpu-papers113.zip",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRVU1tc2VxNUpJL3RMNy9xVUZqcTZ0UnROR1Z2QXhMa0VpYXQ2UVQ5ajRjNjhzV28vdzA2aG9HUUJ0UjVLSEVsdlRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=WGVDOGRKTGZacnlFNTAzNVNvdndiYzlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "retrievedAt": "2026-12-08T10:45:39.071289+00:00",
+        "response": "200 application/zip https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRVU1tc2VxNUpJL3RMNy9xVUZqcTZ0UnROR1Z2QXhMa0VpYXQ2UVQ5ajRjNjhzV28vdzA2aG9HUUJ0UjVLSEVsdlRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=WGVDOGRKTGZacnlFNTAzNVNvdndiYzlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "exitCode": 0,
+        "sha256": "d5a006c298ba05a3fc7c2a278c2ecbf806a3d97f40567186251fd5be4c0e03c6",
+        "bytes": 4559877,
+        "rawPath": "/tmp/police-finishupload-cpu-papers114.zip",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQ0tsMVE5bDR1NEgrUDk0QnY2eHdicmZRVi9zT1dTTkpxV2pTRGZ3TERvOGdqUG9PUzhmMGM0ZzFsdFBoa09YNkRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPODlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "retrievedAt": "2026-12-08T10:45:48.658857+00:00",
+        "response": "200 application/zip https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQ0tsMVE5bDR1NEgrUDk0QnY2eHdicmZRVi9zT1dTTkpxV2pTRGZ3TERvOGdqUG9PUzhmMGM0ZzFsdFBoa09YNkRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPODlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "exitCode": 0,
+        "sha256": "47e7726f355df7c70e66c150fd0181889377b32781540cee9d40c1430bf2c3c3",
+        "bytes": 4383753,
+        "rawPath": "/tmp/police-finishupload-cpu-papers115.zip",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/p/404-1006-40963.php",
+        "retrievedAt": "2026-12-08T10:46:37.454904+00:00",
+        "response": "200 text/html; charset=UTF-8 https://se.cpu.edu.tw/p/404-1006-40963.php",
+        "exitCode": 0,
+        "sha256": "f2c62032204d45e316030101448ce3abea1e52be8cc4160a9c712f143524d51f",
+        "bytes": 27251,
+        "rawPath": "/tmp/police-finishupload-cpu-paper112",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://pa.cpu.edu.tw/p/412-1014-1944.php",
+        "retrievedAt": "2026-12-08T10:46:38.218762+00:00",
+        "response": "200 text/html; charset=UTF-8 https://pa.cpu.edu.tw/p/412-1014-1944.php",
+        "exitCode": 0,
+        "sha256": "4feef45916cd45b395be7dfd54ce2777664ae1599c7b444a67875670dd67d14d",
+        "bytes": 22035,
+        "rawPath": "/tmp/police-finishupload-cpu-pastudent",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RHZTcEhjZFR0S0RoZEFSSG8yMTd6aGt5RHBqdlVFSm5ZN2RKTzgzMVJHNllqTXQ0YVVadDVMZzFIb2REWnlrd1QvZkNRTVpwd2hSUE1jeUhkTWQyMFRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=K0dqRFYzNTBWZVdqcUFiUnlMTlJjK1N4Unk1azNUcWEwSW03OHE5SDkyUklOdVFNRTlCOG0rMWhJM1AyeHhCWUtWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==",
+        "retrievedAt": "2026-12-08T10:46:50.641163+00:00",
+        "response": "200 application/zip https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=RHZTcEhjZFR0S0RoZEFSSG8yMTd6aGt5RHBqdlVFSm5ZN2RKTzgzMVJHNllqTXQ0YVVadDVMZzFIb2REWnlrd1QvZkNRTVpwd2hSUE1jeUhkTWQyMFRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=K0dqRFYzNTBWZVdqcUFiUnlMTlJjK1N4Unk1azNUcWEwSW03OHE5SDkyUklOdVFNRTlCOG0rMWhJM1AyeHhCWUtWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==",
+        "exitCode": 0,
+        "sha256": "7967d76e456e45b009778b104c0806448755c3e7d445aed57007d6e63b796fa9",
+        "bytes": 4649367,
+        "rawPath": "/tmp/police-finishupload-cpu-papers112.zip",
+        "textPath": null,
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      },
+      {
+        "url": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=dEE1K20rTUUxZjMvcjNwREFUMXc2b3kzRExqd2pmeUhZS09iSW0zYzZrOU1FTUEwTkRWNXNnR3JueWNXVFR5cXdqWXprSnY4dXZLU09sS2JnSnY0RFRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VzRCSzhTSTZSa1h5UHZtV1VDY042QzdTTzZ6TDVFQUNsREt2U2s2c05McmNzYUd4eEMvUWFiQzRQMExsd1NCQUY4cE90YVFaU1Joa1U2cS81dXhsTkxwTXh4YXBLOVVDS2hBVnZmRHVhd1ZWY1I4eTF1bGdDRmNqL2s2MGRxNHJVVFpaQTcwOUdkSitaMENhd09XTjlxQnBYNGVQVW9Bc0N6a1ZzVm82Q1BZcFZCL2lFMkZ3T21UeWNRQng5V1Fa",
+        "retrievedAt": "2026-12-08T10:47:00.852604+00:00",
+        "response": "200 application/pdf https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=dEE1K20rTUUxZjMvcjNwREFUMXc2b3kzRExqd2pmeUhZS09iSW0zYzZrOU1FTUEwTkRWNXNnR3JueWNXVFR5cXdqWXprSnY4dXZLU09sS2JnSnY0RFRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VzRCSzhTSTZSa1h5UHZtV1VDY042QzdTTzZ6TDVFQUNsREt2U2s2c05McmNzYUd4eEMvUWFiQzRQMExsd1NCQUY4cE90YVFaU1Joa1U2cS81dXhsTkxwTXh4YXBLOVVDS2hBVnZmRHVhd1ZWY1I4eTF1bGdDRmNqL2s2MGRxNHJVVFpaQTcwOUdkSitaMENhd09XTjlxQnBYNGVQVW9Bc0N6a1ZzVm82Q1BZcFZCL2lFMkZ3T21UeWNRQng5V1Fa",
+        "exitCode": 0,
+        "sha256": "009f76e48e699562eef3c3cae4d99ffdabf17667b12db075beec24ac8cd6f6d5",
+        "bytes": 140812,
+        "rawPath": "/tmp/police-finishupload-cpu-answer112.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-answer112.pdf.txt",
+        "artifactHashVerified": true,
+        "artifactBytesVerified": true
+      }
+    ],
+    "archiveMembers": [
+      {
+        "archive": "/tmp/police-finishupload-cpu-papers113.zip",
+        "member": "113年二技入學考試試題公告版-pdf檔/113年二技考試行政系專業科目/113年二技班行政系試題--警察勤務.pdf",
+        "rawPath": "/tmp/police-finishupload-cpu-duty113.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-duty113.pdf.txt",
+        "sha256": "4a1e8b35326cfd78a7a94129002070e7926fefff93aefa9528259ae8b141ea2d",
+        "bytes": 453201
+      },
+      {
+        "archive": "/tmp/police-finishupload-cpu-papers114.zip",
+        "member": "114年二技入學考試試題公告版-pdf檔/114年二技考試行政系專業科目/114年二技班行政系試題--警察勤務.pdf",
+        "rawPath": "/tmp/police-finishupload-cpu-duty114.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-duty114.pdf.txt",
+        "sha256": "c9e2675f9b00c78747bfd0b2760fd13b4fe2f0968b48a38fefff14a8c0a956f9",
+        "bytes": 441620
+      },
+      {
+        "archive": "/tmp/police-finishupload-cpu-papers115.zip",
+        "member": "115年二技入學考試試題公告版-pdf檔/115年二技考試行政系專業科目/115年二技班行政系試題--警察勤務.pdf",
+        "rawPath": "/tmp/police-finishupload-cpu-duty115.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-duty115.pdf.txt",
+        "sha256": "22222266213372d0cf783543f17a3a6c9aa6093ad2e543ad0b6e0ebb2b79df2f",
+        "bytes": 406113
+      },
+      {
+        "archive": "/tmp/police-finishupload-cpu-papers112.zip",
+        "member": "112二技試題公告/112行政系/112警察勤務.pdf",
+        "rawPath": "/tmp/police-finishupload-cpu-duty112.pdf",
+        "textPath": "/tmp/police-finishupload-cpu-duty112.pdf.txt",
+        "sha256": "2f0e514ea74bf559b1aaafdd0ffbb0a3c93d53c7cd6a89164f06cdfd1b5d84dc",
+        "bytes": 478382
+      }
+    ],
+    "excerpts": [
+      {
+        "title": "113二技警勤40・備勤工作項目",
+        "source": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM2YrQk1mNllUcmU0ZHN1cDdOanF0ck1HMUlkVFRUcVJjcHc2U0ZLS1FUSHc2VU5uU29TTHhmSGlCZjcwRk5JSHpHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=dVhYY3dhUzFldEtHaFlsVVNVOWNTYzlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "archiveMember": {
+          "archive": "/tmp/police-finishupload-cpu-papers113.zip",
+          "member": "113年二技入學考試試題公告版-pdf檔/113年二技考試行政系專業科目/113年二技班行政系試題--警察勤務.pdf",
+          "rawPath": "/tmp/police-finishupload-cpu-duty113.pdf",
+          "textPath": "/tmp/police-finishupload-cpu-duty113.pdf.txt",
+          "sha256": "4a1e8b35326cfd78a7a94129002070e7926fefff93aefa9528259ae8b141ea2d",
+          "bytes": 453201
+        },
+        "text": "40.依據「執行備勤勤務作業程序」規定，備勤之工作項目何者正確？\n   (A)駐地安全維護          (B)臨時勤務之派遣\n   (C)替補缺勤之派遣         (D)傳達重要公文\n   (E)解送、戒護人犯\n\n\n\n\n                                       警察勤務 6",
+        "answer": "BCDE（113.5.20最終修正答案PDF第2頁）",
+        "中文摘要": "113年校方將臨時勤務派遣、替補缺勤派遣、傳達重要公文、解送戒護人犯判為備勤工作項目；不是五類完整SOP。"
+      },
+      {
+        "title": "115二技警勤24・聯合勤教",
+        "source": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMQ0tsMVE5bDR1NEgrUDk0QnY2eHdicmZRVi9zT1dTTkpxV2pTRGZ3TERvOGdqUG9PUzhmMGM0ZzFsdFBoa09YNkRHUjlnd3BLbVA3MTUxS0VZSkxiZGM9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPODlKK2VQV0tYcEdiODQ3cGZZRTJ4M2JjMU5CUkViN25pNzRYby9WRi9SVk9jck9jaHlJV1JINVR3REp5a1BCYzU4YndvNHIvU3FZZ3plcmc1SVA1SmVVY1diaUl6UmN6QWhtaVFCblU4ZkZLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=",
+        "archiveMember": {
+          "archive": "/tmp/police-finishupload-cpu-papers115.zip",
+          "member": "115年二技入學考試試題公告版-pdf檔/115年二技考試行政系專業科目/115年二技班行政系試題--警察勤務.pdf",
+          "rawPath": "/tmp/police-finishupload-cpu-duty115.pdf",
+          "textPath": "/tmp/police-finishupload-cpu-duty115.pdf.txt",
+          "sha256": "22222266213372d0cf783543f17a3a6c9aa6093ad2e543ad0b6e0ebb2b79df2f",
+          "bytes": 406113
+        },
+        "text": "24.依據「警察機關勤前教育實施規定」    ，有關聯合勤前教育之實施，下列敘述何者正確？\n   (A)施教重點資料及紀錄，應印發所屬勤務執行機構，置於專案專卷內供員警傳閱\n   (B)分局、警察局直屬（大）隊、專業警察機關所屬分局及（大）隊為施教單位\n   (C)以每月上下旬各舉行 1 次為原則\n   (D)由上級正（副）主官及督察長得輪流出席主持\n   (E)聯合勤前教育舉行時，基層勤前教育，得免予舉行",
+        "answer": "BE（115.5.20最終修正答案PDF第2頁）",
+        "中文摘要": "可核聯合勤教舉行時基層勤教得免；不能由錯誤的上下旬各一次直接推成正確每月一次。"
+      },
+      {
+        "title": "113–115校方釋疑政策",
+        "source": "https://se.cpu.edu.tw/app/index.php?Action=downloadfile&file=VnZFaUptQkx6NGZSdjE5aW4weEwxbHNtbmRrL2hZVUxERVpCbFJrbWoyaGRSK1gwaEEyVk4zc2R0VGNkb3FQQlhUZjZRemJJOUx2OG42RHpPZzVjY3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=MEFFMHp4SG1BSGRRS0h1R1F4aUlPMDE1SWtPdm4yK1hvbHJNUE1Cam8zMzhIQjErcVhTenZRb3JWVkhxOUc2V1ZYRWZNdGJwWUFoWEkvNU90SGF1SzVmZ3ZuT284d0lXYmtqdzR4N1BUbm42V09mYjMxUlM0ejlJUG5wcHN1Mkk4bmF1YWhheE5oT0k5ZHhoQ0c0Wndta3dLYUhBQjNVaU1waXpGdHI0dEo0eTZjRlZiZFp0NjQzd0p3azNjWmRX",
+        "text": "依據本校112年招生檢討會決議，自113年度起，考生於考試後對於選擇題提出之疑義，參考國家考試作法，僅公布釋疑結果（公告答案是否變更或送分之決議），不再公布釋義內容。",
+        "中文摘要": "112招生檢討會決議，113起僅公告答案變更或送分，不公開釋義；這項限制解釋為何本輪沒有取得新的完整理由。"
+      }
+    ],
+    "sourcePolicy": "未下載或重用109PDF作新版本；未用web13/司法案件；未改任何原下載日期。",
+    "limits": [
+      "112二技及112警佐釋疑均早於112.6.19。",
+      "113–115官方明示不公布釋義。",
+      "一個未由真連結取得的114原卷頁面試探回404（44360），已保留失敗紀錄；後由招生列表第11頁取得真頁44317。",
+      "不把考試答案鍵冒稱現行完整行政規則。"
+    ]
+  },
+  "scopeReview": [
+    {
+      "id": "duty110_22",
+      "verdict": "sufficient-scoped",
+      "why": "105.8.4完整9點附錄的第7點是封閉三項清單，直接覆蓋原題A、C、D，沒有B追捕其他嫌犯；毋須為證明第7點列舉再擴查規範所有未問流程。111.6正文以當時現行規範介紹此版，110原卷三個正項亦逐字相符。既有待核理由僅剩規範完整最新沿革，對限定105版的本題驗收門檻過廣。",
+      "preciseScope": "110年原題四選項，依105.8.4《警察人員使用槍械規範》第7點完整清單核對，保留官方答案B。可標示限定版本已核／mixed；不宣稱2026所有用槍配套均已核。111.10.19《警械使用條例》變動另按已取得歷史與現行法律對照，不倒填為110年條號。",
+      "unresolved": [
+        "《警察人員使用槍械規範》本身105年以後完整沿革及2026最新版未取得；此未核範圍仍須明示。",
+        "已知111.10.19法律增訂第10條之1至之3，不得關閉或抹掉既有修法提示；它不是本題第7點清單存在與否的缺證。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "sourceTitle": "警專學報111.6〈警察使用強制力合法化之研究〉正文頁15及附錄二105.8.4《警察人員使用槍械規範》全文頁27—28",
+      "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf",
+      "rawPath": "/tmp/police-plus50-duty-scene-gun-regulation.raw",
+      "textPath": "/tmp/police-plus50-duty-scene-gun-regulation.txt",
+      "publicationContext": "警專學報111.6第七卷第七期〈警察使用強制力合法化之研究〉正文頁15明稱「茲就現行警察使用強制力之相關規範，臚列如下」，列105.8.4槍械規範及105.11.10噴霧注意要點；同頁另列電擊器110.11.19及警銬110.9.24修正。附錄二、四只標公發布／函頒日期，沒有標作已廢止或純歷史規範。這是111年出版當時的現行介紹，不是2026現行狀態證明。",
+      "evidenceExcerpts": [
+        "正文頁15：「茲就現行警察使用強制力之相關規範，臚列如下」；警槍項列105.8.4警署刑司字第1050005258號。",
+        "第7點：「應於用槍現場為下列之即時處置」；（一）迅速通報救護或送醫並保護戒護；（二）通報並協助保全現場及蒐集證據；（三）將經過報告該管長官。",
+        "第8點另以「用槍致人傷亡時，所屬警察機關」為主體，與第7點現場處置分列。"
+      ],
+      "optionCoverage": {
+        "A": "第7點（三）",
+        "B": "第7點完整三項均無追捕其他嫌犯；不包括不等於禁止依法追捕",
+        "C": "第7點（二）",
+        "D": "第7點（一）"
+      },
+      "knownAmendmentHandling": "已讀/tmp/police-finish50-root-weapons.txt第10至10-3條，並核docs/legal-evidence-2026-11-29-next60.json所記91.6.26歷史全文及111.10.19沿革。須保留現場救護、機關接報調查輔助、死亡重傷爭議小組的主體與觸發條件差異。"
+    },
+    {
+      "id": "duty110_20",
+      "verdict": "sufficient-scoped",
+      "why": "完整6點105.11.10附錄直接提供第2點定義、第3點使用時機與先警告、第5點用後救護及報告，四選項全部可實質核對；第3點沒有一律先經所長准許的要件，並非只憑官方答案排D。111.6正文將此版列作當時現行；114決定再對113事件直接適用相同第3及第5點。要求115年全版沿革才驗收這份限定版本對照，超出原題已引範圍。",
+      "preciseScope": "110年原題四選項，限105.11.10《警察人員使用防護型應勤裝備注意要點》第2至5點完整原文及114公審000981實際適用的第3、5點，保留官方答案D；可標示限定版本已核／mixed，不等於本要點2026全部現行條點已核。",
+      "unresolved": [
+        "本要點完整後續沿革與2026最新版仍未取得，不能稱105版必為2026完整現行規範。",
+        "114公審000981只補強113個案第3、5點，不足以獨立核第2、4點或2026全版；第2、4點的本次證據仍是完整105附錄。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "sourceTitle": "警專學報111.6〈警察使用強制力合法化之研究〉正文頁15及附錄四105.11.10《警察人員使用防護型應勤裝備注意要點》完整6點頁31",
+      "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf",
+      "rawPath": "/tmp/police-plus50-duty-scene-gun-regulation.raw",
+      "textPath": "/tmp/police-plus50-duty-scene-gun-regulation.txt",
+      "publicationContext": "警專學報111.6第七卷第七期〈警察使用強制力合法化之研究〉正文頁15明稱「茲就現行警察使用強制力之相關規範，臚列如下」，列105.8.4槍械規範及105.11.10噴霧注意要點；同頁另列電擊器110.11.19及警銬110.9.24修正。附錄二、四只標公發布／函頒日期，沒有標作已廢止或純歷史規範。這是111年出版當時的現行介紹，不是2026現行狀態證明。",
+      "evidenceExcerpts": [
+        "第2點：「辣椒精、胡椒及芥末等非瓦斯化學成分」製造之噴霧器及其他防護型應勤裝備。",
+        "第3點：「認為以使用防護型噴霧器制止為適當時，即得使用」；先口頭警告，不聽從才使用，急迫例外。",
+        "第5點：「應提供必要之救護或醫療協助，並將使用經過情形報告該管長官」。",
+        "114公審000981理由三（二）：事發當日已向主管報告，撤改原處分；未警告及未救護另行成立。"
+      ],
+      "optionCoverage": {
+        "A": "第2點",
+        "B": "第3點第2項，連同第1項要件",
+        "C": "第5點",
+        "D": "第3點第1項未設所長一律事前准許；第5點另規定用後報告"
+      },
+      "supplementarySources": [
+        {
+          "sourceTitle": "保訓會114公審決字第000981號復審決定書（114.12.2，適用113.8.12事件）",
+          "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182",
+          "rawPath": "/tmp/police-nextlegal-duty-pepper114",
+          "textPath": "/tmp/police-nextlegal-duty-pepper114.txt",
+          "scope": "理由三（一）逐字引第3點兩項及第5點；三（二）（三）分別審認未警告、未救護及已報告。不提供第2點或第4點全文，也不證明115年完整版本。"
+        }
+      ]
+    },
+    {
+      "id": "duty112_10",
+      "verdict": "sufficient-scoped",
+      "why": "原題四項分別落在完整附錄第2點非瓦斯定義、第4點（三）風向及第3點第2項警告／急迫例外，無一項需要用未問條點的新版全文補足。111.6出版正文把105版列作當時現行而非歷史選編；114決定又確認相同警告文字在113事件的適用。沒有發現105至112間本題條點已修正的具體證據，但本判定不把這個未發現當成從未修正的證明。",
+      "preciseScope": "112年原題四選項，限105.11.10完整附錄第2、3、4點逐項核對，保留官方答案B；114公審000981只作第3點用前警告的個案補充。可標示限定版本已核／mixed，不能寫成已取得112年或2026年整份最新命令及完整沿革。",
+      "unresolved": [
+        "未獨立取得105至112逐次沿革及112考試當日整份命令；因此不得額外宣稱105後完全無改或整份112版本已核。本次足夠的是明示105原文範圍的四選項對照。",
+        "第2點非瓦斯與第4點風向未由114公審000981重新證明，應繼續明示其原據為105完整附錄，不能把114決定冒充2026全文。",
+        "本輪只讀既有原件及證據包；未發現105版至原題當年間已有相關條點修正而未對照的具體證據。未取得完整沿革不能反向推論從未修正。若後續取得與本題條點相異的新版本，應重新覆核。"
+      ],
+      "sourceTitle": "警專學報111.6〈警察使用強制力合法化之研究〉正文頁15及附錄四105.11.10《警察人員使用防護型應勤裝備注意要點》完整6點頁31",
+      "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf",
+      "rawPath": "/tmp/police-plus50-duty-scene-gun-regulation.raw",
+      "textPath": "/tmp/police-plus50-duty-scene-gun-regulation.txt",
+      "publicationContext": "警專學報111.6第七卷第七期〈警察使用強制力合法化之研究〉正文頁15明稱「茲就現行警察使用強制力之相關規範，臚列如下」，列105.8.4槍械規範及105.11.10噴霧注意要點；同頁另列電擊器110.11.19及警銬110.9.24修正。附錄二、四只標公發布／函頒日期，沒有標作已廢止或純歷史規範。這是111年出版當時的現行介紹，不是2026現行狀態證明。",
+      "evidenceExcerpts": [
+        "第2點所列「芥末等非瓦斯化學成分」，同時支持A並排除B；「等」未取消非瓦斯限制。",
+        "第4點（三）：「應注意風向及其他足以影響他人之情事」。",
+        "第3點第2項：「應先口頭警告相對人……但情況急迫時，不在此限」。",
+        "114公審000981理由三（三）另認未先警告違反第3點第2項，未將事後報告視為補正。"
+      ],
+      "optionCoverage": {
+        "A": "第2點芥末例示",
+        "B": "第2點非瓦斯限定，故瓦斯成分錯誤",
+        "C": "第4點（三）",
+        "D": "第3點第2項"
+      },
+      "supplementarySources": [
+        {
+          "sourceTitle": "保訓會114公審決字第000981號復審決定書（114.12.2，適用113.8.12事件）",
+          "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=185182",
+          "rawPath": "/tmp/police-nextlegal-duty-pepper114",
+          "textPath": "/tmp/police-nextlegal-duty-pepper114.txt",
+          "scope": "理由三（一）逐字引第3點兩項及第5點；三（二）（三）分別審認未警告、未救護及已報告。不提供第2點或第4點全文，也不證明115年完整版本。"
+        }
+      ]
+    }
+  ],
+  "artifactChecks": {
+    "schoolRawAndExtractedFilesRehashed": 43,
+    "existingScopeSources": [
+      {
+        "rawPath": "/tmp/police-plus50-duty-scene-gun-regulation.raw",
+        "sha256": "129c217ebacd58c3ae98fe05d5a3969b5cde51955b1fe65b4ab4d116c2e8e8f4",
+        "bytes": 993686,
+        "readAt": "2026-12-08T10:58:44.663493+00:00",
+        "scope": "既存原件重新閱讀及重核雜湊，不改寫原始下載UTC，非本輪新下載。"
+      },
+      {
+        "rawPath": "/tmp/police-nextlegal-duty-pepper114",
+        "sha256": "8f3945985208a9e04a5ed7c1dd12e1d4981beb15f10dd51b5d1846b4b057beee",
+        "bytes": 24260,
+        "readAt": "2026-12-08T10:58:44.663845+00:00",
+        "scope": "既存原件重新閱讀及重核雜湊，不改寫原始下載UTC，非本輪新下載。"
+      }
+    ]
+  },
+  "sourceTexts": [
+    "legal-sources/finishupload-cpu-excerpt.txt",
+    "legal-sources/finishupload-scope-excerpt.txt"
+  ],
+  "rawMutationScope": "僅3題sources各增加原卷及最終答案連結，共6個補充來源；其他靜態欄位與全部原題／給分保持。",
+  "historyRestoration": "先還原本批3份實際原始物件，再套用各歷史批次自己的舊快照；舊雜湊與斷言不更改。",
+  "learningDataWrites": 0
+}

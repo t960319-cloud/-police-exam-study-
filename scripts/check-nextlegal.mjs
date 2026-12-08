@@ -1,3 +1,4 @@
+import {questionsBeforeFinishUpload} from './legal-review-finishupload-history.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -8,7 +9,7 @@ const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'
 const e=read('../docs/legal-evidence-2026-12-08-nextlegal.json'),events=read('../lib/curated-updates.json');
 const folder=new URL('../lib/past-papers/',import.meta.url);
 const papers=fs.readdirSync(folder).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n)).map(n=>JSON.parse(fs.readFileSync(new URL(n,folder),'utf8')));
-const raw={questions:[...QUESTIONS,...papers.flatMap(p=>p.questions)],essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
+const raw={questions:questionsBeforeFinishUpload([...QUESTIONS,...papers.flatMap(p=>p.questions)]),essays:[...ESSAYS,...papers.flatMap(p=>p.essays)],laws:LAWS};
 const canonical=v=>JSON.stringify(v,(_k,value)=>value&&typeof value==='object'&&!Array.isArray(value)?Object.fromEntries(Object.keys(value).sort().map(k=>[k,value[k]])):value);
 const hash=v=>createHash('sha256').update(canonical(v)).digest('hex');
 assert.equal(hash(raw),e.rawCorpusCanonicalSha256,'all static source objects remain exactly unchanged');
