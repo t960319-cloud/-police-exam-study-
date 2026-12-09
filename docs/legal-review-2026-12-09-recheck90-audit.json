@@ -1,0 +1,273 @@
+{
+  "checkedAt": "2026-12-09T01:01:41.935427+00:00",
+  "baselineGit": "46c2b69332bbec9b8dab0934e7f89055a528b03e",
+  "eventId": "legal-review-20261209-recheck90",
+  "reviewedQuestions": 90,
+  "totalUpdatedQuestions": 10,
+  "supplementedQuestions": 8,
+  "updatedOptions": 11,
+  "scopeNoteOnlyQuestions": 2,
+  "unchangedAfterReview": 80,
+  "coreQuestionsCleared": 1,
+  "clearedReviewIds": [
+    "q38"
+  ],
+  "newlyVerifiedBooleanQuestions": 0,
+  "completeCurrentSopVersionsObtained": 0,
+  "counts": {
+    "questionsVerified": 824,
+    "questionsNotVerified": 86,
+    "essaysNotVerified": 20,
+    "reviewFilter": 89
+  },
+  "countSemantics": "q38原已核布林為true，本輪四項核心有直接依據而由review改changed；已核／未標已核布林824／86不變，綜合複查90降89。另3題所引105版本已核但現行適用仍review，沒有借此清除。",
+  "rootCoreIndependentReview": {
+    "targetId": "q38",
+    "verdict": "sufficient-for-core-release-from-review",
+    "recommendedVerified": true,
+    "recommendedAmendmentStatus": "changed",
+    "recommendedEffectiveStatus": "mixed",
+    "reason": "題目僅否定未經拘提逮捕者得單憑205-2概括強採血，沒有指定拒測SOP。205-2的到案門檻與列舉採樣已直接排除概括代用；205-1及204-1提供鑑定採血許可與許可書架構；158-4要求違法程序證據之人權與公共利益審查。4個反概括命題均可由已取得直接法源核對，不必因另外兩題SOP未齊而保留本題review。",
+    "optionCoverage": {
+      "A": "205-2限經拘提或逮捕到案等門檻，且不列血液；第2項非侵入採尿另有許可規則，不能泛稱任何採樣均同條。",
+      "B": "205-1明列鑑定採血許可；204-1為許可書、記載及當面為之例外；應依實際法源路徑判斷。",
+      "C": "158-4程序違法證據須依法律及人權／公益權衡；檢驗結果存在不免除程序審查，不能反寫一律排除。",
+      "D": "205-1鑑定必要、205-2犯罪調查必要及111憲判1對身體權／人身自由／資訊隱私之要求，便利不能取代授權。"
+    },
+    "limits": [
+      "解除只限本題反概括命題核心；不表示2026所有採血路徑或拒測SOP均核齊。",
+      "保留115.12.31未施行提示，未生效新條文不能提前援用。",
+      "111憲判1過渡程序及115行政院函須明示背景，不作未經拘捕拒測者概括強採血依據。",
+      "204-1第1項含司法官前為之例外，不能把許可書需求寫成無例外。"
+    ],
+    "readSourceFiles": [
+      {
+        "path": "/tmp/police-recheck90-root-resume-cpc2051.txt",
+        "textSha256": "5b90863351f77000103b0a5677be4e57a12ff7f67ee87521714c33aaaebf57aa"
+      },
+      {
+        "path": "/tmp/police-recheck90-root-resume-cpc2052.txt",
+        "textSha256": "4669ec0f697d44f4b20449a8fede979831e94229ffb7aaf86e41872dda3a5627"
+      },
+      {
+        "path": "/tmp/police-recheck90-root-resume-cpc2041.txt",
+        "textSha256": "6bcd74ee983b39c5760623d31c5955c85f0297d4668b0cbec0952cef08abd23e"
+      },
+      {
+        "path": "/tmp/police-recheck90-root-resume-blood111.txt",
+        "textSha256": "2f2f7fb07246242d5163619098b83c1d89a560f9b884e034f52d5a358e179951"
+      },
+      {
+        "path": "/tmp/police-recheck90-root-resume-road35.txt",
+        "textSha256": "3fd0fce7a2d3a0a5832df298118785e1884aaab4cb19053dec45ec434f232c2c"
+      },
+      {
+        "path": "/tmp/police-recheck90-root-resume-blood-ey115.txt",
+        "textSha256": "6606d0becc6d59b91089e38631362f628cc5910048c317d0effb044ce39f59ed"
+      },
+      {
+        "path": "/tmp/police-recheck90-root-extra-cpc1584.txt",
+        "textSha256": "9ea8e28f92d530acd46d51c1b81096216a536e5aa42be5f611e21f2ecaf4f0e3"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "targetId": "q38",
+      "changeKind": "new-source-supplement",
+      "updatedOptionIndexes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "acceptedScope": "限未經拘提逮捕者不能僅以第205條之2概括強抽血及四項相關程序命題；非全國拒測SOP或所有個案適法性的驗收。",
+      "remainingGap": "未代核所有拒測SOP及個案強制處分；115.12.31新制仍未施行，但不妨礙本題核心反概括授權判準。",
+      "clearsReview": true
+    },
+    {
+      "targetId": "duty111_24",
+      "changeKind": "new-source-supplement",
+      "updatedOptionIndexes": [
+        1
+      ],
+      "acceptedScope": "103.5.13決定所引第7點之專業機關規劃主體、按旬及事前核准，未將該時點直接倒填111全版。",
+      "remainingGap": "新補103全國第7點專業機關按旬引文；111督導種類、越級原則及103至111／現行完整沿革仍未齊。",
+      "clearsReview": false
+    },
+    {
+      "targetId": "duty113_12",
+      "changeKind": "new-source-supplement",
+      "updatedOptionIndexes": [
+        1
+      ],
+      "acceptedScope": "僅B專業機關按旬的103歷史條點，保留113當年給分及其他已核局部文字。",
+      "remainingGap": "新補B專業按旬的103直接引文；113四類新架構、第4點警勤區／刑責區完整分工及當期沿革仍缺。",
+      "clearsReview": false
+    },
+    {
+      "targetId": "duty113_22",
+      "changeKind": "new-source-supplement",
+      "updatedOptionIndexes": [
+        2
+      ],
+      "acceptedScope": "專業機關按旬的一般歷史規劃規則；未核定113刑警局全臺分區與拘留所所有任務。",
+      "remainingGap": "新補專業督導按旬的一般歷史明文；未取得直接列刑事警察局全臺劃區／拘留所之專條，A、B、D當期完整原文仍缺。",
+      "clearsReview": false
+    },
+    {
+      "targetId": "duty113_25",
+      "changeKind": "new-source-supplement",
+      "updatedOptionIndexes": [
+        2
+      ],
+      "acceptedScope": "102決定所引基層及聯合的質詢考詢程序，未以此代核暗語暗記專案分類或113整份規定。",
+      "remainingGap": "新補基層及聯合皆可質詢考詢的全國歷史直接引文；暗語暗記專案分類、當期人數及聯合每月一次全文仍未齊。",
+      "clearsReview": false
+    },
+    {
+      "targetId": "duty114_07",
+      "changeKind": "new-source-supplement",
+      "updatedOptionIndexes": [
+        2
+      ],
+      "acceptedScope": "102年決定對當時三聯單、刑案紀錄表與110小組自檢的具體涵攝，未代核114完整規定。",
+      "remainingGap": "新補102三聯單／刑案紀錄表義務及小組自檢個案；114全國小組成員、召集人與完整改組沿革仍缺。",
+      "clearsReview": false
+    },
+    {
+      "targetId": "law114-inner-19",
+      "changeKind": "new-source-supplement",
+      "updatedOptionIndexes": [
+        0
+      ],
+      "acceptedScope": "限92年事件、93年一審判決實際所列文書與涵攝，不把舊案刑責或許可制度直接套現行緊急／偶發集遊。",
+      "remainingGap": "新得93年判決所列核准位置及92年函附周邊公告圖，僅支持歷史個案的比對方法；未取得114原題時及115現行具體道路禁制區公告與20公尺位置，故仍待核。",
+      "clearsReview": false
+    },
+    {
+      "targetId": "investigation114_09",
+      "changeKind": "new-source-supplement",
+      "updatedOptionIndexes": [
+        2
+      ],
+      "acceptedScope": "本判決理由五確以同名報告作為筆電犯罪用途的證據；只能說明個案報告使用，不能核全國主機表件規格。",
+      "remainingGap": "114指定數位蒐證手冊與主機專用報告表的完整原件、正式名稱及當期／現行例外未取得；判決中的筆電不同於題示主機格式，不足以升整題已核。",
+      "clearsReview": false
+    },
+    {
+      "targetId": "investigation114_07",
+      "changeKind": "scope-note-correction",
+      "updatedOptionIndexes": [],
+      "acceptedScope": "僅訂正查核範圍註記；原四項解析、答案、已核布林及待核狀態保持。",
+      "remainingGap": "103歷史原文與NIJ可說明B戶外至戶內、C先顯後潛及D勘察組長先行的差異；尚缺114命題時及114.7.11修訂後與這三項相關的正式段落。A依證物性質選擇保存措施已有說明；不再把本題未問的其餘「五種口訣」全列為驗收必要。",
+      "clearsReview": false
+    },
+    {
+      "targetId": "investigation115_42",
+      "changeKind": "scope-note-correction",
+      "updatedOptionIndexes": [],
+      "acceptedScope": "僅訂正查核範圍註記；原四項解析、答案、已核布林及待核狀態保持。",
+      "remainingGap": "A10公克／顆及不足全送只核到103第51點第2款；115指定手冊中疑似毒品工廠「相關物質全採秤重後酌採10」的同一條點未取得。其他代表性抽樣、危害控制及純度定量可另補限制，不當成本題數值驗收必須取得的全部專項。",
+      "clearsReview": false
+    }
+  ],
+  "researchManifests": [
+    {
+      "group": "root",
+      "canonicalSha256": "4148720fa1349a35114e6957c3ff1e71666923117a1c9ec4c77f699379eee11e"
+    },
+    {
+      "group": "duty",
+      "canonicalSha256": "7e57e22b643109a6b5bc17da9f6cd3d5826bd4f27128d8c0f0adf41ceab97e14"
+    },
+    {
+      "group": "lawscene",
+      "canonicalSha256": "2330febef180f45ae5bcd6c76d1e05160bfbfa82cca85e7ae6797ac33945136c"
+    },
+    {
+      "group": "inv",
+      "canonicalSha256": "db1d43edae591422eeac09a48990df6ffd32b6a75be2995f1148d3a7161ea734"
+    },
+    {
+      "group": "forensics",
+      "canonicalSha256": "18e60eb6b7c9c68c516c6b71adbd65554688c608396964e08fc0dd4bd6bb1a42"
+    }
+  ],
+  "artifactChecks": {
+    "uniqueNonemptyRawFilesRehashed": 136,
+    "explicitNonSuccessRecords": [
+      {
+        "url": "https://traffic.tpa.edu.tw/p/412-1017-969.php?Lang=zh-tw",
+        "response": "404 200 text/html; charset=UTF-8",
+        "exitCode": 22
+      },
+      {
+        "url": "https://www.dgpa.gov.tw/submenu?uid=368",
+        "response": "500 200 text/html",
+        "exitCode": 22
+      },
+      {
+        "url": "https://laws.gov.taipei/",
+        "response": "403 200 text/html",
+        "exitCode": 22
+      },
+      {
+        "url": "https://www.dgpa.gov.tw/search?q=%E8%AD%A6%E5%AF%9F+%E6%8A%80%E8%A1%93%E5%8A%A0%E7%B5%A6",
+        "response": "500 200 text/html",
+        "exitCode": 22
+      },
+      {
+        "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDM%2c113%2c%e9%87%91%e8%a8%b4%2c327%2c20260821%2c3&ot=in",
+        "response": "000 200 ",
+        "exitCode": 28
+      }
+    ],
+    "note": "只採已實讀的直接條項；HTTP200或目錄存在不當作完整規範取得。12/8中斷存本沿用原UTC，12/9新請求分檔保留。"
+  },
+  "invariants": {
+    "allStaticObjectsUnchanged": true,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 66,
+    "preservedProductionEvents": 69,
+    "proposedNewEventIds": [
+      "legal-review-20261209-recheck90"
+    ],
+    "proposedNewEventPatchCounts": [
+      10
+    ],
+    "proposedPublicationQuestions": 10,
+    "proposedPublicationOptionOverrides": 11,
+    "reviewedQuestions": 90,
+    "newlySupplementedQuestions": 8,
+    "newlyUpdatedOptions": 11,
+    "scopeNoteOnlyQuestions": 2,
+    "coreQuestionsCleared": 1,
+    "clearedReviewIds": [
+      "q38"
+    ],
+    "newlyVerifiedBooleanQuestions": 0,
+    "unchangedAfterReview": 80,
+    "sourceAndPriorProductionPlusNewEventsConverge": true,
+    "counts": {
+      "questionsVerified": 824,
+      "questionsNotVerified": 86,
+      "essaysNotVerified": 20,
+      "reviewFilter": 89
+    },
+    "learningDataWrites": 0
+  },
+  "sourcePolicy": "白名單與40更新／30來源上限保持；本事件10更新／15來源。歷史引文、個案、目錄、查詢頁及完整當期規範分開。",
+  "checks": {
+    "curatedAndHistoricalRegressions": "passed; old expected values and hashes unchanged",
+    "thirtyOriginalPapers": "passed",
+    "specialGradingCombinations": 16,
+    "priorityTests": 6,
+    "typecheck": "passed",
+    "build": "passed"
+  },
+  "learningDataWrites": 0,
+  "accountAcceptance": "本輪未執行正式帳號保存、跨裝置或還原驗收。"
+}
