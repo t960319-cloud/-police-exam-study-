@@ -1,0 +1,610 @@
+{
+  "recordedAt": "2026-12-09T11:23:42.662831+00:00",
+  "status": "paused-unreviewed-research",
+  "baselineGit": "5d2aa9f3f3c4a224b088f74d57ce0ee7bd67dc49",
+  "lastConfirmedSiteVersion": 59,
+  "confirmedRemainingChoiceReview": 89,
+  "archive": "/workspace/recovery/police-follow89-2026-12-09.tar.gz",
+  "archiveBytes": 5374893,
+  "archiveSha256": "5218f46ee3a69eef7cdd5349c2eafb9475346953f5f6cbc542e486721d5289da",
+  "fileCount": 99,
+  "itemsAcceptedThisBatch": 0,
+  "questionOrWebsiteChangesThisBatch": false,
+  "files": [
+    {
+      "sourcePath": "/tmp/police-follow89-academic-fetch.py",
+      "archiveMember": "police-follow89-academic-fetch.py",
+      "bytes": 2748,
+      "sha256": "490fd16f3c3588b28425a1c15fb6fb672988a8699a5306c91077b45f9df03d10"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-npa-custody",
+      "archiveMember": "police-follow89-academic-npa-custody",
+      "bytes": 3494,
+      "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-npa-custody.txt",
+      "archiveMember": "police-follow89-academic-npa-custody.txt",
+      "bytes": 833,
+      "sha256": "5d793d4174c9e81a02d78d5253d0aee4a4ef25b573c6464fc0198bed7f1960be"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-npa-forensic",
+      "archiveMember": "police-follow89-academic-npa-forensic",
+      "bytes": 3494,
+      "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-npa-forensic.txt",
+      "archiveMember": "police-follow89-academic-npa-forensic.txt",
+      "bytes": 833,
+      "sha256": "5d793d4174c9e81a02d78d5253d0aee4a4ef25b573c6464fc0198bed7f1960be"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-npa-form",
+      "archiveMember": "police-follow89-academic-npa-form",
+      "bytes": 22587,
+      "sha256": "7d40c3f01ca4345fddc87af1d053f60e22a4d24cb058083fc666efd935694ae2"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-npa-form.txt",
+      "archiveMember": "police-follow89-academic-npa-form.txt",
+      "bytes": 5058,
+      "sha256": "f6aa50b5583292a406ae7fba1003414908ac29d14fe348897bddd24e24ea8f26"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-npa-tech",
+      "archiveMember": "police-follow89-academic-npa-tech",
+      "bytes": 3494,
+      "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-npa-tech.txt",
+      "archiveMember": "police-follow89-academic-npa-tech.txt",
+      "bytes": 833,
+      "sha256": "5d793d4174c9e81a02d78d5253d0aee4a4ef25b573c6464fc0198bed7f1960be"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-results.json",
+      "archiveMember": "police-follow89-academic-results.json",
+      "bytes": 583,
+      "sha256": "c33456e9345a007400f6278078943c397c787799594063ef5245a04740096560"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-retrievals.json",
+      "archiveMember": "police-follow89-academic-retrievals.json",
+      "bytes": 2577,
+      "sha256": "13b5aa9683e032c04bd9de87b90ba3b476f44fcc347abe4f3552ab1695ce2c6a"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-tpa-journal",
+      "archiveMember": "police-follow89-academic-tpa-journal",
+      "bytes": 24788,
+      "sha256": "416e373dda0a9241d50f675252df1565b8dab9202ee3b0385bf6f861f46b5283"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-academic-tpa-journal.txt",
+      "archiveMember": "police-follow89-academic-tpa-journal.txt",
+      "bytes": 3740,
+      "sha256": "8fe03fe96914a33ea6553d28284bdf30fe244785b7ecd55a116dfb970a591744"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-assigned",
+      "archiveMember": "police-follow89-briefing-assigned",
+      "bytes": 27326,
+      "sha256": "ca40a269407f4d0774385478d365e160fab39721b44984ee2e15dc43e3958f27"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-assigned.txt",
+      "archiveMember": "police-follow89-briefing-assigned.txt",
+      "bytes": 6789,
+      "sha256": "f0ac482122d17bb986d36616d314d63a29c76210fa395a04983e9f46a9d240df"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-case35123",
+      "archiveMember": "police-follow89-briefing-case35123",
+      "bytes": 11278,
+      "sha256": "4ed2b80ce2f102a6646466f3fe1312c5510c1a2cb5a6633a00ce7977e6874f32"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-case35123.txt",
+      "archiveMember": "police-follow89-briefing-case35123.txt",
+      "bytes": 7492,
+      "sha256": "27e120ab8f14a0f8192c9b9902ca5f8b19fa947246b2198c52912282c3e88dc5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-detail.py",
+      "archiveMember": "police-follow89-briefing-detail.py",
+      "bytes": 552,
+      "sha256": "4354559cb59ce55ab45777d35d6ddf524461fae7856078a68cd0d06182613390"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-everyother",
+      "archiveMember": "police-follow89-briefing-everyother",
+      "bytes": 30296,
+      "sha256": "473d919c731b26bc424284fa18b58c976280dad8ed2a4f17d2d5dc20c711719a"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-everyother.txt",
+      "archiveMember": "police-follow89-briefing-everyother.txt",
+      "bytes": 8184,
+      "sha256": "bf198df8460497c5b0f834497bfe2c03dea94825d03903fd73100e8599bdade6"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-foursix",
+      "archiveMember": "police-follow89-briefing-foursix",
+      "bytes": 27323,
+      "sha256": "c84abc58415e4d0814229515dff5b24555946c9af2999849606bc1513d61022d"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-foursix.txt",
+      "archiveMember": "police-follow89-briefing-foursix.txt",
+      "bytes": 6789,
+      "sha256": "f0ac482122d17bb986d36616d314d63a29c76210fa395a04983e9f46a9d240df"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-island",
+      "archiveMember": "police-follow89-briefing-island",
+      "bytes": 27332,
+      "sha256": "5064f14ce07c4872a48e34d926963b5def472b70a4ca91a7629db9b86094cca5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-island.txt",
+      "archiveMember": "police-follow89-briefing-island.txt",
+      "bytes": 6789,
+      "sha256": "f0ac482122d17bb986d36616d314d63a29c76210fa395a04983e9f46a9d240df"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-jointmonthly",
+      "archiveMember": "police-follow89-briefing-jointmonthly",
+      "bytes": 30334,
+      "sha256": "b24398af852fdedcce4cb9a7e79d00e2e7ebbc49c4a008bff17c040b1edbd6f9"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-jointmonthly.txt",
+      "archiveMember": "police-follow89-briefing-jointmonthly.txt",
+      "bytes": 8190,
+      "sha256": "abbddd67bb54efc3270f2fc19e0de1eaea94d066a51338d14ec4893ce390698d"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-linecontact",
+      "archiveMember": "police-follow89-briefing-linecontact",
+      "bytes": 27326,
+      "sha256": "4ad58414ac577549f94c07c7600dccf4123a5b6ea2084b438279c65ddcbcfb3c"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-linecontact.txt",
+      "archiveMember": "police-follow89-briefing-linecontact.txt",
+      "bytes": 6789,
+      "sha256": "f0ac482122d17bb986d36616d314d63a29c76210fa395a04983e9f46a9d240df"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-results.json",
+      "archiveMember": "police-follow89-briefing-results.json",
+      "bytes": 1408,
+      "sha256": "f1e3f8324b344a9a618052a1d4cc4018973c54f6f6b43e09fa6312cbe91ec8d2"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-retrievals.json",
+      "archiveMember": "police-follow89-briefing-retrievals.json",
+      "bytes": 4971,
+      "sha256": "52b3171af5bb287589e8d053a7186035e29d37e39de9e79b40d79572eada52ef"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-search.py",
+      "archiveMember": "police-follow89-briefing-search.py",
+      "bytes": 2866,
+      "sha256": "0d5f4f7b2627f4bb9d4ca7f575dc6f1af79b75254812d1c600f84e060ee7fe24"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-takeover",
+      "archiveMember": "police-follow89-briefing-takeover",
+      "bytes": 27320,
+      "sha256": "d90ce661d5bffb68bc09fbde12e23e3b9d3d20bb18e4bd016a13c544dbaa5e90"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-takeover.txt",
+      "archiveMember": "police-follow89-briefing-takeover.txt",
+      "bytes": 6789,
+      "sha256": "f0ac482122d17bb986d36616d314d63a29c76210fa395a04983e9f46a9d240df"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-template",
+      "archiveMember": "police-follow89-briefing-template",
+      "bytes": 22592,
+      "sha256": "fab222618f93aca433f320236b116130a90f66e37ff87cb4d454180b66b6e383"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-template.txt",
+      "archiveMember": "police-follow89-briefing-template.txt",
+      "bytes": 5064,
+      "sha256": "79ff49d99f2932c1326126c1a0cf8c0960cd1c9e24cd456011f93d568d96078e"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-worker",
+      "archiveMember": "police-follow89-briefing-worker",
+      "bytes": 27326,
+      "sha256": "49c14eecf8406c994f803ea798aee4d1341e52f4b72520674a97d2142ff9a2a4"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-briefing-worker.txt",
+      "archiveMember": "police-follow89-briefing-worker.txt",
+      "bytes": 6789,
+      "sha256": "f0ac482122d17bb986d36616d314d63a29c76210fa395a04983e9f46a9d240df"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-correct.py",
+      "archiveMember": "police-follow89-equipment-correct.py",
+      "bytes": 1279,
+      "sha256": "fee2a13fc0eb48f638d88647260207e25630d6fa694136ec3c13a30e9e9831f5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-fetch.py",
+      "archiveMember": "police-follow89-equipment-fetch.py",
+      "bytes": 2784,
+      "sha256": "9b3d3b1cb77932d332cf63b12a3ccde2edf4860beb762e9edcd4d01ef28fd5e7"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-gun-LAW",
+      "archiveMember": "police-follow89-equipment-gun-LAW",
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-gun-LAW.txt",
+      "archiveMember": "police-follow89-equipment-gun-LAW.txt",
+      "bytes": 721,
+      "sha256": "c04b1057ba050f5719694494a58173d4aea73a565fd37b61f38e8456e144b0e5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-gun-LAWDATA",
+      "archiveMember": "police-follow89-equipment-gun-LAWDATA",
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-gun-LAWDATA.txt",
+      "archiveMember": "police-follow89-equipment-gun-LAWDATA.txt",
+      "bytes": 721,
+      "sha256": "c04b1057ba050f5719694494a58173d4aea73a565fd37b61f38e8456e144b0e5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-gunno",
+      "archiveMember": "police-follow89-equipment-gunno",
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-gunno.txt",
+      "archiveMember": "police-follow89-equipment-gunno.txt",
+      "bytes": 721,
+      "sha256": "c04b1057ba050f5719694494a58173d4aea73a565fd37b61f38e8456e144b0e5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-moi-gun",
+      "archiveMember": "police-follow89-equipment-moi-gun",
+      "bytes": 19046,
+      "sha256": "77512027d7141ac89578e18227e28be81957ff4143fd25710659d4c7d7773540"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-moi-gun.txt",
+      "archiveMember": "police-follow89-equipment-moi-gun.txt",
+      "bytes": 4863,
+      "sha256": "edddb5471fed311da653c2a33172270ac359399e7c5a0cbfa186a4d0ca9a45bc"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-moi-protect",
+      "archiveMember": "police-follow89-equipment-moi-protect",
+      "bytes": 19340,
+      "sha256": "355c7bdb5dd26f39bb59d59dd85e650c2d520f075e0fc2c2b2319a0851904e25"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-moi-protect.txt",
+      "archiveMember": "police-follow89-equipment-moi-protect.txt",
+      "bytes": 4863,
+      "sha256": "517cae5378f5e6c19b80afe8d1947268a6f38d2f0e9bcfee12acc955d45ddd6b"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-protect-LAW",
+      "archiveMember": "police-follow89-equipment-protect-LAW",
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-protect-LAW.txt",
+      "archiveMember": "police-follow89-equipment-protect-LAW.txt",
+      "bytes": 721,
+      "sha256": "c04b1057ba050f5719694494a58173d4aea73a565fd37b61f38e8456e144b0e5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-protect-LAWDATA",
+      "archiveMember": "police-follow89-equipment-protect-LAWDATA",
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-protect-LAWDATA.txt",
+      "archiveMember": "police-follow89-equipment-protect-LAWDATA.txt",
+      "bytes": 721,
+      "sha256": "c04b1057ba050f5719694494a58173d4aea73a565fd37b61f38e8456e144b0e5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-protectno",
+      "archiveMember": "police-follow89-equipment-protectno",
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-protectno.txt",
+      "archiveMember": "police-follow89-equipment-protectno.txt",
+      "bytes": 721,
+      "sha256": "c04b1057ba050f5719694494a58173d4aea73a565fd37b61f38e8456e144b0e5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-results.json",
+      "archiveMember": "police-follow89-equipment-results.json",
+      "bytes": 13980,
+      "sha256": "7783f094909625d4492faf125bd202534456ab9dae9bf60e75c9f28bcd05438a"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-equipment-retrievals.json",
+      "archiveMember": "police-follow89-equipment-retrievals.json",
+      "bytes": 5432,
+      "sha256": "a0d4955499221ceee104cd2674b4394af1eb66a00d6677ff42228ae3bdb72015"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-essay-paths.json",
+      "archiveMember": "police-follow89-essay-paths.json",
+      "bytes": 3351,
+      "sha256": "2109f847c33762a4877f50c5ba6904c0f9fc8e56b71bd284333f8a8025eced48"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-events-before.json",
+      "archiveMember": "police-follow89-events-before.json",
+      "bytes": 3671106,
+      "sha256": "e8c84d783b8cb6af12b832c43961e76ffea6879c055b7ee667bb0b60b4092b5e"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-merged-before.json",
+      "archiveMember": "police-follow89-merged-before.json",
+      "bytes": 5077866,
+      "sha256": "95433d3198270ab61d8e2de0778be93e88abf72f63308545d5d5b385ebbbba37"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-paths.json",
+      "archiveMember": "police-follow89-paths.json",
+      "bytes": 52833,
+      "sha256": "67ba1a450bf978c66304961dff5e6515346c0b5620fba2fde89a871cf397c0f8"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-pending-essays.json",
+      "archiveMember": "police-follow89-pending-essays.json",
+      "bytes": 109177,
+      "sha256": "6995f1a59e020ce14c7e83008b03537ad23726c115b1284de2e24803850b2417"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-pending.json",
+      "archiveMember": "police-follow89-pending.json",
+      "bytes": 675936,
+      "sha256": "0462ff4717584b7719a90fde21c66da2121cb781dc7ddc4d74d13803d8d4f2ed"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-cct1129",
+      "archiveMember": "police-follow89-privilege-cct1129",
+      "bytes": 1223660,
+      "sha256": "08ec153970f3a99e52a97a7ea9e5725a8bc5a7c175eb441491c93073125dc353"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-cct1129.txt",
+      "archiveMember": "police-follow89-privilege-cct1129.txt",
+      "bytes": 1040812,
+      "sha256": "b4913da6a4e36ff9d0769f46e1ad157b45c5e0b5c1393b690dae31b63e48108d"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-cpc122",
+      "archiveMember": "police-follow89-privilege-cpc122",
+      "bytes": 44141,
+      "sha256": "5d6910339810ab4b89dc8e229b5942d9828113b41558c0e18a0b1feada8111bb"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-cpc122.txt",
+      "archiveMember": "police-follow89-privilege-cpc122.txt",
+      "bytes": 8043,
+      "sha256": "06a580b63e430bf363befd7aa8865dd6964d351c0b142fb4a531ce4f38d4c9a1"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-cpc133",
+      "archiveMember": "police-follow89-privilege-cpc133",
+      "bytes": 44767,
+      "sha256": "f89c8b76f7dcc2abecccbbe942b895b3932db4ca01d8ac0516bfb5ed5cc190b0"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-cpc133.txt",
+      "archiveMember": "police-follow89-privilege-cpc133.txt",
+      "bytes": 8322,
+      "sha256": "17fa72452d6bbb528f375b61d5614a17e917c0bcf847d121126d388ca47dc7db"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-cpc1331",
+      "archiveMember": "police-follow89-privilege-cpc1331",
+      "bytes": 44278,
+      "sha256": "746aaed9522ba7d0713f639b74264cca4089656b3f635e2f3bce3dad0911e7b4"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-cpc1331.txt",
+      "archiveMember": "police-follow89-privilege-cpc1331.txt",
+      "bytes": 8335,
+      "sha256": "dc6806dc9c2ad692c39ea85af1851e06f24777c2c9a37096a1889e8fa37f44c0"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-details.py",
+      "archiveMember": "police-follow89-privilege-details.py",
+      "bytes": 1016,
+      "sha256": "9accd8dc41092abcb68fdbc2ce10e189644dd5c583804afe18f492222271a5e3"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-fetch.py",
+      "archiveMember": "police-follow89-privilege-fetch.py",
+      "bytes": 1585,
+      "sha256": "ed4d9208f6e0448dd570e0b40d917c882fbf82558ab63b09107463cb69611437"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-query0",
+      "archiveMember": "police-follow89-privilege-jud-query0",
+      "bytes": 18838,
+      "sha256": "dfd5a7a4b0e021f310201b1486e7da565089790b12b6b6f5ca282e525a87a649"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-query0.txt",
+      "archiveMember": "police-follow89-privilege-jud-query0.txt",
+      "bytes": 4124,
+      "sha256": "4bdb9d252781225f65a45f33478670819fca9af78104b31e48bc36d7138a0208"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-query1",
+      "archiveMember": "police-follow89-privilege-jud-query1",
+      "bytes": 18510,
+      "sha256": "7b1c14bf5008d9155410521fc3f63152ec6b3ea36b148d48a073ad1c8b38ad38"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-query1.txt",
+      "archiveMember": "police-follow89-privilege-jud-query1.txt",
+      "bytes": 4124,
+      "sha256": "421fdad980cb90e291dc98166dd953f3f15c49260e8ad578edc47dd52c508199"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-query2",
+      "archiveMember": "police-follow89-privilege-jud-query2",
+      "bytes": 18839,
+      "sha256": "6f3541f82901100eb6dcc683c88c20e90753817b1bad01f3e5781aeeebd31506"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-query2.txt",
+      "archiveMember": "police-follow89-privilege-jud-query2.txt",
+      "bytes": 4125,
+      "sha256": "6eac62538d708b820b2263f771a6cc313e2569966bdef8bbd41c6dd37bcc8055"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-results0",
+      "archiveMember": "police-follow89-privilege-jud-results0",
+      "bytes": 10489,
+      "sha256": "92114fe810c7f289e310ed1d38f0839d42ac559c15aed142ca48499d00a8efb7"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-results0.txt",
+      "archiveMember": "police-follow89-privilege-jud-results0.txt",
+      "bytes": 1563,
+      "sha256": "9da658eddf87bbb27bd4a3b51d404aeff0f7a6a31b0d822e784e13befd5168ec"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-results2",
+      "archiveMember": "police-follow89-privilege-jud-results2",
+      "bytes": 39679,
+      "sha256": "ca8f487a709db4d415ac3c99f46c32386b09a3f343d2c5c013103ddcbf60ae9b"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-results2.txt",
+      "archiveMember": "police-follow89-privilege-jud-results2.txt",
+      "bytes": 14183,
+      "sha256": "62a22eac2fc50e47d4d10db35e373bbc3e41854478212f2efddbf4daccf2580a"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-template0",
+      "archiveMember": "police-follow89-privilege-jud-template0",
+      "bytes": 29203,
+      "sha256": "01a94919ca1228d4079113ad36762576039e7c6032bffe4e617f1c54839a20f7"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-template0.txt",
+      "archiveMember": "police-follow89-privilege-jud-template0.txt",
+      "bytes": 7969,
+      "sha256": "5631b728d696c775115089fe1cd6d4c9f4cc68264994a244289517ed95ae15cf"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-template1",
+      "archiveMember": "police-follow89-privilege-jud-template1",
+      "bytes": 29204,
+      "sha256": "e8a12be6cc9f88a6f88d95626657d9e4181107fb88b09127f44418a2f1f3fa71"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-template1.txt",
+      "archiveMember": "police-follow89-privilege-jud-template1.txt",
+      "bytes": 7970,
+      "sha256": "1edaf26da9837943ca2bb22337e935eda6d94690b3a04dbbc4f317013d68c854"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-template2",
+      "archiveMember": "police-follow89-privilege-jud-template2",
+      "bytes": 29203,
+      "sha256": "8f21a7e51ef07898283aabdf1c353150c0ad010ffaee0775ccae8439c1b6618b"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-jud-template2.txt",
+      "archiveMember": "police-follow89-privilege-jud-template2.txt",
+      "bytes": 7969,
+      "sha256": "5631b728d696c775115089fe1cd6d4c9f4cc68264994a244289517ed95ae15cf"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-retrievals.json",
+      "archiveMember": "police-follow89-privilege-retrievals.json",
+      "bytes": 1837,
+      "sha256": "ce6c725fbdd7b99a2f6a9b18c830976eacc56e7f63b1d4d2803a92d805de5a52"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-search-results.json",
+      "archiveMember": "police-follow89-privilege-search-results.json",
+      "bytes": 10831,
+      "sha256": "fb1cee0ba1cde60931cc3df35e8a1cc77bfc0565f1e1cad4072119092da77391"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-search-retrievals.json",
+      "archiveMember": "police-follow89-privilege-search-retrievals.json",
+      "bytes": 3909,
+      "sha256": "ccf12dc68b456f249f4001dd97367ec655f2aaf16cac452898827f12ae39eaf5"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-privilege-search.py",
+      "archiveMember": "police-follow89-privilege-search.py",
+      "bytes": 926,
+      "sha256": "2c5109f0ff06ce7d43c7f27876f11b381a7e8b86c265c890dfd6c3d0961a7b48"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-raw-before.json",
+      "archiveMember": "police-follow89-raw-before.json",
+      "bytes": 4975370,
+      "sha256": "9e1222265b7595c85e040ea56dfa9a4b00835de3c4511778fb0baed3ae2d421b"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-review.json",
+      "archiveMember": "police-follow89-review.json",
+      "bytes": 695550,
+      "sha256": "fbfa360f655dbc3b57ceb9c0ba83fb639f35d0393f2185a7569f5771422221c0"
+    },
+    {
+      "sourcePath": "/tmp/police-follow89-workspace.log",
+      "archiveMember": "police-follow89-workspace.log",
+      "bytes": 781,
+      "sha256": "f9f87bce50b8d13f15dd1d865b32c4e4e9e947a80ee056096c9781b890ea8d79"
+    },
+    {
+      "sourcePath": "/tmp/export-police-follow89.mjs",
+      "archiveMember": "export-police-follow89.mjs",
+      "bytes": 2198,
+      "sha256": "4921f7d9abf7b1b7f3da151d6d3f7c411fa6e2eb396e19565d3772b840b51b71"
+    },
+    {
+      "sourcePath": "/tmp/police-finish50-duty-b9-tpa-theory.txt",
+      "archiveMember": "police-finish50-duty-b9-tpa-theory.txt",
+      "bytes": 66888,
+      "sha256": "f41bad2f67780f1c0d3685391c5ba2d19ec6c0aed905c8360c952ecf1c4a9408"
+    },
+    {
+      "sourcePath": "/tmp/police-finish50-duty-b9-tpa-theory",
+      "archiveMember": "police-finish50-duty-b9-tpa-theory",
+      "bytes": 1380109,
+      "sha256": "52dd6eadcd3c8f91c3adf7e4a07fde6812076e5f7b4bf90c8c4719b294319807"
+    }
+  ],
+  "restorePolicy": "Verify archive SHA; extract separately and restore only missing originals. Keep original download UTC and do not overwrite old evidence. No credentials are stored in this recovery bundle."
+}
