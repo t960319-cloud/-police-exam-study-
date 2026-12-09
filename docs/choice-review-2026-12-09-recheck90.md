@@ -12,7 +12,7 @@ q38「未經拘提逮捕者能否僅依刑訴第205條之2概括強抽血」的�
 
 [逐題證據與原始請求紀錄](legal-evidence-2026-12-09-recheck90.json)、[整合複核](legal-review-2026-12-09-recheck90-audit.json)保存原UTC、雜湊、實讀引文、獨立核心複核與未結原因。實讀摘要：[採血](legal-sources/recheck90-root-excerpt.txt)、[勤務](legal-sources/recheck90-duty-excerpt.txt)、[法規與情境](legal-sources/recheck90-lawscene-excerpt.txt)、[偵查](legal-sources/recheck90-inv-excerpt.txt)、[鑑識](legal-sources/recheck90-forensics-excerpt.txt)。136份非空原件重核hash及大小；HTTP200、目錄或未命中查詢均不當作規範全文證明。12/8中斷前存本沿用原UTC，12/9新請求另存。
 
-法規事件及所有歷史批次、30份原卷、16組特殊給分、6項排序、全1009項來源與既有正式歷史加本批擬發布事件重播、TypeScript及建置檢查通過。正式發布與讀回另記；正式帳號保存、跨裝置及還原未於本輪驗收。
+法規事件及所有歷史批次、30份原卷、16組特殊給分、6項排序、全1009項來源與既有正式歷史加本批擬發布事件重播、TypeScript及建置檢查通過。已上線第59版，[正式發布與讀回證據](production-recheck90-release-2026-12-09.json)確認70筆事件及全部1009項教材與來源一致；正式帳號保存、跨裝置及還原未於本輪驗收。
 
 ## 逐題結果
 
