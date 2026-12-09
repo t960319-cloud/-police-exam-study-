@@ -751,3 +751,5 @@ await import('./check-select89.mjs');
 await import('./check-finishupload.mjs');
 
 await import('./check-recheck90.mjs');
+
+await import('./check-follow89.mjs');

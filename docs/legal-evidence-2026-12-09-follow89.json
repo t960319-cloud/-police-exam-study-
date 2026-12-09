@@ -1,0 +1,3141 @@
+{
+  "checkedAt": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "ae49c9d6b61a2a7b62dc519e7a34e9efbe041576",
+  "snapshotGit": "5d2aa9f3f3c4a224b088f74d57ce0ee7bd67dc49",
+  "previousDeployment": 59,
+  "eventId": "legal-review-20261209-follow89",
+  "historyEventCount": 67,
+  "historyCanonicalSha256": "80cd086c48adff212a7d745e7158615d3a186deb99061be6339d5973cb566ccf",
+  "targets": [
+    "duty111_22",
+    "law113-inner-19"
+  ],
+  "reviewedQuestions": 17,
+  "supplementedQuestions": 2,
+  "updatedOptions": 2,
+  "unchangedAfterReview": 15,
+  "newlyVerifiedQuestions": 0,
+  "clearedReviewIds": [],
+  "counts": {
+    "questionsVerified": 824,
+    "questionsNotVerified": 86,
+    "essaysNotVerified": 20,
+    "reviewFilter": 89
+  },
+  "reviewInventory": [
+    {
+      "targetId": "duty111_22",
+      "title": "散在制警力部署國家",
+      "group": "academic",
+      "result": "supplemented-review-retained",
+      "remainingGap": "①英國、②新加坡、④日本的同一理論基準及適用年代缺正式完整比較來源；被引2023教材沒有直接取得。"
+    },
+    {
+      "targetId": "law113-inner-19",
+      "title": "加給不得概括稱均得支領",
+      "group": "academic",
+      "result": "supplemented-review-retained",
+      "remainingGap": "尚缺113當期及現行真正勘察採證技術／鑑識加給完整支給資格表與承接沿革；92表法院引文亦略去機關分支㈠至㈢。"
+    },
+    {
+      "targetId": "investigation114_20",
+      "title": "辯護自由溝通",
+      "group": "legal",
+      "result": "retained",
+      "remainingGap": "缺少直接處理被告自行製作且自己保管、可能尚未交付或尚未實際溝通之文件的拘束性規範或可接受官方說明，及與既存犯罪證物的界線；未見明文不等於判決明示排除保護。"
+    },
+    {
+      "targetId": "investigation110_28",
+      "title": "指認與辯護人",
+      "group": "legal",
+      "result": "retained",
+      "remainingGap": "仍缺警察機關實施指認犯罪嫌疑人注意事項關於已選任辯護人之通知、犯罪嫌疑人到場後表示已選任時應待到場及可能例外/紀錄要求的完整專門文字，並須釐清110/115考試適用版本。"
+    },
+    {
+      "targetId": "investigation115_17",
+      "title": "指認等候辯護人",
+      "group": "legal",
+      "result": "retained",
+      "remainingGap": "仍缺警察機關實施指認犯罪嫌疑人注意事項關於已選任辯護人之通知、犯罪嫌疑人到場後表示已選任時應待到場及可能例外/紀錄要求的完整專門文字，並須釐清110/115考試適用版本。"
+    },
+    {
+      "targetId": "duty111_21",
+      "title": "勤前教育的時間與頻率",
+      "group": "briefing",
+      "result": "retained",
+      "remainingGap": [
+        "B：全國4至6人（排除主管）得隔日的直接條文與當期適用範圍。",
+        "C：離島派出所且勤務單純的實施頻率與條件。",
+        "D：全國聯合勤前教育每月一次的精確條文；既有115校卷錯項及地方一次規定不代全文。"
+      ]
+    },
+    {
+      "targetId": "duty113_25",
+      "title": "基層與聯合勤前教育",
+      "group": "briefing",
+      "result": "retained",
+      "remainingGap": [
+        "A：全國不含主管5人所屬級距、隔日頻率。",
+        "C：暗語、暗記及狀況規定考詢的專案／聯合分類直接文字；102一般考詢引文不得擴張。",
+        "D前段：全國每月一次的直接條文；後段免基層已有旁證但不代表整個複合命題已核。"
+      ]
+    },
+    {
+      "targetId": "duty114_21",
+      "title": "備勤工作的延續與安全",
+      "group": "briefing",
+      "result": "retained",
+      "remainingGap": [
+        "A：112.6.19備勤程序跨班工作由原執勤員警續辦的精確要領。",
+        "C：服巡邏線備勤的指定聯繫對象原文。",
+        "D：重要／時效／機密公文的傳送人員限制與工友之直接反證。B暗哨已有既有直接引文，本輪不重計。"
+      ]
+    },
+    {
+      "targetId": "duty115_25",
+      "title": "備勤非一般公文傳達",
+      "group": "briefing",
+      "result": "retained",
+      "remainingGap": [
+        "A、B、D：替補缺勤、重要而非一般公文、其他指定或交辦事項之當期全國工作項目文字。",
+        "需對本題四選項具有足夠直接分類證據；不要求題目未問的其餘作業流程。既有113學校考題、109歷史五項及臨時派遣個案未補成112.6.19完整分類。"
+      ]
+    },
+    {
+      "targetId": "duty110_20",
+      "title": "防護型噴霧器使用時機",
+      "group": "root",
+      "result": "retained",
+      "remainingGap": "所引105完整噴霧條點已核；正確NPA查詢未得指定命令全文或沿革，查無不能證從未修正，現行適用仍複查。"
+    },
+    {
+      "targetId": "duty110_22",
+      "title": "用槍後現場即時處置",
+      "group": "root",
+      "result": "retained",
+      "remainingGap": "所引105槍械第7點四項對照已核；正確NPA法名及文號查詢仍無完整後續沿革，不解除現行複查。"
+    },
+    {
+      "targetId": "duty112_10",
+      "title": "防護型噴霧器注意事項",
+      "group": "root",
+      "result": "retained",
+      "remainingGap": "105完整噴霧條點與原選項可對照；112當期及後續完整沿革仍未取得。"
+    },
+    {
+      "targetId": "law114-inner-13",
+      "title": "安置與管束之性質",
+      "group": "root",
+      "result": "retained",
+      "remainingGap": "既有官方刊載論文與現行人身自由母法仍只支持明示範圍；移送性、再逮捕性等命題分類的直接原典未齊，本輪無新可採證據。"
+    },
+    {
+      "targetId": "duty115_08",
+      "title": "私權保護與補充性原則辨義",
+      "group": "root",
+      "result": "retained",
+      "remainingGap": "既有官方論著支持私權保護之補充性；A命題判錯依據及B至D完整學理仍缺，未用答案鍵推補充性不存在。"
+    },
+    {
+      "targetId": "law112-inner-21",
+      "title": "治安顧慮人口查訪保密",
+      "group": "root",
+      "result": "retained",
+      "remainingGap": "查訪辦法保護名譽及個資，未直接證成禁止一切未揭露身分的鄰居中性轉達，專門條點仍缺。"
+    },
+    {
+      "targetId": "duty113_10",
+      "title": "治安顧慮人口動態通報",
+      "group": "root",
+      "result": "retained",
+      "remainingGap": "治安顧慮查訪母法已重讀；暫停定期查訪改聯繫及刑責／勤區複查分工的指定作業原文仍缺。"
+    },
+    {
+      "targetId": "scene112-05",
+      "title": "勤區定期訪查對象",
+      "group": "root",
+      "result": "retained",
+      "remainingGap": "家暴法48僅明必要時查訪告誡；111訪查全文與112修正沒有直接列出題示長期連續／違令／酗酒藥物全部分類，仍待專門條點，不泛化所有家暴人口。"
+    }
+  ],
+  "reviewResults": [
+    {
+      "targetId": "duty111_22",
+      "beforeVerified": false,
+      "verified": false,
+      "updatedOptionIndexes": [
+        3
+      ],
+      "newContribution": "新增可直接定位並已視讀的組織層級：局屬刑事／交通／保安／婦幼／少年大隊（隊）、分局偵查隊／警備隊／交通分隊為集中輔助；分駐派出所及警勤區為主要散在警力。不是重計舊有「臺灣散在為主」一句，也不是只更改查核日。",
+      "acceptedScope": "只接受D中③臺灣的部署及集中輔助具體說明；全文不含三個其他題示國家，未以此認定整組D現行分類已核。",
+      "remainingGap": "①英國、②新加坡、④日本的同一理論基準及適用年代缺正式完整比較來源；被引2023教材沒有直接取得。",
+      "sources": [
+        {
+          "title": "考選部111年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        },
+        {
+          "title": "警專學報113.12・警察執勤安全思維模式標準化之探討（PDF／刊物頁7至8）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/870214694.pdf"
+        }
+      ],
+      "originalInvariantSha256": "b181a9578f7232d8a2f1e93a10c58ca567947650ad2a8e7dfefca16500f222fc"
+    },
+    {
+      "targetId": "law113-inner-19",
+      "beforeVerified": false,
+      "verified": false,
+      "updatedOptionIndexes": [
+        1
+      ],
+      "newContribution": "首次取得並實讀完整裁判中的實質資格文字，而非既有搜尋摘要或人事條例授權條款：指定機關實際鑑識＋刑事鑑識職系／編制註明（87表），以及三類學歷／考試分支和原支領有案保留（92表）。並明示90／92危險職務表與早期技術表的年代名稱差異。",
+      "acceptedScope": "B只補歷史資格必須審查的直接裁判依據；未將海巡個案結論外推為各級警察機關113或現行完整支給要件。A、C、D以既有四項詳解為評估範圍，不要求未問的所有待遇表。",
+      "remainingGap": "尚缺113當期及現行真正勘察採證技術／鑑識加給完整支給資格表與承接沿革；92表法院引文亦略去機關分支㈠至㈢。",
+      "sources": [
+        {
+          "title": "考選部113年四等內軌警察法規原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "考選部當年度初始標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "警察法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+        },
+        {
+          "title": "警察法施行細則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080002"
+        },
+        {
+          "title": "警察人員人事條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0020005"
+        },
+        {
+          "title": "考選部測驗題標準答案更正",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "警察人員人事條例第22、27條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+        },
+        {
+          "title": "行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/629ffe30-99c2-42ba-8c37-3b7187cac8c9"
+        },
+        {
+          "title": "警察人員警勤加給表完整3頁及附則1至9・115.3.1生效",
+          "url": "https://ou3.npa.gov.tw/law/Law/GetFile/DRLJF5"
+        },
+        {
+          "title": "警政署警察人員警勤加給表現行附件頁",
+          "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1000149?no=000036"
+        },
+        {
+          "title": "行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9",
+          "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202401/c07a700d-037e-46d3-9eb4-91945038f0f8.pdf"
+        },
+        {
+          "title": "行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+          "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/8ddb1349-b837-424f-b1c6-66a3cfce725f.pdf"
+        },
+        {
+          "title": "臺北高等行政法院93年度訴字第2932號判決（94.12.22）・92年鑑識危險職務加給表逐字引文及87年技術加給表適用條件",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in"
+        }
+      ],
+      "originalInvariantSha256": "ba6327f9005b67cbdf066bc01b7caa091736cd7b58ef92af7b1efe78b7c6bdb5"
+    }
+  ],
+  "beforeMergedSnapshots": [
+    {
+      "id": "duty111_22",
+      "subject": "警察勤務",
+      "topic": "theory",
+      "title": "散在制警力部署國家",
+      "stem": "世界先進國家警力部署可概分為集中制與散在制，試問：下列那些國家主要採散在制？①英國 ②新加坡 ③中華民國 ④日本",
+      "options": [
+        {
+          "text": "①②③",
+          "explanation": "英國不是本題散在制組合，並漏列日本。",
+          "correction": "應選②③④。",
+          "trueStatement": false
+        },
+        {
+          "text": "①②④",
+          "explanation": "多列英國且漏列中華民國。",
+          "correction": "應選②③④。",
+          "trueStatement": false
+        },
+        {
+          "text": "①③④",
+          "explanation": "多列英國且漏列新加坡。",
+          "correction": "應選②③④。",
+          "trueStatement": false
+        },
+        {
+          "text": "②③④",
+          "explanation": "原題將新加坡、中華民國、日本歸入散在制，答案為②③④。",
+          "correction": "無須依本題傳統警力部署學理修正。",
+          "trueStatement": true
+        }
+      ],
+      "answer": 3,
+      "lawIds": [],
+      "difficulty": "基礎",
+      "target": "正確",
+      "verified": false,
+      "origin": "111年內軌四等・警察勤務概要・第22題",
+      "paperYear": 111,
+      "paperTrack": "內軌",
+      "paperNumber": 22,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "review",
+        "note": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
+        "sources": []
+      },
+      "takeaway": "原題將新加坡、中華民國、日本歸入散在制，答案為②③④。",
+      "sources": [
+        {
+          "title": "考選部111年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        }
+      ]
+    },
+    {
+      "id": "law113-inner-19",
+      "subject": "警察法規",
+      "paperSubject": "警察法規",
+      "topic": "law_police",
+      "title": "加給不得概括稱均得支領",
+      "stem": "警察人員支領薪俸規定，關於加給部分之敍述，下列何者錯誤？",
+      "options": [
+        {
+          "text": "警察人員因服務機關或單位有別，分別支領不同額度之勤務加給",
+          "explanation": "現行警勤加給表依服務機關、單位及資格分三級，並按實際服勤單位覈實支給。115年表的刑事與繁重加成有生效日，不能把新數額追溯為113年原題待遇。",
+          "correction": "保留服務單位影響勤務加給的方向；實際計給仍核適用級別、任用資格、服務期間與當時有效的加給表。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "各級警察機關從事刑案現場勘察採證之人員，均得支領技術加給",
+          "explanation": "人事條例第27條授權行政院訂各項加給，沒有使所有刑案現場勘察採證人員自動取得同一技術加給；本次補得的地域表也不能取代尚缺的鑑識技術資格表。",
+          "correction": "當年最終B或C均給分，不能把B寫成唯一獲給分項；現行技術加給仍須核法定人員、實際工作與完整支給表，不能只憑到場採證。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "各級警察機關編制內實際負責刑事偵防工作之人員，均得支領刑事加給",
+          "explanation": "本題官方更正容許選C獲分；現行115警勤表將刑事警察加八成列於附則2，附則5仍排除取得學歷學位性質全時進修的加成，故「編制內」並不使所有時段均無條件可領。",
+          "correction": "保留C在官方最終答案中的給分地位，現行核薪則逐一查實實際刑事偵防、全時進修與服務期間，不能僅據編制名冊一律發給。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "服務於金門、馬祖、澎湖等離島地區之人員，均得支領地域加給",
+          "explanation": "新核113與115地域表均區分離島三級及附則2資格：編制內員工，或固定派出處所實際長期派駐滿一個月者；附則3基本數額擇一，附則8允地方依法採合理化方案。",
+          "correction": "不能只因短暫赴金馬澎出差就當作享有地域加給；應按編制、實際服務處所、派駐期間及適用方案計給。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "錯誤",
+      "verified": false,
+      "origin": "113年內軌四等｜警察法規概要｜第19題",
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 19,
+      "answerStatus": "官方Q原卷、S初始答案已核；另核M更正。",
+      "amendment": {
+        "status": "changed",
+        "law": "考選部113年四等內軌警察法規原卷；考選部當年度初始標準答案；警察法；警察法施行細則；警察人員人事條例；考選部測驗題標準答案更正；警察人員人事條例第22、27條；行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿；警察人員警勤加給表完整3頁及附則1至9・115.3.1生效；警政署警察人員警勤加給表現行附件頁；行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9；行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+        "checkedAt": "2026-12-07",
+        "note": "2026-12-07（Asia/Taipei）核讀。逐項核對原卷及官方更正清冊，官方M更正為B或C均給分；舊解說只稱保留B易造成誤解，本次更正現行說明，四項原真偽標記及所有官方評分欄位均保留。技術加給表缺口不因更正答案而消失。 保留原題、四選項文字、真偽標記及當年度最終官方給分；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "2026-12-06（Asia/Taipei）核讀。新增完整核對113及115年度地域加給表及9項附則，兩表均明列編制內、實際長期派駐一個月以上、基本數額擇一及地方合理化方案。這補閉D的制度原件；技術加給資格表仍缺，整題保留待核。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "加給先辨種類，再核實際職務與支給表資格；地域資格與刑事或技術加給不能相互代替。",
+        "sources": [
+          {
+            "title": "考選部113年四等內軌警察法規原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "考選部當年度初始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "警察法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+          },
+          {
+            "title": "警察法施行細則",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080002"
+          },
+          {
+            "title": "警察人員人事條例",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0020005"
+          },
+          {
+            "title": "考選部測驗題標準答案更正",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "警察人員人事條例第22、27條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+          },
+          {
+            "title": "行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿",
+            "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/629ffe30-99c2-42ba-8c37-3b7187cac8c9"
+          },
+          {
+            "title": "警察人員警勤加給表完整3頁及附則1至9・115.3.1生效",
+            "url": "https://ou3.npa.gov.tw/law/Law/GetFile/DRLJF5"
+          },
+          {
+            "title": "警政署警察人員警勤加給表現行附件頁",
+            "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1000149?no=000036"
+          },
+          {
+            "title": "行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9",
+            "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202401/c07a700d-037e-46d3-9eb4-91945038f0f8.pdf"
+          },
+          {
+            "title": "行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+            "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/8ddb1349-b837-424f-b1c6-66a3cfce725f.pdf"
+          }
+        ],
+        "effectiveStatus": "mixed"
+      },
+      "takeaway": "加給先辨種類，再核實際職務與支給表資格；地域資格與刑事或技術加給不能相互代替。",
+      "checkedAt": "2026-11-10",
+      "sources": [
+        {
+          "title": "考選部113年四等內軌警察法規原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "考選部當年度初始標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "警察法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+        },
+        {
+          "title": "警察法施行細則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080002"
+        },
+        {
+          "title": "警察人員人事條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0020005"
+        },
+        {
+          "title": "考選部測驗題標準答案更正",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "警察人員人事條例第22、27條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+        },
+        {
+          "title": "行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/629ffe30-99c2-42ba-8c37-3b7187cac8c9"
+        },
+        {
+          "title": "警察人員警勤加給表完整3頁及附則1至9・115.3.1生效",
+          "url": "https://ou3.npa.gov.tw/law/Law/GetFile/DRLJF5"
+        },
+        {
+          "title": "警政署警察人員警勤加給表現行附件頁",
+          "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1000149?no=000036"
+        },
+        {
+          "title": "行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9",
+          "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202401/c07a700d-037e-46d3-9eb4-91945038f0f8.pdf"
+        },
+        {
+          "title": "行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+          "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/8ddb1349-b837-424f-b1c6-66a3cfce725f.pdf"
+        }
+      ],
+      "acceptedAnswers": [
+        1,
+        2
+      ],
+      "correctionNote": "官方S初答B；M更正B或C均給分。",
+      "currentAnswer": "官方初始答案B，更正後B或C均給分，兩者的當年給分均保留。現行勤務與刑事加成依115.3.1表及其全時進修等限制；技術加給完整資格表仍待核，不宣布現行唯一答案。"
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "2e3974e9bc486bc871a13f58ed72ed4a1b8b253b6883aaf3beee7e776c43ead6",
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "researchReports": {
+    "academic": {
+      "scope": "bounded read-only research; duty111_22 and law113-inner-19 only; no repository/Git/publication operation",
+      "baseline": {
+        "project": "/workspace/-police-exam-study-",
+        "site": "site59",
+        "commitSuppliedByParent": "ae49c9d",
+        "reviewFile": "/tmp/police-follow89-review.json",
+        "commitNotIndependentlyRead": true
+      },
+      "reviewedAtUTC": "2026-12-09T11:47:49.878579+00:00",
+      "requestBudget": {
+        "maximum": 10,
+        "curlAttempts": 3,
+        "successfulUsableDocuments": 1,
+        "environmentNoConnection": 1,
+        "upstream503": 1,
+        "newTheoryRequests": 0,
+        "stoppedAfterTargetedFailure": true
+      },
+      "reviewInventory": [
+        {
+          "id": "duty111_22",
+          "allFourOptionsRead": true,
+          "baselineVerified": false,
+          "baselineStatus": "review",
+          "baselineEffectiveStatus": "unverified",
+          "baselineAnswer": 3,
+          "baselineAcceptedAnswers": [
+            3
+          ],
+          "optionInventory": [
+            {
+              "index": 0,
+              "text": "①②③",
+              "trueStatement": false,
+              "candidateChanged": false
+            },
+            {
+              "index": 1,
+              "text": "①②④",
+              "trueStatement": false,
+              "candidateChanged": false
+            },
+            {
+              "index": 2,
+              "text": "①③④",
+              "trueStatement": false,
+              "candidateChanged": false
+            },
+            {
+              "index": 3,
+              "text": "②③④",
+              "trueStatement": true,
+              "candidateChanged": true
+            }
+          ],
+          "newContribution": "新增可直接定位並已視讀的組織層級：局屬刑事／交通／保安／婦幼／少年大隊（隊）、分局偵查隊／警備隊／交通分隊為集中輔助；分駐派出所及警勤區為主要散在警力。不是重計舊有「臺灣散在為主」一句，也不是只更改查核日。",
+          "acceptedScope": "只接受D中③臺灣的部署及集中輔助具體說明；全文不含三個其他題示國家，未以此認定整組D現行分類已核。",
+          "remainingGap": "①英國、②新加坡、④日本的同一理論基準及適用年代缺正式完整比較來源；被引2023教材沒有直接取得。",
+          "verified": false,
+          "status": "review",
+          "effectiveStatus": "unverified",
+          "canReleaseReview": false,
+          "canReleaseReason": "不可解除：只有③得到學術原文直接支持；A至D的跨國組合仍有實質證據缺口。"
+        },
+        {
+          "id": "law113-inner-19",
+          "allFourOptionsRead": true,
+          "baselineVerified": false,
+          "baselineStatus": "changed",
+          "baselineEffectiveStatus": "mixed",
+          "baselineAnswer": 1,
+          "baselineAcceptedAnswers": [
+            1,
+            2
+          ],
+          "optionInventory": [
+            {
+              "index": 0,
+              "text": "警察人員因服務機關或單位有別，分別支領不同額度之勤務加給",
+              "trueStatement": true,
+              "candidateChanged": false
+            },
+            {
+              "index": 1,
+              "text": "各級警察機關從事刑案現場勘察採證之人員，均得支領技術加給",
+              "trueStatement": false,
+              "candidateChanged": true
+            },
+            {
+              "index": 2,
+              "text": "各級警察機關編制內實際負責刑事偵防工作之人員，均得支領刑事加給",
+              "trueStatement": false,
+              "candidateChanged": false
+            },
+            {
+              "index": 3,
+              "text": "服務於金門、馬祖、澎湖等離島地區之人員，均得支領地域加給",
+              "trueStatement": true,
+              "candidateChanged": false
+            }
+          ],
+          "newContribution": "首次取得並實讀完整裁判中的實質資格文字，而非既有搜尋摘要或人事條例授權條款：指定機關實際鑑識＋刑事鑑識職系／編制註明（87表），以及三類學歷／考試分支和原支領有案保留（92表）。並明示90／92危險職務表與早期技術表的年代名稱差異。",
+          "acceptedScope": "B只補歷史資格必須審查的直接裁判依據；未將海巡個案結論外推為各級警察機關113或現行完整支給要件。A、C、D以既有四項詳解為評估範圍，不要求未問的所有待遇表。",
+          "remainingGap": "尚缺113當期及現行真正勘察採證技術／鑑識加給完整支給資格表與承接沿革；92表法院引文亦略去機關分支㈠至㈢。",
+          "verified": false,
+          "status": "changed",
+          "effectiveStatus": "mixed",
+          "canReleaseReview": false,
+          "canReleaseReason": "不可解除：歷史直接引文已補B的條件反證方向，但不足以核定113當期或現行B的完整資格，故原mixed與待核維持。"
+        }
+      ],
+      "items": [
+        {
+          "id": "duty111_22",
+          "stem": "世界先進國家警力部署可概分為集中制與散在制，試問：下列那些國家主要採散在制？①英國 ②新加坡 ③中華民國 ④日本",
+          "answer": 3,
+          "answerStatus": "官方最終答案已核（無更正紀錄）",
+          "options": [
+            {
+              "text": "①②③",
+              "explanation": "英國不是本題散在制組合，並漏列日本。",
+              "correction": "應選②③④。",
+              "trueStatement": false
+            },
+            {
+              "text": "①②④",
+              "explanation": "多列英國且漏列中華民國。",
+              "correction": "應選②③④。",
+              "trueStatement": false
+            },
+            {
+              "text": "①③④",
+              "explanation": "多列英國且漏列新加坡。",
+              "correction": "應選②③④。",
+              "trueStatement": false
+            },
+            {
+              "text": "②③④",
+              "explanation": "D是當年官方給分②③④。警專學報頁7至8直接支持③：我國採集中、散在併用，以散在為主；局屬刑事、交通、保安、婦幼、少年大隊（隊）及分局偵查隊、警備隊、交通分隊為集中式警力，補足分駐派出所不足，分駐派出所及警勤區則構成主要散在警力。這說明存在集中隊伍仍可主要採散在制；本文未作國外比較，尚不能據此核定②新加坡、④日本或排除①英國。",
+              "correction": "保留D歷史給分；把③讀成散在為主、集中支援的併用配置，勿改寫成臺灣完全沒有集中式警力。②④及①的國別分類仍須另核，整題維持待核。",
+              "trueStatement": true
+            }
+          ],
+          "verified": false,
+          "checkedAt": "2026-12-09",
+          "checkedTimezone": "Etc/UTC",
+          "reviewedAtUTC": "2026-12-09T11:47:49.878579+00:00",
+          "sources": [
+            {
+              "title": "考選部111年內軌四等警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+            },
+            {
+              "title": "考選部最終答案及更正清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+            },
+            {
+              "title": "警專學報113.12・警察執勤安全思維模式標準化之探討（PDF／刊物頁7至8）",
+              "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/870214694.pdf"
+            }
+          ],
+          "canReleaseReview": false,
+          "canReleaseReason": "不可解除：只有③得到學術原文直接支持；A至D的跨國組合仍有實質證據缺口。",
+          "status": "review",
+          "amendmentStatus": "review",
+          "effectiveStatus": "unverified",
+          "changedOptionIndices": [
+            3
+          ],
+          "currentAnswer": "保留當年官方D（②③④）。警專學報PDF及刊物頁7至8支持③臺灣採集中、散在併用且以散在為主；本輪補實局屬大隊、分局直屬隊作為集中輔助，分駐派出所及警勤區作為主要散在警力。①英國、②新加坡與④日本的同一部署分類依據仍待核，不能由官方答案反推其學理全部已證。",
+          "takeaway": "臺灣以分駐派出所及警勤區的散在警力為主，由局屬大隊及分局直屬隊的集中警力補足；採併用制不妨礙「主要散在」的描述。",
+          "amendmentNote": "本輪實讀113.12警專學報PDF頁7至8（刊物同頁），在③的基本分類外補上集中與散在警力的具體編組及支援關係；首頁註*明示未作國外警勤比較。A至C未有新國別證據，保留原解文字而不將其既存英國、新加坡、日本分類視為新核結果。原題、四選項文字、trueStatement及歷史給分保留；查核日不是修法日。",
+          "newContribution": "新增可直接定位並已視讀的組織層級：局屬刑事／交通／保安／婦幼／少年大隊（隊）、分局偵查隊／警備隊／交通分隊為集中輔助；分駐派出所及警勤區為主要散在警力。不是重計舊有「臺灣散在為主」一句，也不是只更改查核日。",
+          "acceptedScope": "只接受D中③臺灣的部署及集中輔助具體說明；全文不含三個其他題示國家，未以此認定整組D現行分類已核。",
+          "remainingGap": "①英國、②新加坡、④日本的同一理論基準及適用年代缺正式完整比較來源；被引2023教材沒有直接取得。",
+          "evidenceKeys": [
+            "tpa-theory"
+          ]
+        },
+        {
+          "id": "law113-inner-19",
+          "stem": "警察人員支領薪俸規定，關於加給部分之敍述，下列何者錯誤？",
+          "answer": 1,
+          "answerStatus": "官方Q原卷、S初始答案已核；另核M更正。",
+          "options": [
+            {
+              "text": "警察人員因服務機關或單位有別，分別支領不同額度之勤務加給",
+              "explanation": "現行警勤加給表依服務機關、單位及資格分三級，並按實際服勤單位覈實支給。115年表的刑事與繁重加成有生效日，不能把新數額追溯為113年原題待遇。",
+              "correction": "保留服務單位影響勤務加給的方向；實際計給仍核適用級別、任用資格、服務期間與當時有效的加給表。",
+              "trueStatement": true,
+              "index": 0
+            },
+            {
+              "text": "各級警察機關從事刑案現場勘察採證之人員，均得支領技術加給",
+              "explanation": "B不能僅以從事刑案現場勘察採證就概括「均得」支領。新增93訴2932判決理由五回顧87年技術加給表，除指定機關實際從事刑事鑑識，尚須所任職務歸列刑事鑑識職系或在編制表註明辦理鑑識工作；理由二另逐字引92年危險職務加給表的學歷、三等以上考試／刑事鑑識類科及原支領有案保留條件。這是歷史資格限制的直接依據，但不同表名及年代須分清，不能冒充113當期或現行勘察採證完整資格表。",
+              "correction": "保留官方最終B或C均給分。核薪須逐一確認當期支給表所定機關與職務、實際工作、資格及保留規定；不是到場採證即一律取得技術加給。87／92歷史表只作條件示例，113與現行完整資格表及沿革仍待核。",
+              "trueStatement": false,
+              "index": 1
+            },
+            {
+              "text": "各級警察機關編制內實際負責刑事偵防工作之人員，均得支領刑事加給",
+              "explanation": "本題官方更正容許選C獲分；現行115警勤表將刑事警察加八成列於附則2，附則5仍排除取得學歷學位性質全時進修的加成，故「編制內」並不使所有時段均無條件可領。",
+              "correction": "保留C在官方最終答案中的給分地位，現行核薪則逐一查實實際刑事偵防、全時進修與服務期間，不能僅據編制名冊一律發給。",
+              "trueStatement": false,
+              "index": 2
+            },
+            {
+              "text": "服務於金門、馬祖、澎湖等離島地區之人員，均得支領地域加給",
+              "explanation": "新核113與115地域表均區分離島三級及附則2資格：編制內員工，或固定派出處所實際長期派駐滿一個月者；附則3基本數額擇一，附則8允地方依法採合理化方案。",
+              "correction": "不能只因短暫赴金馬澎出差就當作享有地域加給；應按編制、實際服務處所、派駐期間及適用方案計給。",
+              "trueStatement": true,
+              "index": 3
+            }
+          ],
+          "verified": false,
+          "checkedAt": "2026-12-09",
+          "checkedTimezone": "Etc/UTC",
+          "reviewedAtUTC": "2026-12-09T11:47:49.878579+00:00",
+          "sources": [
+            {
+              "title": "考選部113年四等內軌警察法規原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+            },
+            {
+              "title": "考選部當年度初始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+            },
+            {
+              "title": "警察法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+            },
+            {
+              "title": "警察法施行細則",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080002"
+            },
+            {
+              "title": "警察人員人事條例",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0020005"
+            },
+            {
+              "title": "考選部測驗題標準答案更正",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1"
+            },
+            {
+              "title": "警察人員人事條例第22、27條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+            },
+            {
+              "title": "行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿",
+              "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/629ffe30-99c2-42ba-8c37-3b7187cac8c9"
+            },
+            {
+              "title": "警察人員警勤加給表完整3頁及附則1至9・115.3.1生效",
+              "url": "https://ou3.npa.gov.tw/law/Law/GetFile/DRLJF5"
+            },
+            {
+              "title": "警政署警察人員警勤加給表現行附件頁",
+              "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1000149?no=000036"
+            },
+            {
+              "title": "行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9",
+              "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202401/c07a700d-037e-46d3-9eb4-91945038f0f8.pdf"
+            },
+            {
+              "title": "行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+              "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/8ddb1349-b837-424f-b1c6-66a3cfce725f.pdf"
+            },
+            {
+              "title": "臺北高等行政法院93年度訴字第2932號判決（94.12.22）・92年鑑識危險職務加給表逐字引文及87年技術加給表適用條件",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in"
+            }
+          ],
+          "canReleaseReview": false,
+          "canReleaseReason": "不可解除：歷史直接引文已補B的條件反證方向，但不足以核定113當期或現行B的完整資格，故原mixed與待核維持。",
+          "acceptedAnswers": [
+            1,
+            2
+          ],
+          "correctionNote": "官方S初答B；M更正B或C均給分。",
+          "status": "changed",
+          "amendmentStatus": "changed",
+          "effectiveStatus": "mixed",
+          "changedOptionIndices": [
+            1
+          ],
+          "currentAnswer": "官方初答B、最終B或C均給分，均保留。新增完整歷史判決對87年技術加給表及92年危險職務加給表的條件記載，補明從事鑑識工作不等於一律取得同一加給；113當期與現行勘察採證完整資格表仍未取得，因此不宣布現行唯一答案。A、C、D沿用既有支給表說明。",
+          "takeaway": "勘察採證是工作事實，加給仍須符合適用年代、機關職務、學經考試及保留條款；歷史技術表與後來危險職務表不能直接互換。",
+          "amendmentNote": "新增93訴2932完整判決，實讀理由二與五至七：理由五回顧87技術表要求指定機關實際鑑識且職系／編制註明；理由二逐字引92表學歷及刑事鑑識考試類科資格與舊案保留條款。此為B「均得」的歷史資格條件補證；92表職務分支有省略，且不是113當期或現行完整表。A、C、D及官方更正給分原狀保留，不新增未實讀年代的待遇規則。",
+          "newContribution": "首次取得並實讀完整裁判中的實質資格文字，而非既有搜尋摘要或人事條例授權條款：指定機關實際鑑識＋刑事鑑識職系／編制註明（87表），以及三類學歷／考試分支和原支領有案保留（92表）。並明示90／92危險職務表與早期技術表的年代名稱差異。",
+          "acceptedScope": "B只補歷史資格必須審查的直接裁判依據；未將海巡個案結論外推為各級警察機關113或現行完整支給要件。A、C、D以既有四項詳解為評估範圍，不要求未問的所有待遇表。",
+          "remainingGap": "尚缺113當期及現行真正勘察採證技術／鑑識加給完整支給資格表與承接沿革；92表法院引文亦略去機關分支㈠至㈢。",
+          "evidenceKeys": [
+            "resume-tech93-2932-network"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "key": "tpa-theory",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/870214694.pdf",
+          "retrievedAt": "2026-12-04T03:09:39.741292+00:00",
+          "response": "200 200 application/pdf",
+          "exitCode": 0,
+          "sha256": "52dd6eadcd3c8f91c3adf7e4a07fde6812076e5f7b4bf90c8c4719b294319807",
+          "bytes": 1380109,
+          "rawPath": "/tmp/police-finish50-duty-b9-tpa-theory",
+          "textPath": "/tmp/police-finish50-duty-b9-tpa-theory.txt",
+          "title": "陳俊宏：警察執勤安全思維模式標準化之探討，警專學報第八卷第四期（113.12），1至26頁",
+          "sourceKind": "official-hosted academic article; not a statute or administrative rule",
+          "reusedExistingRaw": true,
+          "reviewedAtUTC": "2026-12-09T11:47:49.878579+00:00",
+          "httpStatus": 200,
+          "httpConnect": 200,
+          "retrievalRegistry": "/tmp/police-finish50-duty-b9-retrievals.json",
+          "urlProvenance": "/tmp/police-finish50-duty-b9-retrievals.json:tpa-theory; also /tmp/police-finish50-duty-b9-source-urls.json",
+          "hashAndSizeRechecked": true,
+          "pages": 26,
+          "readPoints": [
+            {
+              "pdfPage": 1,
+              "publicationPage": 1,
+              "point": "113.12、第八卷第四期、1至26頁、篇名及作者；註*明示「論述以我國警察實務面向為主，而未作與國外警勤為之比較」。"
+            },
+            {
+              "pdfPage": 7,
+              "publicationPage": 7,
+              "point": "參、一「勤務警力－散在普及之原則」：我國集中散在併用，以散在制為主、集中制為輔；局屬刑事、交通、保安、婦幼、少年大隊及分局偵查隊、警備隊、交通分隊為集中式警力，補分駐派出所不足；頁下注3係2023年8月修訂《警察勤務概論》第6至13頁的摘述彙整，未取得被引教材本身。",
+              "visualPath": "/tmp/police-follow89-resume-academic-theory-page-07.png"
+            },
+            {
+              "pdfPage": 8,
+              "publicationPage": 8,
+              "point": "頁首承頁7：配置在各分駐派出所及警勤區之警力歸類散在式警力，並以這些分散式警力為主要警力；同頁「二、勤務運作－分權授權」是另一原則，不把組織分權等同部署散在。",
+              "visualPath": "/tmp/police-follow89-resume-academic-theory-page-08.png"
+            },
+            {
+              "pdfPagesTextScreened": "1-26",
+              "point": "全文文字篩查：英國、新加坡、日本各0筆；未發現直接比較本題其他三國分類的文字或有相應比較的獨立參考文獻。未宣稱以文字搜尋代替全文逐頁視讀。"
+            }
+          ],
+          "acceptedScope": "只支持③臺灣的部署理論及具體集中／散在組織實例；不支持①②④國別分類。"
+        },
+        {
+          "key": "resume-tech93-2932-network",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+          "retrievedAt": "2026-12-09T11:43:55.094076+00:00",
+          "method": "GET",
+          "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "09b35a46de3a75777e810a378ee9507590b07020e07cb748801c0d0d06067e7a",
+          "bytes": 65927,
+          "rawPath": "/tmp/police-follow89-resume-academic-tech93-2932-network",
+          "textPath": "/tmp/police-follow89-resume-academic-tech93-2932-network.txt",
+          "headersPath": "/tmp/police-follow89-resume-academic-tech93-2932-network.headers",
+          "title": "臺北高等行政法院93年度訴字第2932號判決（94.12.22）・92年鑑識危險職務加給表逐字引文及87年技術加給表適用條件",
+          "sourceKind": "official full judgment; historical legal evidence, not the complete 113/current allowance table",
+          "reusedExistingRaw": false,
+          "httpStatus": 200,
+          "httpConnect": 200,
+          "reviewedAtUTC": "2026-12-09T11:47:49.878579+00:00",
+          "judgmentTextPath": "/tmp/police-follow89-resume-academic-tech93-2932-network.judgment.txt",
+          "readPoints": [
+            {
+              "section": "事實一、三",
+              "point": "原告為刑事鑑識職系技士、曾任水上警察局技佐；前案停發加給爭點為92表特定資格及備註4，不是現行113年考題的完整適用表。"
+            },
+            {
+              "section": "理由二",
+              "point": "直接引92.4.14院授人給字第0920053510號函修正表的三個學歷／考試分支、海巡機關職務條件及備註4原支領有案保留規則；法院明言支給對象列舉，不屬者不得支領。引文機關條件原有「㈠…㈣」，未取得㈠至㈢，故不稱完整資格表。"
+            },
+            {
+              "section": "理由五至七",
+              "point": "法院認原告不具所列學歷／刑事鑑識類科考試資格；另回顧87年技術加給表以指定機關實際從事刑事鑑識、且職務歸列刑事鑑識職系或編制表註明辦理鑑識工作者為對象，並記89、90年修正沿革。既往實際領款不當然是合法保留對象。"
+            }
+          ],
+          "dateCaveat": "裁判案號年度為93，裁判日為94.12.22（2005-12-22）；理由二生效日原文「同年0月0日」有缺字，未自行還原日期。",
+          "allowanceNameCaveat": "判決分述87年技術加給表與90／92年危險職務加給表，不把不同年代名稱與資格默認為113年或現行技術加給表。",
+          "acceptedScope": "可作鑑識加給並非單憑實際作業即一律取得的歷史條件證據；仍缺113當期及現行完整勘察採證支給資格表與沿革。"
+        }
+      ],
+      "newRetrievals": [
+        {
+          "key": "resume-tech93-2932",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+          "retrievedAt": "2026-12-09T11:43:35.249200+00:00",
+          "method": "GET",
+          "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+          "exitCode": 7,
+          "error": "curl: (7) Failed to connect to proxy port 8080 after 0 ms: Could not connect to server\n",
+          "sha256": null,
+          "bytes": 0,
+          "rawPath": null,
+          "textPath": null,
+          "headersPath": "/tmp/police-follow89-resume-academic-tech93-2932.headers",
+          "httpStatus": 0,
+          "httpConnect": 0,
+          "acceptedAsSource": false,
+          "exclusionReason": "環境無網，未接通遠端；無法源內容"
+        },
+        {
+          "key": "resume-tech93-2932-network",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+          "retrievedAt": "2026-12-09T11:43:55.094076+00:00",
+          "method": "GET",
+          "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "09b35a46de3a75777e810a378ee9507590b07020e07cb748801c0d0d06067e7a",
+          "bytes": 65927,
+          "rawPath": "/tmp/police-follow89-resume-academic-tech93-2932-network",
+          "textPath": "/tmp/police-follow89-resume-academic-tech93-2932-network.txt",
+          "headersPath": "/tmp/police-follow89-resume-academic-tech93-2932-network.headers",
+          "httpStatus": 200,
+          "httpConnect": 200,
+          "acceptedAsSource": true
+        },
+        {
+          "key": "resume-npa-forensic-table-search",
+          "url": "https://ou3.npa.gov.tw/law/Search/Result?Keywords=%E5%88%91%E4%BA%8B%E9%91%91%E8%AD%98&CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&CurrentType=LAWDATA&OrderBy=DATE_DESC&State=O%2CX",
+          "retrievedAt": "2026-12-09T11:45:12.772491+00:00",
+          "method": "GET",
+          "response": "503 200 text/plain https://ou3.npa.gov.tw/law/Search/Result?Keywords=%E5%88%91%E4%BA%8B%E9%91%91%E8%AD%98&CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&CurrentType=LAWDATA&OrderBy=DATE_DESC&State=O%2CX",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+          "bytes": 98,
+          "rawPath": "/tmp/police-follow89-resume-academic-npa-forensic-table-search",
+          "textPath": "/tmp/police-follow89-resume-academic-npa-forensic-table-search.txt",
+          "headersPath": "/tmp/police-follow89-resume-academic-npa-forensic-table-search.headers",
+          "httpStatus": 503,
+          "httpConnect": 200,
+          "acceptedAsSource": false,
+          "exclusionReason": "503 upstream reset，並非資格表內容，不重試且不作法源"
+        }
+      ],
+      "priorAcademicEvidenceRetained": {
+        "resultsPath": "/tmp/police-follow89-academic-results.json",
+        "retrievalsPath": "/tmp/police-follow89-academic-retrievals.json",
+        "results": [
+          {
+            "key": "npa-tech",
+            "links": []
+          },
+          {
+            "key": "npa-forensic",
+            "links": []
+          },
+          {
+            "key": "npa-custody",
+            "links": []
+          },
+          {
+            "key": "dgpa-tech",
+            "links": []
+          },
+          {
+            "key": "tpa-journal",
+            "links": [
+              {
+                "title": "警專首頁",
+                "url": "http://www.tpa.edu.tw/"
+              },
+              {
+                "title": "警專第43期警察類科應屆畢業生錄取114年四等行政或交通警察特考人員選填志願排序名冊",
+                "url": "https://educate.tpa.edu.tw/p/406-1004-10180,r188.php?Lang=zh-tw"
+              }
+            ]
+          }
+        ],
+        "retrievals": [
+          {
+            "key": "npa-form",
+            "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+            "retrievedAt": "2026-12-09T01:15:26.249707+00:00",
+            "method": "GET",
+            "response": "200 200 text/html; charset=utf-8",
+            "exitCode": 0,
+            "sha256": "7d40c3f01ca4345fddc87af1d053f60e22a4d24cb058083fc666efd935694ae2",
+            "bytes": 22587,
+            "rawPath": "/tmp/police-follow89-academic-npa-form",
+            "textPath": "/tmp/police-follow89-academic-npa-form.txt"
+          },
+          {
+            "key": "npa-tech",
+            "url": "https://ou3.npa.gov.tw/law/Search/Result",
+            "retrievedAt": "2026-12-09T01:15:28.067645+00:00",
+            "method": "POST",
+            "response": "200 200 text/html",
+            "exitCode": 0,
+            "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72",
+            "bytes": 3494,
+            "rawPath": "/tmp/police-follow89-academic-npa-tech",
+            "textPath": "/tmp/police-follow89-academic-npa-tech.txt"
+          },
+          {
+            "key": "npa-forensic",
+            "url": "https://ou3.npa.gov.tw/law/Search/Result",
+            "retrievedAt": "2026-12-09T01:15:29.690050+00:00",
+            "method": "POST",
+            "response": "200 200 text/html",
+            "exitCode": 0,
+            "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72",
+            "bytes": 3494,
+            "rawPath": "/tmp/police-follow89-academic-npa-forensic",
+            "textPath": "/tmp/police-follow89-academic-npa-forensic.txt"
+          },
+          {
+            "key": "npa-custody",
+            "url": "https://ou3.npa.gov.tw/law/Search/Result",
+            "retrievedAt": "2026-12-09T01:15:32.462173+00:00",
+            "method": "POST",
+            "response": "200 200 text/html",
+            "exitCode": 0,
+            "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72",
+            "bytes": 3494,
+            "rawPath": "/tmp/police-follow89-academic-npa-custody",
+            "textPath": "/tmp/police-follow89-academic-npa-custody.txt"
+          },
+          {
+            "key": "dgpa-tech",
+            "url": "https://www.dgpa.gov.tw/search?q=%E6%8A%80%E8%A1%93%E5%8A%A0%E7%B5%A6",
+            "retrievedAt": "2026-12-09T01:15:33.504587+00:00",
+            "method": "GET",
+            "response": "500 200 text/html",
+            "exitCode": 22,
+            "sha256": null,
+            "bytes": 0,
+            "rawPath": null,
+            "textPath": null
+          },
+          {
+            "key": "tpa-journal",
+            "url": "https://educate.tpa.edu.tw/",
+            "retrievedAt": "2026-12-09T01:15:35.712802+00:00",
+            "method": "GET",
+            "response": "200 200 text/html; charset=UTF-8",
+            "exitCode": 0,
+            "sha256": "416e373dda0a9241d50f675252df1565b8dab9202ee3b0385bf6f861f46b5283",
+            "bytes": 24788,
+            "rawPath": "/tmp/police-follow89-academic-tpa-journal",
+            "textPath": "/tmp/police-follow89-academic-tpa-journal.txt"
+          }
+        ],
+        "excluded": [
+          {
+            "keys": [
+              "npa-tech",
+              "npa-forensic",
+              "npa-custody"
+            ],
+            "reason": "200回應的錯誤訊息頁，未當作法源，未重跑原POST。"
+          },
+          {
+            "keys": [
+              "dgpa-tech"
+            ],
+            "reason": "500失敗檢索，無原件；未重跑。"
+          },
+          {
+            "keys": [
+              "npa-form",
+              "tpa-journal"
+            ],
+            "reason": "僅導覽／檢索表單，不能證成任一題的實體答案。"
+          }
+        ]
+      },
+      "preservationChecks": {
+        "allFourOptionTextsAndTrueStatementsPreserved": true,
+        "officialAnswersAndAcceptedAnswersPreserved": true,
+        "oldRetrievalUTCAndRawFilesPreserved": true,
+        "noDateOnlyContribution": true,
+        "noNewAllowedDomain": true,
+        "repositoryUntouched": true
+      }
+    },
+    "legal": {
+      "schemaVersion": 1,
+      "createdAt": "2026-12-09T11:46:30.070579+00:00",
+      "task": "follow89中斷續查：自由溝通保密文書與指認等待辯護人之有界唯讀研究",
+      "baseline": {
+        "git": "ae49c9d",
+        "siteVersion": 59,
+        "repo": "/workspace/-police-exam-study-"
+      },
+      "scope": {
+        "questionIds": [
+          "investigation114_20",
+          "investigation110_28",
+          "investigation115_17"
+        ],
+        "repositoryModified": false,
+        "gitModified": false,
+        "published": false,
+        "writableScope": "/tmp/police-follow89-resume-legal-*",
+        "browserUsed": false,
+        "captchaBypassed": false,
+        "legalSourceWhitelistExpanded": false,
+        "existingSearchesRerun": false
+      },
+      "requestAccounting": {
+        "limit": 12,
+        "conservativeNewRequestAttempts": 8,
+        "sandboxProxyConnectionFailures": 4,
+        "networkEnabledHttpAttempts": 4,
+        "origin200Bodies": 2,
+        "httpConnect200ThenTimedOut": 2,
+        "newSearchRequests": 0,
+        "notes": "預設sandbox四次curl於0ms無法連proxy(exit7)，均未取得CONNECT；改用network權限四次GET，其中兩份完整200、兩份CONNECT200後40秒逾時。本輪未再重試，並未將CONNECT200稱為原站200。"
+      },
+      "reviewInventory": [
+        {
+          "id": "investigation114_20",
+          "title": "辯護自由溝通",
+          "options": [
+            {
+              "text": "刑事訴訟法未對律師事務所之搜索、扣押設有特別之程序規定，已違反憲法正當法律程序原則之意旨",
+              "explanation": "判決主文二及理由44段認現有規範經整體觀察，在對立於第三人地位律師事務所搜索的程序面尚符憲法要求；並非因沒有獨立特別程序條文就宣告程序違憲。",
+              "correction": "A錯把主文一對秘密溝通資料未排除搜索扣押的違憲，混成主文二的程序違憲結論；兩者須分開。",
+              "trueStatement": false,
+              "index": 0
+            },
+            {
+              "text": "以正式委任辯護人為前提，不及於委任前之溝通內容",
+              "explanation": "理由37段明示秘密溝通權應擴張及於可能受追訴而預先尋求律師協助的潛在犯罪嫌疑人，不以已正式成為刑事被告或簽妥委任為絕對門檻。",
+              "correction": "B應改成及於具辯護法律協助目的之委任前溝通；一般非辯護業務文件是否受保護須另外判斷。",
+              "trueStatement": false,
+              "index": 1
+            },
+            {
+              "text": "包含被告為與辯護人溝通，而自行製作及保管之辯護文件資料",
+              "explanation": "依112憲判9理由38，雙方秘密溝通紀錄及律師因此製作之文件資料均受保護；理由39使用溝通紀錄及因此而生資料的概括用語。可由保障目的推論部分被告準備文件亦有保護必要，但多數理由未直接處理「被告自行製作且仍自行保管」這一完整情形。",
+              "correction": "原官方C及trueStatement保留；本項解釋屬目的性涵攝，不能標示找到判決同文。仍須確認辯護溝通關聯、尚未溝通文件的適用條件及例外；不把原始犯罪證物或僅寄放律師之物概括豁免。",
+              "trueStatement": true,
+              "index": 2
+            },
+            {
+              "text": "縱有事證足認辯護人有湮滅、偽造、變造證據之虞，亦不得限制",
+              "explanation": "理由39段明定有事證足認律師或辯護人有湮滅、偽造、變造證據或勾串共犯、證人等情形時，上開對第三人律師事務所的限制即不適用；權利並非可藉以妨害司法。",
+              "correction": "D不能使用「縱有事證亦不得」的絕對說法；須具體核實該例外，不得僅憑抽象懷疑就全面否定秘密溝通保障。",
+              "trueStatement": false,
+              "index": 3
+            }
+          ],
+          "answer": 2,
+          "acceptedAnswers": [
+            2
+          ],
+          "currentAnswer": "保留114年官方答案C。112憲判9直接可核A、B、D及秘密辯護溝通資料核心範圍；C「被告自行製作及保管」可依保護目的提出解釋，但目前來源未直接處理這一特定事實，不能據此升為全題已核。",
+          "takeaway": "秘密自由溝通保護須看資料與辯護溝通的關聯及法定例外，不以正式委任或檔案保管位置作唯一界線。",
+          "verified": false,
+          "status": "review",
+          "effectiveStatus": "unverified",
+          "canReleaseReview": false,
+          "recommendation": "維持原題資料及待核狀態；本輪不產生題解更新項目",
+          "newContribution": "無可納入題解的實質新證；完成指定缺口的否定性驗收紀錄",
+          "sourceExtractsPath": "/tmp/police-follow89-resume-legal-20261209-audit-source-extracts.json",
+          "retainedOfficialAnswerIsNotLegalAuthority": true,
+          "acceptedScope": "既存112憲判9可直接核A、B、D及秘密溝通紀錄/律師因此製作資料的核心保障；現行§122/133/133-1為一般搜索扣押規定。支持對C的目的性涵攝，但未直接核被告為將來與辯護人溝通而自行製作且仍自行保管的完整事實。",
+          "remainingGap": "缺少直接處理被告自行製作且自己保管、可能尚未交付或尚未實際溝通之文件的拘束性規範或可接受官方說明，及與既存犯罪證物的界線；未見明文不等於判決明示排除保護。",
+          "amendmentNote": "重讀既存112憲判9多數理由37至39與現行刑訴第122、133、133之1條，仍不能把一般條文或保障目的推論寫成C完整情形的直接法源。原官方C、選項文字與trueStatement保留；無新增實質法源，仍維持review/unverified。",
+          "releaseReviewReason": "C特定持有及製作情形仍須目的性涵攝；一般搜索扣押條文沒有補上此缺口，不能因當年答案或兩年修法期限已過即視為已核。",
+          "sources": [
+            {
+              "key": "cct1129",
+              "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=345006",
+              "retrievedAt": "2026-12-09T01:15:00.116381+00:00",
+              "response": "200 200 text/html; charset=utf-8",
+              "exitCode": 0,
+              "sha256": "08ec153970f3a99e52a97a7ea9e5725a8bc5a7c175eb441491c93073125dc353",
+              "bytes": 1223660,
+              "rawPath": "/tmp/police-follow89-privilege-cct1129",
+              "textPath": "/tmp/police-follow89-privilege-cct1129.txt",
+              "reusedExistingRetrieval": true,
+              "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+              "hashVerified": true,
+              "bytesVerified": true,
+              "httpConnect": "200",
+              "title": "憲法法庭112年憲判字第9號官方主文及理由全文（既存原件重讀）",
+              "acceptedScope": "主文一、二及理由37至39、43、44；C特定自製並自保管情形未直接處理"
+            },
+            {
+              "key": "cpc122",
+              "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=122",
+              "retrievedAt": "2026-12-09T01:15:00.107772+00:00",
+              "response": "200 200 text/html; charset=utf-8",
+              "exitCode": 0,
+              "sha256": "5d6910339810ab4b89dc8e229b5942d9828113b41558c0e18a0b1feada8111bb",
+              "bytes": 44141,
+              "rawPath": "/tmp/police-follow89-privilege-cpc122",
+              "textPath": "/tmp/police-follow89-privilege-cpc122.txt",
+              "reusedExistingRetrieval": true,
+              "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+              "hashVerified": true,
+              "bytesVerified": true,
+              "httpConnect": "200",
+              "title": "全國法規資料庫・刑事訴訟法第122條（既存現行原件重讀）",
+              "acceptedScope": "被告/嫌疑人及第三人搜索門檻，一般條文"
+            },
+            {
+              "key": "cpc133",
+              "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=133",
+              "retrievedAt": "2026-12-09T01:15:00.108285+00:00",
+              "response": "200 200 text/html; charset=utf-8",
+              "exitCode": 0,
+              "sha256": "f89c8b76f7dcc2abecccbbe942b895b3932db4ca01d8ac0516bfb5ed5cc190b0",
+              "bytes": 44767,
+              "rawPath": "/tmp/police-follow89-privilege-cpc133",
+              "textPath": "/tmp/police-follow89-privilege-cpc133.txt",
+              "reusedExistingRetrieval": true,
+              "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+              "hashVerified": true,
+              "bytesVerified": true,
+              "httpConnect": "200",
+              "title": "全國法規資料庫・刑事訴訟法第133條（既存現行原件重讀）",
+              "acceptedScope": "扣押標的、提出/交付及扣押方法，一般條文"
+            },
+            {
+              "key": "cpc1331",
+              "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=133-1",
+              "retrievedAt": "2026-12-09T01:15:00.111683+00:00",
+              "response": "200 200 text/html; charset=utf-8",
+              "exitCode": 0,
+              "sha256": "746aaed9522ba7d0713f639b74264cca4089656b3f635e2f3bce3dad0911e7b4",
+              "bytes": 44278,
+              "rawPath": "/tmp/police-follow89-privilege-cpc1331",
+              "textPath": "/tmp/police-follow89-privilege-cpc1331.txt",
+              "reusedExistingRetrieval": true,
+              "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+              "hashVerified": true,
+              "bytesVerified": true,
+              "httpConnect": "200",
+              "title": "全國法規資料庫・刑事訴訟法第133之1條（既存現行原件重讀）",
+              "acceptedScope": "非附隨搜索扣押及同意程序，一般條文，沒有特定保密文書持有人界線"
+            }
+          ],
+          "rejectedSources": []
+        },
+        {
+          "id": "investigation110_28",
+          "title": "指認與辯護人",
+          "options": [
+            {
+              "text": "實施指認，應指派案件偵辦人員辦理為原則",
+              "explanation": "注意事項第2點以非案件偵辦人員辦理為原則，A將原則倒置。高雄高分院113年度金上訴字第855號判決理由三㈠⒈、⒉直接引述此規定，並具體區分：偵查隊原承辦人員以外的派出所員警，受指派聯繫指認人、製作筆錄及辦理指認，不會僅因接受這項指派就變成原案件偵辦人員。",
+              "correction": "應改為原則指派非案件偵辦人員；判斷其原來是否承辦案件，不能把「受指派辦理指認」直接等同「案件偵辦人員」。急迫或事實上不能由非偵辦者辦理的例外，仍依正式注意事項及錄音錄影條件審查。",
+              "trueStatement": false,
+              "index": 0
+            },
+            {
+              "text": "若犯罪嫌疑人已選任辯護人，應通知辯護人到場",
+              "explanation": "B是當年度官方正解。115手冊第155點確認辯護人得於指認犯罪嫌疑人時在場，官方指認文章也載告知得隨時選任辯護人在場；通知的完整條件仍須核正式注意事項。",
+              "correction": "已選任辯護人時，依指認專門規定辦理通知、等候及紀錄；本次不以一般詢問通知條款代替完整指認程序。",
+              "trueStatement": true,
+              "index": 1
+            },
+            {
+              "text": "安排四名以上於外型無重大差異之被指認人，供指認人進行列隊指認",
+              "explanation": "官方指認文章及監察院引文均為六名以上、外型無重大差異的真人選擇式列隊，C的四名不足。",
+              "correction": "應改為六名以上；並避免以服裝、戒具、外型或安排暗示何人才是嫌疑人。",
+              "trueStatement": false,
+              "index": 2
+            },
+            {
+              "text": "二名以上指認人就同一犯罪嫌疑人進行指認，應一起進行",
+              "explanation": "官方文章載兩位以上指認人應隔離先後為之；監察院引107年注意事項第8點也要求區隔、先後。",
+              "correction": "應分隔且先後指認，避免彼此討論、觀察或互相影響，不應一起進行。",
+              "trueStatement": false,
+              "index": 3
+            }
+          ],
+          "answer": 1,
+          "acceptedAnswers": [
+            1
+          ],
+          "currentAnswer": "保留110年官方B。A非案件偵辦者原則已有法院直接引文及具體適用；受指派指認不等於成為原偵辦者。B通知及等候的指認專門原件仍待核，C、D沿用既有官方依據。",
+          "takeaway": "非原偵辦者可受指派主持指認；真人列隊原則至少六名、外型無重大差異，多名指認人分隔先後進行。已選任辯護人的通知及等候，仍須核對指認專門規定。",
+          "verified": false,
+          "status": "review",
+          "effectiveStatus": "unverified",
+          "canReleaseReview": false,
+          "recommendation": "維持原題資料及待核狀態；本輪不產生題解更新項目",
+          "newContribution": "無可納入題解的實質新證；完成指定缺口的否定性驗收紀錄",
+          "sourceExtractsPath": "/tmp/police-follow89-resume-legal-20261209-audit-source-extracts.json",
+          "retainedOfficialAnswerIsNotLegalAuthority": true,
+          "acceptedScope": "原已核A非原偵辦者、列隊/隔離與指認前告知等依原題既有說明保留。既存115手冊第155點及115.5.8官方文章可證指認時辯護人得在場、真人列隊告知可隨時選任，不能直接代替已選任後通知與等待的全部條件。",
+          "remainingGap": "仍缺警察機關實施指認犯罪嫌疑人注意事項關於已選任辯護人之通知、犯罪嫌疑人到場後表示已選任時應待到場及可能例外/紀錄要求的完整專門文字，並須釐清110/115考試適用版本。",
+          "amendmentNote": "本輪從先前精確FJUD命中新增讀取兩份正文，分別為一般訊問任意性及羈押期間計算，沒有引出指認SOP的已選任通知/等候條件，均排除不用。B仍保留當年官方給分，不以一般詢問或審判等待規則代替指認專門規定；無可納入的新證。",
+          "releaseReviewReason": "指定缺口未補，新增判決雖含指認與已選任辯護人字詞，實際法律論述沒有指認專門通知/等候規定。",
+          "sources": [
+            {
+              "title": "臺灣臺北地方檢察署・淺談指認程序（115年5月8日完整文章）",
+              "url": "https://www.tpc.moj.gov.tw/292885/976681/661783/1396443/post"
+            },
+            {
+              "title": "監察院調查報告・指認程序（完整報告，摘列107年注意事項）",
+              "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/42749"
+            },
+            {
+              "title": "警專公開115年新版警察偵查犯罪手冊（完整主文）",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "考選部・110年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=110070&q=1&s=1405&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=110070&q=1&s=1405&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+            },
+            {
+              "title": "臺灣高等法院高雄分院113年度金上訴字第855號刑事判決（115.5.14），理由三㈠⒈至⒊：受指派指認人員之區分",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c113%2c%e9%87%91%e4%b8%8a%e8%a8%b4%2c855%2c20260514%2c3&ot=in"
+            }
+          ],
+          "rejectedSources": [
+            {
+              "key": "fjud-exact-7",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in",
+              "method": "GET",
+              "retrievedAt": "2026-12-09T11:43:13.801562+00:00",
+              "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in 0",
+              "exitCode": 0,
+              "stderr": "",
+              "sha256": "a0217e3295553eddb1d0a5ce9ea61434e385b9a18ab7de24cdd6d15fe201f285",
+              "bytes": 73486,
+              "rawPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.raw",
+              "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.headers",
+              "httpConnect": "200",
+              "textPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.txt",
+              "title": "臺灣嘉義地方法院114年度刑補字第2號刑事決定書（114.10.8）",
+              "acceptedScope": "僅為一般訊問、羈押法定障礙等待，不證指認SOP"
+            },
+            {
+              "key": "fjud-exact-11",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in",
+              "method": "GET",
+              "retrievedAt": "2026-12-09T11:43:13.796859+00:00",
+              "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in 0",
+              "exitCode": 0,
+              "stderr": "",
+              "sha256": "e7b44a53926c5f3e732d974359ad6d015cfc06239f655775ada3b1c2f9508786",
+              "bytes": 1921509,
+              "rawPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.raw",
+              "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.headers",
+              "httpConnect": "200",
+              "textPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.txt",
+              "title": "臺灣高等法院臺中分院111年度重上更一字第14號刑事判決（112.11.29）",
+              "acceptedScope": "一般訊問中辯護人已到場，不證通知及等候指認SOP"
+            }
+          ]
+        },
+        {
+          "id": "investigation115_17",
+          "title": "指認等候辯護人",
+          "options": [
+            {
+              "text": "實施指認，應指派案件偵辦人員辦理",
+              "explanation": "注意事項第2點以非案件偵辦人員辦理為原則，A將原則倒置。高雄高分院113年度金上訴字第855號判決理由三㈠⒈、⒉直接引述此規定，並具體區分：偵查隊原承辦人員以外的派出所員警，受指派聯繫指認人、製作筆錄及辦理指認，不會僅因接受這項指派就變成原案件偵辦人員。",
+              "correction": "應改為原則指派非案件偵辦人員；判斷其原來是否承辦案件，不能把「受指派辦理指認」直接等同「案件偵辦人員」。急迫或事實上不能由非偵辦者辦理的例外，仍依正式注意事項及錄音錄影條件審查。",
+              "trueStatement": false,
+              "index": 0
+            },
+            {
+              "text": "指認應於設置雙面鏡之偵詢室或適當處所進行，並全程連續錄音及錄影",
+              "explanation": "原有官方文章及監察院引文使用單面鏡、單面指認玻璃，B卻寫雙面鏡；新司法改革回報又直接呈現連續錄音錄影要求的修正脈絡。",
+              "correction": "B應把雙面改為單面鏡或適當處所，依法保護指認人安全並留存全程紀錄；隔離設計不能取代避免暗示及其他必要程序。",
+              "trueStatement": false,
+              "index": 1
+            },
+            {
+              "text": "實施指認後，應告知指認人犯罪嫌疑人未必存在於被指認人之中",
+              "explanation": "新司法改革平台所引注意事項第4點，直接寫指認前不得暗示誘導，且應告知嫌疑人未必存在於被指認人之中；C延到實施後，已錯過防止被迫選人的時點。",
+              "correction": "C應在指認開始前告知並留下紀錄；109修正的信心表達採單一選擇量表，不能以早期平台所列信心百分比作現行固定問法。",
+              "trueStatement": false,
+              "index": 2
+            },
+            {
+              "text": "若該犯罪嫌疑人到場後表示已選任辯護人，應待辯護人到場始得實施指認",
+              "explanation": "新平台109.8.14修正回報，直接確認增訂告知嫌疑人得選任辯護人；這比僅援一般辯護在場條款更具體，但仍未重述已選任者須等到場及其例外的完整專門文字。",
+              "correction": "D保留原官方給分並尊重辯護在場保障；不得用一般詢問等待例外自行限縮指認程序，待專項原文補齊後再核等候與例外。",
+              "trueStatement": true,
+              "index": 3
+            }
+          ],
+          "answer": 3,
+          "acceptedAnswers": [
+            3
+          ],
+          "currentAnswer": "保留115年官方D。新增法院理由釐清A：非原偵辦者可受指派辦理指認，並不因此變成原偵辦者；B、C沿用既有解析，D等候辯護人到場的指認專門完整條件仍待原件。",
+          "takeaway": "主持指認原則由非原案件偵辦者擔任，另受指派辦理指認不改變此身分判斷；告知嫌疑人未必在列須在指認前，辯護人等候仍依專門程序核對。",
+          "verified": false,
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "canReleaseReview": false,
+          "recommendation": "維持原題資料及待核狀態；本輪不產生題解更新項目",
+          "newContribution": "無可納入題解的實質新證；完成指定缺口的否定性驗收紀錄",
+          "sourceExtractsPath": "/tmp/police-follow89-resume-legal-20261209-audit-source-extracts.json",
+          "retainedOfficialAnswerIsNotLegalAuthority": true,
+          "acceptedScope": "原已核A非原偵辦者、列隊/隔離與指認前告知等依原題既有說明保留。既存115手冊第155點及115.5.8官方文章可證指認時辯護人得在場、真人列隊告知可隨時選任，不能直接代替已選任後通知與等待的全部條件。",
+          "remainingGap": "仍缺警察機關實施指認犯罪嫌疑人注意事項關於已選任辯護人之通知、犯罪嫌疑人到場後表示已選任時應待到場及可能例外/紀錄要求的完整專門文字，並須釐清110/115考試適用版本。",
+          "amendmentNote": "本輪從先前精確FJUD命中新增讀取兩份正文，分別為一般訊問任意性及羈押期間計算，沒有引出指認SOP的已選任通知/等候條件，均排除不用。D仍保留當年官方給分，不以一般詢問或審判等待規則代替指認專門規定；無可納入的新證。",
+          "releaseReviewReason": "指定缺口未補，新增判決雖含指認與已選任辯護人字詞，實際法律論述沒有指認專門通知/等候規定。",
+          "sources": [
+            {
+              "title": "臺灣臺北地方檢察署・淺談指認程序（115年5月8日完整文章）",
+              "url": "https://www.tpc.moj.gov.tw/292885/976681/661783/1396443/post"
+            },
+            {
+              "title": "監察院調查報告・指認程序（完整報告，摘列107年注意事項）",
+              "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/42749"
+            },
+            {
+              "title": "監察院調查報告・南投大學生竊盜案指認程序（完整報告）",
+              "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/62901"
+            },
+            {
+              "title": "警專公開115年新版警察偵查犯罪手冊（完整主文）",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "司法改革進度追蹤平台・指認程序：107.8.10及109.8.14修正回報",
+              "url": "https://judicialreform.gov.tw/Resolutions/Form/?fn=8&oid=5&sn=1"
+            },
+            {
+              "title": "考選部・115年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A"
+            },
+            {
+              "title": "考選部・更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=M"
+            },
+            {
+              "title": "臺灣高等法院高雄分院113年度金上訴字第855號刑事判決（115.5.14），理由三㈠⒈至⒊：受指派指認人員之區分",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c113%2c%e9%87%91%e4%b8%8a%e8%a8%b4%2c855%2c20260514%2c3&ot=in"
+            }
+          ],
+          "rejectedSources": [
+            {
+              "key": "fjud-exact-7",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in",
+              "method": "GET",
+              "retrievedAt": "2026-12-09T11:43:13.801562+00:00",
+              "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in 0",
+              "exitCode": 0,
+              "stderr": "",
+              "sha256": "a0217e3295553eddb1d0a5ce9ea61434e385b9a18ab7de24cdd6d15fe201f285",
+              "bytes": 73486,
+              "rawPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.raw",
+              "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.headers",
+              "httpConnect": "200",
+              "textPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.txt",
+              "title": "臺灣嘉義地方法院114年度刑補字第2號刑事決定書（114.10.8）",
+              "acceptedScope": "僅為一般訊問、羈押法定障礙等待，不證指認SOP"
+            },
+            {
+              "key": "fjud-exact-11",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in",
+              "method": "GET",
+              "retrievedAt": "2026-12-09T11:43:13.796859+00:00",
+              "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in 0",
+              "exitCode": 0,
+              "stderr": "",
+              "sha256": "e7b44a53926c5f3e732d974359ad6d015cfc06239f655775ada3b1c2f9508786",
+              "bytes": 1921509,
+              "rawPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.raw",
+              "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.headers",
+              "httpConnect": "200",
+              "textPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.txt",
+              "title": "臺灣高等法院臺中分院111年度重上更一字第14號刑事判決（112.11.29）",
+              "acceptedScope": "一般訊問中辯護人已到場，不證通知及等候指認SOP"
+            }
+          ]
+        }
+      ],
+      "items": [],
+      "summary": {
+        "reviewed": 3,
+        "substantiveNewItems": 0,
+        "completedReviewReleases": 0,
+        "stillReview": 3,
+        "reason": "新增判決未命中指認專門規定；既存憲判與一般刑訴條文仍不足直接核C特定事實。不為湊數納入無關案例。"
+      },
+      "reusedRetrievals": [
+        {
+          "key": "cpc122",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=122",
+          "retrievedAt": "2026-12-09T01:15:00.107772+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "sha256": "5d6910339810ab4b89dc8e229b5942d9828113b41558c0e18a0b1feada8111bb",
+          "bytes": 44141,
+          "rawPath": "/tmp/police-follow89-privilege-cpc122",
+          "textPath": "/tmp/police-follow89-privilege-cpc122.txt",
+          "reusedExistingRetrieval": true,
+          "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+          "hashVerified": true,
+          "bytesVerified": true,
+          "httpConnect": "200"
+        },
+        {
+          "key": "cpc1331",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=133-1",
+          "retrievedAt": "2026-12-09T01:15:00.111683+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "sha256": "746aaed9522ba7d0713f639b74264cca4089656b3f635e2f3bce3dad0911e7b4",
+          "bytes": 44278,
+          "rawPath": "/tmp/police-follow89-privilege-cpc1331",
+          "textPath": "/tmp/police-follow89-privilege-cpc1331.txt",
+          "reusedExistingRetrieval": true,
+          "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+          "hashVerified": true,
+          "bytesVerified": true,
+          "httpConnect": "200"
+        },
+        {
+          "key": "cpc133",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=133",
+          "retrievedAt": "2026-12-09T01:15:00.108285+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "sha256": "f89c8b76f7dcc2abecccbbe942b895b3932db4ca01d8ac0516bfb5ed5cc190b0",
+          "bytes": 44767,
+          "rawPath": "/tmp/police-follow89-privilege-cpc133",
+          "textPath": "/tmp/police-follow89-privilege-cpc133.txt",
+          "reusedExistingRetrieval": true,
+          "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+          "hashVerified": true,
+          "bytesVerified": true,
+          "httpConnect": "200"
+        },
+        {
+          "key": "cct1129",
+          "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=345006",
+          "retrievedAt": "2026-12-09T01:15:00.116381+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "sha256": "08ec153970f3a99e52a97a7ea9e5725a8bc5a7c175eb441491c93073125dc353",
+          "bytes": 1223660,
+          "rawPath": "/tmp/police-follow89-privilege-cct1129",
+          "textPath": "/tmp/police-follow89-privilege-cct1129.txt",
+          "reusedExistingRetrieval": true,
+          "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+          "hashVerified": true,
+          "bytesVerified": true,
+          "httpConnect": "200"
+        }
+      ],
+      "newRetrievals": [
+        {
+          "key": "fjud-exact-8",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c114%2c%e5%8f%b0%e4%b8%8a%2c751%2c20250205%2c1&ot=in",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:42:53.964221+00:00",
+          "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c114%2c%e5%8f%b0%e4%b8%8a%2c751%2c20250205%2c1&ot=in 0",
+          "exitCode": 7,
+          "stderr": "curl: (7) Failed to connect to proxy port 8080 after 0 ms: Could not connect to server\n",
+          "sha256": null,
+          "bytes": 0,
+          "rawPath": null,
+          "headersPath": "/tmp/police-follow89-resume-legal-20261209T0340-fjud-exact-8.headers",
+          "httpConnect": "000"
+        },
+        {
+          "key": "fjud-exact-5",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c114%2c%e4%be%b5%e4%b8%8a%e9%87%8d%e6%9b%b4%e4%ba%8c%2c1%2c20260129%2c6&ot=in",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:42:53.964737+00:00",
+          "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c114%2c%e4%be%b5%e4%b8%8a%e9%87%8d%e6%9b%b4%e4%ba%8c%2c1%2c20260129%2c6&ot=in 0",
+          "exitCode": 7,
+          "stderr": "curl: (7) Failed to connect to proxy port 8080 after 1 ms: Could not connect to server\n",
+          "sha256": null,
+          "bytes": 0,
+          "rawPath": null,
+          "headersPath": "/tmp/police-follow89-resume-legal-20261209T0340-fjud-exact-5.headers",
+          "httpConnect": "000"
+        },
+        {
+          "key": "fjud-exact-11",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:42:53.965118+00:00",
+          "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in 0",
+          "exitCode": 7,
+          "stderr": "curl: (7) Failed to connect to proxy port 8080 after 0 ms: Could not connect to server\n",
+          "sha256": null,
+          "bytes": 0,
+          "rawPath": null,
+          "headersPath": "/tmp/police-follow89-resume-legal-20261209T0340-fjud-exact-11.headers",
+          "httpConnect": "000"
+        },
+        {
+          "key": "fjud-exact-7",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:42:53.966026+00:00",
+          "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in 0",
+          "exitCode": 7,
+          "stderr": "curl: (7) Failed to connect to proxy port 8080 after 0 ms: Could not connect to server\n",
+          "sha256": null,
+          "bytes": 0,
+          "rawPath": null,
+          "headersPath": "/tmp/police-follow89-resume-legal-20261209T0340-fjud-exact-7.headers",
+          "httpConnect": "000"
+        },
+        {
+          "key": "fjud-exact-8",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c114%2c%e5%8f%b0%e4%b8%8a%2c751%2c20250205%2c1&ot=in",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:13.794418+00:00",
+          "response": "000 200  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c114%2c%e5%8f%b0%e4%b8%8a%2c751%2c20250205%2c1&ot=in 0",
+          "exitCode": 28,
+          "stderr": "curl: (28) Operation timed out after 40000 milliseconds with 0 bytes received\n",
+          "sha256": null,
+          "bytes": 0,
+          "rawPath": null,
+          "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-8.headers",
+          "httpConnect": "200"
+        },
+        {
+          "key": "fjud-exact-5",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c114%2c%e4%be%b5%e4%b8%8a%e9%87%8d%e6%9b%b4%e4%ba%8c%2c1%2c20260129%2c6&ot=in",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:13.796562+00:00",
+          "response": "000 200  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c114%2c%e4%be%b5%e4%b8%8a%e9%87%8d%e6%9b%b4%e4%ba%8c%2c1%2c20260129%2c6&ot=in 0",
+          "exitCode": 28,
+          "stderr": "curl: (28) Operation timed out after 40002 milliseconds with 0 bytes received\n",
+          "sha256": null,
+          "bytes": 0,
+          "rawPath": null,
+          "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-5.headers",
+          "httpConnect": "200"
+        },
+        {
+          "key": "fjud-exact-11",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:13.796859+00:00",
+          "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in 0",
+          "exitCode": 0,
+          "stderr": "",
+          "sha256": "e7b44a53926c5f3e732d974359ad6d015cfc06239f655775ada3b1c2f9508786",
+          "bytes": 1921509,
+          "rawPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.raw",
+          "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.headers",
+          "httpConnect": "200",
+          "textPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.txt"
+        },
+        {
+          "key": "fjud-exact-7",
+          "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:13.801562+00:00",
+          "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in 0",
+          "exitCode": 0,
+          "stderr": "",
+          "sha256": "a0217e3295553eddb1d0a5ce9ea61434e385b9a18ab7de24cdd6d15fe201f285",
+          "bytes": 73486,
+          "rawPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.raw",
+          "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.headers",
+          "httpConnect": "200",
+          "textPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.txt"
+        }
+      ],
+      "sourceExtractsPath": "/tmp/police-follow89-resume-legal-20261209-audit-source-extracts.json",
+      "readOnlySearchCorpusNote": "另在已保存police-select89-inv判決及手冊文字存本做本機詞句比對，未重跑既存FJUD搜尋；未將字詞共現當成相關性或法源證明。",
+      "nextEvidenceNeeded": [
+        "取得指認注意事項完整有效文本或直接引用已選任通知/等候條件之官方裁判，核當期與現行版本。",
+        "取得直接處理被告自行製作且保管之辯護文件的可接受官方法源，並界定尚未交付、原始犯罪證物及例外。"
+      ]
+    },
+    "briefing": {
+      "task": "police-follow89-resume-briefing",
+      "completedAt": "2026-12-09T11:44:20.590733+00:00",
+      "baseline": "ae49c9d/site59",
+      "scope": [
+        "duty111_21",
+        "duty113_25",
+        "duty114_21",
+        "duty115_25"
+      ],
+      "reviewInventory": [
+        {
+          "id": "duty111_21",
+          "title": "勤前教育的時間與頻率",
+          "officialAnswerPreserved": "B",
+          "currentAnswer": "原官方B保留。新補臺北第48、49條：5人級距先排除所長；30分鐘尚有起訖核定及分配表標示程序；聯合勤教當日免基層不等於整月免辦。 新增110公審000718所引全國第3點，直接核實30分鐘及不含主管7人以上逐日；不再僅以地方細則支撐本項分鐘數。 另補警大115年二技第24題及最終答案BE，為D每月二次有誤、聯合勤教舉行時得免基層的考試旁證；不能從未列正確的C反推全國每月一次完整條文。5人頻率、離島特例及全國聯合勤教頻率仍待完整規定。",
+          "verified": false,
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "canReleaseReview": false,
+          "可否解除複查": false,
+          "newContribution": "無可採新證；本輪不修改題解、不重計既有CPU113/115、102基層聯合考詢或103專業按旬。",
+          "acceptedScope": "既有已核局部保持原範圍；查詢無結果不當作實體反證，無關個案不拿來補SOP。",
+          "remainingGap": [
+            "B：全國4至6人（排除主管）得隔日的直接條文與當期適用範圍。",
+            "C：離島派出所且勤務單純的實施頻率與條件。",
+            "D：全國聯合勤前教育每月一次的精確條文；既有115校卷錯項及地方一次規定不代全文。"
+          ],
+          "sources": []
+        },
+        {
+          "id": "duty113_25",
+          "title": "基層與聯合勤前教育",
+          "officialAnswerPreserved": "D",
+          "currentAnswer": "保留當年官方D。新補臺北市勤務細則第48至51條全文，四項涉及人數、時間、內容與當日免基層勤教均有地方原文交叉支持；全國警政署指定規定版本仍待核。 新增110公審000718所引全國第3點，直接核實30分鐘及不含主管7人以上逐日；不再僅以地方細則支撐本項分鐘數。 另補警大115年二技第24題及最終答案BE，直接支持D後段聯合勤教舉行時得免基層的考試命題；D前段全國每月一次頻率未由該卷完整證明，不能以複合選項的一部分支持當成全題已核。 新增102公申000136引全國第3點第3款1（7）：基層與聯合皆可質詢考詢，因此C的判錯不能解作聯合一律不得考詢；暗語暗記專案固定內容與當期全國頻率／級距仍未核齊。",
+          "verified": false,
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "canReleaseReview": false,
+          "可否解除複查": false,
+          "newContribution": "無可採新證；本輪不修改題解、不重計既有CPU113/115、102基層聯合考詢或103專業按旬。",
+          "acceptedScope": "既有已核局部保持原範圍；查詢無結果不當作實體反證，無關個案不拿來補SOP。",
+          "remainingGap": [
+            "A：全國不含主管5人所屬級距、隔日頻率。",
+            "C：暗語、暗記及狀況規定考詢的專案／聯合分類直接文字；102一般考詢引文不得擴張。",
+            "D前段：全國每月一次的直接條文；後段免基層已有旁證但不代表整個複合命題已核。"
+          ],
+          "sources": []
+        },
+        {
+          "id": "duty114_21",
+          "title": "備勤工作的延續與安全",
+          "officialAnswerPreserved": "A",
+          "currentAnswer": "保留114年官方A。新增114公審001123直接引全國備勤SOP執行要領，B的明哨應為暗哨；A跨班續辦、C聯繫對象、D特定公文傳送仍待各自條文。",
+          "verified": false,
+          "status": "review",
+          "effectiveStatus": "unverified",
+          "canReleaseReview": false,
+          "可否解除複查": false,
+          "newContribution": "無可採新證；本輪不修改題解、不重計既有CPU113/115、102基層聯合考詢或103專業按旬。",
+          "acceptedScope": "既有已核局部保持原範圍；查詢無結果不當作實體反證，無關個案不拿來補SOP。",
+          "remainingGap": [
+            "A：112.6.19備勤程序跨班工作由原執勤員警續辦的精確要領。",
+            "C：服巡邏線備勤的指定聯繫對象原文。",
+            "D：重要／時效／機密公文的傳送人員限制與工友之直接反證。B暗哨已有既有直接引文，本輪不重計。"
+          ],
+          "sources": []
+        },
+        {
+          "id": "duty115_25",
+          "title": "備勤非一般公文傳達",
+          "officialAnswerPreserved": "B",
+          "currentAnswer": "保留115年官方B。既有113公審000038就112.8.28事件直接引臨時任務派遣，新增警大113學年度二技警察勤務第40題及最終答案BCDE：臨時派遣、替補缺勤、傳達重要公文、解送戒護人犯列為正確，可交叉支持A、C。校卷的「重要公文」可與本題B「一般公文」作字面對照，但不能單憑校卷判定全部分類；D其他指定或交辦事項未在該題出現。仍缺112.6.19完整修正版及沿革，整題維持待核。",
+          "verified": false,
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "canReleaseReview": false,
+          "可否解除複查": false,
+          "newContribution": "無可採新證；本輪不修改題解、不重計既有CPU113/115、102基層聯合考詢或103專業按旬。",
+          "acceptedScope": "既有已核局部保持原範圍；查詢無結果不當作實體反證，無關個案不拿來補SOP。",
+          "remainingGap": [
+            "A、B、D：替補缺勤、重要而非一般公文、其他指定或交辦事項之當期全國工作項目文字。",
+            "需對本題四選項具有足夠直接分類證據；不要求題目未問的其餘作業流程。既有113學校考題、109歷史五項及臨時派遣個案未補成112.6.19完整分類。"
+          ],
+          "sources": []
+        }
+      ],
+      "items": [],
+      "newContributionCount": 0,
+      "clearedReviewCount": 0,
+      "requestAccounting": {
+        "maximum": 12,
+        "totalCurlAttempts": 12,
+        "successfulOfficialResponses": 8,
+        "localNetworkFailuresBeforeOfficialConnection": 4,
+        "http000FailuresPath": "/tmp/police-follow89-resume-briefing-attempts-network-unavailable.json",
+        "note": "保守將4次未連通代理的本地失敗也納入12次上限；不追加請求。其後正常network權限下4次公開ASP查詢與4次官方全文GET成功。"
+      },
+      "officialQueries": [
+        {
+          "key": "six",
+          "keywords": [
+            "六人",
+            "勤前教育"
+          ],
+          "links": [],
+          "count": 0
+        },
+        {
+          "key": "islands",
+          "keywords": [
+            "離島",
+            "勤前教育"
+          ],
+          "links": [],
+          "count": 0
+        },
+        {
+          "key": "reserveletter",
+          "keywords": [
+            "備勤",
+            "重要公文"
+          ],
+          "links": [],
+          "count": 0
+        },
+        {
+          "key": "reserveline",
+          "keywords": [
+            "備勤",
+            "巡邏線"
+          ],
+          "links": [
+            {
+              "title": "114 公審決字 000765 號",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=185216&KWD1=備勤&KWD2=巡邏線&KWD3=&Type="
+            },
+            {
+              "title": "110 公審決字 000280 號",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=161675&KWD1=備勤&KWD2=巡邏線&KWD3=&Type="
+            },
+            {
+              "title": "95 公審決字 0213   號",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=10503&KWD1=備勤&KWD2=巡邏線&KWD3=&Type="
+            },
+            {
+              "title": "95 公申決字 0036   號",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=9725&KWD1=備勤&KWD2=巡邏線&KWD3=&Type="
+            },
+            {
+              "title": "95 公申決字 0035   號",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=9608&KWD1=備勤&KWD2=巡邏線&KWD3=&Type="
+            },
+            {
+              "title": "88 公申決字 0202   號",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=2533&KWD1=備勤&KWD2=巡邏線&KWD3=&Type="
+            }
+          ],
+          "count": 6
+        }
+      ],
+      "sources": [
+        {
+          "key": "case35123",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=35123",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T01:16:38.720861+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "sha256": "4ed2b80ce2f102a6646466f3fe1312c5510c1a2cb5a6633a00ce7977e6874f32",
+          "bytes": 11278,
+          "rawPath": "/tmp/police-follow89-briefing-case35123",
+          "textPath": "/tmp/police-follow89-briefing-case35123.txt",
+          "title": "保訓會104公申決字第0408號（104.12.29）",
+          "readLocator": "理由三",
+          "quotes": [
+            "查屏東分局係採隔日實施勤前教育，再申訴人於104年7月2日歸建警備隊，該日雖非實施勤前教育日"
+          ],
+          "admissibleForRequestedGaps": false,
+          "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+          "reasonNotAccepted": "先前已取存本，本輪續讀；只證個案採隔日勤教，未引全國4至6人條款、主管排除、離島或聯合每月一次。不得據此補足duty111_21 B或duty113_25 A的全國級距。",
+          "existingRetrievalContinued": true
+        },
+        {
+          "key": "case185216",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=185216",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:00.578172+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "f1c1f52ae663a713acb51caa1c4d753c9e8e44d79d38eaae19aae743fcdc317e",
+          "bytes": 14547,
+          "rawPath": "/tmp/police-follow89-resume-briefing-case185216",
+          "textPath": "/tmp/police-follow89-resume-briefing-case185216.txt",
+          "title": "保訓會114公審決字第000765號（114.10.21）",
+          "readLocator": "理由一、三、四",
+          "quotes": [
+            "16時至18時擔服備勤勤務進行體能訓練，未經長官許可即擅自離開駐地，並提早退勤，違反勤務紀律屬實。"
+          ],
+          "admissibleForRequestedGaps": false,
+          "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+          "reasonNotAccepted": "新取全文的關鍵理由已實讀；涉及林口發電廠門禁、巡邏越線及備勤體訓擅離，未引本題備勤SOP跨班續辦、巡邏線聯繫對象、公文或五類。",
+          "existingRetrievalContinued": false
+        },
+        {
+          "key": "case9725",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=9725",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:00.578460+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "62a2df8b0389e0f9d934f5113d7d75bb2d378a98a5c140cef53bee04364e3c1c",
+          "bytes": 16950,
+          "rawPath": "/tmp/police-follow89-resume-briefing-case9725",
+          "textPath": "/tmp/police-follow89-resume-briefing-case9725.txt",
+          "title": "保訓會95公申決字第0036號（95.3.7，與0035合併審理）",
+          "readLocator": "理由二、三",
+          "quotes": [
+            "警察人員執行巡邏、路檢、臨檢勤務，應依規定執行及報告。"
+          ],
+          "admissibleForRequestedGaps": false,
+          "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+          "reasonNotAccepted": "新取理由段實讀；為未依指定時地路檢及勤指報告紀律，並非服巡邏線備勤的SOP精確對象。不能把一般巡邏報告義務代成duty114_21 C的規定。",
+          "existingRetrievalContinued": false
+        },
+        {
+          "key": "case10503",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=10503",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:00.578917+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "58487c37191191dad8131de56af739ed8eb5dcd952e2d3df302f9da3e2e82ed9",
+          "bytes": 14866,
+          "rawPath": "/tmp/police-follow89-resume-briefing-case10503",
+          "textPath": "/tmp/police-follow89-resume-briefing-case10503.txt",
+          "title": "保訓會95公審決字第0213號（95.7.11）",
+          "readLocator": "理由一（一）1",
+          "quotes": [
+            "而假借執行職務而犯罪，則非屬執行職務及依法執行職務範圍。"
+          ],
+          "admissibleForRequestedGaps": false,
+          "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+          "reasonNotAccepted": "新取理由段實讀；主題是因公涉訟輔助資格。備勤、巡邏線只在職務背景，沒有本次待核規範。",
+          "existingRetrievalContinued": false
+        },
+        {
+          "key": "case2533",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=2533",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:00.579140+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "befa1dfac46a06ab36fc04b1773e71f9a2139d1316f4976f62ed5c2195ea6442",
+          "bytes": 17334,
+          "rawPath": "/tmp/police-follow89-resume-briefing-case2533",
+          "textPath": "/tmp/police-follow89-resume-briefing-case2533.txt",
+          "title": "保訓會88公申決字第0202號（88.12.1）",
+          "readLocator": "理由二",
+          "quotes": [
+            "再申訴人於服備勤勤務時，未依規定在所服勤，而僅告知值班同仁聯絡方法即行外出"
+          ],
+          "admissibleForRequestedGaps": false,
+          "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+          "reasonNotAccepted": "新取理由二實讀；只處理備勤未依規定在所、未報備簽出，不涉及本次跨班續辦、線上聯繫對象、公文傳送或五類清單。",
+          "existingRetrievalContinued": false
+        }
+      ],
+      "successfulRetrievals": [
+        {
+          "key": "islands",
+          "url": "https://web13.csptc.gov.tw/",
+          "method": "POST",
+          "retrievedAt": "2026-12-09T11:42:31.298222+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "49f89aeb353648afbc02b704fb8eb55e5446850c96f5d2a1636ce8b33ded2a58",
+          "bytes": 27326,
+          "rawPath": "/tmp/police-follow89-resume-briefing-islands",
+          "keywords": [
+            "離島",
+            "勤前教育"
+          ],
+          "textPath": "/tmp/police-follow89-resume-briefing-islands.txt"
+        },
+        {
+          "key": "reserveletter",
+          "url": "https://web13.csptc.gov.tw/",
+          "method": "POST",
+          "retrievedAt": "2026-12-09T11:42:31.298689+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "c6619617d744cfa10ae741fb8fda8e28816d594422563201f244894ddc1c2e9f",
+          "bytes": 27326,
+          "rawPath": "/tmp/police-follow89-resume-briefing-reserveletter",
+          "keywords": [
+            "備勤",
+            "重要公文"
+          ],
+          "textPath": "/tmp/police-follow89-resume-briefing-reserveletter.txt"
+        },
+        {
+          "key": "six",
+          "url": "https://web13.csptc.gov.tw/",
+          "method": "POST",
+          "retrievedAt": "2026-12-09T11:42:31.297652+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "79ce08bf7ff3793361ce2b0b496344f731517eaaca3289243f1cdd89647178c1",
+          "bytes": 27326,
+          "rawPath": "/tmp/police-follow89-resume-briefing-six",
+          "keywords": [
+            "六人",
+            "勤前教育"
+          ],
+          "textPath": "/tmp/police-follow89-resume-briefing-six.txt"
+        },
+        {
+          "key": "reserveline",
+          "url": "https://web13.csptc.gov.tw/",
+          "method": "POST",
+          "retrievedAt": "2026-12-09T11:42:31.299054+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "a29b09f1fa129d97155cec67bbed72341d616a6a0df602e8422ea6a6ce2b6c36",
+          "bytes": 46244,
+          "rawPath": "/tmp/police-follow89-resume-briefing-reserveline",
+          "keywords": [
+            "備勤",
+            "巡邏線"
+          ],
+          "textPath": "/tmp/police-follow89-resume-briefing-reserveline.txt"
+        },
+        {
+          "key": "case10503",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=10503",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:00.578917+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "58487c37191191dad8131de56af739ed8eb5dcd952e2d3df302f9da3e2e82ed9",
+          "bytes": 14866,
+          "rawPath": "/tmp/police-follow89-resume-briefing-case10503",
+          "textPath": "/tmp/police-follow89-resume-briefing-case10503.txt"
+        },
+        {
+          "key": "case185216",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=185216",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:00.578172+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "f1c1f52ae663a713acb51caa1c4d753c9e8e44d79d38eaae19aae743fcdc317e",
+          "bytes": 14547,
+          "rawPath": "/tmp/police-follow89-resume-briefing-case185216",
+          "textPath": "/tmp/police-follow89-resume-briefing-case185216.txt"
+        },
+        {
+          "key": "case2533",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=2533",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:00.579140+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "befa1dfac46a06ab36fc04b1773e71f9a2139d1316f4976f62ed5c2195ea6442",
+          "bytes": 17334,
+          "rawPath": "/tmp/police-follow89-resume-briefing-case2533",
+          "textPath": "/tmp/police-follow89-resume-briefing-case2533.txt"
+        },
+        {
+          "key": "case9725",
+          "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=9725",
+          "method": "GET",
+          "retrievedAt": "2026-12-09T11:43:00.578460+00:00",
+          "response": "200 200 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "sha256": "62a2df8b0389e0f9d934f5113d7d75bb2d378a98a5c140cef53bee04364e3c1c",
+          "bytes": 16950,
+          "rawPath": "/tmp/police-follow89-resume-briefing-case9725",
+          "textPath": "/tmp/police-follow89-resume-briefing-case9725.txt"
+        }
+      ],
+      "preservedExistingFiles": [
+        "/tmp/police-follow89-briefing-results.json",
+        "/tmp/police-follow89-briefing-retrievals.json",
+        "/tmp/police-follow89-briefing-case35123",
+        "/tmp/police-follow89-briefing-case35123.txt"
+      ],
+      "evidencePolicy": [
+        "未將答案鍵、公告或校卷當作行政規則全文。",
+        "舊104公申0408只證特定分局採隔日，無全國4至6人級距直接引文。",
+        "本輪3組官方零筆查詢不是否定規範存在；另6筆線上結果只取4份，實讀後均無目標條款。",
+        "所有items為空，因此未提出任何選項文字、trueStatement、官方答案或題解變更。",
+        "4題維持複查只因題問關鍵條款未得，未要求題目未問的整套規範。"
+      ]
+    }
+  },
+  "researchManifests": [
+    {
+      "group": "academic",
+      "canonicalSha256": "7a4b72d41f476dae358dc329f40da5af9cebee74bd2ba2a4093a60d324a5a4a8"
+    },
+    {
+      "group": "legal",
+      "canonicalSha256": "1c45a0cdf1d70fa7cc3b07c7f982dd05852f257fd07a5682870a6266b078aad2"
+    },
+    {
+      "group": "briefing",
+      "canonicalSha256": "9e4bd94d75d081d4c4faa350ba45ed108ba0485b8aa61b87588a77b40dd83a78"
+    }
+  ],
+  "retrievals": [
+    {
+      "key": "tpa-theory",
+      "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/870214694.pdf",
+      "retrievedAt": "2026-12-04T03:09:39.741292+00:00",
+      "response": "200 200 application/pdf",
+      "exitCode": 0,
+      "sha256": "52dd6eadcd3c8f91c3adf7e4a07fde6812076e5f7b4bf90c8c4719b294319807",
+      "bytes": 1380109,
+      "rawPath": "/tmp/police-finish50-duty-b9-tpa-theory",
+      "textPath": "/tmp/police-finish50-duty-b9-tpa-theory.txt",
+      "title": "陳俊宏：警察執勤安全思維模式標準化之探討，警專學報第八卷第四期（113.12），1至26頁",
+      "sourceKind": "official-hosted academic article; not a statute or administrative rule",
+      "reusedExistingRaw": true,
+      "reviewedAtUTC": "2026-12-09T11:47:49.878579+00:00",
+      "httpStatus": 200,
+      "httpConnect": 200,
+      "retrievalRegistry": "/tmp/police-finish50-duty-b9-retrievals.json",
+      "urlProvenance": "/tmp/police-finish50-duty-b9-retrievals.json:tpa-theory; also /tmp/police-finish50-duty-b9-source-urls.json",
+      "hashAndSizeRechecked": true,
+      "pages": 26,
+      "readPoints": [
+        {
+          "pdfPage": 1,
+          "publicationPage": 1,
+          "point": "113.12、第八卷第四期、1至26頁、篇名及作者；註*明示「論述以我國警察實務面向為主，而未作與國外警勤為之比較」。"
+        },
+        {
+          "pdfPage": 7,
+          "publicationPage": 7,
+          "point": "參、一「勤務警力－散在普及之原則」：我國集中散在併用，以散在制為主、集中制為輔；局屬刑事、交通、保安、婦幼、少年大隊及分局偵查隊、警備隊、交通分隊為集中式警力，補分駐派出所不足；頁下注3係2023年8月修訂《警察勤務概論》第6至13頁的摘述彙整，未取得被引教材本身。",
+          "visualPath": "/tmp/police-follow89-resume-academic-theory-page-07.png"
+        },
+        {
+          "pdfPage": 8,
+          "publicationPage": 8,
+          "point": "頁首承頁7：配置在各分駐派出所及警勤區之警力歸類散在式警力，並以這些分散式警力為主要警力；同頁「二、勤務運作－分權授權」是另一原則，不把組織分權等同部署散在。",
+          "visualPath": "/tmp/police-follow89-resume-academic-theory-page-08.png"
+        },
+        {
+          "pdfPagesTextScreened": "1-26",
+          "point": "全文文字篩查：英國、新加坡、日本各0筆；未發現直接比較本題其他三國分類的文字或有相應比較的獨立參考文獻。未宣稱以文字搜尋代替全文逐頁視讀。"
+        }
+      ],
+      "acceptedScope": "只支持③臺灣的部署理論及具體集中／散在組織實例；不支持①②④國別分類。",
+      "group": "academic"
+    },
+    {
+      "key": "resume-tech93-2932-network",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+      "retrievedAt": "2026-12-09T11:43:55.094076+00:00",
+      "method": "GET",
+      "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "09b35a46de3a75777e810a378ee9507590b07020e07cb748801c0d0d06067e7a",
+      "bytes": 65927,
+      "rawPath": "/tmp/police-follow89-resume-academic-tech93-2932-network",
+      "textPath": "/tmp/police-follow89-resume-academic-tech93-2932-network.txt",
+      "headersPath": "/tmp/police-follow89-resume-academic-tech93-2932-network.headers",
+      "title": "臺北高等行政法院93年度訴字第2932號判決（94.12.22）・92年鑑識危險職務加給表逐字引文及87年技術加給表適用條件",
+      "sourceKind": "official full judgment; historical legal evidence, not the complete 113/current allowance table",
+      "reusedExistingRaw": false,
+      "httpStatus": 200,
+      "httpConnect": 200,
+      "reviewedAtUTC": "2026-12-09T11:47:49.878579+00:00",
+      "judgmentTextPath": "/tmp/police-follow89-resume-academic-tech93-2932-network.judgment.txt",
+      "readPoints": [
+        {
+          "section": "事實一、三",
+          "point": "原告為刑事鑑識職系技士、曾任水上警察局技佐；前案停發加給爭點為92表特定資格及備註4，不是現行113年考題的完整適用表。"
+        },
+        {
+          "section": "理由二",
+          "point": "直接引92.4.14院授人給字第0920053510號函修正表的三個學歷／考試分支、海巡機關職務條件及備註4原支領有案保留規則；法院明言支給對象列舉，不屬者不得支領。引文機關條件原有「㈠…㈣」，未取得㈠至㈢，故不稱完整資格表。"
+        },
+        {
+          "section": "理由五至七",
+          "point": "法院認原告不具所列學歷／刑事鑑識類科考試資格；另回顧87年技術加給表以指定機關實際從事刑事鑑識、且職務歸列刑事鑑識職系或編制表註明辦理鑑識工作者為對象，並記89、90年修正沿革。既往實際領款不當然是合法保留對象。"
+        }
+      ],
+      "dateCaveat": "裁判案號年度為93，裁判日為94.12.22（2005-12-22）；理由二生效日原文「同年0月0日」有缺字，未自行還原日期。",
+      "allowanceNameCaveat": "判決分述87年技術加給表與90／92年危險職務加給表，不把不同年代名稱與資格默認為113年或現行技術加給表。",
+      "acceptedScope": "可作鑑識加給並非單憑實際作業即一律取得的歷史條件證據；仍缺113當期及現行完整勘察採證支給資格表與沿革。",
+      "group": "academic"
+    },
+    {
+      "key": "resume-tech93-2932",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+      "retrievedAt": "2026-12-09T11:43:35.249200+00:00",
+      "method": "GET",
+      "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in",
+      "exitCode": 7,
+      "error": "curl: (7) Failed to connect to proxy port 8080 after 0 ms: Could not connect to server\n",
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "textPath": null,
+      "headersPath": "/tmp/police-follow89-resume-academic-tech93-2932.headers",
+      "httpStatus": 0,
+      "httpConnect": 0,
+      "acceptedAsSource": false,
+      "exclusionReason": "環境無網，未接通遠端；無法源內容",
+      "group": "academic"
+    },
+    {
+      "key": "resume-npa-forensic-table-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?Keywords=%E5%88%91%E4%BA%8B%E9%91%91%E8%AD%98&CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&CurrentType=LAWDATA&OrderBy=DATE_DESC&State=O%2CX",
+      "retrievedAt": "2026-12-09T11:45:12.772491+00:00",
+      "method": "GET",
+      "response": "503 200 text/plain https://ou3.npa.gov.tw/law/Search/Result?Keywords=%E5%88%91%E4%BA%8B%E9%91%91%E8%AD%98&CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&CurrentType=LAWDATA&OrderBy=DATE_DESC&State=O%2CX",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+      "bytes": 98,
+      "rawPath": "/tmp/police-follow89-resume-academic-npa-forensic-table-search",
+      "textPath": "/tmp/police-follow89-resume-academic-npa-forensic-table-search.txt",
+      "headersPath": "/tmp/police-follow89-resume-academic-npa-forensic-table-search.headers",
+      "httpStatus": 503,
+      "httpConnect": 200,
+      "acceptedAsSource": false,
+      "exclusionReason": "503 upstream reset，並非資格表內容，不重試且不作法源",
+      "group": "academic"
+    },
+    {
+      "key": "npa-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "retrievedAt": "2026-12-09T01:15:26.249707+00:00",
+      "method": "GET",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "7d40c3f01ca4345fddc87af1d053f60e22a4d24cb058083fc666efd935694ae2",
+      "bytes": 22587,
+      "rawPath": "/tmp/police-follow89-academic-npa-form",
+      "textPath": "/tmp/police-follow89-academic-npa-form.txt",
+      "group": "academic"
+    },
+    {
+      "key": "npa-tech",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "retrievedAt": "2026-12-09T01:15:28.067645+00:00",
+      "method": "POST",
+      "response": "200 200 text/html",
+      "exitCode": 0,
+      "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72",
+      "bytes": 3494,
+      "rawPath": "/tmp/police-follow89-academic-npa-tech",
+      "textPath": "/tmp/police-follow89-academic-npa-tech.txt",
+      "group": "academic"
+    },
+    {
+      "key": "npa-forensic",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "retrievedAt": "2026-12-09T01:15:29.690050+00:00",
+      "method": "POST",
+      "response": "200 200 text/html",
+      "exitCode": 0,
+      "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72",
+      "bytes": 3494,
+      "rawPath": "/tmp/police-follow89-academic-npa-forensic",
+      "textPath": "/tmp/police-follow89-academic-npa-forensic.txt",
+      "group": "academic"
+    },
+    {
+      "key": "npa-custody",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "retrievedAt": "2026-12-09T01:15:32.462173+00:00",
+      "method": "POST",
+      "response": "200 200 text/html",
+      "exitCode": 0,
+      "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72",
+      "bytes": 3494,
+      "rawPath": "/tmp/police-follow89-academic-npa-custody",
+      "textPath": "/tmp/police-follow89-academic-npa-custody.txt",
+      "group": "academic"
+    },
+    {
+      "key": "dgpa-tech",
+      "url": "https://www.dgpa.gov.tw/search?q=%E6%8A%80%E8%A1%93%E5%8A%A0%E7%B5%A6",
+      "retrievedAt": "2026-12-09T01:15:33.504587+00:00",
+      "method": "GET",
+      "response": "500 200 text/html",
+      "exitCode": 22,
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "textPath": null,
+      "group": "academic"
+    },
+    {
+      "key": "tpa-journal",
+      "url": "https://educate.tpa.edu.tw/",
+      "retrievedAt": "2026-12-09T01:15:35.712802+00:00",
+      "method": "GET",
+      "response": "200 200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "sha256": "416e373dda0a9241d50f675252df1565b8dab9202ee3b0385bf6f861f46b5283",
+      "bytes": 24788,
+      "rawPath": "/tmp/police-follow89-academic-tpa-journal",
+      "textPath": "/tmp/police-follow89-academic-tpa-journal.txt",
+      "group": "academic"
+    },
+    {
+      "key": "cct1129",
+      "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=345006",
+      "retrievedAt": "2026-12-09T01:15:00.116381+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "08ec153970f3a99e52a97a7ea9e5725a8bc5a7c175eb441491c93073125dc353",
+      "bytes": 1223660,
+      "rawPath": "/tmp/police-follow89-privilege-cct1129",
+      "textPath": "/tmp/police-follow89-privilege-cct1129.txt",
+      "reusedExistingRetrieval": true,
+      "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+      "hashVerified": true,
+      "bytesVerified": true,
+      "httpConnect": "200",
+      "title": "憲法法庭112年憲判字第9號官方主文及理由全文（既存原件重讀）",
+      "acceptedScope": "主文一、二及理由37至39、43、44；C特定自製並自保管情形未直接處理",
+      "group": "legal"
+    },
+    {
+      "key": "cpc122",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=122",
+      "retrievedAt": "2026-12-09T01:15:00.107772+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "5d6910339810ab4b89dc8e229b5942d9828113b41558c0e18a0b1feada8111bb",
+      "bytes": 44141,
+      "rawPath": "/tmp/police-follow89-privilege-cpc122",
+      "textPath": "/tmp/police-follow89-privilege-cpc122.txt",
+      "reusedExistingRetrieval": true,
+      "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+      "hashVerified": true,
+      "bytesVerified": true,
+      "httpConnect": "200",
+      "title": "全國法規資料庫・刑事訴訟法第122條（既存現行原件重讀）",
+      "acceptedScope": "被告/嫌疑人及第三人搜索門檻，一般條文",
+      "group": "legal"
+    },
+    {
+      "key": "cpc133",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=133",
+      "retrievedAt": "2026-12-09T01:15:00.108285+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "f89c8b76f7dcc2abecccbbe942b895b3932db4ca01d8ac0516bfb5ed5cc190b0",
+      "bytes": 44767,
+      "rawPath": "/tmp/police-follow89-privilege-cpc133",
+      "textPath": "/tmp/police-follow89-privilege-cpc133.txt",
+      "reusedExistingRetrieval": true,
+      "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+      "hashVerified": true,
+      "bytesVerified": true,
+      "httpConnect": "200",
+      "title": "全國法規資料庫・刑事訴訟法第133條（既存現行原件重讀）",
+      "acceptedScope": "扣押標的、提出/交付及扣押方法，一般條文",
+      "group": "legal"
+    },
+    {
+      "key": "cpc1331",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=133-1",
+      "retrievedAt": "2026-12-09T01:15:00.111683+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "746aaed9522ba7d0713f639b74264cca4089656b3f635e2f3bce3dad0911e7b4",
+      "bytes": 44278,
+      "rawPath": "/tmp/police-follow89-privilege-cpc1331",
+      "textPath": "/tmp/police-follow89-privilege-cpc1331.txt",
+      "reusedExistingRetrieval": true,
+      "resumeAuditAt": "2026-12-09T11:46:30.070579+00:00",
+      "hashVerified": true,
+      "bytesVerified": true,
+      "httpConnect": "200",
+      "title": "全國法規資料庫・刑事訴訟法第133之1條（既存現行原件重讀）",
+      "acceptedScope": "非附隨搜索扣押及同意程序，一般條文，沒有特定保密文書持有人界線",
+      "group": "legal"
+    },
+    {
+      "key": "fjud-exact-7",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:13.801562+00:00",
+      "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in 0",
+      "exitCode": 0,
+      "stderr": "",
+      "sha256": "a0217e3295553eddb1d0a5ce9ea61434e385b9a18ab7de24cdd6d15fe201f285",
+      "bytes": 73486,
+      "rawPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.raw",
+      "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.headers",
+      "httpConnect": "200",
+      "textPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-7.txt",
+      "title": "臺灣嘉義地方法院114年度刑補字第2號刑事決定書（114.10.8）",
+      "acceptedScope": "僅為一般訊問、羈押法定障礙等待，不證指認SOP",
+      "group": "legal"
+    },
+    {
+      "key": "fjud-exact-11",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:13.796859+00:00",
+      "response": "200 200 text/html; charset=utf-8 https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in 0",
+      "exitCode": 0,
+      "stderr": "",
+      "sha256": "e7b44a53926c5f3e732d974359ad6d015cfc06239f655775ada3b1c2f9508786",
+      "bytes": 1921509,
+      "rawPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.raw",
+      "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.headers",
+      "httpConnect": "200",
+      "textPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-11.txt",
+      "title": "臺灣高等法院臺中分院111年度重上更一字第14號刑事判決（112.11.29）",
+      "acceptedScope": "一般訊問中辯護人已到場，不證通知及等候指認SOP",
+      "group": "legal"
+    },
+    {
+      "key": "fjud-exact-8",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c114%2c%e5%8f%b0%e4%b8%8a%2c751%2c20250205%2c1&ot=in",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:53.964221+00:00",
+      "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c114%2c%e5%8f%b0%e4%b8%8a%2c751%2c20250205%2c1&ot=in 0",
+      "exitCode": 7,
+      "stderr": "curl: (7) Failed to connect to proxy port 8080 after 0 ms: Could not connect to server\n",
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "headersPath": "/tmp/police-follow89-resume-legal-20261209T0340-fjud-exact-8.headers",
+      "httpConnect": "000",
+      "group": "legal"
+    },
+    {
+      "key": "fjud-exact-5",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c114%2c%e4%be%b5%e4%b8%8a%e9%87%8d%e6%9b%b4%e4%ba%8c%2c1%2c20260129%2c6&ot=in",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:53.964737+00:00",
+      "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c114%2c%e4%be%b5%e4%b8%8a%e9%87%8d%e6%9b%b4%e4%ba%8c%2c1%2c20260129%2c6&ot=in 0",
+      "exitCode": 7,
+      "stderr": "curl: (7) Failed to connect to proxy port 8080 after 1 ms: Could not connect to server\n",
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "headersPath": "/tmp/police-follow89-resume-legal-20261209T0340-fjud-exact-5.headers",
+      "httpConnect": "000",
+      "group": "legal"
+    },
+    {
+      "key": "fjud-exact-11",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:53.965118+00:00",
+      "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c111%2c%e9%87%8d%e4%b8%8a%e6%9b%b4%e4%b8%80%2c14%2c20231129%2c1&ot=in 0",
+      "exitCode": 7,
+      "stderr": "curl: (7) Failed to connect to proxy port 8080 after 0 ms: Could not connect to server\n",
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "headersPath": "/tmp/police-follow89-resume-legal-20261209T0340-fjud-exact-11.headers",
+      "httpConnect": "000",
+      "group": "legal"
+    },
+    {
+      "key": "fjud-exact-7",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:53.966026+00:00",
+      "response": "000 000  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CYDM%2c114%2c%e5%88%91%e8%a3%9c%2c2%2c20251008%2c1&ot=in 0",
+      "exitCode": 7,
+      "stderr": "curl: (7) Failed to connect to proxy port 8080 after 0 ms: Could not connect to server\n",
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "headersPath": "/tmp/police-follow89-resume-legal-20261209T0340-fjud-exact-7.headers",
+      "httpConnect": "000",
+      "group": "legal"
+    },
+    {
+      "key": "fjud-exact-8",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c114%2c%e5%8f%b0%e4%b8%8a%2c751%2c20250205%2c1&ot=in",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:13.794418+00:00",
+      "response": "000 200  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2c114%2c%e5%8f%b0%e4%b8%8a%2c751%2c20250205%2c1&ot=in 0",
+      "exitCode": 28,
+      "stderr": "curl: (28) Operation timed out after 40000 milliseconds with 0 bytes received\n",
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-8.headers",
+      "httpConnect": "200",
+      "group": "legal"
+    },
+    {
+      "key": "fjud-exact-5",
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c114%2c%e4%be%b5%e4%b8%8a%e9%87%8d%e6%9b%b4%e4%ba%8c%2c1%2c20260129%2c6&ot=in",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:13.796562+00:00",
+      "response": "000 200  https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHM%2c114%2c%e4%be%b5%e4%b8%8a%e9%87%8d%e6%9b%b4%e4%ba%8c%2c1%2c20260129%2c6&ot=in 0",
+      "exitCode": 28,
+      "stderr": "curl: (28) Operation timed out after 40002 milliseconds with 0 bytes received\n",
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "headersPath": "/tmp/police-follow89-resume-legal-20261209-net1-fjud-exact-5.headers",
+      "httpConnect": "200",
+      "group": "legal"
+    },
+    {
+      "key": "case35123",
+      "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=35123",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:38.720861+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "4ed2b80ce2f102a6646466f3fe1312c5510c1a2cb5a6633a00ce7977e6874f32",
+      "bytes": 11278,
+      "rawPath": "/tmp/police-follow89-briefing-case35123",
+      "textPath": "/tmp/police-follow89-briefing-case35123.txt",
+      "title": "保訓會104公申決字第0408號（104.12.29）",
+      "readLocator": "理由三",
+      "quotes": [
+        "查屏東分局係採隔日實施勤前教育，再申訴人於104年7月2日歸建警備隊，該日雖非實施勤前教育日"
+      ],
+      "admissibleForRequestedGaps": false,
+      "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+      "reasonNotAccepted": "先前已取存本，本輪續讀；只證個案採隔日勤教，未引全國4至6人條款、主管排除、離島或聯合每月一次。不得據此補足duty111_21 B或duty113_25 A的全國級距。",
+      "existingRetrievalContinued": true,
+      "group": "briefing"
+    },
+    {
+      "key": "case185216",
+      "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=185216",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:00.578172+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "f1c1f52ae663a713acb51caa1c4d753c9e8e44d79d38eaae19aae743fcdc317e",
+      "bytes": 14547,
+      "rawPath": "/tmp/police-follow89-resume-briefing-case185216",
+      "textPath": "/tmp/police-follow89-resume-briefing-case185216.txt",
+      "title": "保訓會114公審決字第000765號（114.10.21）",
+      "readLocator": "理由一、三、四",
+      "quotes": [
+        "16時至18時擔服備勤勤務進行體能訓練，未經長官許可即擅自離開駐地，並提早退勤，違反勤務紀律屬實。"
+      ],
+      "admissibleForRequestedGaps": false,
+      "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+      "reasonNotAccepted": "新取全文的關鍵理由已實讀；涉及林口發電廠門禁、巡邏越線及備勤體訓擅離，未引本題備勤SOP跨班續辦、巡邏線聯繫對象、公文或五類。",
+      "existingRetrievalContinued": false,
+      "group": "briefing"
+    },
+    {
+      "key": "case9725",
+      "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=9725",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:00.578460+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "62a2df8b0389e0f9d934f5113d7d75bb2d378a98a5c140cef53bee04364e3c1c",
+      "bytes": 16950,
+      "rawPath": "/tmp/police-follow89-resume-briefing-case9725",
+      "textPath": "/tmp/police-follow89-resume-briefing-case9725.txt",
+      "title": "保訓會95公申決字第0036號（95.3.7，與0035合併審理）",
+      "readLocator": "理由二、三",
+      "quotes": [
+        "警察人員執行巡邏、路檢、臨檢勤務，應依規定執行及報告。"
+      ],
+      "admissibleForRequestedGaps": false,
+      "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+      "reasonNotAccepted": "新取理由段實讀；為未依指定時地路檢及勤指報告紀律，並非服巡邏線備勤的SOP精確對象。不能把一般巡邏報告義務代成duty114_21 C的規定。",
+      "existingRetrievalContinued": false,
+      "group": "briefing"
+    },
+    {
+      "key": "case10503",
+      "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=10503",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:00.578917+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "58487c37191191dad8131de56af739ed8eb5dcd952e2d3df302f9da3e2e82ed9",
+      "bytes": 14866,
+      "rawPath": "/tmp/police-follow89-resume-briefing-case10503",
+      "textPath": "/tmp/police-follow89-resume-briefing-case10503.txt",
+      "title": "保訓會95公審決字第0213號（95.7.11）",
+      "readLocator": "理由一（一）1",
+      "quotes": [
+        "而假借執行職務而犯罪，則非屬執行職務及依法執行職務範圍。"
+      ],
+      "admissibleForRequestedGaps": false,
+      "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+      "reasonNotAccepted": "新取理由段實讀；主題是因公涉訟輔助資格。備勤、巡邏線只在職務背景，沒有本次待核規範。",
+      "existingRetrievalContinued": false,
+      "group": "briefing"
+    },
+    {
+      "key": "case2533",
+      "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=2533",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:00.579140+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "befa1dfac46a06ab36fc04b1773e71f9a2139d1316f4976f62ed5c2195ea6442",
+      "bytes": 17334,
+      "rawPath": "/tmp/police-follow89-resume-briefing-case2533",
+      "textPath": "/tmp/police-follow89-resume-briefing-case2533.txt",
+      "title": "保訓會88公申決字第0202號（88.12.1）",
+      "readLocator": "理由二",
+      "quotes": [
+        "再申訴人於服備勤勤務時，未依規定在所服勤，而僅告知值班同仁聯絡方法即行外出"
+      ],
+      "admissibleForRequestedGaps": false,
+      "acceptedScope": "不新增本題證明；僅作查閱軌跡",
+      "reasonNotAccepted": "新取理由二實讀；只處理備勤未依規定在所、未報備簽出，不涉及本次跨班續辦、線上聯繫對象、公文傳送或五類清單。",
+      "existingRetrievalContinued": false,
+      "group": "briefing"
+    },
+    {
+      "key": "islands",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T11:42:31.298222+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "49f89aeb353648afbc02b704fb8eb55e5446850c96f5d2a1636ce8b33ded2a58",
+      "bytes": 27326,
+      "rawPath": "/tmp/police-follow89-resume-briefing-islands",
+      "keywords": [
+        "離島",
+        "勤前教育"
+      ],
+      "textPath": "/tmp/police-follow89-resume-briefing-islands.txt",
+      "group": "briefing"
+    },
+    {
+      "key": "reserveletter",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T11:42:31.298689+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "c6619617d744cfa10ae741fb8fda8e28816d594422563201f244894ddc1c2e9f",
+      "bytes": 27326,
+      "rawPath": "/tmp/police-follow89-resume-briefing-reserveletter",
+      "keywords": [
+        "備勤",
+        "重要公文"
+      ],
+      "textPath": "/tmp/police-follow89-resume-briefing-reserveletter.txt",
+      "group": "briefing"
+    },
+    {
+      "key": "six",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T11:42:31.297652+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "79ce08bf7ff3793361ce2b0b496344f731517eaaca3289243f1cdd89647178c1",
+      "bytes": 27326,
+      "rawPath": "/tmp/police-follow89-resume-briefing-six",
+      "keywords": [
+        "六人",
+        "勤前教育"
+      ],
+      "textPath": "/tmp/police-follow89-resume-briefing-six.txt",
+      "group": "briefing"
+    },
+    {
+      "key": "reserveline",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T11:42:31.299054+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "a29b09f1fa129d97155cec67bbed72341d616a6a0df602e8422ea6a6ce2b6c36",
+      "bytes": 46244,
+      "rawPath": "/tmp/police-follow89-resume-briefing-reserveline",
+      "keywords": [
+        "備勤",
+        "巡邏線"
+      ],
+      "textPath": "/tmp/police-follow89-resume-briefing-reserveline.txt",
+      "group": "briefing"
+    },
+    {
+      "key": "template",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:15:50.557684+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "fab222618f93aca433f320236b116130a90f66e37ff87cb4d454180b66b6e383",
+      "bytes": 22592,
+      "rawPath": "/tmp/police-follow89-briefing-template",
+      "textPath": "/tmp/police-follow89-briefing-template.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "jointmonthly",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T01:15:51.935148+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "b24398af852fdedcce4cb9a7e79d00e2e7ebbc49c4a008bff17c040b1edbd6f9",
+      "bytes": 30334,
+      "rawPath": "/tmp/police-follow89-briefing-jointmonthly",
+      "keywords": [
+        "每月",
+        "聯合勤前教育"
+      ],
+      "textPath": "/tmp/police-follow89-briefing-jointmonthly.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "foursix",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T01:15:51.935519+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "c84abc58415e4d0814229515dff5b24555946c9af2999849606bc1513d61022d",
+      "bytes": 27323,
+      "rawPath": "/tmp/police-follow89-briefing-foursix",
+      "keywords": [
+        "四至六",
+        "勤前"
+      ],
+      "textPath": "/tmp/police-follow89-briefing-foursix.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "island",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T01:15:51.934758+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "5064f14ce07c4872a48e34d926963b5def472b70a4ca91a7629db9b86094cca5",
+      "bytes": 27332,
+      "rawPath": "/tmp/police-follow89-briefing-island",
+      "keywords": [
+        "勤務單純",
+        "勤前教育"
+      ],
+      "textPath": "/tmp/police-follow89-briefing-island.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "everyother",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T01:15:51.934163+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "473d919c731b26bc424284fa18b58c976280dad8ed2a4f17d2d5dc20c711719a",
+      "bytes": 30296,
+      "rawPath": "/tmp/police-follow89-briefing-everyother",
+      "keywords": [
+        "隔日",
+        "勤前教育"
+      ],
+      "textPath": "/tmp/police-follow89-briefing-everyother.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "linecontact",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T01:15:54.637608+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "4ad58414ac577549f94c07c7600dccf4123a5b6ea2084b438279c65ddcbcfb3c",
+      "bytes": 27326,
+      "rawPath": "/tmp/police-follow89-briefing-linecontact",
+      "keywords": [
+        "密切聯繫",
+        "備勤"
+      ],
+      "textPath": "/tmp/police-follow89-briefing-linecontact.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "takeover",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T01:15:54.248908+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "d90ce661d5bffb68bc09fbde12e23e3b9d3d20bb18e4bd016a13c544dbaa5e90",
+      "bytes": 27320,
+      "rawPath": "/tmp/police-follow89-briefing-takeover",
+      "keywords": [
+        "輪及",
+        "備勤"
+      ],
+      "textPath": "/tmp/police-follow89-briefing-takeover.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "assigned",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T01:15:55.148822+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "ca40a269407f4d0774385478d365e160fab39721b44984ee2e15dc43e3958f27",
+      "bytes": 27326,
+      "rawPath": "/tmp/police-follow89-briefing-assigned",
+      "keywords": [
+        "其他指定",
+        "備勤"
+      ],
+      "textPath": "/tmp/police-follow89-briefing-assigned.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "worker",
+      "url": "https://web13.csptc.gov.tw/",
+      "method": "POST",
+      "retrievedAt": "2026-12-09T01:15:54.930017+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "49c14eecf8406c994f803ea798aee4d1341e52f4b72520674a97d2142ff9a2a4",
+      "bytes": 27326,
+      "rawPath": "/tmp/police-follow89-briefing-worker",
+      "keywords": [
+        "工友",
+        "重要公文"
+      ],
+      "textPath": "/tmp/police-follow89-briefing-worker.txt",
+      "group": "prior-briefing"
+    },
+    {
+      "key": "gun-LAWDATA",
+      "url": "https://www.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E6%A7%8D%E6%A2%B0%E8%A6%8F%E7%AF%84&CurrentType=LAWDATA",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:12.983341+00:00",
+      "response": "200 200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f",
+      "rawPath": "/tmp/police-follow89-equipment-gun-LAWDATA",
+      "textPath": "/tmp/police-follow89-equipment-gun-LAWDATA.txt",
+      "group": "prior-equipment"
+    },
+    {
+      "key": "protect-LAWDATA",
+      "url": "https://www.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E9%98%B2%E8%AD%B7%E5%9E%8B%E6%87%89%E5%8B%A4%E8%A3%9D%E5%82%99%E6%B3%A8%E6%84%8F%E8%A6%81%E9%BB%9E&CurrentType=LAWDATA",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:12.987665+00:00",
+      "response": "200 200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f",
+      "rawPath": "/tmp/police-follow89-equipment-protect-LAWDATA",
+      "textPath": "/tmp/police-follow89-equipment-protect-LAWDATA.txt",
+      "group": "prior-equipment"
+    },
+    {
+      "key": "gun-LAW",
+      "url": "https://www.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E6%A7%8D%E6%A2%B0%E8%A6%8F%E7%AF%84&CurrentType=LAW",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:12.982909+00:00",
+      "response": "200 200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f",
+      "rawPath": "/tmp/police-follow89-equipment-gun-LAW",
+      "textPath": "/tmp/police-follow89-equipment-gun-LAW.txt",
+      "group": "prior-equipment"
+    },
+    {
+      "key": "protect-LAW",
+      "url": "https://www.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E9%98%B2%E8%AD%B7%E5%9E%8B%E6%87%89%E5%8B%A4%E8%A3%9D%E5%82%99%E6%B3%A8%E6%84%8F%E8%A6%81%E9%BB%9E&CurrentType=LAW",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:12.983770+00:00",
+      "response": "200 200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f",
+      "rawPath": "/tmp/police-follow89-equipment-protect-LAW",
+      "textPath": "/tmp/police-follow89-equipment-protect-LAW.txt",
+      "group": "prior-equipment"
+    },
+    {
+      "key": "gunno",
+      "url": "https://www.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&ReferenceNumber=1050005258&CurrentType=LAWDATA",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:14.841136+00:00",
+      "response": "200 200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f",
+      "rawPath": "/tmp/police-follow89-equipment-gunno",
+      "textPath": "/tmp/police-follow89-equipment-gunno.txt",
+      "group": "prior-equipment"
+    },
+    {
+      "key": "moi-gun",
+      "url": "https://glrs.moi.gov.tw/SearchAllResultList.aspx?KW=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E6%A7%8D%E6%A2%B0%E8%A6%8F%E7%AF%84",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:15.089262+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 19046,
+      "sha256": "77512027d7141ac89578e18227e28be81957ff4143fd25710659d4c7d7773540",
+      "rawPath": "/tmp/police-follow89-equipment-moi-gun",
+      "textPath": "/tmp/police-follow89-equipment-moi-gun.txt",
+      "group": "prior-equipment"
+    },
+    {
+      "key": "moi-protect",
+      "url": "https://glrs.moi.gov.tw/SearchAllResultList.aspx?KW=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E9%98%B2%E8%AD%B7%E5%9E%8B%E6%87%89%E5%8B%A4%E8%A3%9D%E5%82%99%E6%B3%A8%E6%84%8F%E8%A6%81%E9%BB%9E",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:15.585876+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 19340,
+      "sha256": "355c7bdb5dd26f39bb59d59dd85e650c2d520f075e0fc2c2b2319a0851904e25",
+      "rawPath": "/tmp/police-follow89-equipment-moi-protect",
+      "textPath": "/tmp/police-follow89-equipment-moi-protect.txt",
+      "group": "prior-equipment"
+    },
+    {
+      "key": "protectno",
+      "url": "https://www.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&ReferenceNumber=1050164333&CurrentType=LAWDATA",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T01:16:14.841723+00:00",
+      "response": "200 200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "bytes": 3563,
+      "sha256": "309752a5c711581f093d0850221f1a5b31a7998344af4eb376cbab6c0067e36f",
+      "rawPath": "/tmp/police-follow89-equipment-protectno",
+      "textPath": "/tmp/police-follow89-equipment-protectno.txt",
+      "group": "prior-equipment"
+    },
+    {
+      "key": "gun-LAWNAME",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E6%A7%8D%E6%A2%B0%E8%A6%8F%E7%AF%84&CurrentType=LAWNAME",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:24.368513+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 10183,
+      "sha256": "5bfddbbfd77e4f2ab3c939f5ea25ca61bb29511541d2c63d3c3d8653b474d42f",
+      "rawPath": "/tmp/police-follow89-resume-equipment-gun-LAWNAME",
+      "textPath": "/tmp/police-follow89-resume-equipment-gun-LAWNAME.txt",
+      "group": "root-equipment"
+    },
+    {
+      "key": "gun-LAWDATA",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E6%A7%8D%E6%A2%B0%E8%A6%8F%E7%AF%84&CurrentType=LAWDATA",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:24.369028+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 10183,
+      "sha256": "a12e3e7e876705e2f7f159059ce7a068968984bd8d70c409c26d95f8ab778803",
+      "rawPath": "/tmp/police-follow89-resume-equipment-gun-LAWDATA",
+      "textPath": "/tmp/police-follow89-resume-equipment-gun-LAWDATA.txt",
+      "group": "root-equipment"
+    },
+    {
+      "key": "protect-LAWNAME",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E9%98%B2%E8%AD%B7%E5%9E%8B%E6%87%89%E5%8B%A4%E8%A3%9D%E5%82%99%E6%B3%A8%E6%84%8F%E8%A6%81%E9%BB%9E&CurrentType=LAWNAME",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:24.369180+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 10246,
+      "sha256": "6d3db834da8fba43dcbdac2caed93ece18fa3b691f881393b7123daa50c6c92f",
+      "rawPath": "/tmp/police-follow89-resume-equipment-protect-LAWNAME",
+      "textPath": "/tmp/police-follow89-resume-equipment-protect-LAWNAME.txt",
+      "group": "root-equipment"
+    },
+    {
+      "key": "gunno",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&ReferenceNumber=1050005258&CurrentType=LAWNAME",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:26.864287+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 9875,
+      "sha256": "91b00f81cb30a834eb76a95a8488c5d0a15ae93c937e80f72622ee178490b560",
+      "rawPath": "/tmp/police-follow89-resume-equipment-gunno",
+      "textPath": "/tmp/police-follow89-resume-equipment-gunno.txt",
+      "group": "root-equipment"
+    },
+    {
+      "key": "protect-LAWDATA",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E9%98%B2%E8%AD%B7%E5%9E%8B%E6%87%89%E5%8B%A4%E8%A3%9D%E5%82%99%E6%B3%A8%E6%84%8F%E8%A6%81%E9%BB%9E&CurrentType=LAWDATA",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:26.746292+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 10246,
+      "sha256": "6cd3e76d20f72c59c40119abbee04e2a91ad84f07f347d8fe038c444a55ca83d",
+      "rawPath": "/tmp/police-follow89-resume-equipment-protect-LAWDATA",
+      "textPath": "/tmp/police-follow89-resume-equipment-protect-LAWDATA.txt",
+      "group": "root-equipment"
+    },
+    {
+      "key": "protectno",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&ReferenceNumber=1050164333&CurrentType=LAWNAME",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:42:27.758550+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 9875,
+      "sha256": "9e633186274388b921d4643f651ca67f5fad05b88e424be65b5150a77838d88c",
+      "rawPath": "/tmp/police-follow89-resume-equipment-protectno",
+      "textPath": "/tmp/police-follow89-resume-equipment-protectno.txt",
+      "group": "root-equipment"
+    },
+    {
+      "key": "control",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&CurrentType=LAWNAME&Keywords=%E8%AD%A6%E5%AF%9F%E8%81%B7%E6%AC%8A%E8%A1%8C%E4%BD%BF%E6%B3%95",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:19.921870+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 12915,
+      "sha256": "2ef2331aa505f85be26a275d767079794c229fee8a320db2c35792c92ca5697a",
+      "rawPath": "/tmp/police-follow89-resume-root-query-control",
+      "textPath": "/tmp/police-follow89-resume-root-query-control.txt",
+      "group": "root-root-query"
+    },
+    {
+      "key": "visit",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&CurrentType=LAWNAME&Keywords=%E6%B2%BB%E5%AE%89%E9%A1%A7%E6%85%AE%E4%BA%BA%E5%8F%A3%E6%9F%A5%E8%A8%AA",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:21.774898+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 12713,
+      "sha256": "722a902c928865d1e393115480bc97329d73adcf60ecd123b6b75245f30e8e7e",
+      "rawPath": "/tmp/police-follow89-resume-root-query-visit",
+      "textPath": "/tmp/police-follow89-resume-root-query-visit.txt",
+      "group": "root-root-query"
+    },
+    {
+      "key": "district",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&CurrentType=LAWNAME&Keywords=%E8%AD%A6%E5%AF%9F%E5%8B%A4%E5%8B%99%E5%8D%80%E8%A8%AA%E6%9F%A5%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:23.016661+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 10280,
+      "sha256": "71fbfa11b2a7fa499ad10ddce0dce917afe7d2263975fbfb6f54f3b342d3bee1",
+      "rawPath": "/tmp/police-follow89-resume-root-query-district",
+      "textPath": "/tmp/police-follow89-resume-root-query-district.txt",
+      "group": "root-root-query"
+    },
+    {
+      "key": "gun",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?CategoryID=13%2C02%2C04%2C06%2C11%2C03%2C08%2C19%2C05%2C16%2C14%2C24%2C09%2C28%2C27&SearchItems=L%2CD&State=O%2CX&OrderBy=DATE_DESC&CurrentType=LAWNAME&Keywords=%E8%AD%A6%E5%AF%9F%E4%BA%BA%E5%93%A1%E4%BD%BF%E7%94%A8%E6%A7%8D%E6%A2%B0%E8%A6%8F%E7%AF%84",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:43:24.034792+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 10271,
+      "sha256": "688a2e8fba6bdf2a1bbb6de953a5c62083a99222ed8ca1728f050ca40ca0b7fb",
+      "rawPath": "/tmp/police-follow89-resume-root-query-gun",
+      "textPath": "/tmp/police-follow89-resume-root-query-gun.txt",
+      "group": "root-root-query"
+    },
+    {
+      "key": "family48",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050071&flno=48",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:44:20.494249+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "9e4d34f153ec4f31710b17a625159816f7683e36d26daca92c63f33a660f20f1",
+      "bytes": 44227,
+      "rawPath": "/tmp/police-follow89-resume-root-law-family48",
+      "textPath": "/tmp/police-follow89-resume-root-law-family48.txt",
+      "group": "root-root-law"
+    },
+    {
+      "key": "district",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080161",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:44:22.970012+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "8484b6b41523104d3ac61d7b1c79a2bd9afd1e7fbf7246d778bec5c076724519",
+      "bytes": 49500,
+      "rawPath": "/tmp/police-follow89-resume-root-law-district",
+      "textPath": "/tmp/police-follow89-resume-root-law-district.txt",
+      "group": "root-root-law"
+    },
+    {
+      "key": "visit",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080147",
+      "method": "GET",
+      "retrievedAt": "2026-12-09T11:44:24.835574+00:00",
+      "response": "200 200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "sha256": "8e60058e7efdbf7260dce721f7323cb05a88d5fd5bd15f66a560b9ba4ca96ff0",
+      "bytes": 49274,
+      "rawPath": "/tmp/police-follow89-resume-root-law-visit",
+      "textPath": "/tmp/police-follow89-resume-root-law-visit.txt",
+      "group": "root-root-law"
+    }
+  ],
+  "artifactChecks": {
+    "uniqueNonemptyRawFilesRehashed": 53,
+    "note": "傳輸未連、HTTP503、錯誤頁、無符合結果均不當法源；只採實讀學報與完整裁判中的明示內容。"
+  },
+  "sourceTexts": [
+    "legal-sources/follow89-academic-excerpt.txt",
+    "legal-sources/follow89-legal-excerpt.txt",
+    "legal-sources/follow89-briefing-excerpt.txt",
+    "legal-sources/follow89-root-excerpt.txt"
+  ],
+  "countSemantics": "本批只有17個交接目標定向續查，不稱其餘89題全部新查核；兩題補充均仍待核，既有3題限105版的現行複查保持。",
+  "rawMutationScope": "910選擇、66申論、33卡全部靜態物件不改；追加一筆2題2選項更新。",
+  "reviewDecisionOverrides": [
+    {
+      "targetId": "law113-inner-19",
+      "agentSuggested": "changed",
+      "accepted": "review",
+      "reason": "113及現行完整資格尚缺，明示整題仍待核；官方更正B或C給分及歷史新舊規則說明保留。"
+    }
+  ],
+  "recovery": "legal-resume-follow89-2026-12-09.md",
+  "learningDataWrites": 0
+}
