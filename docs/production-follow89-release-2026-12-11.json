@@ -1,0 +1,193 @@
+{
+  "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+  "liveUrl": "https://police-exam-study.middlelapwing4.chatgpt.site",
+  "sourceCommit": "f31de08295b219c0e8f9893eb2a5fadca09d0a7e",
+  "version": 60,
+  "versionId": "appgprj_6af12822277881919dd2fcce0d109104~appgver_ae25c0311d80819180ed7347be037c78",
+  "deploymentId": "appgdep_6b1941ef14888191b85be76866f7bd5a",
+  "status": "succeeded",
+  "deployedAt": "2026-12-09T11:56:44.082303+00:00",
+  "recordedDateAsiaTaipei": "2026-12-11",
+  "sourceReviewDateAsiaTaipei": "2026-12-09",
+  "deploymentStatusEvidence": {
+    "deploymentId": "appgdep_6b1941ef14888191b85be76866f7bd5a",
+    "versionId": "appgprj_6af12822277881919dd2fcce0d109104~appgver_ae25c0311d80819180ed7347be037c78",
+    "status": "succeeded",
+    "updatedAt": "2026-12-09T11:56:44.082303+00:00",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "evidenceOrigin": "先前工作階段sites.deploy_site_version實際終態回應；本輪沒有重新部署，也沒有將本物件冒稱新工具回應。"
+  },
+  "savedVersionReadback": {
+    "id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_ae25c0311d80819180ed7347be037c78",
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "version_number": 60,
+    "source": {
+      "commit_sha": "f31de08295b219c0e8f9893eb2a5fadca09d0a7e"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_000000009d208206906bdc6d9c65bf2e",
+      "content_hash": "sha256:c5e6ebf3127796404d5a918387bb1dbc9e22a8b792d7b00c1e0e8393a3c426f8",
+      "size_bytes": 23285760,
+      "file_count": 188
+    },
+    "deployment_id": "appgdep_6b1941ef14888191b85be76866f7bd5a"
+  },
+  "archiveStorage": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000009d208206906bdc6d9c65bf2e",
+    "content_hash": "sha256:c5e6ebf3127796404d5a918387bb1dbc9e22a8b792d7b00c1e0e8393a3c426f8",
+    "size_bytes": 23285760,
+    "file_count": 188
+  },
+  "localArchive": {
+    "archive": "/tmp/police-release-f31de08.tar",
+    "sha256": "a858f3a5f37f2294dc34b305396917bd721b14b3e6b7832fbd5a5e7eb6abb7df",
+    "fileCount": 188,
+    "bytes": 23480320,
+    "sourceSha": "f31de08295b219c0e8f9893eb2a5fadca09d0a7e",
+    "databaseBinding": "DB",
+    "eventCompiledIn": [
+      "dist/server/_next/static/route-C5ylCJWn.js"
+    ]
+  },
+  "archiveHashScope": "本機tar與平台存檔分別記錄雜湊，不宣稱封裝位元相同。",
+  "platformReadback": {
+    "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+    "version": 60,
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "access": "public"
+  },
+  "access": "public",
+  "databaseBinding": "DB",
+  "sourceBranchesReadback": {
+    "githubMain": "f31de08295b219c0e8f9893eb2a5fadca09d0a7e",
+    "sitesMain": "f31de08295b219c0e8f9893eb2a5fadca09d0a7e",
+    "sitesPreviousMain": "c3c869d1b77aa84cd1f72a11604f4ea3cdb1a994"
+  },
+  "sourceBranchesReadbackObservedAt": "2026-12-11T06:14:25.897Z",
+  "sourceForcePush": false,
+  "resumption": {
+    "appSourceModified": false,
+    "savedNewVersion": false,
+    "redeployed": false,
+    "completedMissingProductionReadbackAndReceipt": true,
+    "note": "12/9原生部署已成功；12/11由該終態接續版本／來源再讀、正式教材讀回及文件同步，沒有重做或改新法源查核日期。"
+  },
+  "preservedCuratedEvents": 67,
+  "preservedProductionEvents": 70,
+  "newEventIds": [
+    "legal-review-20261209-follow89"
+  ],
+  "newEventPatchCounts": [
+    2
+  ],
+  "reviewedQuestions": 17,
+  "supplementedQuestions": 2,
+  "updatedOptions": 2,
+  "unchangedAfterReview": 15,
+  "newlyVerifiedQuestions": 0,
+  "clearedReviewIds": [],
+  "allStaticObjectsUnchanged": true,
+  "unchangedEssays": 66,
+  "unchangedLaws": 33,
+  "counts": {
+    "questionsVerified": 824,
+    "questionsNotVerified": 86,
+    "essaysNotVerified": 20,
+    "reviewFilter": 89
+  },
+  "countSemantics": "本批只有17個交接目標定向續查，不稱其餘89題全部新查核；兩題補充均仍待核，既有3題限105版的現行複查保持。",
+  "readback": {
+    "checkedAt": "2026-12-11T06:11:24.504651+00:00",
+    "api": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+    "method": "GET",
+    "pages": [
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+        "response": "200 200",
+        "events": 50,
+        "sha256": "1d5ba1a0cbcfd74da6ad2ddb3b463e045da2af1af446accafa640e293460b153"
+      },
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates?cursor=eyJ0aW1lIjoxNzk1MTY2Mzk0Njg1LCJpZCI6ImxlZ2FsLXJldmlldy0yMDI2MTEyMC1wbHVzNTAtYiJ9",
+        "response": "200 200",
+        "events": 21,
+        "sha256": "e4d611166174d6f7e619a67408373ff2730ddf4794e79b1e10bdf8aab7edd167"
+      }
+    ],
+    "eventCount": 71,
+    "curatedCount": 68,
+    "allCuratedEventsMatch": true,
+    "preservedPreviousEvents": 70,
+    "previousEventsUnchanged": true,
+    "newEventIds": [
+      "legal-review-20261209-follow89"
+    ],
+    "newEventPatchCounts": [
+      2
+    ],
+    "publishedQuestions": 2,
+    "publishedActuallyChangedOptions": 2,
+    "transmittedOptionOverrides": 2,
+    "newlySupplementedQuestions": 2,
+    "newlyUpdatedOptions": 2,
+    "scopeNoteOnlyQuestions": 0,
+    "coreQuestionsCleared": 0,
+    "newlyVerifiedBooleanQuestions": 0,
+    "unchangedAfterReview": 15,
+    "removedFromReviewFilter": 0,
+    "hasNextCursor": false,
+    "fullReplay": {
+      "all1009ContentsMatchSource": true,
+      "questions": 910,
+      "essays": 66,
+      "laws": 33,
+      "questionsVerified": 824,
+      "questionsNotVerified": 86,
+      "essaysNotVerified": 20,
+      "reviewFilterQuestions": 89,
+      "perOptionAnalyses": 910,
+      "answerKeyComparisons": 0,
+      "q38CoreReviewCleared": true,
+      "limited105VersionQuestionsStillReview": 3
+    },
+    "learningDataWrites": 0
+  },
+  "invariants": {
+    "allStaticObjectsUnchanged": true,
+    "preservedQuestionOriginals": 910,
+    "preservedEssayOriginals": 66,
+    "preservedLaws": 33,
+    "preservedCuratedEvents": 67,
+    "preservedProductionEvents": 70,
+    "proposedNewEventIds": [
+      "legal-review-20261209-follow89"
+    ],
+    "proposedNewEventPatchCounts": [
+      2
+    ],
+    "proposedPublicationQuestions": 2,
+    "proposedPublicationOptionOverrides": 2,
+    "reviewedQuestions": 17,
+    "newlySupplementedQuestions": 2,
+    "newlyUpdatedOptions": 2,
+    "scopeNoteOnlyQuestions": 0,
+    "coreQuestionsCleared": 0,
+    "clearedReviewIds": [],
+    "newlyVerifiedBooleanQuestions": 0,
+    "unchangedAfterReview": 15,
+    "sourceAndPriorProductionPlusNewEventsConverge": true,
+    "counts": {
+      "questionsVerified": 824,
+      "questionsNotVerified": 86,
+      "essaysNotVerified": 20,
+      "reviewFilter": 89
+    },
+    "learningDataWrites": 0
+  },
+  "evidence": "legal-evidence-2026-12-09-follow89.json",
+  "reviewReport": "choice-review-2026-12-09-follow89.md",
+  "learningRecordsModified": false,
+  "accountAcceptance": "本輪未執行正式帳號保存、跨裝置或還原驗收；匿名教材及歷史讀回不代替帳號驗收。"
+}

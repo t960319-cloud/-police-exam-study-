@@ -15,7 +15,7 @@
 
 [逐題證據](legal-evidence-2026-12-09-follow89.json)、[整合複核](legal-review-2026-12-09-follow89-audit.json)保存61筆請求／存本紀錄、53份非空原件hash重核與採用／排除界線；[學理待遇](legal-sources/follow89-academic-excerpt.txt)、[辯護指認](legal-sources/follow89-legal-excerpt.txt)、[勤教備勤](legal-sources/follow89-briefing-excerpt.txt)、[其餘缺口](legal-sources/follow89-root-excerpt.txt)為實讀摘要。原[99檔交接備份](legal-recovery-follow89-2026-12-09.json)不覆寫，原UTC保持。
 
-法規與歷史批次、30份原卷、16組特殊給分、6項排序、全1009項來源與既有正式歷史加擬發布事件重播、TypeScript及建置通過。正式發布與讀回另記；正式帳號保存、跨裝置及還原未於本輪驗收。
+法規與歷史批次、30份原卷、16組特殊給分、6項排序、全1009項來源與既有正式歷史加擬發布事件重播、TypeScript及建置通過。第60版已於12/9部署，12/11完成[正式讀回與發布證據](production-follow89-release-2026-12-11.json)：71筆事件及全部1009項教材與來源一致；正式帳號保存、跨裝置及還原未於本輪驗收。
 
 ## 17題續查處理
 
