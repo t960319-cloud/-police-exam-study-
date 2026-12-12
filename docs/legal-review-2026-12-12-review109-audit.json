@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-12T12:33:42.055967+00:00",
+  "reviewedChoiceQuestions": 89,
+  "reviewedEssays": 20,
+  "reviewedTotal": 109,
+  "updatedChoiceQuestions": 8,
+  "supplementedChoiceQuestions": 7,
+  "updatedOptions": 18,
+  "updatedEssayModels": 20,
+  "scopeNoteOnlyQuestions": 1,
+  "scopeNoteOnlyIds": [
+    "investigation110_08"
+  ],
+  "newlyVerifiedChoices": 2,
+  "newlyVerifiedEssays": 15,
+  "newlyVerifiedChoiceIds": [
+    "investigation112_20",
+    "scene114-03"
+  ],
+  "newlyVerifiedEssayIds": [
+    "s05",
+    "s09",
+    "s10",
+    "duty110_s02",
+    "duty111_s02",
+    "duty113_s01",
+    "duty114_s01",
+    "law110-inner-e1",
+    "law110-outer-e2",
+    "law115-outer-e2",
+    "scene110-e3",
+    "scene112-e1",
+    "scene112-e3",
+    "scene115-e1",
+    "scene115-e2"
+  ],
+  "clearedReviewIds": [
+    "investigation112_20",
+    "scene114-03"
+  ],
+  "unchangedAfterReview": 81,
+  "counts": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 87,
+    "essaysVerified": 61,
+    "essaysNotVerified": 5,
+    "essayReviewFilter": 5
+  },
+  "allStaticOriginalsAndOfficialCreditPreserved": true,
+  "preservedCuratedEvents": 69,
+  "preservedProductionEvents": 72,
+  "proposedNewEventIds": [
+    "legal-review-20261212-review109"
+  ],
+  "proposedNewEventPatchCounts": [
+    28
+  ],
+  "sourceAndPriorProductionPlusNewEventsConverge": true,
+  "learningDataWrites": 0,
+  "sourceHashesRechecked": 102,
+  "checks": {
+    "curated-and-history": {
+      "passed": true,
+      "sha256": "78171a089145d66bb1f50c2f0bfc8ed8383f584bc3e3aa2f317d8b02fd614aa9"
+    },
+    "papers-grading-priorities": {
+      "passed": true,
+      "sha256": "b2c865939a375b1f8b33ec991db86da20cbdf3234d9f19204e9393eaf14d3111"
+    },
+    "typescript": {
+      "passed": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build": {
+      "passed": true,
+      "sha256": "f7b7eff24e899f5833f8a8dd54d321ebcecd635b57a99e4c2ee869b691954017"
+    }
+  },
+  "validationCompletedAt": "2026-12-12T12:37:44.199227+00:00",
+  "gradeCombinations": 16,
+  "priorityTests": 6,
+  "formalAccountValidation": "未測試正式登入保存、跨裝置與還原"
+}
