@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T12:13:51.877281+00:00",
+  "reviewedChoiceQuestions": 87,
+  "reviewedEssays": 5,
+  "reviewedTotal": 92,
+  "updatedChoiceQuestions": 3,
+  "supplementedChoiceQuestions": 3,
+  "updatedOptions": 3,
+  "updatedEssayModels": 2,
+  "scopeNoteOnlyQuestions": 0,
+  "scopeNoteOnlyIds": [],
+  "newlyVerifiedChoices": 0,
+  "newlyVerifiedEssays": 0,
+  "newlyVerifiedChoiceIds": [],
+  "newlyVerifiedEssayIds": [],
+  "clearedReviewIds": [],
+  "unchangedAfterReview": 87,
+  "counts": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 87,
+    "essaysVerified": 61,
+    "essaysNotVerified": 5,
+    "essayReviewFilter": 5
+  },
+  "allStaticOriginalsAndOfficialCreditPreserved": true,
+  "preservedCuratedEvents": 70,
+  "preservedProductionEvents": 73,
+  "proposedNewEventIds": [
+    "legal-review-20261214-all87-resume"
+  ],
+  "proposedNewEventPatchCounts": [
+    5
+  ],
+  "sourceAndPriorProductionPlusNewEventsConverge": true,
+  "learningDataWrites": 0,
+  "sourceSupplementIds": [
+    "duty113_07",
+    "investigation110_05",
+    "law113-outer-e1"
+  ],
+  "necessaryCorrectionIds": [
+    "investigation110_40",
+    "scene113-e3"
+  ],
+  "sourceFilesRehashed": 114,
+  "citationProof": {
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090",
+    "retrievedAt": "2026-12-14T12:12:14.698303+00:00",
+    "timestampSource": "原始回應寫入完成的檔案mtime（UTC）",
+    "status": 200,
+    "bytes": 57446,
+    "sha256": "95d0b88ef983a6924c6da675e7f149d9520575a547090bca17b01e0850afaddd",
+    "rawPath": "/tmp/police-all87-resume-a3-current.html",
+    "textPath": "/tmp/police-all87-resume-a3-current.html.txt",
+    "article": 10,
+    "paragraph": 2,
+    "excerpt": "前項各款之勘察、蒐證，應儘量使事故當事人及證人在場說明，並以現場圖或現場草圖及攝影作成紀錄，詳實製作道路交通事故調查紀錄等資料，對事故當事人及證人陳述作成紀錄或筆錄。現場圖或現場草圖得採用攝影或錄影等科學儀器製作。",
+    "article8Scope": "警察／憲兵處理機關分工",
+    "verifiedAgainstHtmlParagraphs": true,
+    "sameScientificDiagramClauseAsStoredDecember11": true
+  },
+  "checks": {
+    "curated-and-history": {
+      "passed": true,
+      "sha256": "0b3a5536883864a6655a61f8e930ec795ff90e8d201e9405229fd860fd536c51"
+    },
+    "papers-grading-priorities": {
+      "passed": true,
+      "sha256": "c4bbe649b954998853909e1e14751a406c5700da68be26292ce9e74b3c662bce"
+    },
+    "typescript": {
+      "passed": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build": {
+      "passed": true,
+      "sha256": "05bd949c7b49831d6af0344f62f0ca8e255cd271e13bdc49e87d089d77d70db0"
+    }
+  },
+  "validationCompletedAt": "2026-12-14T12:17:00.791940+00:00",
+  "officialScoringCombinations": 16,
+  "priorityTests": 6
+}
