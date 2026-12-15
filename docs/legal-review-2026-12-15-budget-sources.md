@@ -29,3 +29,5 @@
 [原件摘錄](legal-sources/budget-sources-2026-12-15-excerpt.txt)、[查證證據及取文路徑](legal-evidence-2026-12-15-budget-sources.json)、[原題與重播驗收](legal-review-2026-12-15-budget-sources-audit.json)。預發布71筆整理、74筆正式歷史與全1009項重播相符，個人學習資料寫入0。正式帳號保存、跨裝置與還原本輪未測。適用檢查、Git推送、正式發布及讀回另記。
 
 適用檢查及正式建置已於12/16通過；正式74筆事件重新讀回一致，發布讀回另記。
+
+第64版已發布，來源9f02b7a；75筆正式事件、72筆整理、前74筆歷史及全1009項來源重播相符。[發布證據](production-budget-sources-release-2026-12-16.json)。另補存[手部GSR與員警用槍供樣數量取文路徑](legal-research-2026-12-16-gsr-paths.json)，兩題無可採新原件、原樣保留。

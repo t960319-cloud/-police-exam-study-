@@ -1,0 +1,658 @@
+{
+  "completedAt": "2026-12-15T22:55:35.697910+00:00",
+  "researchDates": [
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "timezone": "Asia/Taipei",
+  "scope": "恢復重啟前六都鑑識公開導覽的已保存路徑；根代理重核檔案及實讀桃園化學、空氣槍兩份附件。不是六都全站內容的完整不存在證明，也不是87題全新驗收。",
+  "selectedTargets": [
+    "investigation115_41",
+    "investigation115_08"
+  ],
+  "reviewInventory": [
+    {
+      "targetId": "investigation115_41",
+      "title": "手部槍擊殘跡時效",
+      "stem": "關於槍擊殘跡證物之處理，採取手部槍擊殘跡，依據刑事鑑識手冊規定，宜於案發後幾小時內儘速採 集未經清洗、擦拭及救護之手部殘跡？",
+      "beforeVerified": false,
+      "afterVerified": false,
+      "beforeCheckedAt": "2026-12-08",
+      "afterCheckedAt": "2026-12-08",
+      "result": "unchanged-no-adoptable-current-source",
+      "updatedOptions": [],
+      "remainingGap": "114修訂後或115適用的手部殘跡8小時、未清洗／擦拭／救護條點或官方直接承接。"
+    },
+    {
+      "targetId": "investigation115_08",
+      "title": "員警用槍比對子彈",
+      "stem": "在現場子彈、彈頭（殼）證物之處理上，依據刑事鑑識手冊規定，員警使用槍枝之比對案件，每 1 槍 枝應提供與現場使用之同類型子彈幾顆以上，供試射比對？",
+      "beforeVerified": false,
+      "afterVerified": false,
+      "beforeCheckedAt": "2026-11-24",
+      "afterCheckedAt": "2026-11-24",
+      "result": "unchanged-no-adoptable-current-source",
+      "updatedOptions": [],
+      "remainingGap": "115適用的員警使用槍枝比對、每槍提供現場同類型子彈至少5顆之直接條點。"
+    }
+  ],
+  "items": [],
+  "newlyVerifiedQuestions": 0,
+  "changedOptions": 0,
+  "retrievals": [
+    {
+      "name": "taoyuan-units",
+      "url": "https://www.typd.gov.tw/index.php?catid=19&id=4",
+      "finalUrl": "https://www.typd.gov.tw/index.php?catid=19&id=5",
+      "retrievedAt": "2026-12-15T08:45:58.748287+00:00",
+      "status": 200,
+      "sha256": "29afea6b10524b3b64465635ffc3f983da5d2c7c8105f02f0f22253b8f42a43d",
+      "bytes": 42456,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taoyuan-units"
+    },
+    {
+      "name": "kaohsiung-duty-retry",
+      "url": "https://kcpd.kcg.gov.tw/Content_List.aspx?n=D39E5F35C244AAE6",
+      "finalUrl": "https://kcpd.kcg.gov.tw/Content_List.aspx?n=D39E5F35C244AAE6",
+      "retrievedAt": "2026-12-15T08:45:58.749061+00:00",
+      "status": 200,
+      "sha256": "792fd6022bf79e3c39fbf1a954d5376e0577b2b27bc887b304d8643222a7ab80",
+      "bytes": 168674,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-kaohsiung-duty-retry"
+    },
+    {
+      "name": "kaohsiung-org",
+      "url": "https://kcpd.kcg.gov.tw/cp.aspx?n=B7B085A0219F92FC",
+      "finalUrl": "https://kcpd.kcg.gov.tw/cp.aspx?n=B7B085A0219F92FC",
+      "retrievedAt": "2026-12-15T08:45:58.749543+00:00",
+      "status": 200,
+      "sha256": "41b27ebc3eaab832d17d1517addcf664fd864db6d901117ffaa669c80e071bf3",
+      "bytes": 182953,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-kaohsiung-org"
+    },
+    {
+      "name": "kaohsiung-current-home",
+      "url": "https://kcpd.kcg.gov.tw/",
+      "finalUrl": "https://kcpd.kcg.gov.tw/",
+      "retrievedAt": "2026-12-15T08:42:50.978261+00:00",
+      "status": 200,
+      "sha256": "4ce94b6e6047ed8a1da3fe60b8aa2601301a2bae577e52a54f6370e57c95e6de",
+      "bytes": 249646,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-kaohsiung-current-home"
+    },
+    {
+      "name": "taoyuan-home",
+      "url": "https://www.typd.gov.tw/",
+      "finalUrl": "https://www.typd.gov.tw/",
+      "retrievedAt": "2026-12-15T08:42:50.982143+00:00",
+      "status": 200,
+      "sha256": "f25b343176f72e241f9b1165b153a97a6f20781b507c7d06a44110afdae1d9bf",
+      "bytes": 64325,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taoyuan-home"
+    },
+    {
+      "name": "tainan-home",
+      "url": "https://www.tnpd.gov.tw/",
+      "finalUrl": "https://www.tnpd.gov.tw/",
+      "retrievedAt": "2026-12-15T08:42:50.983056+00:00",
+      "status": 200,
+      "sha256": "febc726e3931d2a596dc6763cf29dc29a43be5f18671e71fd2fcfec1bc86ae9b",
+      "bytes": 82044,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-tainan-home"
+    },
+    {
+      "name": "taipei-home",
+      "url": "https://police.gov.taipei/",
+      "finalUrl": "https://police.gov.taipei/",
+      "retrievedAt": "2026-12-15T08:40:22.802922+00:00",
+      "status": 200,
+      "sha256": "e3d8d9da24e2fb8d0de2c63bff6e533043a8e3a64ac8e849bd05d9c8b7f354e4",
+      "bytes": 153422,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-taipei-home"
+    },
+    {
+      "name": "ntpc-home",
+      "url": "https://www.police.ntpc.gov.tw/",
+      "finalUrl": "https://www.police.ntpc.gov.tw/mp-1.html",
+      "retrievedAt": "2026-12-15T08:40:22.804128+00:00",
+      "status": 200,
+      "sha256": "83e158850f1bda123b146ef1d35e62976da65217c4893ce13e16fe506e1b745a",
+      "bytes": 117493,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-ntpc-home"
+    },
+    {
+      "name": "taichung-home",
+      "url": "https://www.police.taichung.gov.tw/",
+      "finalUrl": "https://www.police.taichung.gov.tw/ch/index.jsp",
+      "retrievedAt": "2026-12-15T08:40:22.805040+00:00",
+      "status": 200,
+      "sha256": "f5464ae7a89d6a491fdd472a4a27f68819c08c19f3ffc37bd3fbf351d14f864e",
+      "bytes": 112695,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taichung-home"
+    },
+    {
+      "name": "kaohsiung-home",
+      "url": "https://www.kmph.gov.tw/",
+      "retrievedAt": "2026-12-15T08:40:22.805821+00:00",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "name": "taipei-forensic-center",
+      "url": "https://police.gov.taipei/ct.asp?xItem=5962836&ctNode=77524&mp=108001",
+      "finalUrl": "https://police.gov.taipei/News_Content.aspx?n=58D00B860EA51D3F&sms=48C34EF4104F3781&s=4857285CDA4F0771",
+      "retrievedAt": "2026-12-15T08:42:15.771041+00:00",
+      "status": 200,
+      "sha256": "e2680b1217dd9835d68db537cbbc366ed57b17a76b9a03389048149d4e067499",
+      "bytes": 113174,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-taipei-forensic-center"
+    },
+    {
+      "name": "ntpc-cid",
+      "url": "https://www.police.ntpc.gov.tw/cp-3332-6433-1.html",
+      "finalUrl": "https://www.police.ntpc.gov.tw/cp-3332-6433-1.html",
+      "retrievedAt": "2026-12-15T08:42:15.771747+00:00",
+      "status": 200,
+      "sha256": "6ed8ed7d9f515df29322636a73785df34e356a605257fafaa92baa8ff37fd576",
+      "bytes": 30761,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-ntpc-cid"
+    },
+    {
+      "name": "ntpc-county-links",
+      "url": "https://www.police.ntpc.gov.tw/lp-3383-1-xCat-02.html",
+      "finalUrl": "https://www.police.ntpc.gov.tw/lp-3383-1-xCat-02.html",
+      "retrievedAt": "2026-12-15T08:42:15.772279+00:00",
+      "status": 200,
+      "sha256": "e027226277d997a3451e564572b3b86ca8bcf23dc9a944c75df4ae445d4878be",
+      "bytes": 35500,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-ntpc-county-links"
+    },
+    {
+      "name": "taoyuan-forensic",
+      "url": "https://www.typd.gov.tw/index.php?catid=19&id=22",
+      "finalUrl": "https://www.typd.gov.tw/index.php?catid=19&id=22",
+      "retrievedAt": "2026-12-15T08:46:21.221788+00:00",
+      "status": 200,
+      "sha256": "fd6a99304ac5aedb362eb0a718d16289eb55bc8d00fa6579776ccfa94e44624b",
+      "bytes": 48813,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taoyuan-forensic"
+    },
+    {
+      "name": "kaohsiung-forensic",
+      "url": "https://kcpd.kcg.gov.tw/cp.aspx?n=37211D7493EB2733",
+      "finalUrl": "https://kcpd.kcg.gov.tw/cp.aspx?n=37211D7493EB2733",
+      "retrievedAt": "2026-12-15T08:46:21.223496+00:00",
+      "status": 200,
+      "sha256": "9bf053dd4ba74808e2112c1b1660edf4ffc1f6f37caac7685c4c6332f08c3667",
+      "bytes": 163209,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-kaohsiung-forensic"
+    },
+    {
+      "name": "taoyuan-chemical-pdf",
+      "url": "https://www.typd.gov.tw/uploads/files/introduction/%E5%8C%96%E5%AD%B8%E9%91%91%E5%AE%9A%E6%96%B9%E6%B3%95.pdf",
+      "finalUrl": "https://www.typd.gov.tw/uploads/files/introduction/%E5%8C%96%E5%AD%B8%E9%91%91%E5%AE%9A%E6%96%B9%E6%B3%95.pdf",
+      "retrievedAt": "2026-12-15T22:49:47.638577+00:00",
+      "status": 200,
+      "sha256": "49a2a1e4e28b0eb0f848f4166acefca5daac0b094027c86068b6444e41a8671e",
+      "bytes": 101525,
+      "contentType": "application/pdf",
+      "path": "/tmp/police-next87-gsr-taoyuan-chemical-pdf"
+    },
+    {
+      "name": "taoyuan-airgun-pdf",
+      "url": "https://www.typd.gov.tw/uploads/files/introduction/%E7%A9%BA%E6%B0%A3%E6%A7%8D%E9%91%91%E5%AE%9A%E6%96%B9%E6%B3%95.pdf",
+      "finalUrl": "https://www.typd.gov.tw/uploads/files/introduction/%E7%A9%BA%E6%B0%A3%E6%A7%8D%E9%91%91%E5%AE%9A%E6%96%B9%E6%B3%95.pdf",
+      "retrievedAt": "2026-12-15T22:49:47.639417+00:00",
+      "status": 200,
+      "sha256": "48e49ed4341bd354d019df2267b7576b6a51a4e40bdcec70a928be5095e42109",
+      "bytes": 92470,
+      "contentType": "application/pdf",
+      "path": "/tmp/police-next87-gsr-taoyuan-airgun-pdf"
+    },
+    {
+      "name": "taipei-map",
+      "url": "https://police.gov.taipei/SiteMap.aspx",
+      "finalUrl": "https://police.gov.taipei/SiteMap.aspx",
+      "retrievedAt": "2026-12-15T08:40:54.032294+00:00",
+      "status": 200,
+      "sha256": "bb23f15bb3091322b704cd573e44337586968d707721ba5e74c76f90c142cdcc",
+      "bytes": 159596,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-taipei-map"
+    },
+    {
+      "name": "ntpc-map",
+      "url": "https://www.police.ntpc.gov.tw/sitemap-1.html",
+      "finalUrl": "https://www.police.ntpc.gov.tw/sitemap-1.html",
+      "retrievedAt": "2026-12-15T08:40:54.033445+00:00",
+      "status": 200,
+      "sha256": "49c3e95f36d7c10bc88ef828cb1b8b4a16901f9a018caa84cd21c04685fa3c4a",
+      "bytes": 40553,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-ntpc-map"
+    },
+    {
+      "name": "taichung-map",
+      "url": "https://www.police.taichung.gov.tw/ch/home.jsp?id=82&parentpath=0,9&mcustomize=sitemap.jsp",
+      "finalUrl": "https://www.police.taichung.gov.tw/ch/home.jsp?id=82&parentpath=0,9&mcustomize=sitemap.jsp",
+      "retrievedAt": "2026-12-15T08:40:54.034713+00:00",
+      "status": 200,
+      "sha256": "686895144903f6ba8382fb3936ca53aeacdcbf73de421728750f4c64a48fa987",
+      "bytes": 107291,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taichung-map"
+    },
+    {
+      "name": "ntpc-gsr-search",
+      "url": "https://www.police.ntpc.gov.tw/sp-GS-1.html?Query=%E6%A7%8D%E6%93%8A%E6%AE%98%E8%B7%A1",
+      "finalUrl": "https://www.police.ntpc.gov.tw/sp-GS-1.html?Query=%E6%A7%8D%E6%93%8A%E6%AE%98%E8%B7%A1",
+      "retrievedAt": "2026-12-15T08:40:54.035726+00:00",
+      "status": 200,
+      "sha256": "f310d3d0759656745382e0fc67bcc94d57e4c5c40ea97c482f876112678ea60a",
+      "bytes": 43026,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-ntpc-gsr-search"
+    },
+    {
+      "name": "taoyuan-info",
+      "url": "https://www.typd.gov.tw/index.php?catid=20",
+      "finalUrl": "https://www.typd.gov.tw/index.php?catid=20",
+      "retrievedAt": "2026-12-15T08:44:07.035913+00:00",
+      "status": 200,
+      "sha256": "6af44489b362bfc2973add3c1eef6bf6edeee859f0bd04fc044bf1449917a8d6",
+      "bytes": 51045,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taoyuan-info"
+    },
+    {
+      "name": "tainan-info",
+      "url": "https://www.tnpd.gov.tw/News/429f4276-b1d5-50f2-d997-99cead1afe75/18",
+      "finalUrl": "https://www.tnpd.gov.tw/News/429f4276-b1d5-50f2-d997-99cead1afe75/18",
+      "retrievedAt": "2026-12-15T08:44:07.036827+00:00",
+      "status": 200,
+      "sha256": "ecc4a4573a6db6486f1ce8fd4482c0e6e2b23cd68964dd49947d80a47a825d63",
+      "bytes": 47399,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-tainan-info"
+    },
+    {
+      "name": "taipei-other",
+      "url": "https://police.gov.taipei/News.aspx?n=7D9F800D8956F6B7&sms=3F45899A7FF12609",
+      "finalUrl": "https://police.gov.taipei/News.aspx?n=7D9F800D8956F6B7&sms=3F45899A7FF12609",
+      "retrievedAt": "2026-12-15T08:44:07.037287+00:00",
+      "status": 200,
+      "sha256": "d8950a04119099882b26a13a7bcf1c24ae4e755ffb03afb52e3912b548cb84fa",
+      "bytes": 110979,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-taipei-other"
+    },
+    {
+      "name": "kaohsiung-info",
+      "url": "https://kcpd.kcg.gov.tw/cp.aspx?n=08710C09F4398056",
+      "finalUrl": "https://kcpd.kcg.gov.tw/cp.aspx?n=08710C09F4398056",
+      "retrievedAt": "2026-12-15T08:44:07.037758+00:00",
+      "status": 200,
+      "sha256": "e6ae67b52f572b4a03e31ee5e599b8081f32d1ddb78982c24eb202a7683a1327",
+      "bytes": 194994,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-kaohsiung-info"
+    },
+    {
+      "name": "kaohsiung-duty",
+      "url": "https://kcpd.kcg.gov.tw/Content_List.aspx?n=D39E5F35C244AAE6",
+      "retrievedAt": "2026-12-15T08:43:25.415086+00:00",
+      "error": "The read operation timed out"
+    },
+    {
+      "name": "kaohsiung-map",
+      "url": "https://kcpd.kcg.gov.tw/sitemap.aspx?n=2B3F8F4ED4A4D2CD",
+      "retrievedAt": "2026-12-15T08:43:25.415850+00:00",
+      "error": "The read operation timed out"
+    },
+    {
+      "name": "taoyuan-cid",
+      "url": "https://www.typd.gov.tw/cic/",
+      "finalUrl": "https://www.typd.gov.tw/cic/",
+      "retrievedAt": "2026-12-15T08:43:25.416263+00:00",
+      "status": 200,
+      "sha256": "d0fb5c87f295d9d2fec6acf5351d2ac65230037c1b6d694ca22bd251a83f32c3",
+      "bytes": 39249,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taoyuan-cid"
+    },
+    {
+      "name": "taoyuan-map",
+      "url": "https://www.typd.gov.tw/sitemap.php",
+      "finalUrl": "https://www.typd.gov.tw/sitemap.php",
+      "retrievedAt": "2026-12-15T08:43:25.416601+00:00",
+      "status": 200,
+      "sha256": "dadaf7e3f8b067ee2a91ee38f663edf746d4b2fbd452cad95fe6b167941ae775",
+      "bytes": 43927,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taoyuan-map"
+    },
+    {
+      "name": "tainan-cid",
+      "url": "https://www.tnpd.gov.tw/cic",
+      "finalUrl": "https://www.tnpd.gov.tw/cic",
+      "retrievedAt": "2026-12-15T08:43:27.440191+00:00",
+      "status": 200,
+      "sha256": "4f3072ebdb6e75ca838f4e72e9d9232ac6118ae51b4f3b3eb0ca7d5c5f3fd991",
+      "bytes": 51060,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-tainan-cid"
+    },
+    {
+      "name": "tainan-duty",
+      "url": "https://www.tnpd.gov.tw/Article/638839fb-1bb4-08ef-b2df-acd09d5722f7",
+      "finalUrl": "https://www.tnpd.gov.tw/Article/638839fb-1bb4-08ef-b2df-acd09d5722f7",
+      "retrievedAt": "2026-12-15T08:43:27.974567+00:00",
+      "status": 200,
+      "sha256": "e1d0c92a99df99d6e75c4a5aaa5d1de1b5d3903fcac47f06e5efded12035c29e",
+      "bytes": 47124,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-tainan-duty"
+    },
+    {
+      "name": "taipei-other-query",
+      "url": "https://police.gov.taipei/News.aspx?n=7D9F800D8956F6B7&sms=3F45899A7FF12609&Create=1",
+      "method": "POST",
+      "initialUrl": "https://police.gov.taipei/News.aspx?n=7D9F800D8956F6B7&sms=3F45899A7FF12609",
+      "query": {
+        "jNewsModule_field_3": "槍擊"
+      },
+      "finalUrl": "https://police.gov.taipei/News.aspx?n=7D9F800D8956F6B7&sms=3F45899A7FF12609&_Query=1ed1e811-14b6-432a-8b75-dcea4da1ab58",
+      "retrievedAt": "2026-12-15T08:45:18.269484+00:00",
+      "status": 200,
+      "sha256": "04441068aa7139dfe59308846c50b08ca7da4d731ff263072f175ffd587d6648",
+      "bytes": 105598,
+      "path": "/tmp/police-next87-gsr-taipei-other-query"
+    },
+    {
+      "name": "taipei-research-query",
+      "url": "https://police.gov.taipei/News.aspx?n=48A07D51CF8B1AE4&sms=82059897F67EB8B9&Create=1",
+      "method": "POST",
+      "initialUrl": "https://police.gov.taipei/News.aspx?n=48A07D51CF8B1AE4&sms=82059897F67EB8B9",
+      "query": {
+        "jNewsModule_field_3": "槍擊"
+      },
+      "finalUrl": "https://police.gov.taipei/News.aspx?n=48A07D51CF8B1AE4&sms=82059897F67EB8B9&_Query=e0812ae8-d9f6-4057-9c9e-2a26962dc06e",
+      "retrievedAt": "2026-12-15T08:45:22.555297+00:00",
+      "status": 200,
+      "sha256": "96177a1488606bcd3fd7c8fb184d14dc76421971d18339e065b4407c255f625e",
+      "bytes": 106671,
+      "path": "/tmp/police-next87-gsr-taipei-research-query"
+    },
+    {
+      "name": "taipei-org",
+      "url": "https://police.gov.taipei/cp.aspx?n=F287EA8E2090B747",
+      "finalUrl": "https://police.gov.taipei/cp.aspx?n=F287EA8E2090B747",
+      "retrievedAt": "2026-12-15T08:41:36.077090+00:00",
+      "status": 200,
+      "sha256": "1a700932f9d1530f99985445885da55cfde0ea91070a5a9a95883d3191554095",
+      "bytes": 119648,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-taipei-org"
+    },
+    {
+      "name": "ntpc-units",
+      "url": "https://www.police.ntpc.gov.tw/lp-3332-1.html",
+      "finalUrl": "https://www.police.ntpc.gov.tw/lp-3332-1.html",
+      "retrievedAt": "2026-12-15T08:41:36.078055+00:00",
+      "status": 200,
+      "sha256": "aa7cd5d6e90d46ee465841e1cf2f8a9404253071ce1e9f20fb3c273b390676a3",
+      "bytes": 44115,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-ntpc-units"
+    },
+    {
+      "name": "ntpc-police-links",
+      "url": "https://www.police.ntpc.gov.tw/lp-3383-1.html",
+      "finalUrl": "https://www.police.ntpc.gov.tw/lp-3383-1.html",
+      "retrievedAt": "2026-12-15T08:41:36.078660+00:00",
+      "status": 200,
+      "sha256": "05224e1ae745e7ee1e8ff91a93b0e3a6a0a60ab53fe02e56dbe012bf6ed1dcd6",
+      "bytes": 35512,
+      "contentType": "text/html; charset=utf-8",
+      "path": "/tmp/police-next87-gsr-ntpc-police-links"
+    },
+    {
+      "name": "taichung-org",
+      "url": "https://www.police.taichung.gov.tw/ch/home.jsp?id=24&parentpath=0,2,18",
+      "finalUrl": "https://www.police.taichung.gov.tw/ch/home.jsp?id=24&parentpath=0,2,18",
+      "retrievedAt": "2026-12-15T08:41:36.079534+00:00",
+      "status": 200,
+      "sha256": "1b21eb0b351ffae859f5713f413cb58b063f9c97fe6fa343591612828bb784e6",
+      "bytes": 79644,
+      "contentType": "text/html; charset=UTF-8",
+      "path": "/tmp/police-next87-gsr-taichung-org"
+    }
+  ],
+  "researchFilesRehashed": 34,
+  "artifactChecks": [
+    {
+      "path": "/tmp/police-next87-gsr-taoyuan-units",
+      "bytes": 42456,
+      "sha256": "29afea6b10524b3b64465635ffc3f983da5d2c7c8105f02f0f22253b8f42a43d"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-kaohsiung-duty-retry",
+      "bytes": 168674,
+      "sha256": "792fd6022bf79e3c39fbf1a954d5376e0577b2b27bc887b304d8643222a7ab80"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-kaohsiung-org",
+      "bytes": 182953,
+      "sha256": "41b27ebc3eaab832d17d1517addcf664fd864db6d901117ffaa669c80e071bf3"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-kaohsiung-current-home",
+      "bytes": 249646,
+      "sha256": "4ce94b6e6047ed8a1da3fe60b8aa2601301a2bae577e52a54f6370e57c95e6de"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taoyuan-home",
+      "bytes": 64325,
+      "sha256": "f25b343176f72e241f9b1165b153a97a6f20781b507c7d06a44110afdae1d9bf"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-tainan-home",
+      "bytes": 82044,
+      "sha256": "febc726e3931d2a596dc6763cf29dc29a43be5f18671e71fd2fcfec1bc86ae9b"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taipei-home",
+      "bytes": 153422,
+      "sha256": "e3d8d9da24e2fb8d0de2c63bff6e533043a8e3a64ac8e849bd05d9c8b7f354e4"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-ntpc-home",
+      "bytes": 117493,
+      "sha256": "83e158850f1bda123b146ef1d35e62976da65217c4893ce13e16fe506e1b745a"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taichung-home",
+      "bytes": 112695,
+      "sha256": "f5464ae7a89d6a491fdd472a4a27f68819c08c19f3ffc37bd3fbf351d14f864e"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taipei-forensic-center",
+      "bytes": 113174,
+      "sha256": "e2680b1217dd9835d68db537cbbc366ed57b17a76b9a03389048149d4e067499"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-ntpc-cid",
+      "bytes": 30761,
+      "sha256": "6ed8ed7d9f515df29322636a73785df34e356a605257fafaa92baa8ff37fd576"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-ntpc-county-links",
+      "bytes": 35500,
+      "sha256": "e027226277d997a3451e564572b3b86ca8bcf23dc9a944c75df4ae445d4878be"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taoyuan-forensic",
+      "bytes": 48813,
+      "sha256": "fd6a99304ac5aedb362eb0a718d16289eb55bc8d00fa6579776ccfa94e44624b"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-kaohsiung-forensic",
+      "bytes": 163209,
+      "sha256": "9bf053dd4ba74808e2112c1b1660edf4ffc1f6f37caac7685c4c6332f08c3667"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taoyuan-chemical-pdf",
+      "bytes": 101525,
+      "sha256": "49a2a1e4e28b0eb0f848f4166acefca5daac0b094027c86068b6444e41a8671e"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taoyuan-airgun-pdf",
+      "bytes": 92470,
+      "sha256": "48e49ed4341bd354d019df2267b7576b6a51a4e40bdcec70a928be5095e42109"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taipei-map",
+      "bytes": 159596,
+      "sha256": "bb23f15bb3091322b704cd573e44337586968d707721ba5e74c76f90c142cdcc"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-ntpc-map",
+      "bytes": 40553,
+      "sha256": "49c3e95f36d7c10bc88ef828cb1b8b4a16901f9a018caa84cd21c04685fa3c4a"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taichung-map",
+      "bytes": 107291,
+      "sha256": "686895144903f6ba8382fb3936ca53aeacdcbf73de421728750f4c64a48fa987"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-ntpc-gsr-search",
+      "bytes": 43026,
+      "sha256": "f310d3d0759656745382e0fc67bcc94d57e4c5c40ea97c482f876112678ea60a"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taoyuan-info",
+      "bytes": 51045,
+      "sha256": "6af44489b362bfc2973add3c1eef6bf6edeee859f0bd04fc044bf1449917a8d6"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-tainan-info",
+      "bytes": 47399,
+      "sha256": "ecc4a4573a6db6486f1ce8fd4482c0e6e2b23cd68964dd49947d80a47a825d63"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taipei-other",
+      "bytes": 110979,
+      "sha256": "d8950a04119099882b26a13a7bcf1c24ae4e755ffb03afb52e3912b548cb84fa"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-kaohsiung-info",
+      "bytes": 194994,
+      "sha256": "e6ae67b52f572b4a03e31ee5e599b8081f32d1ddb78982c24eb202a7683a1327"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taoyuan-cid",
+      "bytes": 39249,
+      "sha256": "d0fb5c87f295d9d2fec6acf5351d2ac65230037c1b6d694ca22bd251a83f32c3"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taoyuan-map",
+      "bytes": 43927,
+      "sha256": "dadaf7e3f8b067ee2a91ee38f663edf746d4b2fbd452cad95fe6b167941ae775"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-tainan-cid",
+      "bytes": 51060,
+      "sha256": "4f3072ebdb6e75ca838f4e72e9d9232ac6118ae51b4f3b3eb0ca7d5c5f3fd991"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-tainan-duty",
+      "bytes": 47124,
+      "sha256": "e1d0c92a99df99d6e75c4a5aaa5d1de1b5d3903fcac47f06e5efded12035c29e"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taipei-other-query",
+      "bytes": 105598,
+      "sha256": "04441068aa7139dfe59308846c50b08ca7da4d731ff263072f175ffd587d6648"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taipei-research-query",
+      "bytes": 106671,
+      "sha256": "96177a1488606bcd3fd7c8fb184d14dc76421971d18339e065b4407c255f625e"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taipei-org",
+      "bytes": 119648,
+      "sha256": "1a700932f9d1530f99985445885da55cfde0ea91070a5a9a95883d3191554095"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-ntpc-units",
+      "bytes": 44115,
+      "sha256": "aa7cd5d6e90d46ee465841e1cf2f8a9404253071ce1e9f20fb3c273b390676a3"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-ntpc-police-links",
+      "bytes": 35512,
+      "sha256": "05224e1ae745e7ee1e8ff91a93b0e3a6a0a60ab53fe02e56dbe012bf6ed1dcd6"
+    },
+    {
+      "path": "/tmp/police-next87-gsr-taichung-org",
+      "bytes": 79644,
+      "sha256": "1b21eb0b351ffae859f5713f413cb58b063f9c97fe6fa343591612828bb784e6"
+    }
+  ],
+  "newlyReadPdfs": [
+    {
+      "name": "taoyuan-chemical-pdf",
+      "url": "https://www.typd.gov.tw/uploads/files/introduction/%E5%8C%96%E5%AD%B8%E9%91%91%E5%AE%9A%E6%96%B9%E6%B3%95.pdf",
+      "finalUrl": "https://www.typd.gov.tw/uploads/files/introduction/%E5%8C%96%E5%AD%B8%E9%91%91%E5%AE%9A%E6%96%B9%E6%B3%95.pdf",
+      "retrievedAt": "2026-12-15T22:49:47.638577+00:00",
+      "status": 200,
+      "sha256": "49a2a1e4e28b0eb0f848f4166acefca5daac0b094027c86068b6444e41a8671e",
+      "bytes": 101525,
+      "contentType": "application/pdf",
+      "path": "/tmp/police-next87-gsr-taoyuan-chemical-pdf",
+      "textPath": "/tmp/police-next87-gsr-taoyuan-chemical-pdf.txt",
+      "textSha256": "47dd87bf9b52e182a51f607b32619ec8aaae67ccd04ceff3528ccc41619d344b",
+      "extractedText": "                桃園市政府警察局\n\n                化學鑑定方法說明\n一、樣品前處理：\n\n  檢體經過溶解及環境酸鹼值調整等程序後，使用適當溶劑對標\n\n的物成分進行萃取。\n\n\n\n\n二、儀器分析：\n\n  使用氣相層析質譜儀(GC/MS)及超臨界流體層析質譜儀(SFC/MS)\n\n進行檢測，檢體通過層析儀進行成分分離，續以質譜儀分析各成分\n\n之離子碎片。經與資料庫進行比對，綜合層析圖譜、滯留時間以及\n\n質譜碎片資訊，據以判讀化合物成分。\n\n\n三、鑑驗標的：\n\n\n(一)氯二甲基卡西酮（Chlorodimethylcathinone、CDMC）\n\n(二)甲基-N,N-二甲基卡西酮（Methyl-N,N-Dimethylcathinone、\n   4-MDMC）\n\n(三)3,4-亞甲基雙氧苯基乙基胺丁酮（Eutylone）\n\n(四)4-甲基甲基卡西酮（Mephedrone、4-MMC）\n\n(五)3,4-亞甲基雙氧安非他命（3,4-\n   Methylenedioxyamphetamine、MDA）\n\n(六)3,4-亞甲基雙氧-N-乙基安非他命（3,4-Methylenedioxy-N-\n   ethylamphetamine、MDEA）\n\f(七)3,4-亞甲基雙氧甲基安非他命（3,4-\n   Methylenedioxymethamphetamine、MDMA）\n\n(八)甲基安非他命（Methamphetamine）\n\n(九)甲氧基甲基安非他命 （Methoxymethylamphetamine、MMA）\n\n(十)4-甲氧基安非他命（4-Methoxyamphetamine、PMA）\n\n(十一)氟硝西泮（Flunitrazepam）\n\n(十二)硝甲西泮（Nimetazepam）\n\n(十三)硝西泮（Nitrazepam）\n\n(十四)愷他命（Ketamine）\n\n(十五)海洛因（Heroin）\n\n(十六)α-吡咯烷基苯異己酮(α-Pyrrolidinoisohexanophenone、\n     α-PiHP)\n\n(十七)3,4-亞甲基雙氧苯基甲胺丁酮（Butylone、bk-MBDB）\n\n(十八)美托咪酯（Metomidate）\n\n(十九)依托咪酯（Etomidate）\n\n(二十)異丙帕酯（Isopropyl 1-(1-phenylethyl)-1H-imidazole-\n     5-carboxylate、Isopropoxate）\n\n(二十一)正丙帕酯（Propoxate）\n\n(二十二)四氫大麻酚（Tetrahydrocannabinol，THC）\n\f",
+      "finding": "化學PDF列樣品前處理、層析質譜與22類毒品；未列GSR採集時限。"
+    },
+    {
+      "name": "taoyuan-airgun-pdf",
+      "url": "https://www.typd.gov.tw/uploads/files/introduction/%E7%A9%BA%E6%B0%A3%E6%A7%8D%E9%91%91%E5%AE%9A%E6%96%B9%E6%B3%95.pdf",
+      "finalUrl": "https://www.typd.gov.tw/uploads/files/introduction/%E7%A9%BA%E6%B0%A3%E6%A7%8D%E9%91%91%E5%AE%9A%E6%96%B9%E6%B3%95.pdf",
+      "retrievedAt": "2026-12-15T22:49:47.639417+00:00",
+      "status": 200,
+      "sha256": "48e49ed4341bd354d019df2267b7576b6a51a4e40bdcec70a928be5095e42109",
+      "bytes": 92470,
+      "contentType": "application/pdf",
+      "path": "/tmp/police-next87-gsr-taoyuan-airgun-pdf",
+      "textPath": "/tmp/police-next87-gsr-taoyuan-airgun-pdf.txt",
+      "textSha256": "1ab32b55e48c51377fa210644ca1d68995f56bbafba5e9fceb7962f4284941ab",
+      "extractedText": "           桃園市政府警察局\n\n           空氣槍鑑定方法說明\n一、檢視法：\n\n  檢視證物外觀、材質、結構、標記字樣、槍號、零件號碼、專\n\n利標記、認證標記等，以專業槍彈知識及實務經驗研判槍彈證物種\n\n類、名稱及製造等情形。\n\n\n\n\n二、性能檢驗法：\n\n  實際操作檢測氣體動力式槍枝之儲存氣體、洩(放)氣等相關裝\n\n置機械結構與性能，其結構、功能完整良好，可正常洩放氣體，再\n\n實際裝填彈丸試射，以確認該槍枝是否可供發射適用彈丸。\n\n\n\n\n三、動能測試法：\n\n  以實際裝填彈丸試射之方式，並利用槍彈測速儀檢測發射彈頭\n\n（丸）出槍口後 50 公分至 250 公分間之速度，進而計算彈頭\n\n（丸）發射動能及單位面積動能。\n              （如下圖所示）。\n\f",
+      "finding": "空氣槍PDF列檢視、性能與動能測試；不是員警用槍試射比對子彈供樣數量規範。"
+    }
+  ],
+  "routeConclusions": [
+    "臺北鑑識中心職掌附件為氣體槍、DNA、印刷物、毒品11201方法，所讀入口未提供GSR手部送鑑須知。",
+    "新北、臺中、臺南、高雄與桃園沿官方組織／鑑識單位導覽查找；職掌或DNA方法不能代替兩題指定規格。",
+    "桃園所見正常下載連結已實讀化學及空氣槍附件；沒有8小時或員警用槍5顆規格，故沒有新增題目事件。",
+    "公開索引未見原件及一般搜尋工具未可用，不表示規定不存在或未修；未重試搜尋挑戰或繞過存取限制。"
+  ],
+  "learningDataWrites": 0,
+  "repositoryApplicationChanges": 0,
+  "originalQuestionsAndOfficialCreditPreserved": true
+}

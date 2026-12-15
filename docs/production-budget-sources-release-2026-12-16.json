@@ -1,0 +1,144 @@
+{
+  "completedAt": "2026-12-15T22:55:35.697910+00:00",
+  "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+  "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+  "audience": "public",
+  "sourceSha": "9f02b7a8315a46b9c1b6d71cdb276e302bee994b",
+  "githubSourceReadback": "9f02b7a8315a46b9c1b6d71cdb276e302bee994b",
+  "sourceRepositoryPush": {
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "before": "2ec985fb32c9d38e821c61bd1a35af017157692e",
+    "commit_sha": "9f02b7a8315a46b9c1b6d71cdb276e302bee994b",
+    "verifiedSourcePush": true
+  },
+  "savedVersion": {
+    "id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_cb026f29e59c8191be2472f794c6eeb4",
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "version_number": 64,
+    "source": {
+      "commit_sha": "9f02b7a8315a46b9c1b6d71cdb276e302bee994b"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000d02c820694c113face85930c",
+      "content_hash": "sha256:480785bf3ce0733ece5cc02f9af431d06d697cc666c5e5da2a322a79a1cde82b",
+      "size_bytes": 23490560,
+      "file_count": 188
+    }
+  },
+  "deployment": {
+    "id": "appgdep_6b21c4dba8cc8191be5acfdd9bfabdbd",
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "status": "succeeded",
+    "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_cb026f29e59c8191be2472f794c6eeb4",
+    "type": "publish",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "updated_at": "2026-12-15T22:53:28.431280+00:00",
+    "failure_message": null
+  },
+  "localArchive": {
+    "archive": "/tmp/police-release-9f02b7a.tar",
+    "sha256": "cc123b27d8a210cc63af91ca505f1e65b3700fe2ce04821775d0d2e63e8ae114",
+    "fileCount": 188,
+    "bytes": 23674880,
+    "sourceSha": "9f02b7a8315a46b9c1b6d71cdb276e302bee994b",
+    "databaseBinding": "DB",
+    "eventCompiledIn": [
+      "dist/server/_next/static/route-Bs7zYhuz.js"
+    ]
+  },
+  "archiveHashNote": "本機tar與平台正規化存檔hash分別保留，不宣稱相同。",
+  "productionReadback": {
+    "checkedAt": "2026-12-15T22:53:48.767175+00:00",
+    "api": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+    "method": "GET",
+    "pages": [
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+        "response": "200 200",
+        "events": 50,
+        "sha256": "589aad6b95f5162849d94191c56e71c525fe059bde1cf5255a0ab42d81389e86"
+      },
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates?cursor=eyJ0aW1lIjoxNzk1MTY2Mzk0Njg1LCJpZCI6ImxlZ2FsLXJldmlldy0yMDI2MTEyMC1wbHVzNTAtYiJ9",
+        "response": "200 200",
+        "events": 25,
+        "sha256": "6026d685c182407dbdf18882fa088e679a6a51d59feb6e399eeaed90beab6868"
+      }
+    ],
+    "eventCount": 75,
+    "curatedCount": 72,
+    "allCuratedEventsMatch": true,
+    "preservedPreviousEvents": 74,
+    "previousEventsUnchanged": true,
+    "newEventIds": [
+      "legal-review-20261215-budget-sources"
+    ],
+    "newEventPatchCounts": [
+      1
+    ],
+    "publishedChoicePatches": 1,
+    "publishedActuallyChangedOptions": 2,
+    "publishedEssayModels": 0,
+    "newlyVerifiedChoices": 0,
+    "newlyVerifiedEssays": 0,
+    "scopeNoteOnlyQuestions": 0,
+    "unchangedTargetedQuestions": 19,
+    "hasNextCursor": false,
+    "fullReplay": {
+      "all1009ContentsMatchSource": true,
+      "questions": 910,
+      "essays": 66,
+      "laws": 33,
+      "questionsVerified": 826,
+      "questionsNotVerified": 84,
+      "essaysNotVerified": 5,
+      "reviewFilterQuestions": 87,
+      "perOptionAnalyses": 910,
+      "answerKeyComparisons": 0,
+      "q38CoreReviewCleared": true,
+      "limited105VersionQuestionsStillReview": 3
+    },
+    "learningDataWrites": 0
+  },
+  "statistics": {
+    "targetedChoiceQuestions": 15,
+    "targetedEssays": 5,
+    "targetedTotal": 20,
+    "updatedChoiceQuestions": 1,
+    "supplementedChoiceQuestions": 1,
+    "updatedOptions": 2,
+    "updatedEssayModels": 0,
+    "scopeNoteOnlyQuestions": 0,
+    "scopeNoteOnlyIds": [],
+    "newlyVerifiedChoices": 0,
+    "newlyVerifiedEssays": 0,
+    "newlyVerifiedChoiceIds": [],
+    "newlyVerifiedEssayIds": [],
+    "clearedReviewIds": [],
+    "unchangedTargetedQuestions": 19,
+    "counts": {
+      "questionsVerified": 826,
+      "questionsNotVerified": 84,
+      "reviewFilter": 87,
+      "essaysVerified": 61,
+      "essaysNotVerified": 5,
+      "essayReviewFilter": 5
+    },
+    "allStaticOriginalsAndOfficialCreditPreserved": true,
+    "preservedCuratedEvents": 71,
+    "preservedProductionEvents": 74,
+    "proposedNewEventIds": [
+      "legal-review-20261215-budget-sources"
+    ],
+    "proposedNewEventPatchCounts": [
+      1
+    ],
+    "sourceAndPriorProductionPlusNewEventsConverge": true,
+    "learningDataWrites": 0
+  },
+  "databaseBinding": "DB",
+  "learningDataWrites": 0,
+  "formalAccountValidation": "本輪未測試正式帳號保存、跨裝置與還原。",
+  "scope": "1題選擇的A／C兩個選項補充已上線；D及其他指定原件缺口仍待查證，新增整題已核0。"
+}
