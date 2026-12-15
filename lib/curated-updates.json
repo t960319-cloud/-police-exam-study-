@@ -52341,5 +52341,117 @@
         ]
       }
     ]
+  },
+  {
+    "eventId": "legal-review-20261215-budget-sources",
+    "kind": "update",
+    "checkedAt": "2026-12-15",
+    "createdAt": 1797324377490,
+    "summary": "新增113及115中央、地方正式預算，補地方監視系統與毒品人口採驗經費的選項詳解；擴大臨檢全額補助仍缺直接依據，保留待核、原題與全部官方給分。",
+    "sources": [
+      {
+        "title": "警察法第8、16、18條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080001"
+      },
+      {
+        "title": "警察法施行細則第10、13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080002"
+      },
+      {
+        "title": "各級警察機關學校武器彈藥統籌調配辦法第2、3、6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080043"
+      },
+      {
+        "title": "警察職權行使法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+      },
+      {
+        "title": "內政部警政署及所屬113年度法定預算",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1199965554681581568&type=s"
+      },
+      {
+        "title": "內政部警政署及所屬115年度法定預算",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1561916414736994304&type=s"
+      },
+      {
+        "title": "臺北市政府警察局局本部113年度法定預算書",
+        "url": "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzYwL3JlbGZpbGUvMTAxMjMvOTEzMjMxMS85MjYxNmIwYi00Y2I5LTQ0ZTEtOWI0YS00OGU1YWQ0NTBiYjkucGRm&n=6K2m5a%2bf5bGA5bGA5pys6YOoMTEz5bm05bqm5rOV5a6a6aCQ566X5pu4KFBERikucGRm&icon=.pdf"
+      },
+      {
+        "title": "臺北市政府警察局局本部115年度法定預算書",
+        "url": "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzYwL3JlbGZpbGUvMTAxMjMvOTU0MzA2Mi82YTk4YTg4Ni0yODg4LTQzM2QtOGViZC1hYjNjZDUxZTk3NDQucGRm&n=6K2m5a%2bf5bGA5bGA5pys6YOoMTE15bm05bqm5rOV5a6a6aCQ566X5pu4KFBERikucGRm&icon=.pdf"
+      },
+      {
+        "title": "採驗尿液實施辦法（114.4.22修正）第2、8、9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030029"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "law113-inner-20",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "警察法第8、16、18條；警察法施行細則第10、13條；各級警察機關學校武器彈藥統籌調配辦法第2、3、6條；警政署及所屬113、115年度法定預算；臺北市警察局局本部113、115年度法定預算；採驗尿液實施辦法114.4.22現行版第2、8、9條",
+          "checkedAt": "2026-12-15",
+          "effectiveStatus": "mixed",
+          "note": "本輪新取113與115年度中央、地方正式預算原件，補A、C：113臺北市警察局編列監視器安裝工程79,909,000元及傳輸網路531,958,332元，網路費明列包含當年度中央一般性補助款指定「重要路口監視系統」項目，地方編列與中央補助可並存；113警政署及所屬書第90頁列刑事局應受尿液採驗人計畫檢驗費26,206千元及新興毒品尿液檢驗74,066千元。115同項尿液檢驗22,390千元及79,513千元，分年列示，不回推113。B既有武器辦法保持。D雖取到署113第40頁及115第52頁擴大臨檢業務費，仍未取得全額補助與地方分攤的直接規範或同年度明確反例；不因補助分析表未列D而證成一切渠道均無補助，整題保留review。原題、四項原文、真偽、官方初始與最終給分保持；查核日不是修法日。",
+          "oldRule": "此前A只援地方警察預算母法，C缺毒品人口定期尿檢直接編列原件；D對全額補助仍缺直接資料。",
+          "newRule": "地方警察編列監視規劃設置與管理經費，不排除依法接受中央補助；警察定期尿檢與保護管束採驗須分清，中央刑事局亦有直接尿檢預算，不能一律稱由地方檢察署補助。擴大臨檢全額補助命題仍待直接查證。",
+          "sources": [
+            {
+              "title": "警察法第8、16、18條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080001"
+            },
+            {
+              "title": "警察法施行細則第10、13條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080002"
+            },
+            {
+              "title": "各級警察機關學校武器彈藥統籌調配辦法第2、3、6條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080043"
+            },
+            {
+              "title": "警察職權行使法第10條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "內政部警政署及所屬113年度法定預算",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1199965554681581568&type=s"
+            },
+            {
+              "title": "內政部警政署及所屬115年度法定預算",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1561916414736994304&type=s"
+            },
+            {
+              "title": "臺北市政府警察局局本部113年度法定預算書",
+              "url": "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzYwL3JlbGZpbGUvMTAxMjMvOTEzMjMxMS85MjYxNmIwYi00Y2I5LTQ0ZTEtOWI0YS00OGU1YWQ0NTBiYjkucGRm&n=6K2m5a%2bf5bGA5bGA5pys6YOoMTEz5bm05bqm5rOV5a6a6aCQ566X5pu4KFBERikucGRm&icon=.pdf"
+            },
+            {
+              "title": "臺北市政府警察局局本部115年度法定預算書",
+              "url": "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzYwL3JlbGZpbGUvMTAxMjMvOTU0MzA2Mi82YTk4YTg4Ni0yODg4LTQzM2QtOGViZC1hYjNjZDUxZTk3NDQucGRm&n=6K2m5a%2bf5bGA5bGA5pys6YOoMTE15bm05bqm5rOV5a6a6aCQ566X5pu4KFBERikucGRm&icon=.pdf"
+            },
+            {
+              "title": "採驗尿液實施辦法（114.4.22修正）第2、8、9條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030029"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "警察法第8條與施行細則第10條末段分別規範地方警察業務及執行機關編列警察事業費。新增113臺北市警察局正式預算：原印11-231-68頁編列監視器安裝工程79,909,000元；11-231-49頁編列傳輸網路531,958,332元，並明記包含113年度中央一般性補助款指定「重要路口監視系統」項目。115正式預算同項網路費375,051,256元。這直接補上地方編列與執行的年度依據。",
+            "correction": "保留A官方給分。地方編列安裝及管理維護費與接受中央補助可以並存；113、115金額各屬該年度臺北市實例，不推論所有地方與年度均無中央補助。"
+          },
+          {
+            "index": 2,
+            "explanation": "新增警政署及所屬113年度法定預算原印第90頁：刑事警察業務第16項辦理「強化應受尿液採驗人採驗實施計畫」，列尿液檢驗費26,206千元及新興毒品尿液檢驗費74,066千元，共100,272千元。115同書原印第113頁分別列22,390及79,513千元，共101,903千元。這是中央刑事局直接編列的正式反例，不能將警察辦理毒品人口定期尿檢概括為地方檢察署編列補助。",
+            "correction": "保留C錯項。現行採驗尿液實施辦法第2、8、9條區分保護管束與警察定期採驗；地方檢察署的保護管束採驗、警察定期採驗及其他專案分別核其執行與經費，不因此否認檢察機關依法可能有自己的採驗預算。113與115預算金額不可互換，也不誤用員警、學生尿檢要點。"
+          }
+        ],
+        "takeaway": "監視系統由地方編列與中央補助可併存；毒品人口警察定期尿檢有中央刑事局直接預算，不能一律稱地方檢察署補助。武器統籌已有辦法，擴大臨檢全額補助仍待核。",
+        "currentAnswer": "保留官方A及所有原始／最終給分。本輪以113及115正式預算補齊A地方監視經費編列、中央補助可併存，以及C中央刑事局直接尿檢預算的反例；B中央武器統籌辦法保持。D雖有署自行編列的擴大臨檢業務費，仍不足直接證其全額補助／地方分攤，整題維持待核。"
+      }
+    ]
   }
 ]

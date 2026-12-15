@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-15T22:48:51.691186+00:00",
+  "targetedChoiceQuestions": 15,
+  "targetedEssays": 5,
+  "targetedTotal": 20,
+  "updatedChoiceQuestions": 1,
+  "supplementedChoiceQuestions": 1,
+  "updatedOptions": 2,
+  "updatedEssayModels": 0,
+  "scopeNoteOnlyQuestions": 0,
+  "scopeNoteOnlyIds": [],
+  "newlyVerifiedChoices": 0,
+  "newlyVerifiedEssays": 0,
+  "newlyVerifiedChoiceIds": [],
+  "newlyVerifiedEssayIds": [],
+  "clearedReviewIds": [],
+  "unchangedTargetedQuestions": 19,
+  "counts": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 87,
+    "essaysVerified": 61,
+    "essaysNotVerified": 5,
+    "essayReviewFilter": 5
+  },
+  "allStaticOriginalsAndOfficialCreditPreserved": true,
+  "preservedCuratedEvents": 71,
+  "preservedProductionEvents": 74,
+  "proposedNewEventIds": [
+    "legal-review-20261215-budget-sources"
+  ],
+  "proposedNewEventPatchCounts": [
+    1
+  ],
+  "sourceAndPriorProductionPlusNewEventsConverge": true,
+  "learningDataWrites": 0,
+  "acceptedNewPrimaryDocuments": 5,
+  "revalidatedExistingMotherLaws": 2,
+  "acceptedVerbatimExcerpts": 19,
+  "researchFilesRehashed": 147,
+  "sourceDatesPreserved": true,
+  "checks": "原題、選項、真假、官方全部給分及靜態1009項保持；71筆整理、74筆正式歷史加新事件的完整1009項重播相符。一般既有檢查及正式建置接續另記。",
+  "applicableChecks": {
+    "checkedAt": "2026-12-15T22:51:02.156491+00:00",
+    "curatedUpdates": "passed",
+    "fourPaperCollections": "passed",
+    "legalEventValidationAnd16CreditCombinations": "passed",
+    "studyPriorities6Tests": "passed",
+    "typescriptNoEmit": "passed",
+    "productionBuild": "passed",
+    "gitDiffCheck": "passed",
+    "formalAccountPersistenceCrossDeviceRestore": "not-tested"
+  }
+}
