@@ -29,7 +29,7 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（79 份）
+## 法規查證與證據（80 份）
 
 - [choice-completion-2026-12-07.md](choice-completion-2026-12-07.md)
 - [choice-review-2026-12-08-finishupload.md](choice-review-2026-12-08-finishupload.md)
@@ -90,6 +90,7 @@
 - [legal-evidence-2026-12-14-all87-resume.json](legal-evidence-2026-12-14-all87-resume.json)
 - [legal-evidence-2026-12-15-budget-sources.json](legal-evidence-2026-12-15-budget-sources.json)
 - [legal-recovery-follow89-2026-12-09.json](legal-recovery-follow89-2026-12-09.json)
+- [legal-research-2026-12-16-essay5-sources.md](legal-research-2026-12-16-essay5-sources.md)（五題申論待核原件研究補充，2026-12-16）
 - [legal-research-2026-12-16-gsr-paths.json](legal-research-2026-12-16-gsr-paths.json)
 - [legal-resume-follow89-2026-12-09.md](legal-resume-follow89-2026-12-09.md)
 - [legal-review-2026-11-26-verify60-audit.json](legal-review-2026-11-26-verify60-audit.json)
@@ -111,8 +112,13 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（81 份）
+## 法規原文節錄（86 份）
 
+- [legal-sources/essay5-duty110-excerpt.txt](legal-sources/essay5-duty110-excerpt.txt)
+- [legal-sources/essay5-duty112-excerpt.txt](legal-sources/essay5-duty112-excerpt.txt)
+- [legal-sources/essay5-duty115-excerpt.txt](legal-sources/essay5-duty115-excerpt.txt)
+- [legal-sources/essay5-law113-excerpt.txt](legal-sources/essay5-law113-excerpt.txt)
+- [legal-sources/essay5-scene113-excerpt.txt](legal-sources/essay5-scene113-excerpt.txt)
 - [legal-sources/all87-resume-duty-excerpt.txt](legal-sources/all87-resume-duty-excerpt.txt)
 - [legal-sources/all87-resume-essays-excerpt.txt](legal-sources/all87-resume-essays-excerpt.txt)
 - [legal-sources/all87-resume-forensics-excerpt.txt](legal-sources/all87-resume-forensics-excerpt.txt)
