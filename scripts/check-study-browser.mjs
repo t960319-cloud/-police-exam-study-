@@ -201,9 +201,11 @@ try{
  assert.equal(await page.getByRole('link',{name:'查看原題附圖',exact:false}).getAttribute('href'),investigation.figure.url);
  await page.getByRole('button',{name:'直接看解析（不計作答）'}).click();
  await page.getByRole('dialog').getByRole('heading',{name:'A～D逐項解析',exact:true}).waitFor();
- assert((await page.getByRole('dialog').innerText()).includes('考點說明・本站整理'));
+ const figureReview=page.getByRole('dialog');
+ await figureReview.getByText('這題短背誦',{exact:true}).waitFor();
+ assert.equal(await figureReview.locator('.option-analysis .correction').count(),4);
  await page.getByRole('button',{name:'關閉視窗'}).click();assert.deepEqual((await records())[`q:${investigation.id}`],investigationBefore);
- console.log('PASS retained investigation filtering, original figure, answer-key wording and unchanged study progress');
+ console.log('PASS retained investigation filtering, original figure, four detailed corrections and unchanged study progress');
  // Newly reviewed investigation options must expose both explanations and corrections.
  await page.getByLabel('篩選年度',{exact:true}).selectOption('115');
  const reviewed=JSON.parse(await readFile(path.join(project,'lib/past-papers/investigation-115.json'),'utf8')).questions;
