@@ -9,6 +9,19 @@ export type QProgress = {
 export const DEFAULT_QUESTION_PROGRESS: QProgress = {
   status: "unseen", bookmarked: false, wrong: false, attempts: 0, correct: 0,
 };
+export function hasResettableQuestionProgress(progress: QProgress): boolean {
+  return progress.status !== "unseen" || progress.wrong || progress.attempts > 0 ||
+    progress.correct > 0 || progress.lastAnswer !== undefined || !!progress.lastAnswers?.length ||
+    !!progress.lastDate || !!progress.nextReview;
+}
+
+export function resetQuestionProgress(progress: QProgress): QProgress {
+  return {
+    ...DEFAULT_QUESTION_PROGRESS,
+    bookmarked: progress.bookmarked,
+    ...(progress.note === undefined ? {} : { note: progress.note }),
+  };
+}
 export function questionProgress(records: StudyRecords, id: string): QProgress {
   return (records[`q:${id}`]?.value as QProgress | undefined) ?? DEFAULT_QUESTION_PROGRESS;
 }

@@ -8,6 +8,7 @@ export async function resolve(specifier, context, next) {
 }`)}`, import.meta.url);
 const {createStudyStore}=await import('../lib/study-sync.ts');
 const {CACHE_KEY,QUEUE_KEY,scopedKeys,validBackupEntry}=await import('../lib/study-records.ts');
+const {hasResettableQuestionProgress,resetQuestionProgress}=await import('../lib/study-priorities.ts');
 globalThis.window=new EventTarget();globalThis.document=new EventTarget();document.visibilityState='visible';
 const stamp=Date.now();const entry=(value,offset=0)=>({value,updatedAt:stamp+offset});
 const disposers=[];afterEach(()=>{for(const dispose of disposers.splice(0))dispose();});
@@ -169,4 +170,34 @@ test('cached history is hidden across account switches and explicit signout',asy
  remote.setUser('B');await a.ready();assert.deepEqual(a.store.cachedHistory('essay:one'),[]);
  remote.setUser('A');await a.ready();assert(a.store.cachedHistory('essay:one').some(x=>x.value.analysis==='A private'));
  a.store.lock();assert.deepEqual(a.store.cachedHistory('essay:one'),[]);
+});
+
+test('single-question reset saves only that question and retains prior history',async()=>{
+ const key='q:one',other='q:two',day='day:2026-12-16';
+ const original={status:'mastered',bookmarked:true,wrong:true,attempts:5,correct:3,lastAnswer:0,lastAnswers:[0],lastDate:'2026-12-16',nextReview:'2026-12-17',note:'保留這段筆記'};
+ const cleared={status:'unseen',bookmarked:true,wrong:false,attempts:0,correct:0,note:'保留這段筆記'};
+ const remote=server({[key]:entry(original),[other]:entry(original),[day]:entry({questions:['one','two'],tasks:[],seconds:0,essays:[]})});
+ const a=mount(remote);await a.ready();
+ assert(hasResettableQuestionProgress(original));assert.deepEqual(resetQuestionProgress(original),cleared);
+ assert(!hasResettableQuestionProgress(cleared));
+ a.store.put(key,resetQuestionProgress(a.store.read(key,{})));await a.ready();
+ assert.deepEqual(remote.users.A[key].value,cleared);
+ assert(versionWrites(remote).every(x=>x===key));
+ assert.deepEqual(remote.users.A[other].value,original);
+ assert.deepEqual(remote.users.A[day].value.questions,['one','two']);
+ assert((await a.store.loadHistory(key)).some(v=>v.value.attempts===5));
+ const b=mount(remote);await b.ready();assert.deepEqual(b.store.read(key,{}),cleared);
+});
+function versionWrites(remote){return remote.calls.filter(x=>x.init?.method==='PUT').map(x=>JSON.parse(x.init.body).key);}
+test('an older device cannot silently reintroduce cleared attempts',async()=>{
+ let slowOffline=false;const key='q:one';
+ const old={status:'review',bookmarked:false,wrong:true,attempts:2,correct:1,note:'同步前筆記'};
+ const remote=server({[key]:entry(old)});const a=mount(remote),b=mount(remote,undefined,async(url,init)=>{if(slowOffline)throw Error('offline');return remote.request(url,init);});
+ await Promise.all([a.ready(),b.ready()]);slowOffline=true;
+ b.store.put(key,{...old,attempts:3});await b.ready();
+ a.store.put(key,resetQuestionProgress(old));await a.ready();
+ slowOffline=false;await b.ready();
+ assert.equal(b.store.getSnapshot().conflicts[key].remote.value.attempts,0);
+ assert.equal(remote.users.A[key].value.attempts,0);
+ b.store.resolveConflict(key,'remote');await b.ready();assert.equal(b.store.read(key,{}).attempts,0);
 });
