@@ -11,6 +11,8 @@
 
 ### TODO-20261117-LEGAL：法規補充接續
 
+- 2026-12-17接續Muse第1批：2選擇7選項、1申論擬答與來源勘誤完成，新增整題已核0，待核87／5。指定原件缺口、失效連結及下一步見[本批結果](docs/legal-review-2026-12-17-muse-b1.md)與[證據](docs/legal-evidence-2026-12-17-muse-b1.json)；適用檢查與建置通過；正式仍v67，本批只提交GitHub，待單一整合窗口發布。 前次中斷取文索引見[封存](docs/legal-recovery-2026-12-17-fastall-frontier.json)，不要重複送出。
+
 - 2026-12-16接續12/15預算原件：113內軌法規20之A／C完成1題2選項補充，新增整題已核0；仍87選擇、5申論待指定原件。D全額補助、加給表、AIT附圖等缺件及已查路徑見[本批結果](docs/legal-review-2026-12-15-budget-sources.md)及[證據](docs/legal-evidence-2026-12-15-budget-sources.json)；適用檢查與建置通過，內容9f02b7a已上線第64版；75筆事件、72筆整理、前74筆歷史與1009項重播相符，見[發布證據](docs/production-budget-sources-release-2026-12-16.json)。手部8小時／員警用槍5顆的六都取文路徑另已存證，缺指定條點者未解除待核。
 
 - 2026-12-14取文接續：3選擇3選項及2申論完成實質補正（3官方資料補充、2必要勘誤），新增整題已核0；尚87選擇、5申論待指定原件。見[逐題缺件與結果](docs/legal-review-2026-12-14-all87-resume.md)及[證據](docs/legal-evidence-2026-12-14-all87-resume.json)，保留12/13取得UTC，內容2ec985f已上線第63版；74筆／71整理及前73筆歷史、5題補正與全1009項來源重播相符，見[發布證據](docs/production-all87-resume-release-2026-12-14.json)。

@@ -759,3 +759,5 @@ await import('./check-review109.mjs');
 await import('./check-all87-resume.mjs');
 
 await import('./check-budget-sources.mjs');
+
+await import('./check-muse-b1.mjs');

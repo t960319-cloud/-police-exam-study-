@@ -29,8 +29,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（80 份）
+## 法規查證與證據（89 份）
 
+- [legal-review-2026-12-17-muse-b1.md](legal-review-2026-12-17-muse-b1.md)（Muse接續第1批成果、來源校正與下一步）
+- [legal-evidence-2026-12-17-muse-b1.json](legal-evidence-2026-12-17-muse-b1.json)（3題補強與直接原文／hash）
+- [legal-recovery-2026-12-17-fastall-frontier.json](legal-recovery-2026-12-17-fastall-frontier.json)（前次用量中斷取文路徑／快取索引，不計新增已核）
 - [choice-completion-2026-12-07.md](choice-completion-2026-12-07.md)
 - [choice-review-2026-12-08-finishupload.md](choice-review-2026-12-08-finishupload.md)
 - [choice-review-2026-12-08-select89.md](choice-review-2026-12-08-select89.md)
@@ -254,3 +257,5 @@
 - 法規原文節錄：`legal-sources/<批次>-<主題>-excerpt.txt`
 - 發布證據：`production-<批次>-release-YYYY-MM-DD.json`
 - 過時文件不刪除，移到 `history/` 並在本索引「歷史封存」登記；移動前先搜尋引用連結並同步更新。
+
+本批原文：[摘錄](legal-sources/muse-b1-2026-12-17-excerpt.txt)、[日期表原頁](legal-sources/muse-b1-events-p3-2026-12-17.png)。

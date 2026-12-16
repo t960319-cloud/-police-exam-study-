@@ -1,0 +1,1175 @@
+{
+  "checkedAt": "2026-12-17",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "63cd72cbf65c0396be0fabe25ccf48e0132d9fc4",
+  "baselineSitesSource": "ba2572bd8bf10dabdcebc18190e4ecbc1fb99939",
+  "formalVersion": 67,
+  "publication": "本批只提交GitHub，正式發布交單一整合窗口；不宣稱已上線。",
+  "eventId": "legal-review-20261217-muse-b1",
+  "historyEventCount": 72,
+  "historyCanonicalSha256": "79e96baed80953c842d8de4822d6bc2cd1813e68a042e2e27fe97a38146fe090",
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "targets": [
+    "duty110_06",
+    "law113-inner-10",
+    "duty115_s01"
+  ],
+  "beforeMergedSnapshots": [
+    {
+      "id": "duty110_06",
+      "subject": "警察勤務",
+      "topic": "report",
+      "title": "受理報案與勤務紀律",
+      "stem": "依「警察機關強化勤務業務紀律實施要點」，員警執行勤務時，除服行便衣勤務外，應服裝整潔、儀容端莊、態度和藹；接受民眾報案或請求事項時，應迅速依法妥善處理，下列何者行為態樣未違反該要點規定？",
+      "options": [
+        {
+          "text": "警員甲處理死亡（A1）交通事故，為把握時效，繪圖雖草率，但其本人看得懂即可",
+          "explanation": "原題A的不當在於事故圖草率且不可供第三人理解。1100719報案e化程序要求詳實審酌案情並依各案類程序受處理，不能因追求時效降低可查核性；事故繪圖全部技術規範仍須另核。",
+          "correction": "應依事故處理專屬程序正確記錄及繪圖；e化登錄與趕辦時效均不取代事故現場調查及記錄品質。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "派出所警員乙接獲民眾報案，稱發生財損無人受傷（A3）車禍，警員乙態度懇切地請該民至交通分隊報案，可獲得較專業處理",
+          "explanation": "B不能只以態度懇切就認定已妥善受理。新增111公審000627理由一直接引「警察機關強化勤務業務紀律實施要點」第2點：應迅速依法妥善處理，禁止藉故推諉怠忽、無故延誤，以及不當勸阻民眾報案。這補上原題指定紀律要點本身的直接文字，不再只有e化流程交叉分析；是否及如何移轉交通專業單位仍須交通事故程序具體判斷。",
+          "correction": "先依法受理並處理，再依權責合法移轉；禮貌請去交通分隊不能單獨證成履行受理義務。這份決定針對性騷擾、傷害報案，不把個案處理細目套成A3交通事故全部移轉規則。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "警員丙於勤餘時間著制服至便當店買午餐",
+          "explanation": "C為當年官方正解。題示只有勤餘制服買午餐，並沒有酒後服勤、擅離崗位或怠慢民眾等事實；不能因穿制服購餐就自行增加違紀構成。",
+          "correction": "原題C保留；仍須遵守服儀及行為規範，不能把本題結論擴張成任何勤餘著制服活動都不受紀律限制。",
+          "trueStatement": true,
+          "index": 2
+        },
+        {
+          "text": "警員丁執行超商守望勤務時與警員戊併崗聊天",
+          "explanation": "守望時併崗聊天偏離警戒工作，並影響相互掩護及對現場的觀察。臺北細則第27、28條將守望定位為警戒等任務，要求全神貫注及維持通訊，可作地方職務內容對照。",
+          "correction": "依指定崗位與任務維持觀察、警戒及通訊；同僚聯繫應服務勤務，不得以併崗閒談取代守望工作。",
+          "trueStatement": false,
+          "index": 3
+        }
+      ],
+      "answer": 2,
+      "lawIds": [],
+      "difficulty": "基礎",
+      "target": "正確",
+      "verified": false,
+      "origin": "110年內軌四等・警察勤務概要・第6題",
+      "paperYear": 110,
+      "paperTrack": "內軌",
+      "paperNumber": 6,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "review",
+        "law": "考選部110年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊；警專公開・1100719警察機關受理報案e化平臺作業程序完整3頁；臺北市政府警察局勤務實施細則（110.2.9訂定）；保訓會111公審決字第000627號完整決定書",
+        "checkedAt": "2026-12-08",
+        "effectiveStatus": "unverified",
+        "note": "新增111公審000627對原題指定全國紀律要點第2點的直接引文，補B的實際指定規範依據。 未取得A交通事故繪圖完整技術規則、C勤餘制服活動與D併崗閒談所涉全國完整條點及沿革，仍待核。 原題、原選項文字、真偽標記、初始及官方最終給分均保留；所引個案的條點適用不等於證成整份規則現行沿革。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+        "oldRule": "本輪使用既存成功存本的實質補充：以完整報案程序獨立拆分先行處置、案類受理及權責轉介三階段，並以臺北守望任務作D職務影響的地方限定對照。 仍缺警察機關強化勤務業務紀律實施要點完整最新全文，故未完成整題現行核定。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "newRule": "態度懇切與履行報案受理義務分別判斷；轉介須依合法程序。",
+        "sources": [
+          {
+            "title": "考選部110年內軌四等警察勤務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+          },
+          {
+            "title": "考選部標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+          },
+          {
+            "title": "考選部最終答案及更正清冊",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+          },
+          {
+            "title": "警專公開・1100719警察機關受理報案e化平臺作業程序完整3頁",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=OWNEZm1sS1dtSExEWVIxTlhmbCtGY1ZuOVB4d0FlVWpqM3RIMHNQQ2ZmN2Z1Mk5iSmN6WFFtSlpXV2xCd3MwckZ2cE44S0tLdzJIR05jVUFyUFNmL0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=MkRkKzFPUlJPTEUvTFRyZ1h5UlhEb0hzZllzM3Q3MTRSdllqNTQ3K3J2WUtWR3QxN0NIMDJ2dHZXTGMxNWdaRzJFTEVZaTNaaWVmeFpES1JVRnJFTkpLRUJlYzBBWXNHUm8wU2lnQ0xzYjFzQmFzdkFUUllkS1h3OXdTaWZGVGNJQUlNakRFclZPd3VwL0c3dys3TDlDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+          },
+          {
+            "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          },
+          {
+            "title": "保訓會111公審決字第000627號完整決定書",
+            "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=174264"
+          }
+        ]
+      },
+      "takeaway": "態度懇切與履行報案受理義務分別判斷；轉介須依合法程序。",
+      "sources": [
+        {
+          "title": "考選部110年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "警專公開・1100719警察機關受理報案e化平臺作業程序完整3頁",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=OWNEZm1sS1dtSExEWVIxTlhmbCtGY1ZuOVB4d0FlVWpqM3RIMHNQQ2ZmN2Z1Mk5iSmN6WFFtSlpXV2xCd3MwckZ2cE44S0tLdzJIR05jVUFyUFNmL0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=MkRkKzFPUlJPTEUvTFRyZ1h5UlhEb0hzZllzM3Q3MTRSdllqNTQ3K3J2WUtWR3QxN0NIMDJ2dHZXTGMxNWdaRzJFTEVZaTNaaWVmeFpES1JVRnJFTkpLRUJlYzBBWXNHUm8wU2lnQ0xzYjFzQmFzdkFUUllkS1h3OXdTaWZGVGNJQUlNakRFclZPd3VwL0c3dys3TDlDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+        },
+        {
+          "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        }
+      ],
+      "currentAnswer": "保留當年官方C。新增111公審000627直接引題用紀律要點第2點，對B補迅速妥善處理及禁止推諉、不當勸阻的全國文字；A事故圖技術規則與C、D全部紀律條點仍待核。"
+    },
+    {
+      "id": "law113-inner-10",
+      "subject": "警察法規",
+      "paperSubject": "警察法規",
+      "topic": "law_order",
+      "title": "瓦斯噴霧器的違序處置",
+      "stem": "警察於道路上臨檢，發現行為人有攜帶瓦斯噴霧器時，應如何處置？",
+      "options": [
+        {
+          "text": "由警察機關處分沒入",
+          "explanation": "警械條例上的沒入、警職法預防危害的暫時扣留，與社維法案件移送簡易庭是不同程序。115基秩26、13均由簡易庭審理，並對經驗出CS成分的查禁物裁定沒入，沒有因對人不罰就一併排除對物處理。",
+          "correction": "先依具體行為與法源分流，不把警察暫時扣留或另一警械沒入程序，當成所有涉嫌社維第63條案件都能僅由警察自行裁罰、免移送法院。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "由警察機關移送該管簡易庭裁定",
+          "explanation": "涉嫌社維法第63條、法定本罰含拘留的案件，依第45條移送簡易庭。115基秩26、13直接引用81年查禁公告及113.7.8警械種類表，並據警政署函說明：含CS、CN等催淚瓦斯成分的防狼噴霧，屬表列瓦斯噴霧器；不能僅憑商品名稱認定。",
+          "correction": "原官方B保留為成立違序嫌疑時的移送方向。第63條第1項第8款應核公告查禁及許可；第1款的危險物與無正當理由是另一構成，不能混成同一套要件。113.7.8表晚於原考試，僅作現行對照。",
+          "trueStatement": true,
+          "index": 1
+        },
+        {
+          "text": "由警察機關移送該管普通庭裁定",
+          "explanation": "社維法第45條的第一階段移送機關是地方法院簡易庭；普通庭依第58條處理對簡易庭移送裁定的抗告，不是警察初次直接移送普通庭。",
+          "correction": "改為先移送簡易庭；有法定不服時再循普通庭抗告程序。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "不罰",
+          "explanation": "115基秩26、13均因尚無積極證據證明當事人明知或可得而知含CS成分，裁定對人不罰；但確認屬查禁物後仍沒入。這說明D不能當作所有攜帶行為一律不罰，也不能反向認為只要含CS就無須審查行為人責任。",
+          "correction": "逐一確認器物成分、行為、公告與許可、主觀責任及證據。商品標防狼或辣椒水都不能代替檢驗；人不罰與查禁物沒入分別審查，進口個案也不等於本題道路攜帶事實已被證明。",
+          "trueStatement": false,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "正確",
+      "verified": false,
+      "origin": "113年內軌四等｜警察法規概要｜第10題",
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 10,
+      "answerStatus": "官方Q原卷、S初始答案已核；另核M更正。",
+      "amendment": {
+        "status": "review",
+        "law": "臺灣基隆地方法院 115 年度 基秩 字第 26 號刑事裁定（CS/CN成分、公告、對人不罰與物沒入）；臺灣基隆地方法院 115 年度 基秩 字第 13 號刑事裁定（CS/CN成分、公告、對人不罰與物沒入）；社會秩序維護法第22、23、45、63條",
+        "checkedAt": "2026-12-08",
+        "effectiveStatus": "mixed",
+        "note": "本輪新讀基隆地院115年度基秩字第26、13號裁定，取得法院直接引用81年查禁公告、113.7.8種類表及警政署成分說明。第8款公告／許可與第1款危險物／無正當理由分開；對人不罰仍可對查禁物沒入。兩案是進口運輸情境，未代證原題道路攜帶的成分、許可及主觀責任。113.7.8表晚於113原卷，不倒填為當年版本，整題仍待核。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+        "oldRule": "2026-12-07（Asia/Taipei）核讀。核讀現行警察機關配備警械種類原附件，瓦斯噴霧器（罐）確列瓦斯器械；另補警職法第21、22條的預防危害暫時扣留與最終沒入之差別。列為警械仍不等於已公告查禁，原題未述成分及正當理由的缺口保留。 保留原題、四選項文字、真偽標記及當年度最終官方給分；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "newRule": "先核成分與公告，再核行為、許可及責任；第63條兩款要件不混同，對人不罰與查禁物沒入也不互相取代。",
+        "sources": [
+          {
+            "title": "考選部113年四等內軌警察法規原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "考選部當年度初始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "社會秩序維護法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080067"
+          },
+          {
+            "title": "違反社會秩序維護法案件處理辦法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080070"
+          },
+          {
+            "title": "社會秩序維護法第22、23、45、63條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067"
+          },
+          {
+            "title": "警械使用條例第14條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+          },
+          {
+            "title": "法務部81年3月11日（81）法律字第03386號函全文",
+            "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076546&media=print&type=E"
+          },
+          {
+            "title": "警察機關配備警械種類・瓦斯器械項原附件",
+            "url": "https://ou3.npa.gov.tw/law/Law/GetFile/KIL08H"
+          },
+          {
+            "title": "警察職權行使法第21、22條・危險物扣留及清單",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+          },
+          {
+            "title": "臺灣基隆地方法院 115 年度 基秩 字第 26 號刑事裁定（CS/CN成分、公告、對人不罰與物沒入）",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KLDM%2c115%2c%e5%9f%ba%e7%a7%a9%2c26%2c20260330%2c1&ot=in"
+          },
+          {
+            "title": "臺灣基隆地方法院 115 年度 基秩 字第 13 號刑事裁定（CS/CN成分、公告、對人不罰與物沒入）",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KLDM%2c115%2c%e5%9f%ba%e7%a7%a9%2c13%2c20260113%2c1&ot=in"
+          }
+        ]
+      },
+      "takeaway": "先核成分與公告，再核行為、許可及責任；第63條兩款要件不混同，對人不罰與查禁物沒入也不互相取代。",
+      "checkedAt": "2026-11-10",
+      "sources": [
+        {
+          "title": "考選部113年四等內軌警察法規原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "考選部當年度初始標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "社會秩序維護法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080067"
+        },
+        {
+          "title": "違反社會秩序維護法案件處理辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080070"
+        },
+        {
+          "title": "社會秩序維護法第43、45、58、63條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067"
+        },
+        {
+          "title": "警械使用條例第14條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+        },
+        {
+          "title": "法務部81年3月11日（81）法律字第03386號函全文",
+          "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076546&media=print&type=E"
+        },
+        {
+          "title": "警察機關配備警械種類・瓦斯器械項原附件",
+          "url": "https://ou3.npa.gov.tw/law/Law/GetFile/KIL08H"
+        },
+        {
+          "title": "警察職權行使法第21、22條・危險物扣留及清單",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        }
+      ],
+      "currentAnswer": "保留官方B的條件式移送方向。新裁定確認CS/CN等成分的警械分類及簡易庭審理，但商品名稱、涉嫌移送、最後處罰與物沒入各有不同判斷；原題沒有交代全部要件，不能教成任何民用防狼噴霧一律裁罰。"
+    },
+    {
+      "id": "duty115_s01",
+      "subject": "警察勤務",
+      "topic": "chase",
+      "title": "臨檢盤查前防攻擊與衝撞",
+      "prompt": "依照「提升臨檢盤查效能及安全工作指引」，警察人員執行臨檢盤查，為避免遭受被盤查者攻擊或車輛衝撞，臨檢盤查前應注意何等事項？（25分）",
+      "points": 25,
+      "minutes": 25,
+      "allocation": [
+        {
+          "title": "盤查前之安全注意事項（題內未細分配分）",
+          "points": 25
+        }
+      ],
+      "lawIds": [
+        "a3",
+        "a4",
+        "a6",
+        "a7",
+        "a8"
+      ],
+      "model": {
+        "intro": "臨檢盤查前應先具合法發動要件，再完成環境與人車風險評估。已取得110年指引陸之五項，但115年題目所適用後續版本仍待核。",
+        "basis": "110.01.27警署行字第1100051971號函頒指引，陸「為避免遭受被盤查者攻擊或車輛衝撞，臨檢盤查前應注意事項」；另依警職法第3、4、6至8條。警政署大事記確認114.06.27修正。",
+        "analysis": "依已核110版陸，五項標題如下：\n一、巡邏車停放適當位置：事前考量車流、接近與撤離空間，避免將員警置於衝撞動線。\n二、與被盤查人、車保持適當位置：接近前觀察車內及周邊，保持能反應與掩護的位置。\n三、警戒位置及監視重點：事先分工接觸、查驗與警戒，注意手部、可疑物及車輛動態。\n四、提高警覺，應勤裝備使用前之預備：確認通訊、錄影及防護裝備狀況，依實際威脅作必要準備。\n五、對周邊狀況監控與掌握：觀察周邊人車、同夥與環境變化，情勢升高即通報請求支援。\n五項標題為110版直接原文；冒號後為教學解說，不是原件細項或官方配分。113年警專網頁上傳的附件內容仍明載110.01.27，不能以上傳日冒稱修正版。114.06.27修正後全文與上述陸是否變動仍缺，故本題保留待核。",
+        "conclusion": "實務應依法及按適用版本完成安全準備；目前能確認舊版五項，尚不能宣稱已核115試題所據新版全部內容。"
+      },
+      "checklist": [
+        "有法源與發動要件",
+        "依題目指定指引或SOP分項",
+        "涵蓋警力、位置、裝備與安全",
+        "有通報、蒐證及比例原則",
+        "已核對指定程序的完整版本"
+      ],
+      "verified": false,
+      "paperYear": 115,
+      "paperTrack": "內軌",
+      "paperNumber": 1,
+      "origin": "115年內軌四等警察勤務概要申論第1題",
+      "amendment": {
+        "status": "review",
+        "effectiveStatus": "mixed",
+        "law": "提升臨檢盤查效能及安全工作指引110.01.27版陸；114.06.27修正版待核",
+        "checkedAt": "2026-12-11",
+        "note": "已新取得警專提供之指引完整原件，陸五項可以直接核對，不再僅依監察院間接引用；但113.10.15附件仍是110版，警政署大事記已記114.06.27修正，尚無修正版全文或陸部分修正對照，不能拿舊版冒充115試題適用新版。 本站擬答非考選部官方評分標準；原題及配分均保留。",
+        "sources": [
+          {
+            "title": "臺灣警察專科學校・110.01.27警署行字第1100051971號函及臨檢安全工作指引",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TG5MNmZra2VMWjRuRWZEOHRpdVpXSVFKRnhHRDd0NWJQaEtGb0FjVXdCb0xHdkhpUVRXdmpFZmVtRUpyNW1iQVBzS2tpUkZ0bEwyTVMxVHJKeDFCcENsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=eGxObHpjTStOWG41L3JxVXFBTWZYamNjUUNYelUzaUVPU1d6c0dSUlZSUUMzcHpVMlY4U2VtejZLR2pqQzY4UzFwT2JDVjBadk5kVW9QUy9VNkdqNmZJSWZ2WmpONWxGWEtMUlVIRHRxK3liQ0pZLzlCRHQ0ak9tcldWTEFEUFRMaTEreXBmOGtqd2pBd0ViZkgvWXdDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+          },
+          {
+            "title": "臺灣警察專科學校113.10.15附件・提升臨檢盤查效能及安全工作指引（內文仍為110.01.27版7頁）",
+            "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=cm56ejcwTk1Hd2pIRWZjSHFwRzNVdVJPbFBvMEUrcnhyWHB6SHlpY2J0MWRCRHNuRzhZaFNFRFpHYStBMWNPVGJGTFJsL1BiRGh3VUFzL0w3a2xxTGlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WUd0ZzJHdnVSWG52RE1qUUJZOUNzcjZrZ2R4R29UVGRKTnR3THZhT1N1U293UHA3MXFRWFlGN3Jrby9zVU5jY2RuY0t2VDZBVTFGSVcySkNjelJVQTB6Y05ld1BWbS9WYXphRVFRam8wWHlnYVYrSGoxS0FMQXM1RmJGYU9najJLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+          },
+          {
+            "title": "內政部警政署114年6月大事記要・6月27日修正提升臨檢盤查效能及安全工作指引",
+            "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1392776354088357888&module=events&type=s"
+          },
+          {
+            "title": "全國法規資料庫・警察職權行使法第3、4、6至8及29條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "考選部115年原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+        },
+        {
+          "title": "警察職權行使法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        },
+        {
+          "title": "監察院公報第3326期：110年臨檢安全指引五項及112年糾正案",
+          "url": "https://www-ws.cy.gov.tw/Download.ashx?icon=..pdf&n=MzMyNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMy9yZWxmaWxlLzg5MTYvMjY2NTcvNmZiY2RiOWEtYjRlZi00Zjk5LWI1MDItNjYxZWQ2OGJhMGE1LnBkZg%3D%3D"
+        },
+        {
+          "title": "警政署114年6月大事紀：114年6月27日修正臨檢安全工作指引",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1392776354088357888&module=events&type=s"
+        }
+      ]
+    }
+  ],
+  "sourceAuditCorrections": [
+    "113法規19為單選題；沿用既有官方最終B或C均給分，非同時複選。",
+    "社維法43條直接連結應為D0080067；D0080070是違反社維法案件處理辦法，原研究表連結已校正。",
+    "第13點修正總說明的113.2.23是文本所記前次修正日，未載本次修正函號／生效；不當作110至現行全文承接證明。",
+    "大事記PDF第3頁6/27合併格涵蓋序25–29，序26為1140123663修正函，日期疑點可由官方原表釐清。"
+  ],
+  "primaryRetrievals": [
+    {
+      "key": "muse-social-law",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067",
+      "retrievedAt": "2026-12-16T23:05:40.066897+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 99501,
+      "sha256": "94ab6cb7c4e245ae5c3481e02800fb316d5c66ab40ee0e95ee37f59a3ee90384",
+      "rawPath": "/tmp/police-fast-root-muse-social-law",
+      "textPath": "/tmp/police-fast-root-muse-social-law.txt"
+    },
+    {
+      "key": "muse-weapons-law",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042",
+      "retrievedAt": "2026-12-16T23:05:40.067297+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 53560,
+      "sha256": "a01040a0264ee06ee94931333645c8cd1809cffc32c03d7eac885a0131366f90",
+      "rawPath": "/tmp/police-fast-root-muse-weapons-law",
+      "textPath": "/tmp/police-fast-root-muse-weapons-law.txt"
+    },
+    {
+      "key": "muse-law113-official-601",
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1",
+      "retrievedAt": "2026-12-16T23:05:40.068571+00:00",
+      "response": "200 https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1 application/pdf",
+      "exitCode": 0,
+      "bytes": 373945,
+      "sha256": "80ce6dd20899467a0bb7650685b9dcb15c8fe7ebe9023a4d536c0794278f0c7f",
+      "rawPath": "/tmp/police-fast-root-muse-law113-official-601",
+      "textPath": "/tmp/police-fast-root-muse-law113-official-601.txt"
+    },
+    {
+      "key": "muse-law113-research-603",
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=603&s=0902&q=1",
+      "retrievedAt": "2026-12-16T23:05:42.280058+00:00",
+      "response": "200 https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=603&s=0902&q=1 application/pdf",
+      "exitCode": 0,
+      "bytes": 373945,
+      "sha256": "80ce6dd20899467a0bb7650685b9dcb15c8fe7ebe9023a4d536c0794278f0c7f",
+      "rawPath": "/tmp/police-fast-root-muse-law113-research-603",
+      "textPath": "/tmp/police-fast-root-muse-law113-research-603.txt"
+    },
+    {
+      "key": "muse-discipline-amend",
+      "url": "https://www.5spc.npa.gov.tw/ch/app/data/doc?module=publicizearea&detailNo=1496040899119943680&type=s",
+      "retrievedAt": "2026-12-16T23:04:06.114006+00:00",
+      "response": "200 https://www.5spc.npa.gov.tw/ch/app/data/doc?module=publicizearea&detailNo=1496040899119943680&type=s application/pdf",
+      "exitCode": 0,
+      "bytes": 236725,
+      "sha256": "9a21fe3545c4b02bcaab20d42a1f98515462bab4d7f43d5a8a8d8476a0a27d0b",
+      "rawPath": "/tmp/police-fast-root-muse-discipline-amend",
+      "textPath": "/tmp/police-fast-root-muse-discipline-amend.txt"
+    },
+    {
+      "key": "muse-social43-old-link",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingleRela.aspx?PCODE=D0080070&FLNO=43&ty=L",
+      "retrievedAt": "2026-12-16T23:08:00.811613+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawSingleRela.aspx?PCODE=D0080070&FLNO=43&ty=L text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 38921,
+      "sha256": "7637f176f698ab1dbecfc50c8d8fc8592280730b934dc3c04c673ef16d5b581f",
+      "rawPath": "/tmp/police-fast-root-muse-social43-old-link",
+      "textPath": "/tmp/police-fast-root-muse-social43-old-link.txt"
+    }
+  ],
+  "currentStatuteExcerpts": [
+    {
+      "source": "muse-social-law",
+      "article": 43,
+      "text": "第 43 條 左列各款案件，警察機關於訊問後，除有繼續調查必要者外，應即作成處分書：一、違反本法行為專處罰鍰或申誡之案件。二、違反本法行為選擇處罰鍰或申誡之案件。三、依第一款、第二款之處分，併宣告沒入者。四、單獨宣告沒入者。五、認為對第一款、第二款之案件應免除處罰者。前項處分書應載明左列事項：一、行為人之姓名、性別、出生年月日、國民身分證統一號碼、職業、住所或居所。二、主文。三、事實及理由，得僅記載其要領。四、適用之法條。五、處分機關及年、月、日。六、不服處分者，得於處分書送達之翌日起五日內，以書狀敘述理由，經原處分之警察機關，向該管簡易庭聲明異議。"
+    },
+    {
+      "source": "muse-social-law",
+      "article": 45,
+      "text": "第 45 條 第四十三條第一項所列各款以外之案件，警察機關於訊問後，應即移送該管簡易庭裁定。前項警察機關移請裁定之案件，該管簡易庭認為不應處罰或以不處拘留、勒令歇業、停止營業為適當者，得逕為不罰或其他處罰之裁定。"
+    },
+    {
+      "source": "muse-social-law",
+      "article": 58,
+      "text": "第 58 條 受裁定人或原移送之警察機關對於簡易庭就第四十五條移送之案件所為之裁定，有不服者，得向同法院普通庭提起抗告；對於普通庭之裁定，不得再行抗告。"
+    },
+    {
+      "source": "muse-weapons-law",
+      "article": 14,
+      "text": "第 14 條 警械非經內政部或其授權之警察機關許可，不得定製、售賣或持有，違者由警察機關沒入。但法律另有規定者，從其規定。前項許可定製、售賣或持有之警械種類規格、許可條件、許可之申請、審查、註銷、撤銷或廢止及其他應遵行事項之辦法，由內政部定之。"
+    }
+  ],
+  "caseEvidence": [
+    {
+      "key": "cs-case186435",
+      "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186435",
+      "method": "GET",
+      "downloadedAt": "2026-12-15T23:05:06.250860+00:00",
+      "response": "200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "rawPath": "/tmp/police-fast-duty-cs-case186435",
+      "bytes": 14470,
+      "sha256": "a1d6584694cc5280fb262116fbd2093a02c6c92016ef1732a4ada8c764e14d27",
+      "textPath": "/tmp/police-fast-duty-cs-case186435.txt",
+      "title": "114公審決字第000724號（114.9.30），理由一第4點第10款引文",
+      "recheckedAt": "2026-12-17",
+      "sourceType": "保訓會個案決定的全國規定引文，非要點完整原件",
+      "excerpt": "「警察機關強化勤務業務紀律實施要點」第4點規定：「……執勤員警應依勤務分配表編排之勤務項目、機關之工作指派及各勤務相關規定執行，嚴禁發生下列情事：……（十）處理交通事故態度不佳、蒐證不全、繪圖草率、執法不公或敷衍了事。……」",
+      "excerptSha256": "b22abc0515677ef324e5aef9df2096616e19eb9346b99eb99e04b2fcb7d2ad2d",
+      "decisionNumber": "114公審決字第000724號",
+      "decisionDate": "民國 114 年 9 月 30 日",
+      "headerExcerpt": "決定字號：114公審決字第000724號\n\t\n\t\t決定日期：民國 114 年 9 月 30 日\n\t\n\t\t資料來源：公務人員保障暨培訓委員會\n\t\n\t\t全文內容：公務人員保障暨培訓委員會復審決定書　　     　 114公審決字第000724號\n\t\n\n            \n\t\n\t\t復 審 人：ΟΟΟ"
+    },
+    {
+      "key": "cs-case187848",
+      "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=187848",
+      "method": "GET",
+      "downloadedAt": "2026-12-15T23:05:06.692650+00:00",
+      "response": "200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "rawPath": "/tmp/police-fast-duty-cs-case187848",
+      "bytes": 17657,
+      "sha256": "ddafaff23716964ad69be1bd1328f67dd0b8b216de1595f6e5755f3071d33cb9",
+      "textPath": "/tmp/police-fast-duty-cs-case187848.txt",
+      "title": "115公審決字第003204號（115.9.15），理由一勤務無關事務及守望個案",
+      "recheckedAt": "2026-12-17",
+      "sourceType": "保訓會個案決定的全國規定引文，非要點完整原件",
+      "excerpt": "「警察機關強化勤務業務紀律實施要點」第2點規定：「警察接受民眾報案或請求事項，應迅速依法妥善處理，嚴禁發生下列情事：……（二）態度欠佳、言詞不耐、置之不理、不當勸阻民眾報案或拒絕受理報案。……」第4點規定：「……執勤員警應依勤務分配表編排之勤務項目、機關之工作指派及各勤務相關規定執行，嚴禁發生下列情事：（一）怠勤……或未依規定執行勤務……（三）奉派執行勤務違抗命令、不聽調遣、或擅離職守、指定之路線、崗位。（四）勤務中把玩電子設備或從事與公務無關事務。……」第6點規定：「執行勤務時……應服裝整潔、儀容端莊、態度和藹，嚴禁發生下列情事：（一）……於值勤臺、辦公處所……打瞌睡或睡覺。」第12點規定：「各警察機關對於執行勤務……違反勤務或業務紀律之員警，應依警察人員獎懲標準，分別予以獎懲。」",
+      "excerptSha256": "0263e33ddba3ca00e96b054eab786c40582b17099bcde7b60599f260a76f3850",
+      "decisionNumber": "115公審決字第003204號",
+      "decisionDate": "民國 115 年 9 月 15 日",
+      "headerExcerpt": "決定字號：115公審決字第003204號\n\t\n\t\t決定日期：民國 115 年 9 月 15 日\n\t\n\t\t資料來源：公務人員保障暨培訓委員會\n\t\n\t\t全文內容：公務人員保障暨培訓委員會復審決定書　　     　 115公審決字第003204號\n\t\n\n            \n\t\n\t\t復 審 人：ΟΟΟ"
+    },
+    {
+      "key": "cs-case186459",
+      "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186459",
+      "method": "GET",
+      "downloadedAt": "2026-12-15T23:05:06.901650+00:00",
+      "response": "200 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "rawPath": "/tmp/police-fast-duty-cs-case186459",
+      "bytes": 11957,
+      "sha256": "a3f3c6e921788f0b657e14073cf26caefb40b680f11667315dd011553c35f7b2",
+      "textPath": "/tmp/police-fast-duty-cs-case186459.txt",
+      "title": "115公審決字第000120號，理由一第6點執行勤務範圍",
+      "recheckedAt": "2026-12-17",
+      "sourceType": "保訓會個案決定的全國規定引文，非要點完整原件",
+      "excerpt": "「警察機關強化勤務業務紀律實施要點」第5點規定：「各項應勤裝備、器材及公務車輛應依規定攜帶或使用，並妥善保管維護，嚴禁發生下列情事：（一）未依規定領用、攜帶或繳還。……」第6點規定：「執行勤務時，除服行便衣勤務外，應服裝整潔、儀容端莊、態度和藹，嚴禁發生下列情事：……（二）未依規定穿著制服、服裝儀容不整或配件不齊。……」第12點規定：「各警察機關對於執行勤務……違反勤務或業務紀律之員警，應依警察人員獎懲標準，分別予以獎懲。」再按「警察機關執行勤務之警力數編配及應勤裝備攜行規定」第5點規定：「員警執行守望勤務時，其警力數編配及應勤裝備攜行原則如下：（一）……攜無線電手攜機、蒐證器材、防護型噴霧器、警棍及警銬等（或依實際需要戴防割手套）……。」",
+      "excerptSha256": "f8dd4d3c560fa2c6fc2f3c5a6c9077e2169c210636a4f96b7d4cb842bd4a4708",
+      "decisionNumber": "115公審決字第000120號",
+      "decisionDate": "民國 115 年 2 月 3 日",
+      "headerExcerpt": "決定字號：115公審決字第000120號\n\t\n\t\t決定日期：民國 115 年 2 月 3 日\n\t\n\t\t資料來源：公務人員保障暨培訓委員會\n\t\n\t\t全文內容：公務人員保障暨培訓委員會復審決定書　　     　 115公審決字第000120號\n\t\n\n            \n\t\n\t\t復 審 人：ΟΟΟ\n"
+    }
+  ],
+  "essayResearch": {
+    "completedAtUTC": "2026-12-16T23:07:58.719176Z",
+    "checkedAt": "2026-12-17",
+    "timezone": "Asia/Taipei",
+    "baselineGit": "63cd72c（root提供，本子任務未fetch／merge或寫入repo）",
+    "baselineFormalVersion": "v67（root提供，本子任務無Sites操作）",
+    "scope": "單題duty115_s01，依Muse指定四個官方URL有界核讀；不泛搜、不重掃原110版教務／實習及其他已試路徑，只寫/tmp。",
+    "inputSnapshot": "/tmp/police-fastall20261216-pending-essays.json",
+    "inputSnapshotSha256": "789a2dcae1690841cb3238197fc1a2a363a0814d74aa1931528da40665a2d2bd",
+    "items": [
+      {
+        "targetId": "duty115_s01",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "law": "提升臨檢盤查效能及安全工作指引110.01.27版陸；114.06.27警署行字第1140123663號修正重點（函附件全文待核）",
+          "checkedAt": "2026-12-17",
+          "date": "114.06.27（官方大事記PDF第3頁序26，已視覺核對日期合併儲存格）",
+          "oldRule": "此前擬答只列110版五項及一般性安全解說，尚未納入114年度警政署官方修正摘要明載的攔檢危險行為禁制。",
+          "newRule": "補入114年度決算直接明載的停車位置、任務分工、嚴禁頭手伸入車內及以自身身體攀附阻擋，並結合組合警力執勤安全觀念及要領；保留舊五項為110版，不冒列為新版陸一至三或完整答案。",
+          "note": "本輪直接取得警政署114年6月大事記PDF第3頁與114年度決算書PDF第45頁／印頁39。前者6/27日期合併儲存格涵蓋序25至29，序26明載1140123663號修正函；後者明載停車位置、任務分工、嚴禁頭手伸入車內及以自身身體攀附阻擋等攔檢危險行為，並結合組合警力要領，已據以實質補充擬答。決算只屬修正重點的官方摘要，尚缺1140123663號函附件全文與修正對照，陸一至三完整原文及舊五項新位置仍待核，故verified=false、保留review。本站擬答非考選部官方評分標準；原題與配分均保持。查核日不是修正或生效日。",
+          "sources": [
+            {
+              "title": "臺灣警察專科學校・110.01.27警署行字第1100051971號函及臨檢安全工作指引",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TG5MNmZra2VMWjRuRWZEOHRpdVpXSVFKRnhHRDd0NWJQaEtGb0FjVXdCb0xHdkhpUVRXdmpFZmVtRUpyNW1iQVBzS2tpUkZ0bEwyTVMxVHJKeDFCcENsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=eGxObHpjTStOWG41L3JxVXFBTWZYamNjUUNYelUzaUVPU1d6c0dSUlZSUUMzcHpVMlY4U2VtejZLR2pqQzY4UzFwT2JDVjBadk5kVW9QUy9VNkdqNmZJSWZ2WmpONWxGWEtMUlVIRHRxK3liQ0pZLzlCRHQ0ak9tcldWTEFEUFRMaTEreXBmOGtqd2pBd0ViZkgvWXdDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "臺灣警察專科學校113.10.15附件・提升臨檢盤查效能及安全工作指引（內文仍為110.01.27版7頁）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=cm56ejcwTk1Hd2pIRWZjSHFwRzNVdVJPbFBvMEUrcnhyWHB6SHlpY2J0MWRCRHNuRzhZaFNFRFpHYStBMWNPVGJGTFJsL1BiRGh3VUFzL0w3a2xxTGlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WUd0ZzJHdnVSWG52RE1qUUJZOUNzcjZrZ2R4R29UVGRKTnR3THZhT1N1U293UHA3MXFRWFlGN3Jrby9zVU5jY2RuY0t2VDZBVTFGSVcySkNjelJVQTB6Y05ld1BWbS9WYXphRVFRam8wWHlnYVYrSGoxS0FMQXM1RmJGYU9najJLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+            },
+            {
+              "title": "內政部警政署114年6月大事紀要・PDF第3頁序26（6/27合併日期儲存格）",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?module=events&detailNo=1392776354088357888&type=s"
+            },
+            {
+              "title": "全國法規資料庫・警察職權行使法第3、4、6至8及29條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "內政部警政署・114年度警政署及所屬決算書（審定版）總說明第39頁／PDF第45頁，修正臨檢指引實質安全重點",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1471758870165590016&type=s"
+            }
+          ]
+        },
+        "model": {
+          "intro": "臨檢盤查前應先具合法發動要件，再完成環境與人車風險評估。以下區分110版已核五項與114修正的警政署官方摘要；115試題所據修正後完整列點仍待核。",
+          "basis": "110.01.27警署行字第1100051971號函頒指引，陸「為避免遭受被盤查者攻擊或車輛衝撞，臨檢盤查前應注意事項」；警政署114年6月大事記PDF第3頁序26確認114.06.27以警署行字第1140123663號函修正；114年度警政署及所屬決算書總說明第39頁列修正安全重點。另依警職法第3、4、6至8條。",
+          "analysis": "依已核110版陸，五項標題如下：\n一、巡邏車停放適當位置：事前考量車流、接近與撤離空間，避免將員警置於衝撞動線。\n二、與被盤查人、車保持適當位置：接近前觀察車內及周邊，保持能反應與掩護的位置。\n三、警戒位置及監視重點：事先分工接觸、查驗與警戒，注意手部、可疑物及車輛動態。\n四、提高警覺，應勤裝備使用前之預備：確認通訊、錄影及防護裝備狀況，依實際威脅作必要準備。\n五、對周邊狀況監控與掌握：觀察周邊人車、同夥與環境變化，情勢升高即通報請求支援。\n五項標題為110版直接原文；冒號後為教學解說，不是原件細項或官方配分。\n\n114修正的官方摘要另可補充下列安全限制：\n（一）執行臨檢盤查時，應確認停車位置及警力任務分工。\n（二）嚴禁頭、手伸入車內，或以自身身體攀附阻擋等攔檢危險行為。\n（三）應結合「組合警力執行攔檢、盤查、逮捕、帶離等執勤安全觀念及執勤要領」。\n這三項係依警政署114年度決算書總說明第39頁修正摘要所作的教學歸納，不是修正後「陸、一至三」原文或原件款次，亦未補足各項停車位置、任務分工的詳細規定。114年6月大事記第3頁可確認114.06.27以警署行字第1140123663號函修正；但該函附件及修正對照表尚缺，不能將110五項或決算摘要冒稱115試題所據新版完整答案，本題保留待核。",
+          "conclusion": "臨檢盤查應事前確認位置與分工，維持警戒及裝備準備，並嚴禁頭手伸入車內及以自身身體攀附阻擋。現可核對110版五項及114官方修正摘要，尚不能宣稱已核115試題所據新版全部內容。"
+        }
+      }
+    ],
+    "substantiveDelta": "現有擬答新增114年度警政署官方決算直接記載的停車位置、任務分工、嚴禁頭手伸入車內及以自身身體攀附阻擋，並結合組合警力要領。不是僅補存在性或日期。",
+    "reviewedQuestions": 1,
+    "supplementedQuestions": 1,
+    "newlyVerifiedQuestions": 0,
+    "clearedReviewIds": [],
+    "sources": [
+      {
+        "title": "內政部警政署114年6月大事紀要",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?module=events&detailNo=1392776354088357888&type=s"
+      },
+      {
+        "title": "內政部警政署114年度警政署及所屬決算書（審定版）",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1471758870165590016&type=s"
+      }
+    ],
+    "sourceEvidence": [
+      {
+        "title": "內政部警政署114年6月大事紀要",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?module=events&detailNo=1392776354088357888&type=s",
+        "finalURL": "https://www.npa.gov.tw/ch/app/data/doc?module=events&detailNo=1392776354088357888&type=s",
+        "sourceType": "官方PDF原件；修正事件紀錄或年度施政摘要，非指引修正函附件",
+        "version": "114年6月大事紀要",
+        "retrievedUTC": "2026-12-16T23:04:18.329387Z",
+        "sha256": "c7c22bca16e1efe84f3083aa8018cc5fbc4780f71aa2aab7a4ce4e1c13ae089c",
+        "bytes": 198752,
+        "localFile": "/tmp/police-muse-essay115-npa-events.pdf",
+        "pdfPage": 3,
+        "printedPage": null,
+        "section": "日期欄6/27（合併儲存格對應序25–29），序26；6/26僅對應序24。",
+        "fullRelevantQuote": "以警署行字第1140123663號函修正「提升臨檢盤查效能及安全工作指引」。",
+        "quoteNormalization": "僅去除PDF排版換行及字間空白；未改字。",
+        "visualVerification": {
+          "screenshotLocalPath": "/tmp/police-muse-essay115-npa-events-p3.png",
+          "screenshotSha256": "f86e6682f2c72ebffad56b78bcab29249975a1fc16a6605b9071f98778653f44",
+          "verified": true
+        },
+        "doesNotEstablish": [
+          "1140123663號函附件完整逐點文字",
+          "修正對照表",
+          "115試題所據指引陸全部款次及全文"
+        ],
+        "dateCellInterpretation": "已直接視覺核讀表格框線：6/27儲存格上緣在序25上方，6/26僅為序24；1140123663號修正列位於6/27儲存格範圍。不是僅憑抽文順序推讀。",
+        "officiallyRecordedAmendmentDate": "114.06.27"
+      },
+      {
+        "title": "內政部警政署114年度警政署及所屬決算書（審定版）",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1471758870165590016&type=s",
+        "finalURL": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1471758870165590016&type=s",
+        "sourceType": "官方PDF原件；修正事件紀錄或年度施政摘要，非指引修正函附件",
+        "version": "中華民國114年度警政署及所屬決算書（審定版）",
+        "retrievedUTC": "2026-12-16T23:04:19.315218Z",
+        "sha256": "71d1ec2f379abf36c62572df26c685010fc8aab80eb3eabce5d11ef6c51a865e",
+        "bytes": 16834959,
+        "localFile": "/tmp/police-muse-essay115-npa-final.pdf",
+        "pdfPage": 45,
+        "printedPage": "39",
+        "section": "總說明／參、重要施政計畫執行成果之說明／二、施政計畫分項說明－本年度部分／實施內容三",
+        "fullRelevantQuote": "三、修正「提升臨檢盤查效能及安全工作指引」\n律定員警執行臨檢盤查時停車位置、任務分工、嚴禁頭手伸入車內及以自身身體攀附阻擋等攔檢危險行為，並結合「組合警力執行攔檢、盤查、逮捕、帶離等執勤安全觀念及執勤要領」，以符實際需求。",
+        "quoteNormalization": "僅去除PDF排版換行及字間空白；未改字。",
+        "visualVerification": {
+          "screenshotLocalPath": "/tmp/police-muse-essay115-npa-final-p45.png",
+          "screenshotSha256": "ad127539da00753c1f5ebb2ecac96f89112a5a5b2236626cc4d34723f0aea428",
+          "verified": true
+        },
+        "doesNotEstablish": [
+          "1140123663號函附件完整逐點文字",
+          "修正對照表",
+          "115試題所據指引陸全部款次及全文"
+        ],
+        "proofBoundary": "直接證明警政署對114年度修正重點的官方敘述；不能據此重建修正後陸一至三逐字、確定各事項原始款次或宣稱已取得114.06.27函附件。"
+      }
+    ],
+    "sourceExcerptFile": "/tmp/police-muse-essay115-source-excerpts.txt",
+    "sourceExcerptSha256": "096087a8bb300b053ef98329fc964a387617f8b8d6631d8cef1145f49ecf82e8",
+    "retrievals": [
+      {
+        "method": "Python urllib，標準TLS及既有網路設定",
+        "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/76487",
+        "startedUTC": "2026-12-16T23:04:16.767804Z",
+        "retrievedUTC": null,
+        "failedUTC": "2026-12-16T23:04:17.252583Z",
+        "httpStatus": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "metadataPath": "/tmp/police-muse-essay115-76487-meta.json",
+        "sha256": null
+      },
+      {
+        "method": "Python urllib，標準TLS及既有網路設定",
+        "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/77021",
+        "startedUTC": "2026-12-16T23:04:15.395930Z",
+        "retrievedUTC": null,
+        "failedUTC": "2026-12-16T23:04:16.231381Z",
+        "httpStatus": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "metadataPath": "/tmp/police-muse-essay115-77021-meta.json",
+        "sha256": null
+      },
+      {
+        "method": "Python urllib，標準TLS及既有網路設定",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?module=events&detailNo=1392776354088357888&type=s",
+        "startedUTC": "2026-12-16T23:04:16.028574Z",
+        "retrievedUTC": "2026-12-16T23:04:18.329387Z",
+        "failedUTC": null,
+        "httpStatus": 200,
+        "error": null,
+        "metadataPath": "/tmp/police-muse-essay115-npa-events-meta.json",
+        "sha256": "c7c22bca16e1efe84f3083aa8018cc5fbc4780f71aa2aab7a4ce4e1c13ae089c"
+      },
+      {
+        "method": "Python urllib，標準TLS及既有網路設定",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1471758870165590016&type=s",
+        "startedUTC": "2026-12-16T23:04:16.425347Z",
+        "retrievedUTC": "2026-12-16T23:04:19.315218Z",
+        "failedUTC": null,
+        "httpStatus": 200,
+        "error": null,
+        "metadataPath": "/tmp/police-muse-essay115-npa-final-meta.json",
+        "sha256": "71d1ec2f379abf36c62572df26c685010fc8aab80eb3eabce5d11ef6c51a865e"
+      },
+      {
+        "method": "curl直取一次作HTTP403診斷，未解驗證",
+        "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/76487",
+        "httpStatus": 403,
+        "serverDateUTC": "2026-12-16T23:04:30Z",
+        "serverDateIsNotRetrievalTimestamp": true,
+        "httpResponseHeadersPath": "/tmp/police-muse-essay115-76487-curl.headers",
+        "responseBodyPath": "/tmp/police-muse-essay115-76487-curl.body",
+        "responseBodySha256": "91dfe9d79ef06c1f180999296e2d03d8507a567e49d7ac1a21e411bdf209f229",
+        "observation": "cf-mitigated: challenge；返回HTML驗證頁而非PDF。停止此路徑，不解challenge。"
+      }
+    ],
+    "recordedHttpRetrievalOperations": 5,
+    "successfulHttpRetrievals": 2,
+    "remainingGap": [
+      "未取得114.06.27警署行字第1140123663號函附件全文及修正對照表；修正後陸一至三原文、舊五項在新版中的款次及整個陸是否完整覆蓋115指定版，仍不能清除待核。",
+      "監察院76487（Muse記115年4月調查報告）與77021（Muse記結案表）本輪直取HTTP403，76487診斷為驗證頁；本輪未核讀引用附近頁或同報告函文鏈。Muse所記陸四（一）至（五）及114.06.27重申不可冒稱本輪已直接讀到，更不可將未註版號報告當114.06.27原函。",
+      "114年度決算僅列修正重點，未提供停車位置與分工細則，也不能以本輪三項教學歸納冒充修正後陸一至三。"
+    ],
+    "dateFinding": "114.06.27修正日已由警政署大事記官方PDF第3頁序26與6/27合併儲存格直接核實；Muse文件對6/26的排版疑點可校正。此日期認定不靠結案表的重申記錄。",
+    "rejectedFindings": [
+      "未將監察院報告摘要當作已核原件或自行補陸一至三全文。",
+      "未把114年度施政摘要當作1140123663號修正函附件或對照表。",
+      "未把決算查核／下載日期、PDF製作日期寫成指引修正或生效日期。"
+    ],
+    "guardrails": {
+      "originalPromptUnchanged": true,
+      "originalPointsUnchanged": true,
+      "officialGradingUnchanged": true,
+      "verifiedRemainsFalse": true,
+      "repositoryWrites": 0,
+      "commitsCreated": 0,
+      "pushes": 0,
+      "sitesWrites": 0,
+      "proxyCATLSChanges": 0,
+      "challengeSolved": false,
+      "privateNetworkAccess": false
+    },
+    "validation": {
+      "jsonParsed": true,
+      "itemsAreLegalPatchShape": true,
+      "onlyTargetId": "duty115_s01",
+      "sourceHashesMatchLocalBytes": true,
+      "dateCellAndSafetyParagraphVisuallyChecked": true,
+      "downloadedUTCRecordsPreserved": true,
+      "actualRepositoryValidateLegalEvent": true,
+      "validationCommand": "node --experimental-strip-types；唯讀import /workspace/-police-exam-study-/lib/legal-updates.ts validateLegalEvent，包成update事件驗證items。"
+    }
+  },
+  "allowanceResearch": {
+    "targetId": "law113-inner-19",
+    "checkedAt": "2026-12-17",
+    "checkedTimezone": "Asia/Taipei",
+    "completedAtUtc": "2026-12-16T23:09:16.393104+00:00",
+    "items": [],
+    "patchType": "LegalPatch[]",
+    "decision": {
+      "result": "review維持；本輪不新增法源補丁",
+      "verified": false,
+      "amendmentStatus": "review",
+      "reason": "指定臺中公告現回410、已列113表網址現回404；未取得本題所需行政院函與113表新原文。115一般待遇附件只證明需依各別加給表，無法證明本題技術加給與鑑識危險職務加給之完整橋接，亦不足證明113表持續適用至115年。依有界驗證指示items=[]。",
+      "interpretation": "不由HTTP失效推論前次未曾下載；不由本次未查得新版推論未修正。",
+      "newTargetEvidenceSufficient": false
+    },
+    "sourceBaseline": {
+      "repo": "/workspace/-police-exam-study-",
+      "head": "63cd72cbf65c0396be0fabe25ccf48e0132d9fc4",
+      "snapshotPath": "/tmp/police-fastall20261216-merged-before.json",
+      "snapshotSha256": "bc840312be8a6413f2dab5dcc6d003f15a21a49d1447d725027067aecfc1714d",
+      "latestCuratedTargetCheckedAt": "2026-12-09",
+      "latestCuratedAmendmentEqualsSnapshot": true,
+      "latestCuratedCurrentAnswerEqualsSnapshot": true,
+      "repoMutation": false,
+      "commitPushOrSites": false
+    },
+    "preservedOriginal": {
+      "stem": "警察人員支領薪俸規定，關於加給部分之敍述，下列何者錯誤？",
+      "options": [
+        {
+          "text": "警察人員因服務機關或單位有別，分別支領不同額度之勤務加給",
+          "explanation": "現行警勤加給表依服務機關、單位及資格分三級，並按實際服勤單位覈實支給。115年表的刑事與繁重加成有生效日，不能把新數額追溯為113年原題待遇。",
+          "correction": "保留服務單位影響勤務加給的方向；實際計給仍核適用級別、任用資格、服務期間與當時有效的加給表。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "各級警察機關從事刑案現場勘察採證之人員，均得支領技術加給",
+          "explanation": "B不能僅以從事刑案現場勘察採證就概括「均得」支領。新增93訴2932判決理由五回顧87年技術加給表，除指定機關實際從事刑事鑑識，尚須所任職務歸列刑事鑑識職系或在編制表註明辦理鑑識工作；理由二另逐字引92年危險職務加給表的學歷、三等以上考試／刑事鑑識類科及原支領有案保留條件。這是歷史資格限制的直接依據，但不同表名及年代須分清，不能冒充113當期或現行勘察採證完整資格表。",
+          "correction": "保留官方最終B或C均給分。核薪須逐一確認當期支給表所定機關與職務、實際工作、資格及保留規定；不是到場採證即一律取得技術加給。87／92歷史表只作條件示例，113與現行完整資格表及沿革仍待核。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "各級警察機關編制內實際負責刑事偵防工作之人員，均得支領刑事加給",
+          "explanation": "本題官方更正容許選C獲分；現行115警勤表將刑事警察加八成列於附則2，附則5仍排除取得學歷學位性質全時進修的加成，故「編制內」並不使所有時段均無條件可領。",
+          "correction": "保留C在官方最終答案中的給分地位，現行核薪則逐一查實實際刑事偵防、全時進修與服務期間，不能僅據編制名冊一律發給。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "服務於金門、馬祖、澎湖等離島地區之人員，均得支領地域加給",
+          "explanation": "新核113與115地域表均區分離島三級及附則2資格：編制內員工，或固定派出處所實際長期派駐滿一個月者；附則3基本數額擇一，附則8允地方依法採合理化方案。",
+          "correction": "不能只因短暫赴金馬澎出差就當作享有地域加給；應按編制、實際服務處所、派駐期間及適用方案計給。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "acceptedAnswers": [
+        1,
+        2
+      ],
+      "answerStatus": "官方Q原卷、S初始答案已核；另核M更正。",
+      "correctionNote": "官方S初答B；M更正B或C均給分。",
+      "origin": "113年內軌四等｜警察法規概要｜第19題",
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 19
+    },
+    "preservationChecks": {
+      "optionTextsUnchanged": true,
+      "optionTruthsUnchanged": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "officialInitialAnswer": "B",
+      "officialFinalCredit": "B或C均給分",
+      "answerUnchanged": 1,
+      "acceptedAnswersUnchanged": [
+        1,
+        2
+      ],
+      "ACDExplanationsUnchanged": true,
+      "BExplanationUnchanged": true,
+      "reviewAndVerifiedFalseUnchanged": true,
+      "officialGradingFilesRefetched": false,
+      "gradingBasis": "沿用共享已合併題目及最新curated target核對，未在本題路徑重新下載考選部Q/S/M。"
+    },
+    "newlyVerified": [
+      {
+        "claim": "本輪指定臺中公告URL無法提供公告與附件連結。",
+        "url": "https://www.personnel.taichung.gov.tw/2545175/post",
+        "httpStatus": 410,
+        "quote": "您瀏覽的網頁不存在，請點選",
+        "locator": "HTTP HTML可見正文（無頁碼）；一次正常瀏覽亦見相同官方錯誤頁。",
+        "sourceKey": "taichung-post",
+        "legalMeaning": "僅證本次存取失效，不證來源永久不存在或前次未曾取得。"
+      },
+      {
+        "claim": "文件所列113表URL本次未取得PDF。",
+        "httpStatus": 404,
+        "sourceKey": "113-allowance-table",
+        "responseKind": "text/html；與公告錯誤頁SHA-256相同；不是PDF。",
+        "legalMeaning": "本階段未重現既有Muse完整表記錄。"
+      },
+      {
+        "claim": "115待遇頁公告一般待遇要點及附表1至9，所讀頁面不能提供本題鑑識表的承接證明。",
+        "sourceKey": "dgpa-115-pay",
+        "version": "人事行政總處115.11.20公告之「歷年全國軍公教員工待遇支給要點(115年~)」",
+        "locator": "HTML正文與附件下載清單（無頁碼）。",
+        "quote": "發文字號：院授人給字第11540023221號",
+        "scopeLimit": "這是115年一般待遇調增函，不是原待取113鑑識表核定函，不能回填其函號。"
+      },
+      {
+        "claim": "一般待遇規範要求依另訂職務／技術或專業加給表支給，不能直接將兩表名視為同義。",
+        "sourceKey": "dgpa-115-pay-rules",
+        "version": "115.11.20公告所附「全國軍公教員工待遇支給要點」4頁PDF；函說明二稱自115.7.1生效，待遇調增另有預算公布條件。",
+        "pdfPage": 3,
+        "printedPage": "3",
+        "provision": "第四點第二款第2、3目",
+        "quotes": [
+          "其他職務加給另訂之。",
+          "技術或專業加給，照附表六或行政院所訂加給表數額支給。"
+        ],
+        "scopeLimit": "僅一般規範。未列本題鑑識危險職務加給表名稱、修正日期、原核定函、學歷考試／機關資格或技術加給更名橋接。不能當作113→115承接原件。"
+      }
+    ],
+    "priorResearchRecord": {
+      "path": "/workspace/-police-exam-study-/docs/legal-research-2026-12-16-choice87-law.md",
+      "section": "3. law113-inner-19（約84–111行）",
+      "sha256": "d0f64cfff75fd81d05915bde03b7dc83b408d5917b2086c9e6ef4a5660bc5522",
+      "reportedCheckDate": "2026-12-16",
+      "originalDownloadAtUtc": null,
+      "originalDownloadAtUtcExplanation": "本地接手資料只明記前次查證日期，未提供原下載UTC與完整PDF原檔；不可用本輪重新讀取時間代替原下載時間。",
+      "rereadAtUtc": "2026-12-16T23:09:16.393104+00:00",
+      "rereadDateAsiaTaipei": "2026-12-17",
+      "reportedFinding": "前次Muse文件記錄已取得113.1.1生效完整鑑識危險職務加給表，附則6提及舊技術加給表。",
+      "thisRunState": "前次記錄已取得，本階段未重現。",
+      "notReverified": [
+        "113表全文／頁碼／原PDF雜湊",
+        "113表核定函號與發文日期",
+        "舊技術加給與危險職務加給名稱及效力橋接",
+        "113→115本表承接"
+      ]
+    },
+    "cachedOfficialLinksReused": [
+      {
+        "path": "/tmp/police-all87-lawscene-dgpa-allowance-list",
+        "originalDownloadedAtUtc": "2026-12-13T13:45:35.856983+00:00",
+        "originalSha256": "92d5dc069f2a6bc76aa94835449d2eb538b4cfc305193e01d3f8de2828a7b133",
+        "rereadAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "rereadDateAsiaTaipei": "2026-12-17",
+        "use": "僅取既有官方115待遇頁與業務Q&A連結，非當成本輪新下載。"
+      },
+      {
+        "path": "/tmp/police-all87-lawscene-dgpa-allowance-list-p2",
+        "originalDownloadedAtUtc": "2026-12-13T13:48:44.364421+00:00",
+        "originalSha256": "c7025b24dc79c49f4c4624e3d978b13ea21409bf0266e564784797d7d37ef175",
+        "rereadAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "rereadDateAsiaTaipei": "2026-12-17",
+        "use": "僅核既存連結，未重新搜尋廣泛路徑。"
+      }
+    ],
+    "retrievals": [
+      {
+        "url": "https://www.personnel.taichung.gov.tw/2545175/post",
+        "finalUrl": "https://www.personnel.taichung.gov.tw/2545175/post",
+        "retrievedAtUtc": "2026-12-16T23:05:19.600342+00:00",
+        "completedAtUtc": "2026-12-16T23:05:20.469883+00:00",
+        "status": 410,
+        "bytes": 2020,
+        "sha256": "99daa15dfe6b964717da8b96f012f098bc934df548338b0c1c1771d757f5bff8",
+        "path": "/tmp/police-muse-allowance/taichung-post.html",
+        "readAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "readDateAsiaTaipei": "2026-12-17",
+        "key": "taichung-post"
+      },
+      {
+        "url": "https://www.personnel.taichung.gov.tw/media/1015108/%E4%BF%AE%E6%AD%A3%E5%88%91%E4%BA%8B%E9%91%91%E8%AD%98-%E7%88%86%E7%82%B8%E7%89%A9%E8%99%95%E7%90%86%E6%9A%A8%E7%81%AB%E7%81%BD%E5%8E%9F%E5%9B%A0%E8%AA%BF%E6%9F%A5%E9%91%91%E8%AD%98%E9%91%91%E5%AE%9A%E4%BA%BA%E5%93%A1%E5%8D%B1%E9%9A%AA%E8%81%B7%E5%8B%99%E5%8A%A0%E7%B5%A6%E8%A1%A8.pdf",
+        "finalUrl": "https://www.personnel.taichung.gov.tw/media/1015108/%E4%BF%AE%E6%AD%A3%E5%88%91%E4%BA%8B%E9%91%91%E8%AD%98-%E7%88%86%E7%82%B8%E7%89%A9%E8%99%95%E7%90%86%E6%9A%A8%E7%81%AB%E7%81%BD%E5%8E%9F%E5%9B%A0%E8%AA%BF%E6%9F%A5%E9%91%91%E8%AD%98%E9%91%91%E5%AE%9A%E4%BA%BA%E5%93%A1%E5%8D%B1%E9%9A%AA%E8%81%B7%E5%8B%99%E5%8A%A0%E7%B5%A6%E8%A1%A8.pdf",
+        "retrievedAtUtc": "2026-12-16T23:05:19.986335+00:00",
+        "completedAtUtc": "2026-12-16T23:05:20.852950+00:00",
+        "status": 404,
+        "bytes": 2020,
+        "sha256": "99daa15dfe6b964717da8b96f012f098bc934df548338b0c1c1771d757f5bff8",
+        "path": "/tmp/police-muse-allowance/113-allowance-table.error.html",
+        "isPdf": false,
+        "readAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "readDateAsiaTaipei": "2026-12-17",
+        "key": "113-allowance-table"
+      },
+      {
+        "key": "dgpa-115-pay",
+        "url": "https://www.dgpa.gov.tw/information?uid=108&pid=13138",
+        "finalUrl": "https://www.dgpa.gov.tw/information?uid=108&pid=13138",
+        "retrievedAtUtc": "2026-12-16T23:06:45.688944+00:00",
+        "completedAtUtc": "2026-12-16T23:06:47.683171+00:00",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "sha256": "6962736e750d3731dbe81c8d5dda335e15901a15c05b6f4c3677075f034b945c",
+        "bytes": 45198,
+        "path": "/tmp/police-muse-allowance/dgpa-115-pay.html",
+        "textPath": "/tmp/police-muse-allowance/dgpa-115-pay.txt",
+        "readAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "readDateAsiaTaipei": "2026-12-17"
+      },
+      {
+        "key": "dgpa-current-qa",
+        "url": "https://www.dgpa.gov.tw/informationlist?sid=1&uid=15",
+        "finalUrl": "https://www.dgpa.gov.tw/informationlist?sid=1&uid=15",
+        "retrievedAtUtc": "2026-12-16T23:06:45.662902+00:00",
+        "completedAtUtc": "2026-12-16T23:06:47.348535+00:00",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "sha256": "4fee9fa6ec95aa907035cfea37938378aba255b722742d49a61eb3c8bda5cd89",
+        "bytes": 44066,
+        "path": "/tmp/police-muse-allowance/dgpa-current-qa.html",
+        "textPath": "/tmp/police-muse-allowance/dgpa-current-qa.txt",
+        "readAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "readDateAsiaTaipei": "2026-12-17"
+      },
+      {
+        "key": "dgpa-pay-category",
+        "url": "https://www.dgpa.gov.tw/informationlist?uid=15&cid=53",
+        "finalUrl": "https://www.dgpa.gov.tw/informationlist?uid=15&cid=53",
+        "retrievedAtUtc": "2026-12-16T23:07:07.960051+00:00",
+        "completedAtUtc": "2026-12-16T23:07:09.536646+00:00",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "sha256": "452c9ff71c0255fb0e07bfe48729f8986ccf5f8a7d03fb4ff36ed8ccf40abc51",
+        "bytes": 43443,
+        "path": "/tmp/police-muse-allowance/dgpa-pay-category.html",
+        "textPath": "/tmp/police-muse-allowance/dgpa-pay-category.txt",
+        "readAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "readDateAsiaTaipei": "2026-12-17"
+      },
+      {
+        "key": "dgpa-pay-category-p2",
+        "url": "https://www.dgpa.gov.tw/informationlist?uid=15&cid=53&page=2",
+        "finalUrl": "https://www.dgpa.gov.tw/informationlist?uid=15&cid=53&page=2",
+        "retrievedAtUtc": "2026-12-16T23:07:24.614857+00:00",
+        "completedAtUtc": "2026-12-16T23:07:27.017907+00:00",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "lastModified": null,
+        "sha256": "1761c19d2b0bfba9a785d282f175665947827b372ee3eec3eb34ae1d8831c9c1",
+        "bytes": 39074,
+        "path": "/tmp/police-muse-allowance/dgpa-pay-category-p2.html",
+        "textPath": "/tmp/police-muse-allowance/dgpa-pay-category-p2.txt",
+        "readAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "readDateAsiaTaipei": "2026-12-17"
+      },
+      {
+        "key": "dgpa-115-pay-rules",
+        "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/ddefbf43-e0ed-4df0-b59c-837d2629d5df.pdf",
+        "finalUrl": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/ddefbf43-e0ed-4df0-b59c-837d2629d5df.pdf",
+        "retrievedAtUtc": "2026-12-16T23:07:08.019584+00:00",
+        "completedAtUtc": "2026-12-16T23:07:09.617878+00:00",
+        "status": 200,
+        "contentType": "application/pdf",
+        "lastModified": "Wed, 04 Nov 2026 01:39:50 GMT",
+        "sha256": "3f72c05962960519a9e8adda40a229cd0aae437587992f993f731d80a53a5fab",
+        "bytes": 238374,
+        "path": "/tmp/police-muse-allowance/dgpa-115-pay-rules.pdf",
+        "readAtUtc": "2026-12-16T23:09:16.393104+00:00",
+        "readDateAsiaTaipei": "2026-12-17"
+      }
+    ],
+    "verifiedBoundary": {
+      "verified": [
+        "原題四項、真偽及原官方給分沿用並比對一致",
+        "本次指定公告410及已列PDF404錯誤回應",
+        "115一般待遇要點PDF第3頁直接原文與版本來源"
+      ],
+      "unverified": [
+        "本題113鑑識表核定函號、核定日期及正文",
+        "原技術加給表轉為危險職務加給的完整官方沿革",
+        "113鑑識表全文與附則本輪重現",
+        "115現行是否仍以113鑑識表為最新版"
+      ],
+      "excluded": [
+        "不重做93訴2932／96判1223",
+        "不以消防海巡空勤移民航空測量等其他危險加給表替代",
+        "不以警勤加給表替代",
+        "未改proxy／CA／TLS，未解challenge，未猜附件檔名、URL參數或內網路由"
+      ]
+    },
+    "nextSteps": [
+      "保留本輪410／404結果；下一輪須先有實際公布的新官方公告或附件連結，再取回該113行政院函及完整鑑識表，不再反覆嘗試同一失效鏈。",
+      "取得函與表後逐字核對發文日期、文號、113.1.1生效及附則6舊技術加給表文字；附則若僅處理消防保留個案，仍不能泛化為全部警察人員的名稱橋接。",
+      "115現行須由主管機關官方現行表清單、明示修正／承接函或待遇附件直接指向本題同一鑑識表始可核；未見新版本身不作承接結論。",
+      "在上述缺口補齊前，整題維持review、verified=false，原四項及B或C均給分保持。"
+    ]
+  },
+  "learningDataWrites": 0,
+  "officialOriginalsPreserved": true,
+  "artifactChecks": {
+    "filesRehashed": 16,
+    "files": [
+      {
+        "path": "/tmp/police-fast-root-muse-social-law",
+        "bytes": 99501,
+        "sha256": "94ab6cb7c4e245ae5c3481e02800fb316d5c66ab40ee0e95ee37f59a3ee90384"
+      },
+      {
+        "path": "/tmp/police-fast-root-muse-weapons-law",
+        "bytes": 53560,
+        "sha256": "a01040a0264ee06ee94931333645c8cd1809cffc32c03d7eac885a0131366f90"
+      },
+      {
+        "path": "/tmp/police-fast-root-muse-law113-official-601",
+        "bytes": 373945,
+        "sha256": "80ce6dd20899467a0bb7650685b9dcb15c8fe7ebe9023a4d536c0794278f0c7f"
+      },
+      {
+        "path": "/tmp/police-fast-root-muse-law113-research-603",
+        "bytes": 373945,
+        "sha256": "80ce6dd20899467a0bb7650685b9dcb15c8fe7ebe9023a4d536c0794278f0c7f"
+      },
+      {
+        "path": "/tmp/police-fast-root-muse-discipline-amend",
+        "bytes": 236725,
+        "sha256": "9a21fe3545c4b02bcaab20d42a1f98515462bab4d7f43d5a8a8d8476a0a27d0b"
+      },
+      {
+        "path": "/tmp/police-fast-root-muse-social43-old-link",
+        "bytes": 38921,
+        "sha256": "7637f176f698ab1dbecfc50c8d8fc8592280730b934dc3c04c673ef16d5b581f"
+      },
+      {
+        "path": "/tmp/police-fast-duty-cs-case186435",
+        "bytes": 14470,
+        "sha256": "a1d6584694cc5280fb262116fbd2093a02c6c92016ef1732a4ada8c764e14d27"
+      },
+      {
+        "path": "/tmp/police-fast-duty-cs-case186435.txt",
+        "bytes": 10690,
+        "sha256": "34f4bc2b6771e1cc57f48294262002a1bbddc29981cefe9f6f2eb7130513aa75"
+      },
+      {
+        "path": "/tmp/police-fast-duty-cs-case187848",
+        "bytes": 17657,
+        "sha256": "ddafaff23716964ad69be1bd1328f67dd0b8b216de1595f6e5755f3071d33cb9"
+      },
+      {
+        "path": "/tmp/police-fast-duty-cs-case187848.txt",
+        "bytes": 13483,
+        "sha256": "744643c6c20e9fa3bba98d86f3a5b0515316f770ecb72951e4bbcbb986d8e38b"
+      },
+      {
+        "path": "/tmp/police-fast-duty-cs-case186459",
+        "bytes": 11957,
+        "sha256": "a3f3c6e921788f0b657e14073cf26caefb40b680f11667315dd011553c35f7b2"
+      },
+      {
+        "path": "/tmp/police-fast-duty-cs-case186459.txt",
+        "bytes": 8055,
+        "sha256": "995b68e923fa5223408f99e1dfb23bc928c773e1471ad093746c790b48d1b7eb"
+      },
+      {
+        "path": "/tmp/police-muse-essay115-npa-events.pdf",
+        "bytes": 198752,
+        "sha256": "c7c22bca16e1efe84f3083aa8018cc5fbc4780f71aa2aab7a4ce4e1c13ae089c"
+      },
+      {
+        "path": "/tmp/police-muse-essay115-npa-events-p3.png",
+        "bytes": 255871,
+        "sha256": "f86e6682f2c72ebffad56b78bcab29249975a1fc16a6605b9071f98778653f44"
+      },
+      {
+        "path": "/tmp/police-muse-essay115-npa-final.pdf",
+        "bytes": 16834959,
+        "sha256": "71d1ec2f379abf36c62572df26c685010fc8aab80eb3eabce5d11ef6c51a865e"
+      },
+      {
+        "path": "/tmp/police-muse-essay115-npa-final-p45.png",
+        "bytes": 212090,
+        "sha256": "ad127539da00753c1f5ebb2ecac96f89112a5a5b2236626cc4d34723f0aea428"
+      }
+    ]
+  },
+  "researchDateNote": "保訓會原下載UTC保留12/15，12/17重讀；本次官方PDF／法規下載UTC列各檔，不冒稱法規修正日。",
+  "newlyVerifiedChoiceIds": [],
+  "newlyVerifiedEssayIds": [],
+  "remainingChoiceReview": 87,
+  "remainingEssays": 5,
+  "sourceBoundary": "個案引文及官方修正摘要補強說明，均未冒稱完整指定原件，三題仍待核。",
+  "beforeMergedSnapshotsSha256": "7058c081b19b469d93a2c99f9643af4455fbcd536f4cbf10fa2c641ec3ab7bf6",
+  "statistics": {
+    "changedChoiceQuestions": 2,
+    "changedChoiceOptions": 7,
+    "changedEssayModels": 1,
+    "newlyVerifiedChoices": 0,
+    "newlyVerifiedEssays": 0,
+    "curatedBefore": 72,
+    "curatedAfter": 73,
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilterQuestions": 87,
+    "essaysVerified": 61,
+    "essaysNotVerified": 5,
+    "all1009OriginalsAndOfficialCreditPreserved": true
+  },
+  "targetedValidation": {
+    "checkedAtUTC": "2026-12-16T23:14:35.517740+00:00",
+    "command": "node --experimental-strip-types scripts/check-muse-b1.mjs",
+    "result": "passed",
+    "wholeItemOriginalAndScoringInvariants": "passed",
+    "sourceBoundary": "all3retain-review",
+    "generalChecksAndBuild": "passed"
+  },
+  "preservedDateTableImage": {
+    "file": "docs/legal-sources/muse-b1-events-p3-2026-12-17.png",
+    "sha256": "f86e6682f2c72ebffad56b78bcab29249975a1fc16a6605b9071f98778653f44",
+    "sourcePdfPage": 3,
+    "rootVisuallyVerified": true
+  },
+  "citationHeaderVerification": {
+    "verifiedBeforeCommit": true,
+    "decisionNumbersCheckedAgainstOriginalHeaders": 3,
+    "note": "186459原件標頭為115公審決字第000120號；接續草稿標示已在提交前校正，不以推讀字號作事實。"
+  },
+  "checks": {
+    "completedUTC": "2026-12-16T23:19:23.164204+00:00",
+    "curatedUpdatesAndImmutableGrading": "passed",
+    "fourPastPaperCollections": "passed",
+    "legalEventValidation16Combinations": "passed",
+    "studyPriorities": "passed",
+    "typescriptNoEmit": "passed",
+    "productionBuild": "passed",
+    "sourceHeaderCitationCheck": "passed",
+    "localDocumentLinks": "passed",
+    "gitDiffCheck": "passed",
+    "deployment": "not-performed-single-integration-window"
+  }
+}
