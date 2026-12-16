@@ -3,6 +3,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { mkdir, mkdtemp, writeFile, readFile, rm } from 'node:fs/promises';
 import { createWriteStream } from 'node:fs';
 import { createServer } from 'node:net';
+import { request } from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { applyLegalEvents } from '../lib/legal-updates.ts';
@@ -22,6 +23,16 @@ const number=await port();const root=`http://127.0.0.1:${number}`;
 const log=createWriteStream(path.join(temp,'server.log'));
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port',String(number),'--strictPort'],{cwd:project,env:environment,detached:true,stdio:['ignore','pipe','pipe']});server.stdout.pipe(log);server.stderr.pipe(log);
 async function ready(url,child){for(let i=0;i<120;i++){if(child.exitCode!==null)throw Error(`Server exited ${child.exitCode}`);try{const r=await fetch(url);if(r.ok)return;}catch{}await new Promise(r=>setTimeout(r,250));}throw Error('Server readiness timed out');}
+// Check the sign-in guard before payload parsing, with a fresh local connection.
+function productionRequest(url,method='GET'){
+ return new Promise((resolve,reject)=>{
+  const req=request(url,{method,agent:false,signal:AbortSignal.timeout(10000)},res=>{
+   let raw='';res.setEncoding('utf8');res.on('data',chunk=>{raw+=chunk;});
+   res.on('error',reject);res.on('end',()=>resolve({status:res.statusCode,raw}));
+  });
+  req.on('error',error=>reject(new Error(`Local ${method} ${url}`,{cause:error})));req.end();
+ });
+}
 let browser;let production;let succeeded=false;
 try{
  await ready(root+'/api/session',server);
@@ -310,7 +321,16 @@ try{
  // Production-mode anonymous access must not use the development identity.
  const productionPort=await port();const prodRoot=`http://127.0.0.1:${productionPort}`;
  production=spawn('bash',['scripts/sites-env.sh','--',process.execPath,'--import','./scripts/sites-env.mjs','./node_modules/wrangler/bin/wrangler.js','dev','--config','dist/server/wrangler.json','--local','--persist-to',path.join(temp,'production-state'),'--ip','127.0.0.1','--port',String(productionPort),'--inspector-port','0'],{cwd:project,env:environment,detached:true,stdio:['ignore','pipe','pipe']});production.stdout.pipe(log);production.stderr.pipe(log);
- await ready(prodRoot+'/api/session',production);assert.equal((await(await fetch(prodRoot+'/api/session')).json()).user,null);assert.equal((await fetch(prodRoot+'/api/records')).status,401);assert.equal((await fetch(prodRoot+'/api/records',{method:'PUT',headers:{'Content-Type':'application/json'},body:'{}'})).status,401);assert.equal((await fetch(prodRoot+'/api/records',{method:'DELETE',headers:{'Content-Type':'application/json'},body:'{}'})).status,401);console.log('PASS production anonymous GET/PUT/DELETE denied');
+ await ready(prodRoot+'/api/session',production);
+ const signedOut=await productionRequest(prodRoot+'/api/session');
+ assert.equal(signedOut.status,200,'Production session must load');
+ assert.equal(JSON.parse(signedOut.raw).user,null,'No development account in production mode');
+ for(const method of ['GET','PUT','DELETE']){
+  const response=await productionRequest(prodRoot+'/api/records',method);
+  assert.equal(response.status,401,`Anonymous ${method} must be rejected by the app: ${response.raw.slice(0,300)}`);
+  assert.equal(JSON.parse(response.raw).code,'signed_out',`Anonymous ${method} must hit the app sign-in guard`);
+ }
+ console.log('PASS production anonymous GET/PUT/DELETE denied');
  succeeded=true;
 }finally{
  if(browser)await browser.close();
