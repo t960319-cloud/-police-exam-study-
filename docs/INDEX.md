@@ -91,6 +91,12 @@
 - [legal-evidence-2026-12-15-budget-sources.json](legal-evidence-2026-12-15-budget-sources.json)
 - [legal-recovery-follow89-2026-12-09.json](legal-recovery-follow89-2026-12-09.json)
 - [legal-research-2026-12-16-essay5-sources.md](legal-research-2026-12-16-essay5-sources.md)（五題申論待核原件研究補充，2026-12-16）
+| [legal-research-2026-12-16-choice87-overview.md](legal-research-2026-12-16-choice87-overview.md) | 87 題選擇待核研究補充總覽（2026-12-16 查證，75 題部分找到、12 題查不到專門條點） |
+| [legal-research-2026-12-16-choice87-duty.md](legal-research-2026-12-16-choice87-duty.md) | 勤務組 30 題研究補充 |
+| [legal-research-2026-12-16-choice87-forensic.md](legal-research-2026-12-16-choice87-forensic.md) | 鑑識組 22 題研究補充 |
+| [legal-research-2026-12-16-choice87-invproc.md](legal-research-2026-12-16-choice87-invproc.md) | 偵查程序組 20 題研究補充 |
+| [legal-research-2026-12-16-choice87-law.md](legal-research-2026-12-16-choice87-law.md) | 法規組 7 題研究補充 |
+| [legal-research-2026-12-16-choice87-scene.md](legal-research-2026-12-16-choice87-scene.md) | 情境組 8 題研究補充 |
 - [legal-research-2026-12-16-gsr-paths.json](legal-research-2026-12-16-gsr-paths.json)
 - [legal-resume-follow89-2026-12-09.md](legal-resume-follow89-2026-12-09.md)
 - [legal-review-2026-11-26-verify60-audit.json](legal-review-2026-11-26-verify60-audit.json)
