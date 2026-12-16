@@ -201,7 +201,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（31 份）
+## 發布與正式站證據（32 份）
+
+- [正式站 v67 帳號驗收紀錄](production-account-acceptance-2026-12-16.md)
 
 - [authenticated-sync-validation-2026-11-13.md](authenticated-sync-validation-2026-11-13.md)
 - [live-version-verification-2026-11-12.json](live-version-verification-2026-11-12.json)

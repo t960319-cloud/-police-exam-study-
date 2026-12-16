@@ -98,8 +98,8 @@
 
 ### ISSUE-20261113-01：目前雲端瀏覽器 URL 閘門阻擋正式站驗收
 
-- 發現／最後更新日期：2026-11-13／2026-11-13（Asia/Taipei）
-- 狀態：受阻
+- 發現／最後更新日期：2026-11-13／2026-12-16（Asia/Taipei）
+- 狀態：已解除目前正式網域驗收阻礙；歷史 URL 閘門紀錄保留。見 [12/16 正式驗收](docs/production-account-acceptance-2026-12-16.md)。
 - 優先級：中
 - 環境與影響範圍：本輪 CUA 瀏覽器呼叫；該呼叫無法用 URL policy gate 觀察正式站頁面，不能在本次執行完成真實登入、保存後重整與跨裝置驗收。
 - 重現步驟：以共享雲端瀏覽器開啟 Sites 回傳的正式站網址 `https://police-exam-study-44.middlelapwing4.chatgpt.site`。
@@ -113,8 +113,8 @@
 
 ### ISSUE-20261113-03：共享桌面工具缺少，無法建立正式登入驗收工作階段
 
-- 發現／最後更新日期：2026-11-13／2026-11-13（Asia/Taipei）
-- 狀態：受阻
+- 發現／最後更新日期：2026-11-13／2026-12-16（Asia/Taipei）
+- 狀態：已結案；正式登入工作階段及帳號核心驗收已確認。見 [12/16 正式驗收](docs/production-account-acceptance-2026-12-16.md)。
 - 優先級：中
 - 環境與影響範圍：新環境 `ccarenv_b64_Y2NhcmVudl8yZTU3NjIzMWFmMDQ4MTkxOTU4NmIwZjRjZTM0Yjk2ZA`；正式帳號保存、跨裝置及歷史還原。
 - 重現步驟：環境已 running 後檢查能力及可用工具，並再查一次桌面工具；remote_desktop 為 enabled=true、state=unknown，仍無 `cua_repl.js`／`open_in_codex` 或同等控制工具。
@@ -1040,3 +1040,9 @@
 ### 2026-12-16：GitHub 最後一項正式模式模擬出現 503
 
 - [GitHub 檢查](https://github.com/t960319-cloud/-police-exam-study-/actions/runs/49819286008)的瀏覽器流程與單題重設已過；最後僅本機 Wrangler 的匿名 DELETE 回 503。調整測試以獨立連線與空請求驗證登入防護，仍嚴格要求 401 及 `signed_out`，本機連續五輪通過；無正式站或資料變更。
+
+### 2026-12-16：正式帳號核心驗收結案
+
+- TODO-20261112-01 的正式站核心驗收通過：主帳號跨裝置讀取；獨立測試帳號的筆記寫入、雲端同步、還原及重整理讀回。主帳號未寫入，見 [證據與剩餘界線](docs/production-account-acceptance-2026-12-16.md)。
+- 正式首頁的法規資料載入後核對為 87 題選擇、5 題申論待核；初載數字不代表同步後狀態。
+- GitHub 最後一項正式模式模擬已在 [v67 來源的完整檢查](https://github.com/t960319-cloud/-police-exam-study-/actions/runs/49823429471)通過。後續文件提交的開發模擬網路逾時與該項及正式站發布分開記錄。
