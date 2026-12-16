@@ -5,6 +5,7 @@ import { createWriteStream } from 'node:fs';
 import { createServer } from 'node:net';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { applyLegalEvents } from '../lib/legal-updates.ts';
 
 const project=fileURLToPath(new URL('../',import.meta.url));
 const {chromium}=await import(process.env.STUDY_BROWSER_MODULE||'playwright-core');
@@ -208,13 +209,16 @@ try{
  console.log('PASS retained investigation filtering, original figure, four detailed corrections and unchanged study progress');
  // Newly reviewed investigation options must expose both explanations and corrections.
  await page.getByLabel('篩選年度',{exact:true}).selectOption('115');
- const reviewed=JSON.parse(await readFile(path.join(project,'lib/past-papers/investigation-115.json'),'utf8')).questions;
+ const curated=JSON.parse(await readFile(path.join(project,'lib/curated-updates.json'),'utf8'));
+ const reviewedPaper=JSON.parse(await readFile(path.join(project,'lib/past-papers/investigation-115.json'),'utf8'));
+ const reviewed=applyLegalEvents(reviewedPaper.questions,[],curated).questions;
+ await page.waitForFunction(count=>(JSON.parse(localStorage.getItem('police-legal-updates-v1')||'null')?.events.length??0)>=count,curated.length);
  for(const id of ['investigation115_05','investigation115_02']){
   const item=reviewed.find(q=>q.id===id);const before=(await records())[`q:${id}`];
   await page.getByLabel('搜尋題目、考點或法條',{exact:true}).fill(item.title);await page.locator('.question-row-main').first().click();
   await page.getByRole('button',{name:'直接看解析（不計作答）'}).click();const view=page.getByRole('dialog');
   assert((await view.innerText()).includes('A～D逐項解析'));assert.equal(await view.locator('.option-analysis .correction').count(),4);
-  assert((await view.innerText()).includes(item.options[1].correction));await page.getByRole('button',{name:'關閉視窗'}).click();
+  await view.locator('.option-analysis').nth(1).getByText(item.options[1].correction,{exact:false}).waitFor();await page.getByRole('button',{name:'關閉視窗'}).click();
   assert.deepEqual((await records())[`q:${id}`],before);
  }
  console.log('PASS reviewed investigation explanations and all four corrections visible without recording attempts');
