@@ -8,6 +8,7 @@ export function useLegalUpdates(questions: Question[], essays: Essay[], laws: La
   const [events, setEvents] = useState<SavedLegalEvent[]>([]);
   const [latestCheck, setLatestCheck] = useState<SavedLegalEvent | null>(null);
   const [status, setStatus] = useState<"loading" | "synced" | "offline">("loading");
+  const [hasData, setHasData] = useState(false);
   const request = useRef<AbortController | null>(null);
   const refresh = useCallback(async () => {
     request.current?.abort();
@@ -30,7 +31,7 @@ export function useLegalUpdates(questions: Question[], essays: Essay[], laws: La
         if (cursor) cursors.add(cursor);
       } while (cursor);
       if (controller.signal.aborted) return;
-      setEvents(all); setLatestCheck(check); setStatus("synced");
+      setEvents(all); setLatestCheck(check); setHasData(true); setStatus("synced");
       try { localStorage.setItem(KEY, JSON.stringify({ events: all, latestCheck: check })); }
       catch { /* The current server response remains usable. */ }
     } catch { if (!controller.signal.aborted) setStatus("offline"); }
@@ -40,7 +41,7 @@ export function useLegalUpdates(questions: Question[], essays: Essay[], laws: La
     const initialize = requestAnimationFrame(() => {
       try {
         const cache = JSON.parse(localStorage.getItem(KEY) || "null");
-        if (Array.isArray(cache?.events)) { setEvents(cache.events); setLatestCheck(cache.latestCheck ?? null); }
+        if (Array.isArray(cache?.events)) { setEvents(cache.events); setLatestCheck(cache.latestCheck ?? null); setHasData(true); }
       } catch { /* Ignore a damaged cache and request the server version. */ }
       void refresh();
     });
@@ -57,5 +58,5 @@ export function useLegalUpdates(questions: Question[], essays: Essay[], laws: La
     };
   }, [refresh]);
   const content = useMemo(() => applyLegalEvents(questions, essays, events, laws), [questions, essays, events, laws]);
-  return { ...content, events, latestCheck, status, refresh };
+  return { ...content, events, latestCheck, status, hasData, refresh };
 }

@@ -122,3 +122,10 @@
 .restore-record-context p{margin:8px 0 0;line-height:1.8}
 .study-history-version summary{line-height:1.8;overflow-wrap:anywhere}
 .study-history-version summary small{display:block;font-size:12px;font-weight:400;margin-top:5px;white-space:pre-wrap}
+
+
+/* Mobile navigation: comfortable targets and enough scroll room above the fixed bar. */
+@media (max-width: 860px) {
+  .mobile-bottom-nav button { min-height: 48px; }
+  .main-content { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+}
