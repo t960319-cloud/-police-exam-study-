@@ -1,0 +1,177 @@
+{
+  "task": "L1 investigation115_38 原題三分法原典",
+  "baselineGit": "a54ad4bc225c796ae89554540b1dcd32d113999b",
+  "countsBefore": {
+    "choiceReview": 86,
+    "essayReview": 4
+  },
+  "pausedDependency": {
+    "A1-4": "未收到完整表與行政院函PDF副本；保留待核，不重試舊連結。"
+  },
+  "originalGap": "原題以個體／事件／關聯為分析目標，空間通常不包括；須直接分類原文，不能把空間永遠排除。",
+  "existingEvidenceRead": {
+    "url": "https://eim.cpu.edu.tw/var/file/73/1073/img/1026/2009104.pdf",
+    "rawPath": "/tmp/police-complete93-forensics-cpu-link-model",
+    "sha256": "27169553bd1540ca2dbeb34298486a21432dc21a05610c3d7b9d9ba52dd00b74",
+    "priorRetrievalUTC": "2026-12-07T12:16:05.745592+00:00",
+    "readThisStep": "既有第4節以外，補讀前言與文獻引用；未找到三目標分類原文。原文把地點列為節點，不能用作排他性三分法。",
+    "newDownload": false
+  },
+  "newRouteReason": "此前未以這個精確分類缺口查已知官方警學知識庫；只查連結分析，排除已讀2009文章，不泛查全86題。",
+  "nextSingleAction": "L1本路徑停止，等三分法直接原文；V1先讀既存3374限制標記，不重新下載；接續T1核讀已知內政部102年通訊監察報告與112題C。",
+  "newSearchRequests": 2,
+  "questionDataMutations": 0,
+  "learningDataWrites": 0,
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "retrievals": [
+    {
+      "key": "link-target-search",
+      "url": "https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E9%80%A3%E7%B5%90%E5%88%86%E6%9E%90",
+      "retrievedAt": "2026-12-17T16:00:13.991474+00:00",
+      "response": "200 https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E9%80%A3%E7%B5%90%E5%88%86%E6%9E%90 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 75267,
+      "sha256": "0bbadcbf05756295fd6a94d9646c16f96a96e9967469a6cc17c9cff8e30dc013",
+      "rawPath": "/tmp/police-l1-link-target-search",
+      "textPath": "/tmp/police-l1-link-target-search.txt"
+    },
+    {
+      "key": "data-mining-search",
+      "url": "https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98",
+      "retrievedAt": "2026-12-17T16:01:15.341227+00:00",
+      "response": "200 https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E8%B3%87%E6%96%99%E6%8E%A2%E5%8B%98 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 128286,
+      "sha256": "31d6ffba0edfb8e29fa269012949b0524954f30454ee0615e01423f51d17e121",
+      "rawPath": "/tmp/police-l1-data-mining-search",
+      "textPath": "/tmp/police-l1-data-mining-search.txt"
+    },
+    {
+      "key": "article2254",
+      "url": "https://libir.cpu.edu.tw/articles/2254",
+      "retrievedAt": "2026-12-17T16:02:25.901693+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2254 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 28417,
+      "sha256": "70f7991b7d38fa23e4eb33419584147ff1842a98b612de7f98ae980171901885",
+      "rawPath": "/tmp/police-l1-article2254",
+      "textPath": "/tmp/police-l1-article2254.txt"
+    },
+    {
+      "key": "pdf2254",
+      "url": "https://libir.cpu.edu.tw/articles/2254/attachments/17215/download",
+      "retrievedAt": "2026-12-17T16:02:35.160107+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2254/attachments/17215/download application/pdf",
+      "exitCode": 0,
+      "bytes": 68290,
+      "sha256": "bd4d5d40a5a90e2530e2bfdfbea375a287114c5bcb5a73d73e1bbf7de95f8131",
+      "rawPath": "/tmp/police-l1-pdf2254",
+      "textPath": "/tmp/police-l1-pdf2254.txt"
+    },
+    {
+      "key": "article2323",
+      "url": "https://libir.cpu.edu.tw/articles/2323",
+      "retrievedAt": "2026-12-17T16:02:25.902469+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2323 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 28842,
+      "sha256": "575c2a1ee00a0e166c319c8859bce6542a518e9fb992754bc3547e65e02d203c",
+      "rawPath": "/tmp/police-l1-article2323",
+      "textPath": "/tmp/police-l1-article2323.txt"
+    },
+    {
+      "key": "pdf2323",
+      "url": "https://libir.cpu.edu.tw/articles/2323/attachments/17308/download",
+      "retrievedAt": "2026-12-17T16:02:34.877828+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2323/attachments/17308/download application/pdf",
+      "exitCode": 0,
+      "bytes": 480613,
+      "sha256": "3f2832554236f794714d7c3f742c2002663fc8adfd141c22b007d8f134bc65ab",
+      "rawPath": "/tmp/police-l1-pdf2323",
+      "textPath": "/tmp/police-l1-pdf2323.txt"
+    }
+  ],
+  "firstQueryResult": "只有案件連結／犯罪剖繪兩篇摘要，未取得題問資料探勘目標三分法；未把題名結果當作原典內容已核。",
+  "selectedArticles": [
+    {
+      "title": "行動電話犯罪偵查資料探勘與量測模式",
+      "year": 2001,
+      "url": "https://libir.cpu.edu.tw/articles/2254",
+      "pdfUrl": "https://libir.cpu.edu.tw/articles/2254/attachments/17215/download",
+      "readPdfPages": [
+        1,
+        16
+      ],
+      "readPaperPages": [
+        59,
+        74
+      ],
+      "decision": "未採；原文三類為通聯資料的時效、舉證、關聯用途，不是個體／事件／關聯目標。",
+      "excerpts": [
+        {
+          "pdfPage": 3,
+          "paperPage": 61,
+          "text": "依資料的特性與效用分成：時效性的嫌犯追捕與人質營救資料、具體性的犯罪舉證資料及關聯性的犯罪蒐證資料等三種類型的犯罪偵查資料。"
+        },
+        {
+          "pdfPage": 15,
+          "paperPage": 73,
+          "text": "從通聯紀錄中析出的三種類型的犯罪偵查資料項目：(1) 高時效性的資料項目 (2) 具體性的舉證資料項目 (3) 關聯性的蒐證資料項目。"
+        }
+      ]
+    },
+    {
+      "title": "簡訊犯罪資料探勘與防範措施之研究",
+      "year": 2003,
+      "url": "https://libir.cpu.edu.tw/articles/2323",
+      "pdfUrl": "https://libir.cpu.edu.tw/articles/2323/attachments/17308/download",
+      "readPdfPages": [
+        1,
+        18
+      ],
+      "decision": "未採；原文為簡訊資料搜尋／擷取／解譯／推導／篩選／分類／統計／分析流程，未提供命題三目標分類。",
+      "excerpts": [
+        {
+          "pdfPage": 17,
+          "heading": "結論",
+          "text": "針對簡訊犯罪過程中所留下的犯罪資料，本文整合搜尋、擷取、解譯、推導、篩選、分類、統計與分析等功能，提出一套行動電話簡訊犯罪資料探勘模式。"
+        }
+      ]
+    }
+  ],
+  "selectionReason": "兩篇直接使用Investigative Data Mining，優先查連結分析目標定義；不把案件連結或空間排除的泛論當證據。",
+  "outcome": {
+    "originalFrameworkLocated": false,
+    "questionDataChanged": false,
+    "reviewCountsAfter": {
+      "choice": 86,
+      "essay": 4
+    },
+    "completeQuestionsCleared": 0,
+    "stopPaths": [
+      "兩個站內查詢已完成，不重送。",
+      "2254／2323全文已讀，不追無直接分類線索的泛資料探勘參考文獻。",
+      "2009犯罪網路模型前言、本文、參考文獻已讀；地點可作節點，不重讀作新進度。"
+    ]
+  },
+  "V1CachedAccessDecision": {
+    "questionId": "investigation112_31",
+    "articleUrl": "https://libir.cpu.edu.tw/articles/3374",
+    "rawPath": "/tmp/police-complete93-forensics-cpu-cctv-article",
+    "sha256": "01cfff44efb3a7326d99f5d118a6b3c637b60eddf055c34256e2edbcd08e93ab",
+    "originalRetrievalUTC": "2026-12-07T12:16:05.742150+00:00",
+    "htmlEvidence": [
+      "下載PDF全文的a標籤明示data-requires-member-auth。",
+      "PDF預覽區明示「檔案僅限特定IP存取，可登入後查看全文」。"
+    ],
+    "restrictedPdfUrl": "https://libir.cpu.edu.tw/articles/3374/attachments/21815/download",
+    "priorAttempt": {
+      "retrievedAt": "2026-12-07T12:16:30.134719+00:00",
+      "httpStatus": 403,
+      "exitCode": 22
+    },
+    "decision": "為該全文的明確限制，非一般收藏登入對話框。停止，不新增取文或繞過。四法完整定義仍缺。",
+    "newRequests": 0
+  }
+}

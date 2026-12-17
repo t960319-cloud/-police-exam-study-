@@ -1,0 +1,411 @@
+{
+  "createdAtUtc": "2026-12-17T16:08:59.605953+00:00",
+  "task": "只讀已知新官方警大知識庫鑑識科學近114/115年索引，至多三篇完整PDF，補114修訂函頒或22題精確核心單一缺口。",
+  "scope": {
+    "repositoryReadOnly": "/workspace/-police-exam-study-",
+    "checkpointFilesRead": [
+      "AGENTS.md",
+      "docs/LEGAL-CHECKPOINT.md",
+      "docs/legal-research-2026-12-16-choice87-forensic.md（共通版本段及22題缺口）"
+    ],
+    "journalOriginMapping": "/tmp/police-close-root-cpu-knowledge-entry-links.json 中實際text=鑑識科學之href；未猜ID。",
+    "journalUrl": "https://libir.cpu.edu.tw/journals/15",
+    "onlyRecentJournalIndexUsed": true,
+    "manualNameSearchRequests": 0,
+    "fullSiteSearchRequests": 0,
+    "pdfDownloadCap": 3,
+    "fullPdfsRetrieved": 3,
+    "noRepoEdits": true,
+    "noCommit": true,
+    "noPublish": true
+  },
+  "journalIndex": {
+    "key": "journal",
+    "url": "https://libir.cpu.edu.tw/journals/15",
+    "retrievedAt": "2026-12-17T16:05:23.021017+00:00",
+    "response": "200 https://libir.cpu.edu.tw/journals/15 text/html; charset=utf-8",
+    "exitCode": 0,
+    "bytes": 29385,
+    "sha256": "12aa4ca87fc0294e426c220f33d56fb58d8f9e3bba7549c23c4c37a284fd337e",
+    "rawPath": "/tmp/police-forensic-recent-journal",
+    "textPath": "/tmp/police-forensic-recent-journal.txt",
+    "observedLatestIssue": "第二十四卷第一期，2025/12（114年），共4篇文章。此索引未列115年卷期；這只反映本次所見索引，不推定所有官方入口均無115年文章。",
+    "totalDisplayed": "共22卷，收錄117篇",
+    "selectedArticleIds": [
+      "2742",
+      "2743",
+      "2744"
+    ],
+    "selectionReason": "在三篇PDF上限內選取與影音／數位、DNA參考樣本及現場跡證較接近的三篇。",
+    "notDownloaded": [
+      {
+        "articleUrl": "https://libir.cpu.edu.tw/articles/2745",
+        "title": "Mass Spectrometric Differentiation and In Vitro Metabolic Profiling of Fluorodeschloroketamine Positional Isomers",
+        "reason": "近期期刊同一期第4篇，題名為特定化合物質譜及體外代謝；三篇上限內未取全文，不宣稱已讀。"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "id": "2742",
+      "title": "The Research on the Trends, Challenges, and Misuse-Prevention of Deepfake Technologies",
+      "authors": [
+        "Wen-Chao Yang"
+      ],
+      "publisher": "中央警察大學／鑑識科學 Forensic Science Journal",
+      "publication": "2025/12；114年；24卷1期",
+      "sourceClass": "官方大學期刊託管之學術文章；非刑事鑑識手冊原件或函頒文件",
+      "articlePage": {
+        "key": "article-2742",
+        "url": "https://libir.cpu.edu.tw/articles/2742",
+        "retrievedAt": "2026-12-17T16:05:52.983337+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/2742 text/html; charset=utf-8",
+        "exitCode": 0,
+        "bytes": 40199,
+        "sha256": "2552e0b84e00df93879dd0da3bcc029fd17f36664dc14b24ec0919339b6a03de",
+        "rawPath": "/tmp/police-forensic-recent-article-2742",
+        "textPath": "/tmp/police-forensic-recent-article-2742.txt"
+      },
+      "fullPdf": {
+        "key": "pdf-2742.pdf",
+        "url": "https://libir.cpu.edu.tw/articles/2742/attachments/20411/download",
+        "retrievedAt": "2026-12-17T16:06:18.284959+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/2742/attachments/20411/download application/pdf",
+        "exitCode": 0,
+        "bytes": 870968,
+        "sha256": "f22f7c8c71027d3bb824dd24a3e43fb5393f847e1e6af1a99269408d1bfe1130",
+        "rawPath": "/tmp/police-forensic-recent-pdf-2742.pdf",
+        "textPath": "/tmp/police-forensic-recent-pdf-2742.pdf.txt"
+      },
+      "doi": "10.6593/FSJ.202512_24(1).0002",
+      "readScope": {
+        "pdfPageRange": [
+          1,
+          12
+        ],
+        "paperPageRange": [
+          13,
+          24
+        ],
+        "pdfPageCount": 12,
+        "method": "全文pdftotext -layout逐頁閱讀，連同摘要、正文及參考文獻；另保存名稱／版本／精確核心字詞掃描。"
+      },
+      "manualOriginal": false,
+      "114RevisionOfficialRecord": false,
+      "completeSpecifiedManualQuotation": false,
+      "adoptableForExactGap": false,
+      "nearMiss": {
+        "relatedQuestions": [
+          "investigation112_31",
+          "investigation112_33",
+          "investigation114_09",
+          "investigation114_10",
+          "investigation115_45"
+        ],
+        "paperPages": [
+          13,
+          24
+        ],
+        "pdfPages": [
+          1,
+          12
+        ],
+        "contextPages": [
+          7,
+          8
+        ],
+        "finding": "紙19–20有逐格檢視、監管鏈及報告建議，但為作者自行提出之Deepfake鑑識流程；不是警政署刑事鑑識手冊／現場數位證物蒐證手冊原件、函頒紀錄或完整轉錄。",
+        "completeContextParagraphs": [
+          {
+            "pdfPage": 7,
+            "paperPage": 19,
+            "text": "Recently, the Colombian Constitutional Court’s ruling T-323/24 established strict requirements for transparency and explainability in AI models used within judicial decision-making [30]. These measures are designed to safeguard impartiality, fairness, and the protection of fundamental rights. Therefore, pending the completion of reliable AI-driven detection and forensic tools, establishing transparent and explainable deepfake forensic procedures remains an urgent necessity. Based on the preceding analysis and discussion, we propose the following recommendations for a deepfake forensic process to ensure that the examination results are reliable and reproducible:"
+          },
+          {
+            "pdfPage": 8,
+            "paperPage": 20,
+            "heading": "4. Content Analysis:",
+            "text": "Combine manual inspection with software-assisted tools to detect visual or auditory anomalies. Frame-by-frame examination should be conducted using video playback software, marking any suspicious details—such as irregular facial edges, shadows, reflections, or mismatched audio-visual synchronization. In accordance with image-forensic standards, the examiner may adjust brightness, contrast, or magnification to reveal distinctive details or artifacts better."
+          }
+        ],
+        "rejection": "112_31仍缺李文章2008原典對A/B/C/D四類之定義；此處僅描述Deepfake內容分析中逐格檢視，不足核原題分類。亦未載其他數位題所缺排序、表名附件、接口封緘、初篩送刑事局專條。紙22致謝計畫號115-0805-02-28-01不是115年修訂依據。",
+        "fullPageContextPath": "/tmp/police-forensic-recent-context-2742.txt",
+        "fullPageContextSha256": "4d2d26d8095d84bab5999706449fdcdcb4d3a442014a570a6769023c238fd0d8"
+      }
+    },
+    {
+      "id": "2743",
+      "title": "Evaluation of the Discriminatory Capacity in Commonly Used Y-STR Systems: Establishing a Reference for Forensic Interpretation",
+      "authors": [
+        "Chih-Wen Su",
+        "Chen-Ming Chen"
+      ],
+      "publisher": "中央警察大學／鑑識科學 Forensic Science Journal",
+      "publication": "2025/12；114年；24卷1期",
+      "sourceClass": "官方大學期刊託管之學術文章；非刑事鑑識手冊原件或函頒文件",
+      "articlePage": {
+        "key": "article-2743",
+        "url": "https://libir.cpu.edu.tw/articles/2743",
+        "retrievedAt": "2026-12-17T16:05:52.983869+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/2743 text/html; charset=utf-8",
+        "exitCode": 0,
+        "bytes": 40696,
+        "sha256": "e8f860a9676b797bfa27641ae25903e556c32d417c4159535d1fbed12eb2f975",
+        "rawPath": "/tmp/police-forensic-recent-article-2743",
+        "textPath": "/tmp/police-forensic-recent-article-2743.txt"
+      },
+      "fullPdf": {
+        "key": "pdf-2743.pdf",
+        "url": "https://libir.cpu.edu.tw/articles/2743/attachments/20412/download",
+        "retrievedAt": "2026-12-17T16:06:18.285392+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/2743/attachments/20412/download application/pdf",
+        "exitCode": 0,
+        "bytes": 609278,
+        "sha256": "6252ddad345334fbae6a09ffc4451451179d526cbbbe218ed6996bed2fada278",
+        "rawPath": "/tmp/police-forensic-recent-pdf-2743.pdf",
+        "textPath": "/tmp/police-forensic-recent-pdf-2743.pdf.txt"
+      },
+      "doi": "10.6593/FSJ.202512_24(1).0003",
+      "readScope": {
+        "pdfPageRange": [
+          1,
+          8
+        ],
+        "paperPageRange": [
+          25,
+          32
+        ],
+        "pdfPageCount": 8,
+        "method": "全文pdftotext -layout逐頁閱讀，連同摘要、正文及參考文獻；另保存名稱／版本／精確核心字詞掃描。"
+      },
+      "manualOriginal": false,
+      "114RevisionOfficialRecord": false,
+      "completeSpecifiedManualQuotation": false,
+      "adoptableForExactGap": false,
+      "nearMiss": {
+        "relatedQuestions": [
+          "investigation111_15",
+          "investigation114_08",
+          "investigation115_09"
+        ],
+        "paperPages": [
+          25,
+          32
+        ],
+        "pdfPages": [
+          1,
+          8
+        ],
+        "contextPages": [
+          2,
+          8
+        ],
+        "finding": "紙26有依DNA Sampling Act收集參考樣本及萃取後DNA置4°C的研究方法；未引刑事鑑識手冊、未定血液毫升或原檢體送鑑保存分流。",
+        "completeContextParagraphs": [
+          {
+            "pdfPage": 2,
+            "paperPage": 26,
+            "heading": "Sample sources",
+            "text": "The Criminal Investigation Bureau collected the reference samples in accordance with the DNA Sampling Act in Taiwan. The known paternal relatives were excluded. The PowerPlex® Y23 System (Promega Corporation, Madison, WI, USA) and the Yfiler™ Plus PCR Amplification Kit (Thermo Fisher Scientific, Waltham, MA, USA) were used to type 418 and 574 nonduplicate reference samples, respectively, and 1,200 casework items. We do not report the individual locus-level genotypes here; all results are summarized statistically."
+          },
+          {
+            "pdfPage": 2,
+            "paperPage": 26,
+            "heading": "DNA extraction and quantification",
+            "text": "We extracted the DNA from blood or saliva using the QIAamp® DNA Mini Kit (Qiagen, Hilden, Germany) and the VIOGENE Blood and Tissue Genomic DNA Extraction Miniprep System (Viogene Biotek Corp., Taipei, Taiwan), following the manufacturers’ protocols. The extracts were stored at 4 °C. We quantified male human DNA using the Quantifiler™ Y Human Male DNA Quantification Kit (Thermo Fisher Scientific) using real-time polymerase chain reaction (PCR) on an ABI PRISM® 7500 Sequence Detection System (Thermo Fisher Scientific) with SDS v1.0 software. We used the quantification results to determine the input template for PCR."
+          }
+        ],
+        "rejection": "研究中的萃取物冷藏不能代替原血液／組織檢體的指定版保存條點；全文及14筆參考文獻未載114修訂函頒或指定血量／3、6、18個月保存條文。",
+        "fullPageContextPath": "/tmp/police-forensic-recent-context-2743.txt",
+        "fullPageContextSha256": "4b97971d5a7a1eb9061100c9ce1e4d4dfbc2d85f3c1a86fde82c1ce0074b8b89"
+      }
+    },
+    {
+      "id": "2744",
+      "title": "Development of Latent Fingermarks Exposed to Simulated Destructive Environment using Powder Suspension",
+      "authors": [
+        "Hong-Jun Song",
+        "Pu-Hsiang Chiu",
+        "Wee-Beng Lim",
+        "Wei-Ling Stella Tan",
+        "Chun-Chieh Chen"
+      ],
+      "publisher": "中央警察大學／鑑識科學 Forensic Science Journal",
+      "publication": "2025/12；114年；24卷1期",
+      "sourceClass": "官方大學期刊託管之學術文章；非刑事鑑識手冊原件或函頒文件",
+      "articlePage": {
+        "key": "article-2744",
+        "url": "https://libir.cpu.edu.tw/articles/2744",
+        "retrievedAt": "2026-12-17T16:05:52.984117+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/2744 text/html; charset=utf-8",
+        "exitCode": 0,
+        "bytes": 40110,
+        "sha256": "4ff51c71e4231863bb5564bf5f4186194cf2dcb8618e76a766271f3da1430d03",
+        "rawPath": "/tmp/police-forensic-recent-article-2744",
+        "textPath": "/tmp/police-forensic-recent-article-2744.txt"
+      },
+      "fullPdf": {
+        "key": "pdf-2744.pdf",
+        "url": "https://libir.cpu.edu.tw/articles/2744/attachments/20413/download",
+        "retrievedAt": "2026-12-17T16:06:18.285722+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/2744/attachments/20413/download application/pdf",
+        "exitCode": 0,
+        "bytes": 1912271,
+        "sha256": "39024adebb7249cfa9f6dc48f919171c2219dc5a1bc9524feae2cfe2780f4033",
+        "rawPath": "/tmp/police-forensic-recent-pdf-2744.pdf",
+        "textPath": "/tmp/police-forensic-recent-pdf-2744.pdf.txt"
+      },
+      "doi": "10.6593/FSJ.202512_24(1).0004",
+      "readScope": {
+        "pdfPageRange": [
+          1,
+          12
+        ],
+        "paperPageRange": [
+          33,
+          44
+        ],
+        "pdfPageCount": 12,
+        "method": "全文pdftotext -layout逐頁閱讀，連同摘要、正文及參考文獻；另保存名稱／版本／精確核心字詞掃描。"
+      },
+      "manualOriginal": false,
+      "114RevisionOfficialRecord": false,
+      "completeSpecifiedManualQuotation": false,
+      "adoptableForExactGap": false,
+      "nearMiss": {
+        "relatedQuestions": [],
+        "paperPages": [
+          33,
+          44
+        ],
+        "pdfPages": [
+          1,
+          12
+        ],
+        "contextPages": [
+          2,
+          12
+        ],
+        "finding": "全文的manual指英國Fingermark Visualization Manual，非臺灣刑事鑑識手冊。",
+        "completeContextParagraphs": [
+          {
+            "pdfPage": 2,
+            "paperPage": 34,
+            "text": "The United Kingdom’s forensic science agencies have promoted the WPS method for several years. Although the technique has been introduced into Taiwan, practical applications remain limited. According to the 2014 Fingermark Visualization Manual [2], WPS is suitable for use on nonporous and semiporous surfaces, particularly for visualizing latent, bloody, or greasy fingermarks. It is effective on moist and slightly heated surfaces. The technique works by enabling powder particles to adhere to the lipid components within the fingermark residues, yielding superior results for aged prints. Previous studies have highlighted the challenges of fingermark collection in extreme environments, such as fire scenes [5-10] and cases where perpetrators have attempted to destroy evidence by submerging items in water [11-12]. For a long time, the training of fire scene investigators and forensic personnel has varied domestically and internationally, limiting cross-disciplinary collaboration and making fingermark collection in extreme situations challenging, thus leading to a scarcity of such efforts."
+          },
+          {
+            "pdfPage": 12,
+            "paperPage": 44,
+            "heading": "References 2–3",
+            "text": "2. Bandey H, editor. Fingermark visualisation manual, 2nd edn. Defence Science and Technology Laboratory; 2022.\n3. Fingermark Visualisation Sourcebook v3.0. Defence science and technology laboratory; 2024."
+          }
+        ],
+        "rejection": "英國指紋顯現規範及指紋實驗不是22題所缺臺灣指定版原文；不得以manual字樣冒稱刑事鑑識手冊。紙43的114-0805-02-28-01為研究補助號，不是手冊函號。",
+        "fullPageContextPath": "/tmp/police-forensic-recent-context-2744.txt",
+        "fullPageContextSha256": "0644525b92a65c35e40e19eb35d5ccca8ad4b6c4814b1acd64e69bf6ecf9c87b"
+      }
+    }
+  ],
+  "keywordScanPath": "/tmp/police-forensic-recent-keyword-scan.json",
+  "result": {
+    "newFullOfficialHostedAcademicPdfsRead": 3,
+    "newOfficialManualOriginals": 0,
+    "newOfficial114RevisionDateLetterVersionRecords": 0,
+    "newCompleteSpecifiedManualClausesForExactQuestionCore": 0,
+    "adoptableSubstantiveGapSources": 0,
+    "questionsFullyCleared": 0,
+    "summary": "本路徑可採實質來源0。三篇全文均未記刑事鑑識手冊114修訂的官方日期／文號／版本；亦未完整引用可閉合22題任一精確核心的指定版條點。22題維持待核。",
+    "versionConflictResolution": "本路徑未取得新證據，不能解決114修正的條點／後續版次；既有114.7.11官方大事記事實保留。",
+    "primaryVsSecondary": "取得的是官方大學期刊中的研究全文；不是警政署函頒、修正對照或手冊原本。作者研究建議、DNA實驗保存條件、英國manual引用均分列否採。"
+  },
+  "attemptedPaths": [
+    {
+      "key": "journal",
+      "url": "https://libir.cpu.edu.tw/journals/15",
+      "retrievedAt": "2026-12-17T16:05:23.021017+00:00",
+      "response": "200 https://libir.cpu.edu.tw/journals/15 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 29385,
+      "sha256": "12aa4ca87fc0294e426c220f33d56fb58d8f9e3bba7549c23c4c37a284fd337e",
+      "rawPath": "/tmp/police-forensic-recent-journal",
+      "textPath": "/tmp/police-forensic-recent-journal.txt"
+    },
+    {
+      "key": "article-2742",
+      "url": "https://libir.cpu.edu.tw/articles/2742",
+      "retrievedAt": "2026-12-17T16:05:52.983337+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2742 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 40199,
+      "sha256": "2552e0b84e00df93879dd0da3bcc029fd17f36664dc14b24ec0919339b6a03de",
+      "rawPath": "/tmp/police-forensic-recent-article-2742",
+      "textPath": "/tmp/police-forensic-recent-article-2742.txt"
+    },
+    {
+      "key": "article-2743",
+      "url": "https://libir.cpu.edu.tw/articles/2743",
+      "retrievedAt": "2026-12-17T16:05:52.983869+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2743 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 40696,
+      "sha256": "e8f860a9676b797bfa27641ae25903e556c32d417c4159535d1fbed12eb2f975",
+      "rawPath": "/tmp/police-forensic-recent-article-2743",
+      "textPath": "/tmp/police-forensic-recent-article-2743.txt"
+    },
+    {
+      "key": "article-2744",
+      "url": "https://libir.cpu.edu.tw/articles/2744",
+      "retrievedAt": "2026-12-17T16:05:52.984117+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2744 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 40110,
+      "sha256": "4ff51c71e4231863bb5564bf5f4186194cf2dcb8618e76a766271f3da1430d03",
+      "rawPath": "/tmp/police-forensic-recent-article-2744",
+      "textPath": "/tmp/police-forensic-recent-article-2744.txt"
+    },
+    {
+      "key": "pdf-2742.pdf",
+      "url": "https://libir.cpu.edu.tw/articles/2742/attachments/20411/download",
+      "retrievedAt": "2026-12-17T16:06:18.284959+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2742/attachments/20411/download application/pdf",
+      "exitCode": 0,
+      "bytes": 870968,
+      "sha256": "f22f7c8c71027d3bb824dd24a3e43fb5393f847e1e6af1a99269408d1bfe1130",
+      "rawPath": "/tmp/police-forensic-recent-pdf-2742.pdf",
+      "textPath": "/tmp/police-forensic-recent-pdf-2742.pdf.txt"
+    },
+    {
+      "key": "pdf-2743.pdf",
+      "url": "https://libir.cpu.edu.tw/articles/2743/attachments/20412/download",
+      "retrievedAt": "2026-12-17T16:06:18.285392+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2743/attachments/20412/download application/pdf",
+      "exitCode": 0,
+      "bytes": 609278,
+      "sha256": "6252ddad345334fbae6a09ffc4451451179d526cbbbe218ed6996bed2fada278",
+      "rawPath": "/tmp/police-forensic-recent-pdf-2743.pdf",
+      "textPath": "/tmp/police-forensic-recent-pdf-2743.pdf.txt"
+    },
+    {
+      "key": "pdf-2744.pdf",
+      "url": "https://libir.cpu.edu.tw/articles/2744/attachments/20413/download",
+      "retrievedAt": "2026-12-17T16:06:18.285722+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2744/attachments/20413/download application/pdf",
+      "exitCode": 0,
+      "bytes": 1912271,
+      "sha256": "39024adebb7249cfa9f6dc48f919171c2219dc5a1bc9524feae2cfe2780f4033",
+      "rawPath": "/tmp/police-forensic-recent-pdf-2744.pdf",
+      "textPath": "/tmp/police-forensic-recent-pdf-2744.pdf.txt"
+    }
+  ],
+  "accessAndStop": {
+    "allObservedStatus": "上述7次實際HTTP均200；三篇PDF正常匿名下載，未遇403／登入阻擋。",
+    "fetchMethod": "curl -sS -L --fail --max-time 35，無自訂headers、無代理、未猜或更換下載路徑；下載URL逐筆來自已取得文章頁實際href。",
+    "stoppedBecause": "近期期刊索引及三篇PDF上限已完成，無可採精確核心；不沿related links／外國文獻擴搜，不重跑警規庫、六都化學／空氣槍、98／103舊本或泛搜手冊全文。",
+    "untried": "同一期第4篇PDF、其他卷期、全站名稱搜尋與各篇related links均未訪；不能據本輪說其必無原件。",
+    "nextConcreteAction": "由整合代理先保存本次三篇的原UTC、SHA、讀頁及否採路徑至研究證據與斷點；此近期鑑識科學全文路徑到此停止。只有新交接能指向指定版手冊／正式函附件／精確完整轉錄時，才從新具體原件續核。"
+  },
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "a54ad4bc225c796ae89554540b1dcd32d113999b",
+  "preexistingEvidenceBoundary": "本路徑新增修訂紀錄0，不撤回此前警政署114年7月大事記已直接證明114.7.11修正的事實；114修正附件、條文與完整沿革仍缺。不得把本路徑沒有引用誤寫為114修正日期從未取得。"
+}

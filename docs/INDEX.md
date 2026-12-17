@@ -2,7 +2,7 @@
 
 > 查找入口：先看 [目前狀態](STATUS.md) 知道現在做到哪，再依下表分類找文件。法規與發布證據不刪、不搬，避免斷連結；新文件建立時請同步加到本索引對應分類。
 
-最後整理：2026-12-16（Asia/Taipei）
+最後整理：2026-12-18（Asia/Taipei）
 
 ## 快速查找
 
@@ -30,7 +30,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（99 份）
+## 法規查證與證據（102 份）
+
+- [legal-research-2026-12-18-l1-f1.md](legal-research-2026-12-18-l1-f1.md)（L1／V1／F1已讀、受限與停止路徑；下一步T1）
+- [legal-research-2026-12-18-l1-link-targets.json](legal-research-2026-12-18-l1-link-targets.json)（兩查詢、兩篇34頁及錄影原典明確限制）
+- [legal-research-2026-12-18-f1-recent-forensic.json](legal-research-2026-12-18-f1-recent-forensic.json)（近期鑑識三文32頁及否採界線）
 
 - [legal-review-2026-12-17-a13.md](legal-review-2026-12-17-a13.md)（使用者原件線索接續、技術／危險加給分界及下一步A1-4）
 - [legal-evidence-2026-12-17-a13-user-sources.json](legal-evidence-2026-12-17-a13-user-sources.json)（六個指定連結的原UTC／SHA、官方Q／M及使用者摘要分級）
