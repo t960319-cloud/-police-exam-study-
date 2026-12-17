@@ -1,0 +1,223 @@
+{
+  "eventId": "legal-review-20261217-a13",
+  "baselineGit": "b900bccac216259e405959b5113c8da715c40afa",
+  "checkedAt": "2026-12-17",
+  "historyEventCount": 75,
+  "historyCanonicalSha256": "28f2f77edd8bb12cdcdf730a5df6edcb3bd5f8a5720731e65c80208a7f8f7a55",
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "beforeMergedSnapshots": [
+    {
+      "id": "law113-inner-19",
+      "subject": "警察法規",
+      "paperSubject": "警察法規",
+      "topic": "law_police",
+      "title": "加給不得概括稱均得支領",
+      "stem": "警察人員支領薪俸規定，關於加給部分之敍述，下列何者錯誤？",
+      "options": [
+        {
+          "text": "警察人員因服務機關或單位有別，分別支領不同額度之勤務加給",
+          "explanation": "現行警勤加給表依服務機關、單位及資格分三級，並按實際服勤單位覈實支給。115年表的刑事與繁重加成有生效日，不能把新數額追溯為113年原題待遇。",
+          "correction": "保留服務單位影響勤務加給的方向；實際計給仍核適用級別、任用資格、服務期間與當時有效的加給表。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "各級警察機關從事刑案現場勘察採證之人員，均得支領技術加給",
+          "explanation": "B不能僅以從事刑案現場勘察採證就概括「均得」支領。新增93訴2932判決理由五回顧87年技術加給表，除指定機關實際從事刑事鑑識，尚須所任職務歸列刑事鑑識職系或在編制表註明辦理鑑識工作；理由二另逐字引92年危險職務加給表的學歷、三等以上考試／刑事鑑識類科及原支領有案保留條件。這是歷史資格限制的直接依據，但不同表名及年代須分清，不能冒充113當期或現行勘察採證完整資格表。",
+          "correction": "保留官方最終B或C均給分。核薪須逐一確認當期支給表所定機關與職務、實際工作、資格及保留規定；不是到場採證即一律取得技術加給。87／92歷史表只作條件示例，113與現行完整資格表及沿革仍待核。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "各級警察機關編制內實際負責刑事偵防工作之人員，均得支領刑事加給",
+          "explanation": "本題官方更正容許選C獲分；現行115警勤表將刑事警察加八成列於附則2，附則5仍排除取得學歷學位性質全時進修的加成，故「編制內」並不使所有時段均無條件可領。",
+          "correction": "保留C在官方最終答案中的給分地位，現行核薪則逐一查實實際刑事偵防、全時進修與服務期間，不能僅據編制名冊一律發給。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "服務於金門、馬祖、澎湖等離島地區之人員，均得支領地域加給",
+          "explanation": "新核113與115地域表均區分離島三級及附則2資格：編制內員工，或固定派出處所實際長期派駐滿一個月者；附則3基本數額擇一，附則8允地方依法採合理化方案。",
+          "correction": "不能只因短暫赴金馬澎出差就當作享有地域加給；應按編制、實際服務處所、派駐期間及適用方案計給。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "錯誤",
+      "verified": false,
+      "origin": "113年內軌四等｜警察法規概要｜第19題",
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 19,
+      "answerStatus": "官方Q原卷、S初始答案已核；另核M更正。",
+      "amendment": {
+        "status": "review",
+        "law": "考選部113年四等內軌警察法規原卷；考選部當年度初始標準答案；警察法；警察法施行細則；警察人員人事條例；考選部測驗題標準答案更正；警察人員人事條例第22、27條；行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿；警察人員警勤加給表完整3頁及附則1至9・115.3.1生效；警政署警察人員警勤加給表現行附件頁；行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9；行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+        "checkedAt": "2026-12-09",
+        "note": "新增93訴2932完整判決，實讀理由二與五至七：理由五回顧87技術表要求指定機關實際鑑識且職系／編制註明；理由二逐字引92表學歷及刑事鑑識考試類科資格與舊案保留條款。此為B「均得」的歷史資格條件補證；92表職務分支有省略，且不是113當期或現行完整表。A、C、D及官方更正給分原狀保留，不新增未實讀年代的待遇規則。 完整題示國別或當期資格尚未核齊，整題仍待核。",
+        "oldRule": "2026-12-07（Asia/Taipei）核讀。逐項核對原卷及官方更正清冊，官方M更正為B或C均給分；舊解說只稱保留B易造成誤解，本次更正現行說明，四項原真偽標記及所有官方評分欄位均保留。技術加給表缺口不因更正答案而消失。 保留原題、四選項文字、真偽標記及當年度最終官方給分；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "newRule": "勘察採證是工作事實，加給仍須符合適用年代、機關職務、學經考試及保留條款；歷史技術表與後來危險職務表不能直接互換。",
+        "sources": [
+          {
+            "title": "考選部113年四等內軌警察法規原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "考選部當年度初始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "警察法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+          },
+          {
+            "title": "警察法施行細則",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080002"
+          },
+          {
+            "title": "警察人員人事條例",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0020005"
+          },
+          {
+            "title": "考選部測驗題標準答案更正",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "警察人員人事條例第22、27條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+          },
+          {
+            "title": "行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿",
+            "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/629ffe30-99c2-42ba-8c37-3b7187cac8c9"
+          },
+          {
+            "title": "警察人員警勤加給表完整3頁及附則1至9・115.3.1生效",
+            "url": "https://ou3.npa.gov.tw/law/Law/GetFile/DRLJF5"
+          },
+          {
+            "title": "警政署警察人員警勤加給表現行附件頁",
+            "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1000149?no=000036"
+          },
+          {
+            "title": "行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9",
+            "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202401/c07a700d-037e-46d3-9eb4-91945038f0f8.pdf"
+          },
+          {
+            "title": "行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+            "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/8ddb1349-b837-424f-b1c6-66a3cfce725f.pdf"
+          },
+          {
+            "title": "臺北高等行政法院93年度訴字第2932號判決（94.12.22）・92年鑑識危險職務加給表逐字引文及87年技術加給表適用條件",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in"
+          }
+        ],
+        "effectiveStatus": "mixed"
+      },
+      "takeaway": "勘察採證是工作事實，加給仍須符合適用年代、機關職務、學經考試及保留條款；歷史技術表與後來危險職務表不能直接互換。",
+      "checkedAt": "2026-11-10",
+      "sources": [
+        {
+          "title": "考選部113年四等內軌警察法規原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "考選部當年度初始標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "警察法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+        },
+        {
+          "title": "警察法施行細則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080002"
+        },
+        {
+          "title": "警察人員人事條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0020005"
+        },
+        {
+          "title": "考選部測驗題標準答案更正",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "警察人員人事條例第22、27條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+        },
+        {
+          "title": "行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/629ffe30-99c2-42ba-8c37-3b7187cac8c9"
+        },
+        {
+          "title": "警察人員警勤加給表完整3頁及附則1至9・115.3.1生效",
+          "url": "https://ou3.npa.gov.tw/law/Law/GetFile/DRLJF5"
+        },
+        {
+          "title": "警政署警察人員警勤加給表現行附件頁",
+          "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1000149?no=000036"
+        },
+        {
+          "title": "行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9",
+          "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202401/c07a700d-037e-46d3-9eb4-91945038f0f8.pdf"
+        },
+        {
+          "title": "行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+          "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/8ddb1349-b837-424f-b1c6-66a3cfce725f.pdf"
+        }
+      ],
+      "acceptedAnswers": [
+        1,
+        2
+      ],
+      "correctionNote": "官方S初答B；M更正B或C均給分。",
+      "currentAnswer": "官方初答B、最終B或C均給分，均保留。新增完整歷史判決對87年技術加給表及92年危險職務加給表的條件記載，補明從事鑑識工作不等於一律取得同一加給；113當期與現行勘察採證完整資格表仍未取得，因此不宣布現行唯一答案。A、C、D沿用既有支給表說明。"
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "13c47c1fc571d705480cc0debc88f35c6a17922bdc1cbf46af8f440365349203",
+  "updatedQuestions": 1,
+  "updatedOptions": 1,
+  "newlyClearedQuestions": 0,
+  "countsAfter": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 62,
+    "essaysNotVerified": 4
+  },
+  "sourceResearch": "legal-evidence-2026-12-17-a13-user-sources.json",
+  "existingOfficialMonthlyIndex": {
+    "key": "taichung-113jan-month-pdf",
+    "url": "https://www.personnel.taichung.gov.tw/media/1027293/113%E5%B9%B41%E6%9C%88%E6%96%B0%E5%A2%9E%E4%BF%AE%E8%A8%82%E4%BA%BA%E4%BA%8B%E6%B3%95%E8%A6%8F%E9%87%8B%E4%BE%8B%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+    "retrievedAtUtc": "2026-12-17T00:06:31.317624+00:00",
+    "status": 200,
+    "finalUrl": "https://www.personnel.taichung.gov.tw/media/1027293/113%E5%B9%B41%E6%9C%88%E6%96%B0%E5%A2%9E%E4%BF%AE%E8%A8%82%E4%BA%BA%E4%BA%8B%E6%B3%95%E8%A6%8F%E9%87%8B%E4%BE%8B%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+    "contentType": "application/pdf",
+    "bytes": 461616,
+    "sha256": "2da1f581f49feffdbf0302afe9b881487fdaa94937fd1156b6c3aa6d3cb59bfe",
+    "path": "/tmp/police-close-allowance-sources/taichung-113jan-month-pdf.pdf",
+    "lastModified": "Mon, 19 Feb 2024 00:36:27 GMT",
+    "completedAtUtc": "2026-12-17T00:06:34.897924+00:00"
+  },
+  "questionOriginalAndGrading": "題幹、四選項、trueStatement、answer=1及acceptedAnswers=[1,2]不改；不接受同時勾B及C。",
+  "notClaimed": "未把本環境410/404/500當原件不存在；未把使用者附則摘要標成原附件已獨核；未核115通案適用或失效。",
+  "newSearchRequests": 0,
+  "learningDataWrites": 0,
+  "publication": "只Git交付，待單一整合窗口發布",
+  "validation": {
+    "curatedHistoryAndA13": "passed",
+    "officialSingleBOrCAndCombinedBCRejected": "passed",
+    "rawCorpusAndOtherItemsUnchanged": "passed",
+    "sixResponseHashes": "passed",
+    "productionBuild": "passed",
+    "localLinksJsonAndDiff": "passed",
+    "typescriptScope": "implementation unchanged from tested G1; no separate repeat",
+    "siteSourceComparison": {
+      "siteHead": "5b31eec030d9cd2a0575fa6983ca40ed91c1b7d8",
+      "observedChange": "homepage patch already present in Git main 33e501b; five files identical to HEAD, no new content to merge",
+      "siteWrites": 0
+    }
+  }
+}

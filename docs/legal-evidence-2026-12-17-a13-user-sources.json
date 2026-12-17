@@ -1,0 +1,129 @@
+{
+  "checkpoint": "A1-3 user-provided sources",
+  "baselineGit": "b900bccac216259e405959b5113c8da715c40afa",
+  "savedAtUTC": "2026-12-17T12:21:44.970393+00:00",
+  "reasonForDirectRetrieval": "使用者本輪提供原件網址、另一PDF檔名及新行政院函連結，直接取回核對；沒有重跑八個已試搜尋。",
+  "retrievals": [
+    {
+      "key": "announcement",
+      "url": "https://www.personnel.taichung.gov.tw/2545175/post",
+      "retrievedAtUtc": "2026-12-17T12:18:19.845343+00:00",
+      "status": 410,
+      "finalUrl": "https://www.personnel.taichung.gov.tw/2545175/post",
+      "contentType": "text/html",
+      "bytes": 2020,
+      "sha256": "99daa15dfe6b964717da8b96f012f098bc934df548338b0c1c1771d757f5bff8",
+      "path": "/tmp/police-a13-user-sources/announcement.html",
+      "lastModified": null,
+      "completedAtUtc": "2026-12-17T12:18:21.303600+00:00",
+      "textPath": "/tmp/police-a13-user-sources/announcement.txt"
+    },
+    {
+      "key": "full-table",
+      "url": "https://www.personnel.taichung.gov.tw/media/1015108/%E4%BF%AE%E6%AD%A3%E5%88%91%E4%BA%8B-%E7%88%86%E7%82%B8%E7%89%A9%E8%99%95%E7%90%86%E6%9A%A8%E7%81%AB%E7%81%BD%E5%8E%9F%E5%9B%A0%E8%AA%BF%E6%9F%A5%E9%91%91%E8%AD%98%E9%91%91%E5%AE%9A%E4%BA%BA%E5%93%A1%E5%8D%B1%E9%9A%AA%E8%81%B7%E5%8B%99%E5%8A%A0%E7%B5%A6%E8%A1%A8.pdf",
+      "retrievedAtUtc": "2026-12-17T12:18:19.846080+00:00",
+      "status": 404,
+      "finalUrl": "https://www.personnel.taichung.gov.tw/media/1015108/%E4%BF%AE%E6%AD%A3%E5%88%91%E4%BA%8B-%E7%88%86%E7%82%B8%E7%89%A9%E8%99%95%E7%90%86%E6%9A%A8%E7%81%AB%E7%81%BD%E5%8E%9F%E5%9B%A0%E8%AA%BF%E6%9F%A5%E9%91%91%E8%AD%98%E9%91%91%E5%AE%9A%E4%BA%BA%E5%93%A1%E5%8D%B1%E9%9A%AA%E8%81%B7%E5%8B%99%E5%8A%A0%E7%B5%A6%E8%A1%A8.pdf",
+      "contentType": "text/html",
+      "bytes": 2020,
+      "sha256": "99daa15dfe6b964717da8b96f012f098bc934df548338b0c1c1771d757f5bff8",
+      "path": "/tmp/police-a13-user-sources/full-table.html",
+      "lastModified": null,
+      "completedAtUtc": "2026-12-17T12:18:21.705118+00:00",
+      "textPath": "/tmp/police-a13-user-sources/full-table.txt"
+    },
+    {
+      "key": "executive-letter",
+      "url": "https://www.personnel.taichung.gov.tw/media/1015106/%E8%A1%8C%E6%94%BF%E9%99%A2%E5%87%BD.pdf",
+      "retrievedAtUtc": "2026-12-17T12:18:19.846976+00:00",
+      "status": 404,
+      "finalUrl": "https://www.personnel.taichung.gov.tw/media/1015106/%E8%A1%8C%E6%94%BF%E9%99%A2%E5%87%BD.pdf",
+      "contentType": "text/html",
+      "bytes": 2020,
+      "sha256": "99daa15dfe6b964717da8b96f012f098bc934df548338b0c1c1771d757f5bff8",
+      "path": "/tmp/police-a13-user-sources/executive-letter.html",
+      "lastModified": null,
+      "completedAtUtc": "2026-12-17T12:18:21.778600+00:00",
+      "textPath": "/tmp/police-a13-user-sources/executive-letter.txt"
+    },
+    {
+      "key": "official-question",
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1",
+      "retrievedAtUtc": "2026-12-17T12:18:21.304357+00:00",
+      "status": 200,
+      "finalUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1",
+      "contentType": "application/pdf",
+      "bytes": 373945,
+      "sha256": "80ce6dd20899467a0bb7650685b9dcb15c8fe7ebe9023a4d536c0794278f0c7f",
+      "path": "/tmp/police-a13-user-sources/official-question.pdf",
+      "lastModified": null,
+      "completedAtUtc": "2026-12-17T12:18:23.888684+00:00"
+    },
+    {
+      "key": "official-corrected-key",
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1",
+      "retrievedAtUtc": "2026-12-17T12:18:21.705404+00:00",
+      "status": 200,
+      "finalUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1",
+      "contentType": "application/pdf",
+      "bytes": 47191,
+      "sha256": "00c9fb013f9313691666b24605fb8db2248b78bfd22fa6c6fea086ce4324796c",
+      "path": "/tmp/police-a13-user-sources/official-corrected-key.pdf",
+      "lastModified": null,
+      "completedAtUtc": "2026-12-17T12:18:23.860347+00:00"
+    },
+    {
+      "key": "115-pay-announcement",
+      "url": "https://www.dgpa.gov.tw/information?pid=13138",
+      "retrievedAtUtc": "2026-12-17T12:18:21.778982+00:00",
+      "status": 500,
+      "finalUrl": "https://www.dgpa.gov.tw/information?pid=13138",
+      "contentType": "text/html",
+      "bytes": 39643,
+      "sha256": "04028237d0d8af2c64c1b51cb5ab006a31ae4daeed106f47a46ed261ebbad40d",
+      "path": "/tmp/police-a13-user-sources/115-pay-announcement.html",
+      "lastModified": null,
+      "completedAtUtc": "2026-12-17T12:18:23.988780+00:00",
+      "textPath": "/tmp/police-a13-user-sources/115-pay-announcement.txt"
+    }
+  ],
+  "directlyReadOfficialEvidence": {
+    "question": {
+      "pdfPage": 4,
+      "text": "19\n警察人員支領薪俸規定，關於加給部分之敍述，下列何者錯誤？\n警察人員因服務機關或單位有別，分別支領不同額度之勤務加給\n各級警察機關從事刑案現場勘察採證之人員，均得支領技術加給\n各級警察機關編制內實際負責刑事偵防工作之人員，均得支領刑事加給\n服務於金門、馬祖、澎湖等離島地區之人員，均得支領地域加給\n"
+    },
+    "correctedKey": {
+      "pdfPage": 1,
+      "text": "備　　註：第19題答Ｂ或Ｃ者均給分。\n標準答案：答案標註#者，表該題有更正答案，其更正內容詳見備註。\n",
+      "singleChoiceCount": 25,
+      "pointsPerQuestion": 2,
+      "acceptedSingleAnswers": [
+        "B",
+        "C"
+      ],
+      "multipleBCSelectionAccepted": false
+    },
+    "monthlyIndex": "legal-recovery-2026-12-17-source-checkpoint.json 的 allowanceCheckpoint：113.1.4行政院函1130000001c與113.1.8臺中轉發函1130005339分開，修正附則3、9。"
+  },
+  "userResearchNotYetIndependentlyReadFromAttachment": {
+    "source": "使用者本輪提供的閱讀摘要，不冒充本環境已取原件",
+    "fullTable": "完整適用資格與9條附則，113.1.1生效",
+    "clause4": "使用者指出原支領刑事鑑識危險職務加給而不符新資格者，保留至調離鑑識職務；不是所有人普遍新取得資格。",
+    "clause6": "使用者指出僅消防火調鑑識鑑定人員中原依舊技術表支領者的續領；不能直接作警察勘察採證技術加給的通用資格。",
+    "115Announcement": "使用者指出pid13138談一般專業及主管加給，未直接確認這張表115適用。本環境回500異常連線存取頁，未獨讀正文。"
+  },
+  "adoptionBoundary": {
+    "adopted": "原題B字面是技術加給；更正答案B或C任一均給分；既有官方月度索引所指表名為危險職務加給。名稱及適用對象不能直接互換。",
+    "notAdoptedAsVerifiedText": "完整表與行政院函本次仍回HTML410/404；附則4/6摘要保留為使用者研究，待PDF逐字對照，不標原件已取得。",
+    "115Validity": "沒有新修正函不等於失效；一般調薪公告不能單獨證明本表資格承接。尚未宣告115通案適用或已失效。"
+  },
+  "nextSingleAction": "取得使用者可讀的兩個PDF檔案副本後，先核完整表及附則4/6，確認附則6所引舊技術表全名與是否只消防；再定向找適用警察B選項的舊技術表或名稱承接規定。不得以消防續領條款作警察通案資格。",
+  "newSearchRequests": 0,
+  "directRetrievalsFromUserLinks": 6,
+  "questionCoreReviewCleared": 0,
+  "countsUnchanged": {
+    "choiceReview": 86,
+    "essayReview": 4
+  },
+  "learningDataWrites": 0
+}

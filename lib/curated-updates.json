@@ -52933,5 +52933,152 @@
         }
       }
     ]
+  },
+  {
+    "eventId": "legal-review-20261217-a13",
+    "kind": "update",
+    "checkedAt": "2026-12-17",
+    "createdAt": 1797510169473,
+    "summary": "接續使用者提供的加給資料，直接核對原題與M更正，釐清B技術加給與危險職務表及過渡資格的不同；保留B或C單選給分，未獨取附件及115承接者保持待核。",
+    "sources": [
+      {
+        "title": "考選部113年四等內軌警察法規原卷",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+      },
+      {
+        "title": "考選部當年度初始標準答案",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+      },
+      {
+        "title": "警察法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+      },
+      {
+        "title": "警察法施行細則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080002"
+      },
+      {
+        "title": "警察人員人事條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0020005"
+      },
+      {
+        "title": "考選部測驗題標準答案更正",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1"
+      },
+      {
+        "title": "警察人員人事條例第22、27條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+      },
+      {
+        "title": "行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/629ffe30-99c2-42ba-8c37-3b7187cac8c9"
+      },
+      {
+        "title": "警察人員警勤加給表完整3頁及附則1至9・115.3.1生效",
+        "url": "https://ou3.npa.gov.tw/law/Law/GetFile/DRLJF5"
+      },
+      {
+        "title": "警政署警察人員警勤加給表現行附件頁",
+        "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1000149?no=000036"
+      },
+      {
+        "title": "行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9",
+        "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202401/c07a700d-037e-46d3-9eb4-91945038f0f8.pdf"
+      },
+      {
+        "title": "行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+        "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/8ddb1349-b837-424f-b1c6-66a3cfce725f.pdf"
+      },
+      {
+        "title": "臺北高等行政法院93年度訴字第2932號判決（94.12.22）・92年鑑識危險職務加給表逐字引文及87年技術加給表適用條件",
+        "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in"
+      },
+      {
+        "title": "臺中市政府人事處113年1月新增修訂釋例彙整表・PDF7至8（修正函及轉發函分列，非資格表原附件）",
+        "url": "https://www.personnel.taichung.gov.tw/media/1027293/113%E5%B9%B41%E6%9C%88%E6%96%B0%E5%A2%9E%E4%BF%AE%E8%A8%82%E4%BA%BA%E4%BA%8B%E6%B3%95%E8%A6%8F%E9%87%8B%E4%BE%8B%E5%BD%99%E6%95%B4%E8%A1%A8.pdf"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "law113-inner-19",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "checkedAt": "2026-12-17",
+          "law": "考選部113警察法規原卷及M更正答案；113年1月臺中人事官方釋例索引；歷史87技術表與92危險職務表引文；當期技術加給原表或正式名稱承接仍待核",
+          "note": "接續使用者提供原件位置與研究。已直接讀本次Q原卷及M更正：第19題答B或C者均給分，仍為單選。原題B稱技術加給；月度官方索引所列為危險職務加給，113.1.4院授人給字1130000001c號是行政院修正函、113.1.8府授人給字1130005339號是臺中轉發函，不能混為核定函。使用者提供附則4／6的特定舊案續領摘要，待原PDF逐字核對；目前環境公告410、兩附件404、DGPA指定頁500，不把存取失敗推成原件不存在。不得用危險表直接替代B的技術加給資格，亦不得由115一般調薪或查無新函推論本表通案適用或已失效。其他三選項及全部官方給分保留，整題仍待核。",
+          "oldRule": "既有93訴2932對87技術表及92危險表的記載只限歷史資格條件；名稱與年代不同，不能直接代證113技術加給或115現行資格。",
+          "newRule": "先確認B所問技術加給的原表、適用人員及正式名稱承接；若所引過渡條款只限消防或原支領特定人員，不可擴張為各級警察現場採證均可支領。無115專門重修函也不等於113表失效。",
+          "sources": [
+            {
+              "title": "考選部113年四等內軌警察法規原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+            },
+            {
+              "title": "考選部當年度初始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+            },
+            {
+              "title": "警察法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+            },
+            {
+              "title": "警察法施行細則",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080002"
+            },
+            {
+              "title": "警察人員人事條例",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0020005"
+            },
+            {
+              "title": "考選部測驗題標準答案更正",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=113060&c=601&s=0902&q=1"
+            },
+            {
+              "title": "警察人員人事條例第22、27條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+            },
+            {
+              "title": "行政院115年2月12日核定警勤加給刑事及勤務繁重加成新聞稿",
+              "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/629ffe30-99c2-42ba-8c37-3b7187cac8c9"
+            },
+            {
+              "title": "警察人員警勤加給表完整3頁及附則1至9・115.3.1生效",
+              "url": "https://ou3.npa.gov.tw/law/Law/GetFile/DRLJF5"
+            },
+            {
+              "title": "警政署警察人員警勤加給表現行附件頁",
+              "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1000149?no=000036"
+            },
+            {
+              "title": "行政院人事行政總處113年度待遇要點附表7地域加給表及附則1至9",
+              "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202401/c07a700d-037e-46d3-9eb4-91945038f0f8.pdf"
+            },
+            {
+              "title": "行政院人事行政總處115年度待遇要點附表7地域加給表及附則1至9",
+              "url": "https://www.dgpa.gov.tw/uploads/dgpa/files/202611/8ddb1349-b837-424f-b1c6-66a3cfce725f.pdf"
+            },
+            {
+              "title": "臺北高等行政法院93年度訴字第2932號判決（94.12.22）・92年鑑識危險職務加給表逐字引文及87年技術加給表適用條件",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPBA%2c93%2c%e8%a8%b4%2c2932%2c20051222%2c1&ot=in"
+            },
+            {
+              "title": "臺中市政府人事處113年1月新增修訂釋例彙整表・PDF7至8（修正函及轉發函分列，非資格表原附件）",
+              "url": "https://www.personnel.taichung.gov.tw/media/1027293/113%E5%B9%B41%E6%9C%88%E6%96%B0%E5%A2%9E%E4%BF%AE%E8%A8%82%E4%BA%BA%E4%BA%8B%E6%B3%95%E8%A6%8F%E9%87%8B%E4%BE%8B%E5%BD%99%E6%95%B4%E8%A1%A8.pdf"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "原題B字面為「技術加給」。113年1月官方釋例索引列的是「刑事鑑識、爆炸物處理暨火災原因調查鑑識鑑定人員危險職務加給表」，兩種名稱與適用對象須分清，不能用該表單獨判定B的通用資格。93訴2932對87技術表及92危險表的引用只作歷史條件示例，不能代替113考試時適用的技術表、正式名稱承接或115資格依據。",
+            "correction": "官方M更正為單選B或C任一均給分，保留。繼續核對舊技術表全名、適用對象及後續官方承接；特定舊支領者的過渡續領不能擴張為所有到場採證人員的新資格。查無115新修正函也不能推成113表已失效。"
+          }
+        ],
+        "takeaway": "技術加給與危險職務加給先分清原表及適用人員；過渡續領不能概括成人人可領，官方B或C任一均給分。",
+        "currentAnswer": "保留官方初答B及M更正B或C任一均給分，並維持單選。本次直接重核Q／M原件及既有月度索引，區分危險職務表、題面技術加給、行政院修正函與臺中轉發函。完整表附件及舊技術表的名稱／對象承接仍待核，不將使用者的閱讀摘要或本環境存取失敗當作已取得原件；115一般待遇調整亦不能單獨證本表資格適用或失效。A、C、D沿用原說明。"
+      }
+    ]
   }
 ]

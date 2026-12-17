@@ -30,7 +30,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（96 份）
+## 法規查證與證據（99 份）
+
+- [legal-review-2026-12-17-a13.md](legal-review-2026-12-17-a13.md)（使用者原件線索接續、技術／危險加給分界及下一步A1-4）
+- [legal-evidence-2026-12-17-a13-user-sources.json](legal-evidence-2026-12-17-a13-user-sources.json)（六個指定連結的原UTC／SHA、官方Q／M及使用者摘要分級）
+- [legal-review-2026-12-17-a13-audit.json](legal-review-2026-12-17-a13-audit.json)（B選項釐清、原題／官方B或C給分不變與待核維持）
 
 - [legal-research-2026-12-17-a1-exact-letters.json](legal-research-2026-12-17-a1-exact-letters.json)（八筆確切函號查詢／存取拒絕、停查理由、113勤務督察採否與下一步A1-3）
 
