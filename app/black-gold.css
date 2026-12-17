@@ -178,3 +178,31 @@
 @media print {
   :root { color-scheme: light; }
 }
+
+
+@media screen {
+  .home-hero-grid .hero-primary {
+    min-height: 46px;
+    padding: 11px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 4px 14px #c8ad7828;
+  }
+  .home-hero-grid .hero-secondary { min-height: 44px; padding: 6px 2px; font-size: 12px; }
+  .update-teaser h3 { font-size: 14px; line-height: 1.6; }
+  .update-teaser p { font-size: 12px; line-height: 1.8; }
+  .update-teaser button { min-height: 44px; padding: 8px 0; font-size: 12px; }
+  .pending-count-status { display: flex; align-items: flex-start; gap: 7px; min-height: 2em; }
+  .pending-count-status svg { flex: none; margin-top: 3px; }
+  .pending-count-status.is-offline { color: var(--amber); }
+  .stat-card > p { font-size: 10px; line-height: 1.65; }
+  .section-title p { font-size: 11px; line-height: 1.7; }
+}
+
+@media screen and (max-width: 650px) {
+  .home-hero-grid .hero-primary { min-height: 48px; padding: 12px 15px; font-size: 13px; }
+  .home-hero-grid .hero-secondary { min-height: 44px; font-size: 11px; }
+  .hero-actions { gap: 12px; }
+  .stat-card > p { font-size: 10px; }
+  .section-title p { font-size: 11px; }
+}
