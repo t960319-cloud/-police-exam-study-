@@ -763,3 +763,5 @@ await import('./check-budget-sources.mjs');
 await import('./check-muse-b1.mjs');
 
 await import('./check-g1.mjs');
+
+await import('./check-g2.mjs');

@@ -30,7 +30,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（93 份）
+## 法規查證與證據（95 份）
+
+- [legal-review-2026-12-17-g2.md](legal-review-2026-12-17-g2.md)（G2用槍必要性申論核心驗收，來源86／4與下一步A1）
+- [legal-review-2026-12-17-g2.json](legal-review-2026-12-17-g2.json)（105／112逐字對照、版本承接及原題25分保護）
 
 - [legal-review-2026-12-17-g1.md](legal-review-2026-12-17-g1.md)（G1第7點核心承接驗收、來源86／5及下一步G2）
 - [legal-review-2026-12-17-g1.json](legal-review-2026-12-17-g1.json)（原題快照、來源定位、歷史hash與採納決定）

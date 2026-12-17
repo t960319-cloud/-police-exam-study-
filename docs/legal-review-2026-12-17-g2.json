@@ -1,0 +1,219 @@
+{
+  "eventId": "legal-review-20261217-g2",
+  "checkedAt": "2026-12-17",
+  "baselineGit": "d94f1b812200f41e636601bdd3f572e3cfcfa59f",
+  "historyEventCount": 74,
+  "historyCanonicalSha256": "aac0b893fcd097d21b648cd0db65001e00ecd738fb40ffa7dea7b87e5f0d5661",
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "beforeMergedSnapshots": [
+    {
+      "id": "law113-outer-e1",
+      "subject": "警察法規",
+      "paperSubject": "警察法規",
+      "topic": "weapons",
+      "title": "用槍必要性的客觀綜合判斷",
+      "prompt": "「必須客觀上存有使用槍械之情勢」乃警察執行職務行使公權力時， 使用槍械之要件。其內涵包括「必須客觀上存有使用槍械之情狀」、 「必須得以使用槍械之客觀情狀現仍存續中」及「必須客觀上有相當理 由足認為有使用槍械之必要」三者。於判斷是否具備其中「客觀上有相 當理由足認為有使用槍械之必要」要件時，應考量之因素為何？內政部 警政署訂定之「警察人員使用槍械規範」就此有何要求？（25 分）",
+      "points": 25,
+      "minutes": 30,
+      "allocation": [
+        {
+          "title": "全題（原卷未細分配分）",
+          "points": 25
+        }
+      ],
+      "allocationNote": "原卷25分未細分；擬答分段是練習架構，不冒稱官方分點給分。",
+      "lawIds": [],
+      "model": {
+        "intro": "用槍必要性應依現場可合理取得的資訊客觀綜合判斷，並隨危害變化重新檢討。法定急迫必要原則，與題示行政規範的具體判斷要求，應分開交代。",
+        "basis": "現行警械使用條例第4、6至9條、第10條之1第2項；警專學報111年6月第7卷第7期附錄二完整重現之105年8月4日警察人員使用槍械規範第2、3點。該附錄可證所載版本，不能據此宣稱已取得113年或2026年最新完整規範。 另參臺灣高等法院114年度交上訴字第13號（114.3.11）理由五㈦、㈧及後段調查小組結果；該案是後續個案裁判，不能代證113考試時或目前行政規範第3點全文。",
+        "analysis": "一、客觀必要性\n先有警械使用條例第4條法定情勢，且使用當下仍存在；再依第6條審查急迫需要、合理性及必要程度，衡量危害程度、保護法益及替代措施。原因消滅立即停用，並注意第三人及非急迫時避免傷及致命部位。第10條之1第2項針對調查小組的妥適性判斷，規定得考量使用人員當時合理認知，不能把它擴寫成所有機關判斷一律只准依員警主觀。\n二、已取得105版第3點之具體四款\n依該版，應就現場所認知的全般情況，綜合審酌：（一）使用對象之暴力行為或犯罪危害程度、所持武器或危險物品種類、有無使用酒類或毒品、當時心理及精神狀態；（二）現場參與人數；（三）現場人、車、建築物等密集程度；（四）其他非致命性武器或攔截圍捕等替代方式之可行性。距離、照明、掩蔽及第三人位置等，可作前述現場與替代手段評估的事實，並非該點另有未核的逐字款目。\n三、已取得105版第2點之要求\n各機關判斷用槍適法性，應「以用槍當時警察人員之合理認知為主，事後調查或用槍結果為輔」。不是以開槍結果反推必要性，也不是放棄客觀調查。此句及上開四款目前只完成105版與111年官方學報所載版本核對；後續修訂或現行文字是否完全相同仍待正式版本確認。\n四、後續裁判的具體審查與角色區分\n114交上訴13理由五㈦、㈧以身歷其境理性警察的事前觀點判斷客觀合理性，另審酌有無急迫人身危險、積極抗拒或消極避捕、所用強制力與必要性之關聯及替代手段。單純阻止逃跑或癱瘓車輛不足；車輛操作對員警或第三人產生急迫生命、身體危險，且已無有效而侵害較小的替代方式時，才進一步審查用槍必要性。這是客觀綜合判斷，不能只憑員警自述害怕或傷亡結果判定。該案法院另引用內政部調查小組結果作為其刑事過失判斷的補強，與第10條之1第2項直接規範調查小組的角色分開。判決提及規範第2、4、6、7、8等點，沒有逐字重現第3點全體，不能因此宣稱已取得最新規範全文。",
+        "conclusion": "一般用槍急迫必要與合理認知原則已有現行法律支持；原題另明問行政規範的要求，所列105版第2、3點可供對照，最新適用版本仍待核，不能冒稱整題現行規範已驗收。"
+      },
+      "checklist": [
+        "前言已回應題旨",
+        "依原配分組織分段，未虛構官方給分細目",
+        "列明法律依據及條號",
+        "涵蓋要件、措施、程序與例外",
+        "結語回扣本案，已檢查版本及待核註記"
+      ],
+      "verified": false,
+      "origin": "113年外軌四等｜警察法規概要｜申論第1題（本站擬答，非官方答案）",
+      "paperYear": 113,
+      "paperTrack": "外軌",
+      "paperNumber": 1,
+      "amendment": {
+        "status": "review",
+        "effectiveStatus": "mixed",
+        "checkedAt": "2026-12-14",
+        "law": "警械使用條例第4、6至9條及第10條之1第2項；警察人員使用槍械規範105.8.4版第2、3點；臺灣高等法院114年度交上訴字第13號",
+        "note": "本次重核12/13已取得的114.3.11高院114交上訴13完整判決，補入事前客觀合理標準、單純逃跑與急迫人身危險的界線，並區分法院刑事過失審查及調查小組行政責任意見。現行合理認知規定仍為警械使用條例第10條之1第2項（第12條已刪）；105版第2、3點與原四款保留。判決引述行政規範部分條點，不是113考試時或目前第2、3點的全版及沿革證明，因此維持待核。原題、25分及原配分方式均保留；本站擬答非考選部官方評分標準。",
+        "sources": [
+          {
+            "title": "全國法規資料庫・警械使用條例第6至9條、第10條之1（111.10.19修正）",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+          },
+          {
+            "title": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範第2、3點",
+            "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+          },
+          {
+            "title": "司法院・臺灣高等法院114年度交上訴字第13號刑事判決（114.3.11）",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHM%2c114%2c%e4%ba%a4%e4%b8%8a%e8%a8%b4%2c13%2c20250311%2c1&ot=in"
+          }
+        ]
+      },
+      "checkedAt": "2026-11-10",
+      "sources": [
+        {
+          "title": "考選部113年四等外軌警察法規原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=401&s=0903&q=1"
+        },
+        {
+          "title": "警械使用條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080042"
+        },
+        {
+          "title": "警械使用事件補償辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080219"
+        },
+        {
+          "title": "警政署警察人員使用槍械規範正式說明",
+          "url": "https://police.npa.gov.tw/ch/app/data/doc?detailNo=800554882388983808&module=wg079&type=s"
+        }
+      ]
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "72d1ad6749e7de57e477c59cfb59391f0219e9fd2df70abbb09d9bc55cab5d05",
+  "essayCoreReviewCleared": [
+    "law113-outer-e1"
+  ],
+  "countsAfter": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 62,
+    "essaysNotVerified": 4
+  },
+  "sourceEvidence": [
+    {
+      "id": "cpu9437",
+      "title": "員警執行職務使用警械國家賠償責任之研究",
+      "author": "蔡昌和",
+      "journal": "中央警察大學學報第63期",
+      "nominalPublication": "民國115年／2026-07（期刊首頁年及書目月分別確認）",
+      "submissionDate": "115.3.15",
+      "acceptedDate": "115.5.10",
+      "articlePageRange": "57–73（實18頁含末尾空白紙74）",
+      "articlePage": {
+        "key": "article9437",
+        "url": "https://libir.cpu.edu.tw/articles/9437",
+        "retrievedAt": "2026-12-17T00:02:35.335304+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/9437 text/html; charset=utf-8",
+        "exitCode": 0,
+        "bytes": 39020,
+        "sha256": "a9c6f33955ab7dc1f1b23065635c51ed4400a8e414fa2796919ac8d49310fe7f",
+        "rawPath": "/tmp/police-cpu-guns-article9437",
+        "textPath": "/tmp/police-cpu-guns-article9437.txt"
+      },
+      "pdf": {
+        "key": "pdf9437",
+        "url": "https://libir.cpu.edu.tw/articles/9437/attachments/38884/download",
+        "retrievedAt": "2026-12-17T00:03:14.347692+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/9437/attachments/38884/download application/pdf",
+        "exitCode": 0,
+        "bytes": 621995,
+        "sha256": "5c216e26f32341a3b9018e124d3ba8b1174b6cbe2609af6793d0d813a8e81cc4",
+        "rawPath": "/tmp/police-cpu-guns-pdf9437",
+        "textPath": "/tmp/police-cpu-guns-pdf9437.txt"
+      },
+      "evidenceClass": "官方警大期刊學術論文，完整刊載之正式轉錄；非警政署函附件原件",
+      "finding": "一般法規介紹段明載112.09.22修正第6點、函號1120011240，並全文列第5點及新第6點4款。",
+      "revisionFootnote10": "105年8月4日內政部警政署警署刑司字第1050005258號函訂定；112年9月22日內政部警政署警署刑司字第1120011240號函修正第6點規定。",
+      "scopeOfRevision": "原文為「修正第6點規定」，沒有省略號，也不是裁判節引；未額外寫「僅」字。一般修正沿革記法可確認該次修正對象是第6點。",
+      "currentnessContext": "實5/紙61先明稱111年修正警械使用條例為「現行」，隨後同節「三、員警用槍之時機、方法及相關規範」一般性介紹條例及槍械規範；實6/紙62正文「（二）警察人員使用槍械規範[10]規定：」以現在式列第5、第6點作執法準則，註10記105訂定及112修正；「參、案例分析與討論」至實7/紙63才開始。本證據非從105/109個案適用舊法推論未修。",
+      "currentnessLimit": "未逐字稱「現行警察人員使用槍械規範」，亦未重印第2、3、7點。可作115年當期一般規範介紹及112修正對象之官方刊物承接，不能冒稱115年主管機關確認函或115年全規範原件。"
+    },
+    {
+      "id": "cpu883",
+      "title": "警察用槍合理性之審查要素－簡評警械使用條例2022年修正案",
+      "author": "劉耀明",
+      "journal": "警大法學論集第44期",
+      "nominalPublication": "112年04月／2023-04",
+      "articlePageRange": "53–132（80實頁）",
+      "articlePage": {
+        "key": "article883",
+        "url": "https://libir.cpu.edu.tw/articles/883",
+        "retrievedAt": "2026-12-17T00:02:48.927257+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/883 text/html; charset=utf-8",
+        "exitCode": 0,
+        "bytes": 39697,
+        "sha256": "e72368bbc95063915bd6013eb7fbf2f47f47f8ddda1c3d342334c3420d91acbf",
+        "rawPath": "/tmp/police-cpu-guns-article883",
+        "textPath": "/tmp/police-cpu-guns-article883.txt"
+      },
+      "pdf": {
+        "key": "pdf883",
+        "url": "https://libir.cpu.edu.tw/articles/883/attachments/7600/download",
+        "retrievedAt": "2026-12-17T00:03:20.000131+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/883/attachments/7600/download application/pdf",
+        "exitCode": 0,
+        "bytes": 973095,
+        "sha256": "20e1f9e883233d3ab60cf90ade12c54e9af4fa4a521372b9721050eb44c25ee8",
+        "rawPath": "/tmp/police-cpu-guns-pdf883",
+        "textPath": "/tmp/police-cpu-guns-pdf883.txt"
+      },
+      "evidenceClass": "官方警大期刊完整逐字轉錄相應規範點，非僅摘要；非警政署函附件原件",
+      "versionLimit": "論文以105函頒規範為引用對象，名義刊期112.04。不能僅憑112論文日期斷言當時已配合111修法改完第6點；需合用9437記載112.09修正第6點之沿革。",
+      "point7": {
+        "pdfPage": 11,
+        "printedPage": 63,
+        "text": "警察人員使用槍械後，應於用槍現場為下列之即時處置：（一）現場有人員傷亡時，應迅速通報救護或送醫，並作必要之保護或戒護。（二）通報並協助保全現場及蒐集證據。（三）將經過情形報告該管長官。",
+        "extent": "完整引導句及3款；正文明載2016.8.4及1050005258函下達，並說新法第10條之2係將既有實務運作方式入法。"
+      },
+      "point3Locator": {
+        "pdfPage": 74,
+        "printedPage": 126,
+        "footnote": 165,
+        "extent": "完整引導句、4款、使用對象4子目，沒有刪節號。"
+      },
+      "point3Summary": "第3點四款完整轉錄；對象之暴力／危害及武器、酒毒、心理狀態，現場人數、密集程度及替代方式可行性。未在本保存包採納為申論已核。"
+    }
+  ],
+  "point3Comparison": {
+    "105Point3": "警察人員執行職務使用槍械，應就現場所認知之全般情況，審酌下列情形綜\n合判斷： \n（一）使用對象： \n1. 暴力行為或犯罪危害程度。 \n2. 持有武器或危險物品種類。 \n3. 有無使用酒類或毒品。 \n4. 當時心理及精神狀態。 \n（二） 現場參與人數多寡。 \n（三） 現場人、車及建築物等密集程度。 \n（四） 使用其他非致命性武器或攔截圍捕等替代方式之可行性。 \n",
+    "112Point3": "警察人員\n    執行職務使用槍械，應就現場所認知之全般情況，審酌下列情形綜合判\n    斷：\n     （一）使用對象：1. 暴力行為或犯罪危害程度。2. 持有武器或危險物\n    品種類。3. 有無使用酒類或毒品。4. 當時心理及精神狀態。                      （二）現場參\n    與人數多寡。  （三）現場人、車及建築物等密集程度。                   （四）使用其他非致\n    命性武器或攔截圍捕等替代方式之可行性。」\n",
+    "normalizedEqual": true
+  },
+  "point2Original": "各機關對於警察人員使用槍械適法性之判斷基準，應以用槍當時警察人員之合理認知為主，事後調查或用槍結果為輔。",
+  "historicalOriginal": {
+    "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf",
+    "sha256": "129c217ebacd58c3ae98fe05d5a3969b5cde51955b1fe65b4ab4d116c2e8e8f4",
+    "pdfPage": 27,
+    "printedPage": 27,
+    "version": "105.8.4",
+    "rawCacheHashMatches": true,
+    "priorRetrievalMetadata": "legal-evidence-2026-12-14-all87-resume.json"
+  },
+  "adoptionDecision": {
+    "adopted": true,
+    "scope": "本題規範第2、3點必要性因素、判斷基準與明示版本承接",
+    "reason": "105原件第2、3點完整；112官方期刊重印第3點逐字相同；115當期一般規範段精確記112修正對象第6點，承接未被該次修正的題內條點。不由查無新版或個案倒證當年法源。",
+    "notClaimed": "112函附件、完整修正對照表、115主管機關規範全本，未取得者不冒稱。"
+  },
+  "newSearchRequests": 0,
+  "newSourceRetrievals": 0,
+  "newlyVerifiedEssays": 1,
+  "updatedModels": 1,
+  "learningDataWrites": 0,
+  "publication": "Git交付、待單一整合窗口；本對話不發布",
+  "validation": {
+    "curatedHistoryAndG1G2": "passed",
+    "originalCorpusAnd25Points": "passed",
+    "fullPoint3Comparison": "passed",
+    "productionBuild": "passed",
+    "localDocumentLinksAndJson": "passed",
+    "gitDiffCheck": "passed",
+    "typescriptScope": "G1 already passed; this batch changes one model/event and audit files, no TypeScript implementation change",
+    "sourceSiteBranchRead": "ba2572bd8bf10dabdcebc18190e4ecbc1fb99939, read only; 11 local commits ahead at preflight"
+  }
+}
