@@ -30,7 +30,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（104 份）
+## 法規查證與證據（106 份）
+
+- [legal-review-2026-12-18-u1.md](legal-review-2026-12-18-u1.md)（3題3選項：全國到場報告、定報／條件免報、出收勤對象）
+- [legal-review-2026-12-18-u1.json](legal-review-2026-12-18-u1.json)（77筆整理、原UTC／SHA／第26點完整頁與全部原題給分保護）
 
 - [legal-originals-needed-2026-12-18.md](legal-originals-needed-2026-12-18.md)（優先原件副本、四申論缺件、未寄送索件草稿及收到後的固定接續方式）
 

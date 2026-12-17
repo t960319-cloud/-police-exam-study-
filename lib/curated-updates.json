@@ -53080,5 +53080,142 @@
         "currentAnswer": "保留官方初答B及M更正B或C任一均給分，並維持單選。本次直接重核Q／M原件及既有月度索引，區分危險職務表、題面技術加給、行政院修正函與臺中轉發函。完整表附件及舊技術表的名稱／對象承接仍待核，不將使用者的閱讀摘要或本環境存取失敗當作已取得原件；115一般待遇調整亦不能單獨證本表資格適用或失效。A、C、D沿用原說明。"
       }
     ]
+  },
+  {
+    "eventId": "legal-review-20261218-u1",
+    "kind": "update",
+    "checkedAt": "2026-12-18",
+    "createdAt": 1797524786977,
+    "summary": "接續已存111.12.20全國勤務指揮規定第26點，補3題3選項：到達地點報告、定報下限及GPS／行動載具系統管制例外、出收勤報告對象；不冒稱原考試年與115完整手冊均已核，保留官方給分及待核。",
+    "sources": [
+      {
+        "title": "警政署111.12.20勤務指揮中心作業規定全文・第26點(二)、(四)1至3（警專公開PDF12頁）",
+        "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VWJZZ1JxeS8zQmh0MUtsemIyYVFwK2xLVTR4TFE5dGNDOUFWU2ZWZ2RPZ1Bwa2lVWndHaWFVWGs4VkZ4WE13ckU3LzBENlFyMDF6YTg3YlZHTi96akNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=ckFVU21mT1Roa2JxdW1rOTJSVDVuT0tzNFo3bXN5bXJ1Y1lKSnhRdy9pTElZeTFQR1FicFlURm4rZXBYWVNYRUR1ODhpcHBjMUhyaGhCZXNiajdFR1h1Wnd1NnlrR3JCdmRITUtvcHdpVGtXRmdNZU9FQmluczdWQjd4R3lxNVl3Ui92SEZDQUFRc2lCQUNmUjlrUGdBK0trTmNhUk4rUjlmN3BOT3lFL3RFcFZCL2lFMkZ3T21UeWNRQng5V1Fa&cg=967"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "duty111_10",
+        "amendment": {
+          "status": "review",
+          "law": "考選部111年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊；臺北市政府警察局勤務實施細則（110.2.9訂定）；警政署111.12.20警察機關勤務指揮中心作業規定第26點（所引版本）",
+          "checkedAt": "2026-12-18",
+          "note": "本批直接讀既存111.12.20全國勤務指揮規定第26點，補B到達／離開目標地點報告的獨立條文，區別出收勤與返所交接。來源原取得UTC及SHA保留，沒有重新搜尋或下載。此版作後續版本對照，未證明111命題時原文；A／C精確口令及返駐程序、完整現行巡邏手冊仍缺，維持待核。A／C／D選項說明及官方C給分保持。",
+          "oldRule": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
+          "newRule": "到達／離開目標地點須報告勤指；出收勤、返駐通訊與未了事故交接分別處理。",
+          "sources": [
+            {
+              "title": "考選部111年內軌四等警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+            },
+            {
+              "title": "考選部最終答案及更正清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+            },
+            {
+              "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "警政署111.12.20勤務指揮中心作業規定全文・第26點(二)、(四)1至3（警專公開PDF12頁）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VWJZZ1JxeS8zQmh0MUtsemIyYVFwK2xLVTR4TFE5dGNDOUFWU2ZWZ2RPZ1Bwa2lVWndHaWFVWGs4VkZ4WE13ckU3LzBENlFyMDF6YTg3YlZHTi96akNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=ckFVU21mT1Roa2JxdW1rOTJSVDVuT0tzNFo3bXN5bXJ1Y1lKSnhRdy9pTElZeTFQR1FicFlURm4rZXBYWVNYRUR1ODhpcHBjMUhyaGhCZXNiajdFR1h1Wnd1NnlrR3JCdmRITUtvcHdpVGtXRmdNZU9FQmluczdWQjd4R3lxNVl3Ui92SEZDQUFRc2lCQUNmUjlrUGdBK0trTmNhUk4rUjlmN3BOT3lFL3RFcFZCL2lFMkZ3T21UeWNRQng5V1Fa&cg=967"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "B依原題為正確。新增全國111.12.20《警察機關勤務指揮中心作業規定》第26點(四)2明定，到達、離開或轉換目標地點及變更勤務項目時，應向勤指中心報告；(二)另規出勤、收勤均應報告。到場動態與返所簿冊、未了事故交代是不同工作。",
+            "correction": "抵達支援地點應依適用程序報告勤指中心，返所仍記錄及交接。此處獨核的是111.12.20版全國條點，作後續版本對照，未據以回溯證明111命題時的完整文字；精確入網、離網及返駐口令仍待巡邏手冊。"
+          }
+        ],
+        "currentAnswer": "保留當年官方C。新補臺北第11、53、55條，拆出線上動態通報、返所事故記錄及未了交接三項不同義務；地方條款尚不能代證全國巡邏手冊全部口令時序。 本批補B：111.12.20全國規定第26點(四)2明定到達、離開目標地點等應報勤指；只作所引版本對照，不回填111命題文字。"
+      },
+      {
+        "targetId": "duty113_20",
+        "amendment": {
+          "status": "review",
+          "law": "考選部・113年警勤原卷；考選部・113年標準答案；臺北市政府警察局勤務實施細則（110.2.9訂定）；警政署111.12.20警察機關勤務指揮中心作業規定第26點（所引版本）",
+          "checkedAt": "2026-12-18",
+          "note": "接續既有A／C地方細則對照，本批新增全國111.12.20勤務指揮規定第26點(四)1至3，補D定報由各局規定、每小時至少一次及符合裝備／系統管制條件可免定報的直接原文。不把20分鐘概括判成違反全國下限，亦不把GPS配備本身當免報。所引111版本與113命題／115現行完整版本分列；A精確錯處、B步頻及巡邏手冊口令／時序原件仍缺，維持待核。A至C說明及官方B給分保持。",
+          "oldRule": "保留113官方答案B；巡邏網分工、無線電報告術語及步巡規定屬行政SOP，完整最新版仍待核，不能任意套用舊題所有數值。",
+          "newRule": "定報時距由各局規定但原則每小時不少於一次；有條件系統管制可免定時定點報告，勿把最低次數當固定頻率。",
+          "sources": [
+            {
+              "title": "考選部・113年警勤原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+            },
+            {
+              "title": "考選部・113年標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+            },
+            {
+              "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "警政署111.12.20勤務指揮中心作業規定全文・第26點(二)、(四)1至3（警專公開PDF12頁）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VWJZZ1JxeS8zQmh0MUtsemIyYVFwK2xLVTR4TFE5dGNDOUFWU2ZWZ2RPZ1Bwa2lVWndHaWFVWGs4VkZ4WE13ckU3LzBENlFyMDF6YTg3YlZHTi96akNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=ckFVU21mT1Roa2JxdW1rOTJSVDVuT0tzNFo3bXN5bXJ1Y1lKSnhRdy9pTElZeTFQR1FicFlURm4rZXBYWVNYRUR1ODhpcHBjMUhyaGhCZXNiajdFR1h1Wnd1NnlrR3JCdmRITUtvcHdpVGtXRmdNZU9FQmluczdWQjd4R3lxNVl3Ui92SEZDQUFRc2lCQUNmUjlrUGdBK0trTmNhUk4rUjlmN3BOT3lFL3RFcFZCL2lFMkZ3T21UeWNRQng5V1Fa&cg=967"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "D的入網／出網及先關台後返駐地兩段保留原題對照。定報頻率另可直接核111.12.20全國《警察機關勤務指揮中心作業規定》第26點(四)1：時距、次數由各警察局自訂，但每小時不得少於一次；同款3另有符合裝備與系統管制條件者可免定時定點報告。因此不能把約每20分鐘當作全國固定頻率，也不能只因最低每小時一次，就斷言地方規定20分鐘必然不符。",
+            "correction": "分開確認入網／返駐時序、一般定報及有條件免報。免報須為駕駛裝GPS警車執勤，或攜行警用行動載具且開機登入雲端勤務派遣系統，並由執勤人員以GIS或雲端系統管制；不是有裝備就一律免報。本補核111.12.20版，未證113／115完整巡邏手冊及所有口令已核。"
+          }
+        ],
+        "currentAnswer": "保留當年官方B。新增臺北17–19條逐句拆A、C：分局警備隊列第二層有地方明文，第三層由各大隊隊參與；步頻不能由二小時巡線尺度推算。 本批補D：111.12.20全國第26點規定各局訂定定報時距、每小時不少於一次，且有受系統管制的條件免報；未把它當成20分鐘一律錯或完整當期巡邏手冊。"
+      },
+      {
+        "targetId": "duty114_18",
+        "amendment": {
+          "status": "review",
+          "law": "考選部114年警察勤務概要原卷；考選部標準答案；考選部更正答案；臺北市政府警察局勤務實施細則（110.2.9訂定）；警政署111.12.20警察機關勤務指揮中心作業規定第26點（所引版本）",
+          "checkedAt": "2026-12-18",
+          "note": "本批使用既存全國111.12.20勤務指揮規定第26點(二)，把D報告對象由原先地方概括管制條款補成全國直接規範。該條點未含入網口令及完整上車／發動／開台時序，亦未單獨證明114／115當期完整手冊承接，故全題仍待核。原A至C解析、原題與官方D給分保持；原取得UTC及SHA保留，不新增取文。",
+          "oldRule": "官方考古答案已核對；題示行政規則或理論文字尚未取得完整最新版原件，不把歷史答案冒稱現行結論。",
+          "newRule": "出收勤報勤指的對象有全國條點；入網口令及車輛、電台操作時序另核手冊。",
+          "sources": [
+            {
+              "title": "考選部114年警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "警政署111.12.20勤務指揮中心作業規定全文・第26點(二)、(四)1至3（警專公開PDF12頁）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VWJZZ1JxeS8zQmh0MUtsemIyYVFwK2xLVTR4TFE5dGNDOUFWU2ZWZ2RPZ1Bwa2lVWndHaWFVWGs4VkZ4WE13ckU3LzBENlFyMDF6YTg3YlZHTi96akNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=ckFVU21mT1Roa2JxdW1rOTJSVDVuT0tzNFo3bXN5bXJ1Y1lKSnhRdy9pTElZeTFQR1FicFlURm4rZXBYWVNYRUR1ODhpcHBjMUhyaGhCZXNiajdFR1h1Wnd1NnlrR3JCdmRITUtvcHdpVGtXRmdNZU9FQmluczdWQjd4R3lxNVl3Ui92SEZDQUFRc2lCQUNmUjlrUGdBK0trTmNhUk4rUjlmN3BOT3lFL3RFcFZCL2lFMkZ3T21UeWNRQng5V1Fa&cg=967"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "D為114官方答案。新增111.12.20全國《警察機關勤務指揮中心作業規定》第26點(二)，直接明定巡邏、守望或臨檢等勤務，出勤及收勤均應向勤指中心報告，故報告對象已有全國條點對照。該點沒有寫發動車輛、開電台及報入網的完整順序，不能把報告義務冒稱口令全文。",
+            "correction": "向所屬勤指中心報告與所內出勤登錄分別完成。保留官方D；本補獨核111.12.20版的報告對象，入網口令及上車發動、開台的完整手冊時序與114／115適用版本仍待指定原件。"
+          }
+        ],
+        "currentAnswer": "保留原官方D。新以臺北第11及55條區分所內出勤登錄與勤指線上管制；入網報告不替代簽出，簽出也不替代入網。 本批以111.12.20全國第26點(二)獨核報告勤指中心的對象；口令與完整手冊時序仍未獨核。"
+      }
+    ]
   }
 ]

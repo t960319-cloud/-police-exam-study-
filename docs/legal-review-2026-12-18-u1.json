@@ -1,0 +1,365 @@
+{
+  "eventId": "legal-review-20261218-u1",
+  "baselineGit": "081324ad417c34944e37acf43f9900fce893fb18",
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "historyEventCount": 76,
+  "historyCanonicalSha256": "4081816359a53fdaf68bbc489a9a728578d6ba5ee4a9f525b487ff64c0d52dc7",
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "beforeMergedSnapshots": [
+    {
+      "id": "duty111_10",
+      "subject": "警察勤務",
+      "topic": "theory",
+      "title": "巡邏收勤與無線電離網",
+      "stem": "執行巡邏勤務時，下列敘述何者錯誤？",
+      "options": [
+        {
+          "text": "出勤時，應向勤務指揮中心試通無線電，報告入網列管",
+          "explanation": "A為原題正確敘述，出勤試通與入網使指揮中心掌握線上警力。臺北細則第55條另要求勤務指揮中心掌握所屬勤務狀況，但該概括條款未逐字規定本題入網口令。",
+          "correction": "保留當年A；應依指定無線電作業程序完成試通及入網，不能以所內簽出紀錄取代對指揮中心的聯繫。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "受命支援刑案現場，應於抵達現場時，立即向勤務指揮中心報告",
+          "explanation": "B依原題為正確：受命支援抵達即報，讓指揮派遣能掌握到場警力。到場報告屬外勤動態，與返所後簿冊記錄、未了事故交代分屬不同工作。",
+          "correction": "到場依規定即報勤務指揮中心，返所仍須辦理事故記錄與交接，不能因已口頭通報而省略後續記錄。",
+          "trueStatement": true,
+          "index": 1
+        },
+        {
+          "text": "收勤時，應向勤務指揮中心報告離網，經允准後將電台關閉始可收勤，然後返回駐地",
+          "explanation": "C是當年應選錯誤項，把關機收勤排在開車返駐地之前。不能從勤務即將結束推定途中已無需派遣聯繫；通訊離網時點與車輛返駐安全須分開確認。",
+          "correction": "原題應先保持通訊返回駐地，再按正式程序報告收勤及離網；精確口令與允准流程待全國巡邏手冊原件。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "返回駐地後，如有巡邏期間未了狀況，應逐班列入交代",
+          "explanation": "D與臺北細則第11及53條可直接交叉：勤務中事故須詳記，未了事故交代接勤者繼續處理並向所長報告。這是返所交接義務，並非以離網報告即可取代。",
+          "correction": "將未了事故具體記錄、交代接勤者並報告所長；口頭交代及系統登錄各依適用規定完成，不只寫已收勤。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 2,
+      "lawIds": [],
+      "difficulty": "基礎",
+      "target": "錯誤",
+      "verified": false,
+      "origin": "111年內軌四等・警察勤務概要・第10題",
+      "paperYear": 111,
+      "paperTrack": "內軌",
+      "paperNumber": 10,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "review",
+        "law": "考選部111年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊；臺北市政府警察局勤務實施細則（110.2.9訂定）",
+        "checkedAt": "2026-12-07",
+        "note": "本輪使用既存成功存本的實質補充：以臺北細則第11與53條為D補獨立交接依據，並區分外勤動態通報與返所簿冊義務。 全國巡邏勤務手冊完整現行版與精確收勤口令程序未取得，故不升整題已核。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
+        "newRule": "到場、入離網是線上管制；返所記錄與未了交接另須完成。",
+        "sources": [
+          {
+            "title": "考選部111年內軌四等警察勤務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+          },
+          {
+            "title": "考選部標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+          },
+          {
+            "title": "考選部最終答案及更正清冊",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+          },
+          {
+            "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          }
+        ],
+        "effectiveStatus": "unverified"
+      },
+      "takeaway": "到場、入離網是線上管制；返所記錄與未了交接另須完成。",
+      "sources": [
+        {
+          "title": "考選部111年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1109&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+        },
+        {
+          "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        }
+      ],
+      "currentAnswer": "保留當年官方C。新補臺北第11、53、55條，拆出線上動態通報、返所事故記錄及未了交接三項不同義務；地方條款尚不能代證全國巡邏手冊全部口令時序。"
+    },
+    {
+      "id": "duty113_20",
+      "subject": "警察勤務",
+      "topic": "chase",
+      "title": "三層巡邏與步巡速度",
+      "stem": "有關巡邏勤務之敘述，下列何者正確？",
+      "options": [
+        {
+          "text": "直轄市警察分局警備隊負責執行第二層巡邏網，應配合分駐（派出）所轄區實施點線巡邏或集 中機動派遣",
+          "explanation": "A在當年非正解，但不能將所有文字一概判錯。臺北細則17條把分局警備隊列第二層、18條列組合警力車巡並由分局統規劃，顯示層級、編組及規劃方式應拆開逐句核。",
+          "correction": "保留原給分；A真正不符全國手冊的位置仍待原件，不把地方條文相符的第二層層級也說成錯誤。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "派出所執行第一層巡邏勤務員警於任務目標區實施小區域步巡時，通常以每秒走 1.5 步至 2 步 為原則",
+          "explanation": "B是113官方答案，每秒1.5至2步屬該題步巡教材數值。臺北第19條只規定含守望時間步行二小時往復一週，未規定每秒步數，不能用巡線總長規則證明步頻。",
+          "correction": "原B保留；具體步速須配合觀察與安全，學習時分清楚每秒步數、勤務時段及巡線往復尺度。",
+          "trueStatement": true,
+          "index": 1
+        },
+        {
+          "text": "直轄市警察局之第三層巡邏網係由交通警察大隊負責，應依地區特性及治安、交通事故資料分 析，劃分巡邏區，並配合分駐（派出）所轄區規劃巡邏網，選定巡邏要點",
+          "explanation": "C把第三層全歸交通警察大隊過窄。臺北第17條第3款是本局各警察大隊、隊，第18條第3項另由各隊協調局勤指中心規劃，可直接顯示交通大隊非唯一參與者。",
+          "correction": "依適用地區確認局各專業大隊、隊之巡邏任務與管制；不要把第三層誤成交通警察大隊的專屬勤務。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "巡邏員警出勤時應向勤務指揮中心試通無線電，並向該中心報告「出網」列管，巡邏途中約每 20 分鐘定時報告一次，收勤時應報告經允許後始可關閉電台收勤，並將巡邏車開回駐地停放， 結束巡邏勤務",
+          "explanation": "D將出勤報告入網寫成出網，又先關台才返駐地，兩處都與原題脈絡衝突。每20分鐘的頻率尚無本輪完整全國原件，不因同項其他錯字而假稱該數字已核。",
+          "correction": "分別核出勤口令、途中定報與返駐離網三時點；原題保留D非正確項，精確定報頻率仍待巡邏手冊。",
+          "trueStatement": false,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "正確",
+      "verified": false,
+      "origin": "113年內軌四等｜警察勤務概要｜第20題",
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 20,
+      "answerStatus": "官方最終答案已核",
+      "amendment": {
+        "status": "review",
+        "law": "考選部・113年警勤原卷；考選部・113年標準答案；臺北市政府警察局勤務實施細則（110.2.9訂定）",
+        "checkedAt": "2026-12-07",
+        "note": "本輪使用既存成功存本的實質補充：以完整地方細則重整A的過度概括判錯，並以第17、18條明確支持C並非交通大隊專屬，另分離步頻與巡線尺度。 全國巡邏手冊完整現行原件尚缺，A精確錯誤及B步頻、D定報頻率未真閉。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "保留113官方答案B；巡邏網分工、無線電報告術語及步巡規定屬行政SOP，完整最新版仍待核，不能任意套用舊題所有數值。",
+        "newRule": "巡邏層級、管制機關、步頻與巡線尺度是四個問題；一句有錯不能把其中相符部分也抹去。",
+        "sources": [
+          {
+            "title": "考選部・113年警勤原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+          },
+          {
+            "title": "考選部・113年標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+          },
+          {
+            "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          }
+        ],
+        "effectiveStatus": "unverified"
+      },
+      "takeaway": "巡邏層級、管制機關、步頻與巡線尺度是四個問題；一句有錯不能把其中相符部分也抹去。",
+      "sources": [
+        {
+          "title": "考選部・113年警勤原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "考選部・113年標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+        },
+        {
+          "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        }
+      ],
+      "currentAnswer": "保留當年官方B。新增臺北17–19條逐句拆A、C：分局警備隊列第二層有地方明文，第三層由各大隊隊參與；步頻不能由二小時巡線尺度推算。"
+    },
+    {
+      "id": "duty114_18",
+      "subject": "警察勤務",
+      "topic": "chase",
+      "title": "巡邏出發的入網報告",
+      "stem": "依據內政部警政署巡邏勤務手冊規定，巡邏勤務為警察機關維護社會治安、預防危害、摘奸發伏的主要手段，員警出發巡邏上車時，應動作迅速、敏捷，發動車輛，打開無線電，向何者報告後，開始巡邏？",
+      "options": [
+        {
+          "text": "向所屬分駐（派出）所值勤臺報告「出勤」，開始巡邏",
+          "explanation": "A在報告對象與口令皆不同於原官方D：派出所值勤臺出勤登記，並不是巡邏手冊所問向勤務指揮中心報告入網。兩種工作不能互相取代。",
+          "correction": "依原題改為向所屬勤務指揮中心報告入網；仍應另履行所內出勤登錄，不能因已入網便省略簿冊或系統程序。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "向所屬勤務指揮中心報告「出勤」，開始巡邏",
+          "explanation": "B的勤務指揮中心對象符合原題方向，但口令寫出勤，未達題示手冊所問入網。一般敘述已出勤與無線電管制的正式口令應區分。",
+          "correction": "原題將出勤改入網；實務依正式無線電程序報告人員、車輛或其他必要資訊，本輪未取得完整格式不自行補造。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "向所屬分駐（派出）所值勤臺報告「入網」，開始巡邏",
+          "explanation": "C的入網口令符合原題，但報給值勤臺不符合官方D所指對象。臺北第11條外出系統登錄及第55條勤指掌握警力，亦可分別看出不同管制層次。",
+          "correction": "原題將值勤臺改為所屬勤務指揮中心；值勤臺登錄和勤指管制各自完成，不以其中一項推定另一項已履行。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "向所屬勤務指揮中心報告「入網」，開始巡邏",
+          "explanation": "D是114官方答案，向所屬勤務指揮中心報告入網後開始巡邏。地方第55條僅規定掌握勤務狀況，並未逐字記載上車發動、開電台及入網的完整手冊順序。",
+          "correction": "原D保留；完整全國手冊仍待核，不能把地方勤務管制概括條款當作入網全部時序及口令格式原文。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 3,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "正確",
+      "verified": false,
+      "origin": "114年內軌四等｜警察勤務概要｜第18題",
+      "paperYear": 114,
+      "paperTrack": "內軌",
+      "paperNumber": 18,
+      "answerStatus": "官方最終答案已核",
+      "amendment": {
+        "status": "review",
+        "law": "考選部114年警察勤務概要原卷；考選部標準答案；考選部更正答案；臺北市政府警察局勤務實施細則（110.2.9訂定）",
+        "checkedAt": "2026-12-07",
+        "note": "本輪使用既存成功存本的實質補充：補地方完整條文支持出勤登錄與勤指掌握警力的雙重程序，避免將答D理解為省略所內登錄。 全國巡邏勤務手冊最新完整原件尚缺，精確入網口令及上車時序仍僅確認當年答案。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+        "oldRule": "官方考古答案已核對；題示行政規則或理論文字尚未取得完整最新版原件，不把歷史答案冒稱現行結論。",
+        "newRule": "所內出勤登錄與勤指入網管制各有功能，兩項都須依適用程序辦理。",
+        "sources": [
+          {
+            "title": "考選部114年警察勤務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=601&s=1007&q=1"
+          },
+          {
+            "title": "考選部標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=114060&c=601&s=1007&q=1"
+          },
+          {
+            "title": "考選部更正答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=601&s=1007&q=1"
+          },
+          {
+            "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+            "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+          }
+        ],
+        "effectiveStatus": "unverified"
+      },
+      "takeaway": "所內出勤登錄與勤指入網管制各有功能，兩項都須依適用程序辦理。",
+      "sources": [
+        {
+          "title": "考選部114年警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=601&s=1007&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=114060&c=601&s=1007&q=1"
+        },
+        {
+          "title": "考選部更正答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=601&s=1007&q=1"
+        },
+        {
+          "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+          "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+        }
+      ],
+      "currentAnswer": "保留原官方D。新以臺北第11及55條區分所內出勤登錄與勤指線上管制；入網報告不替代簽出，簽出也不替代入網。"
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "a9d5e160b512ab3c588d59c13797328be70e67662bbaeb825672e33e897abb0b",
+  "sourceEvidence": {
+    "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VWJZZ1JxeS8zQmh0MUtsemIyYVFwK2xLVTR4TFE5dGNDOUFWU2ZWZ2RPZ1Bwa2lVWndHaWFVWGs4VkZ4WE13ckU3LzBENlFyMDF6YTg3YlZHTi96akNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=ckFVU21mT1Roa2JxdW1rOTJSVDVuT0tzNFo3bXN5bXJ1Y1lKSnhRdy9pTElZeTFQR1FicFlURm4rZXBYWVNYRUR1ODhpcHBjMUhyaGhCZXNiajdFR1h1Wnd1NnlrR3JCdmRITUtvcHdpVGtXRmdNZU9FQmluczdWQjd4R3lxNVl3Ui92SEZDQUFRc2lCQUNmUjlrUGdBK0trTmNhUk4rUjlmN3BOT3lFL3RFcFZCL2lFMkZ3T21UeWNRQng5V1Fa&cg=967",
+    "retrievedAt": "2026-12-13T13:45:35.858296+00:00",
+    "publishedAt": "2022-12-20",
+    "sha256": "91b0ea2625f396c3cd72863e06ab85d4bd3f5a68cd79b5d91077ca756841ff72",
+    "bytes": 511009,
+    "rawPath": "/tmp/police-all87-lawscene-tpa-dispatch-full",
+    "textPath": "/tmp/police-all87-lawscene-tpa-dispatch-full.txt",
+    "textSha256": "bc5191da9fbb05ad9ef9563f0d0a0a6a1a9e5011b4d9e82a31f23ab098934550",
+    "title": "警政署111.12.20勤務指揮中心作業規定全文・第26點(二)、(四)1至3（警專公開PDF12頁）",
+    "publisher": "內政部警政署；臺灣警察專科學校官方公開全文",
+    "letter": "111.12.20警署勤字第1110208402號函修正",
+    "pdfPageCount": 25,
+    "readPdfPages": [
+      1,
+      11,
+      12
+    ],
+    "readPrintedPages": [
+      1,
+      11,
+      12
+    ],
+    "point26Page12": "      各分局、直屬（大）隊之巡邏勤務，彙整後提報。\n  （二）出勤及收勤管制：巡邏、守望或臨檢等勤務，出勤及收勤時均應\n     向勤指中心報告。\n  （三）備勤勤務受理民眾臨櫃或電話報案，需離開勤務機構時，應向勤\n     指中心報告。\n  （四）勤務動態管制：\n     1.巡邏勤務採定時報告為原則，其時距及次數由各警察局自行\n      規定。但每一小時不得少於一次。\n     2.到達、離開或轉換目標地點及變更勤務項目時，應向勤指中心\n      報告。\n     3.員警駕駛裝有全球衛星定位系統(GPS)之警車執勤或攜行警\n      用行動載具並開機登入雲端勤務派遣系統者，由執勤人員運\n      用地理資訊系統(GIS)或雲端勤務派遣系統管制，可免定時定\n      點報告。\n     4.巡邏勤務違反定時定點報告或勤務抽呼查詢時，依警察人員\n      獎懲標準懲處。\n     5.遇可疑人或車，應於盤查盤檢前，先報告勤指中心登記實施地\n      點、被盤查人外顯行為、衣著及車輛顏色、號牌等相關特徵資\n      料；盤查結束後應報告勤指中心，以利管制。\n  （五）勤務查詢：對巡邏勤務不定時實施抽呼查詢，員警盤查人車結束\n     未主動回報或必要時，主動追查。\n\n\n第八章、定期會議\n二十七、直轄市、縣(市)政府警察局召開日報、晨報、週報及月報，應依下\n   列規定辦理：\n  （一）次數：授權單位主官依轄區治安及交通狀況，自行擇定召開會議\n     次數，必要時得合併舉行。但日報、晨報、週報及月報經合併後\n     ，每週不得少於一次。\n  （二）主持人：主官或副主官。\n  （三）參加人員：副主官、主任秘書、各業務單位主管、直屬大隊或隊\n\n\n                  12\n",
+    "point26Page12Sha256": "83410d2ad607e851f0609f551ea5b9ea76dfad055d813980c8a134c6f8b8f3bb",
+    "independentlyConfirmedVersion": "111.12.20所引版全文，不代表115完整現行版本／逐次沿革。",
+    "reusedCachedOriginal": true,
+    "newRequests": 0
+  },
+  "targets": [
+    "duty111_10",
+    "duty113_20",
+    "duty114_18"
+  ],
+  "changedOptions": {
+    "duty111_10": [
+      1
+    ],
+    "duty113_20": [
+      3
+    ],
+    "duty114_18": [
+      3
+    ]
+  },
+  "newlyClearedQuestions": 0,
+  "countsAfter": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 62,
+    "essaysNotVerified": 4
+  },
+  "curatedEventsAfter": 77,
+  "newRequests": 0,
+  "newDownloads": 0,
+  "learningDataWrites": 0,
+  "siteSourcePreflight": {
+    "gitMain": "081324ad417c34944e37acf43f9900fce893fb18",
+    "siteHead": "5b31eec030d9cd2a0575fa6983ca40ed91c1b7d8",
+    "uniqueSiteCommitContent": "首頁五檔與main已整合內容相同，沒有待帶回的程式差異；只唯讀fetch。"
+  },
+  "publication": "Git only, await single integration window",
+  "validation": {
+    "u1OriginalsAndAllCredit": true,
+    "allCuratedHistoryAnd1009Targets": true,
+    "other1006ItemsUnchanged": true,
+    "officialSourcesAnd16GradingCombinations": true,
+    "all30PastPapers": true,
+    "sixStudyPriorityChecks": true,
+    "cachedOriginalTextAndPageSha256": true,
+    "documentLinksAndJson": true,
+    "productionBuild": {
+      "command": "pnpm build",
+      "exitCode": 0
+    },
+    "typescriptImplementationChanged": false,
+    "deploymentPerformed": false
+  }
+}

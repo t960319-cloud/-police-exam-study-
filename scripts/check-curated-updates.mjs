@@ -767,3 +767,5 @@ await import('./check-g1.mjs');
 await import('./check-g2.mjs');
 
 await import('./check-a13.mjs');
+
+await import('./check-u1.mjs');
