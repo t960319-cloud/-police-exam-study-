@@ -1,6 +1,6 @@
 {
   "checkpoint": "A1-exact-letters",
-  "status": "六筆確切函號查詢完成；臺南三筆0結果，臺中三筆僅Google嵌入頁；加給完整資格表仍待原件。",
+  "status": "A1-2已做完且受阻：兩筆公報查詢403/1010；資格表原件及115承接仍未取得，題目保持待核。",
   "baselineGit": "a56a83817ee7524df6d8372e256693296bdc92a2",
   "retrievals": [
     {
@@ -104,17 +104,51 @@
       "observedResult": "只有Google嵌入搜尋頁，沒有可讀結果；不能記成0筆或已檢得原件。",
       "rawHashMatchesAtCheckpoint": true,
       "resultKind": "embedded-search-no-readable-result"
+    },
+    {
+      "key": "gazette-1124002272",
+      "url": "https://gazette.nat.gov.tw/egFront/advancedSearchResult.do?action=doQuery&keywords=1124002272&fields=text&logics=AND&keywords=&fields=text&logics=AND&keywords=&fields=text&log=header&clickfunc=08",
+      "retrievedAtUtc": "2026-12-17T11:39:07.477881+00:00",
+      "status": 403,
+      "finalUrl": "https://gazette.nat.gov.tw/egFront/advancedSearchResult.do?action=doQuery&keywords=1124002272&fields=text&logics=AND&keywords=&fields=text&logics=AND&keywords=&fields=text&log=header&clickfunc=08",
+      "contentType": "text/plain; charset=UTF-8",
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+      "path": "/tmp/police-a1-exact-sources/gazette-1124002272.html",
+      "lastModified": null,
+      "completedAtUtc": "2026-12-17T11:39:08.478255+00:00",
+      "textPath": "/tmp/police-a1-exact-sources/gazette-1124002272.txt",
+      "observedResult": "HTTP403，回應error code: 1010；存取被拒，未取得搜尋結果，不等於查無原件。",
+      "resultKind": "access-denied",
+      "rawHashMatchesAtCheckpoint": true
+    },
+    {
+      "key": "gazette-1130000001c",
+      "url": "https://gazette.nat.gov.tw/egFront/advancedSearchResult.do?action=doQuery&keywords=1130000001c&fields=text&logics=AND&keywords=&fields=text&logics=AND&keywords=&fields=text&log=header&clickfunc=08",
+      "retrievedAtUtc": "2026-12-17T11:39:07.478625+00:00",
+      "status": 403,
+      "finalUrl": "https://gazette.nat.gov.tw/egFront/advancedSearchResult.do?action=doQuery&keywords=1130000001c&fields=text&logics=AND&keywords=&fields=text&logics=AND&keywords=&fields=text&log=header&clickfunc=08",
+      "contentType": "text/plain; charset=UTF-8",
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+      "path": "/tmp/police-a1-exact-sources/gazette-1130000001c.html",
+      "lastModified": null,
+      "completedAtUtc": "2026-12-17T11:39:08.478905+00:00",
+      "textPath": "/tmp/police-a1-exact-sources/gazette-1130000001c.txt",
+      "observedResult": "HTTP403，回應error code: 1010；存取被拒，未取得搜尋結果，不等於查無原件。",
+      "resultKind": "access-denied",
+      "rawHashMatchesAtCheckpoint": true
     }
   ],
-  "nextSingleAction": "A1-2：沿前批已保存行政院公報advancedSearchResult表單，以1124002272、1130000001c兩個院函號精確檢索原函附件；若無收錄或無附件就記受阻，禁止回跑六筆相同查詢或泛搜表名。",
+  "nextSingleAction": "A1-3：取得1124002272／1130000001c及臺中1130005339函所附完整資格表的可讀官方網址或既有共用原件位置；有位置後直接取文，不重送本批八查詢。來源未可讀前不偽造資格或解除待核。",
   "countsUnchanged": {
     "choiceReview": 86,
     "essayReview": 4
   },
   "questionDataMutations": 0,
   "learningDataWrites": 0,
-  "retrievalCount": 6,
-  "savedAtUTC": "2026-12-17T11:37:34.969074+00:00",
+  "retrievalCount": 8,
+  "savedAtUTC": "2026-12-17T11:40:53.931648+00:00",
   "newlyClearedQuestions": 0,
   "gazetteFormAlreadyObservedIn": "legal-recovery-2026-12-17-fastall-frontier.json",
   "duty113_12AdoptionDecision": {
@@ -127,5 +161,20 @@
     "questionDataMutations": 0,
     "nextAction": "本論文已讀完相關條點，勿重讀作新進度。取得第3點與當期承接新原件後才續核。"
   },
-  "curatedEventsCanonicalSha256": "28f2f77edd8bb12cdcdf730a5df6edcb3bd5f8a5720731e65c80208a7f8f7a55"
+  "curatedEventsCanonicalSha256": "28f2f77edd8bb12cdcdf730a5df6edcb3bd5f8a5720731e65c80208a7f8f7a55",
+  "stoppedEntrypoints": [
+    "臺南人事處三個確切函號：0筆，已完成，不重送。",
+    "臺中Google嵌入搜尋三函號：沒有可讀結果，停止。",
+    "行政院公報advancedSearchResult：本次HTTP403/error code1010，停止該入口，不換headers／代理或其他方式繞過。"
+  ],
+  "validation": {
+    "allEightRawHashes": "passed",
+    "resultKindCounts": {
+      "zero-results": 3,
+      "embedded-search-no-readable-result": 3,
+      "access-denied": 2
+    },
+    "questionDataMutations": 0,
+    "curatedCountsUnchanged": "86 choices / 4 essays"
+  }
 }

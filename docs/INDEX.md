@@ -32,7 +32,7 @@
 
 ## 法規查證與證據（96 份）
 
-- [legal-research-2026-12-17-a1-exact-letters.json](legal-research-2026-12-17-a1-exact-letters.json)（六筆確切函號查詢、停查理由、113勤務督察採否與下一步A1-2）
+- [legal-research-2026-12-17-a1-exact-letters.json](legal-research-2026-12-17-a1-exact-letters.json)（八筆確切函號查詢／存取拒絕、停查理由、113勤務督察採否與下一步A1-3）
 
 - [legal-review-2026-12-17-g2.md](legal-review-2026-12-17-g2.md)（G2用槍必要性申論核心驗收，來源86／4與下一步A1）
 - [legal-review-2026-12-17-g2.json](legal-review-2026-12-17-g2.json)（105／112逐字對照、版本承接及原題25分保護）
