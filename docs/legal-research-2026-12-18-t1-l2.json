@@ -6,7 +6,7 @@
     "T1 investigation112_04 題C精確審核路徑",
     "L2 investigation115_38 已讀論文參考文獻追原典"
   ],
-  "newRequests": 7,
+  "newRequests": 12,
   "newFullPdfs": 1,
   "retrievals": [
     {
@@ -83,6 +83,61 @@
       "sha256": "0b3e804bd6774d0b3cb3211de9686fe21fed468b8f35ccb5be707e7ba19f0ea2",
       "rawPath": "/tmp/police-l2-openlibrary-metadata",
       "textPath": "/tmp/police-l2-openlibrary-metadata.txt"
+    },
+    {
+      "key": "openlibrary-edition",
+      "url": "https://openlibrary.org/books/OL15387042M.json",
+      "retrievedAt": "2026-12-17T16:16:59.900693+00:00",
+      "response": "200 https://openlibrary.org/books/OL15387042M.json application/json",
+      "exitCode": 0,
+      "bytes": 1386,
+      "sha256": "76a582f7775c10a0c14c309c55572dc35b0b07d56ada075e4eb76b91ed475991",
+      "rawPath": "/tmp/police-l2-openlibrary-edition",
+      "textPath": "/tmp/police-l2-openlibrary-edition.txt"
+    },
+    {
+      "key": "elsevier-catalog",
+      "url": "https://shop.elsevier.com/books/investigative-data-mining-for-security-and-criminal-detection/mena/978-0-7506-7613-7",
+      "retrievedAt": "2026-12-17T16:17:13.697154+00:00",
+      "response": "000 https://shop.elsevier.com/books/investigative-data-mining-for-security-and-criminal-detection/mena/978-0-7506-7613-7 ",
+      "exitCode": 22,
+      "bytes": 0,
+      "sha256": null,
+      "rawPath": null
+    },
+    {
+      "key": "loc-catalog",
+      "url": "https://lccn.loc.gov/2002043619",
+      "retrievedAt": "2026-12-17T16:17:35.709366+00:00",
+      "response": "200 https://search.catalog.loc.gov/search?option=lccn&query=2002043619 text/html",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 724,
+      "sha256": "688bdcdcc6821e9bd08afeba975e39a95d870504cbe4e101719bb9bdc96dd46f",
+      "rawPath": "/tmp/police-l2-loc-catalog",
+      "textPath": "/tmp/police-l2-loc-catalog.txt"
+    },
+    {
+      "key": "loc-json",
+      "url": "https://www.loc.gov/item/2002043619/?fo=json",
+      "retrievedAt": "2026-12-17T16:17:51.460187+00:00",
+      "response": "403 https://www.loc.gov/item/2002043619/?fo=json text/html; charset=UTF-8",
+      "exitCode": 22,
+      "error": "curl: (22) The requested URL returned error: 403",
+      "bytes": 0,
+      "sha256": null,
+      "rawPath": null
+    },
+    {
+      "key": "ojp-book-abstract",
+      "url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/investigative-data-mining-security-and-criminal-detection",
+      "retrievedAt": "2026-12-17T16:18:35.911121+00:00",
+      "response": "404 https://www.ojp.gov/ncjrs/virtual-library/abstracts/investigative-data-mining-security-and-criminal-detection text/html; charset=utf-8",
+      "exitCode": 22,
+      "error": "curl: (22) The requested URL returned error: 404",
+      "bytes": 0,
+      "sha256": null,
+      "rawPath": null
     }
   ],
   "existingFailedReportReadWithoutRetry": [
@@ -183,7 +238,110 @@
       ]
     },
     "currentEvidence": "Mena2003是可追原始書目，尚不能宣稱三分法出自該書。",
-    "nextSingleAction": "直接讀已回傳的OpenLibrary版本OL15387042M.json取得正式ISBN及出版者資訊；僅找出版者提供的合法預覽／試閱。未有正文則保留待核，不取借閱限制內文或非官方全文轉載。"
+    "nextSingleAction": "直接讀已回傳的OpenLibrary版本OL15387042M.json取得正式ISBN及出版者資訊；僅找出版者提供的合法預覽／試閱。未有正文則保留待核，不取借閱限制內文或非官方全文轉載。",
+    "continuation": {
+      "completedNextStep": "版本OL15387042M確認作者Jesús Mena、2003、Butterworth-Heinemann、ISBN-10 0750676132；書目source_records列ISBN-13 9780750676137，校驗碼正確。",
+      "editionMetadata": {
+        "publishers": [
+          "Butterworth-Heinemann"
+        ],
+        "identifiers": {
+          "goodreads": [
+            "1069791"
+          ],
+          "librarything": [
+            "1596720"
+          ]
+        },
+        "isbn_10": [
+          "0750676132"
+        ],
+        "covers": [
+          10065304
+        ],
+        "lc_classifications": [
+          "QA76.9.D343 M44 2003",
+          "QA76.9.D343"
+        ],
+        "key": "/books/OL15387042M",
+        "authors": [
+          {
+            "key": "/authors/OL3025076A"
+          }
+        ],
+        "publish_places": [
+          "Amsterdam",
+          "Boston, MA"
+        ],
+        "pagination": "xvi, 452 p. :",
+        "source_records": [
+          "bwb:9780750676137",
+          "marc:marc_loc_2016/BooksAll.2016.part29.utf8:201686261:931",
+          "ia:investigativedat0000mena",
+          "promise:bwb_daily_pallets_2020-12-22",
+          "marc:marc_nuls/NULS_PHC_180925.mrc:185669272:1044"
+        ],
+        "title": "Investigative data mining for security and criminal detection",
+        "lccn": [
+          "2002043619"
+        ],
+        "notes": {
+          "type": "/type/text",
+          "value": "Includes bibliographical references and index"
+        },
+        "number_of_pages": 452,
+        "languages": [
+          {
+            "key": "/languages/eng"
+          }
+        ],
+        "subjects": [
+          "Data mining",
+          "Computer security",
+          "Crime prevention"
+        ],
+        "publish_date": "2003",
+        "publish_country": "ne ",
+        "by_statement": "Jesús Mena",
+        "works": [
+          {
+            "key": "/works/OL8834085W"
+          }
+        ],
+        "type": {
+          "key": "/type/edition"
+        },
+        "local_id": [
+          "urn:bwbsku:P6-BTQ-402",
+          "urn:nuls:31786101596572"
+        ],
+        "oclc_numbers": [
+          "51171911"
+        ],
+        "latest_revision": 13,
+        "revision": 13,
+        "created": {
+          "type": "/type/datetime",
+          "value": "2008-09-19T17:29:52.488960"
+        },
+        "last_modified": {
+          "type": "/type/datetime",
+          "value": "2025-03-28T17:18:34.301694"
+        }
+      },
+      "publisherCatalogAttempt": {
+        "urlBasis": "由已確認書名、作者及ISBN組成Elsevier一般商品目錄路徑；不是已觀察成功的出版者連結。",
+        "result": "HTTP000、curl exit22，未取得回應正文；該次工具未保存stderr，原因不能進一步判定。不宣稱已取得目錄、試閱或出版社404／403，不重試。"
+      },
+      "locRoute": "依書目LCCN 2002043619直接取官方目錄；HTTP200僅724-byte JS外殼，未取得書目或試閱。另公開JSON入口HTTP403停止，不當成0結果。",
+      "ojpRoute": "依書名組一般虛擬圖書館標題路徑，HTTP404；網址為定位嘗試，不宣稱此書在OJP不存在，不擴試slug。",
+      "originalFulltextAcquired": false,
+      "threeTargetFrameworkVerified": false,
+      "questionMutations": 0,
+      "stopDecision": "L2限定引文追原典未取得正文；停止Crossref無關DOI、Google429、出版者失敗、LOC受拒與OJP路徑。不得以唯一書目或參考文獻充當命題三分法原典。",
+      "nextDependency": "需出版者合法試閱／圖書館合法可讀原書中三目標分類的實際頁面及前後文。未取得前不再泛搜，不下載非官方全文。",
+      "sourceCopiesBoundary": "兩個OpenLibrary JSON已保存，no_ebook／has_fulltext=false；不從source_records內InternetArchive ID擷取借閱限制內容。"
+    }
   },
   "questionMutations": 0,
   "learningDataWrites": 0,
@@ -193,5 +351,6 @@
     "essay": 4
   },
   "curatedEvents": 76,
-  "publication": "Git only; single integration conversation publishes"
+  "publication": "Git only; single integration conversation publishes",
+  "continuationBaselineGit": "40dd8baf05e17af678305eb93f57114159587ae9"
 }

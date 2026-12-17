@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（103 份）
+## 法規查證與證據（104 份）
+
+- [legal-originals-needed-2026-12-18.md](legal-originals-needed-2026-12-18.md)（優先原件副本、四申論缺件、未寄送索件草稿及收到後的固定接續方式）
 
 - [legal-research-2026-12-18-t1-l2.json](legal-research-2026-12-18-t1-l2.json)（通訊監察指定缺口及原論文引文追Mena2003，續L2出版者試閱）
 
