@@ -15,6 +15,7 @@
 | 未結問題與檢查紀錄 | [../Issue.md](../Issue.md) |
 | 操作歷史 | [../log.md](../log.md) |
 | 法規待核清單與缺件 | [legal-verification.md](legal-verification.md) |
+| 法源上次做到哪、下一個具體動作 | [LEGAL-CHECKPOINT.md](LEGAL-CHECKPOINT.md) |
 | 某批法規查證證據 | 下方「法規查證與證據」，依日期找 `legal-evidence-YYYY-MM-DD-*.json` |
 | 某版正式發布證據 | 下方「發布與正式站證據」，依日期找 `production-*-release-YYYY-MM-DD.json` |
 
@@ -29,7 +30,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（89 份）
+## 法規查證與證據（91 份）
+
+- [LEGAL-CHECKPOINT.md](LEGAL-CHECKPOINT.md)（第一個未完成步驟、已讀頁次、停止路徑與續作順序）
+- [legal-recovery-2026-12-17-source-checkpoint.json](legal-recovery-2026-12-17-source-checkpoint.json)（143筆取文索引、官方原文定位、原UTC／hash及尚未採納的研究）
 
 - [legal-review-2026-12-17-muse-b1.md](legal-review-2026-12-17-muse-b1.md)（Muse接續第1批成果、來源校正與下一步）
 - [legal-evidence-2026-12-17-muse-b1.json](legal-evidence-2026-12-17-muse-b1.json)（3題補強與直接原文／hash）
