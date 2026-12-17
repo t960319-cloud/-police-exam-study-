@@ -19,10 +19,8 @@ const ids=new Set([...questions,...essays,...LAWS].map(x=>x.id));
 assert(validateLegalEvent(event,ids));
 const before=applyLegalEvents(questions,essays,previous,LAWS);
 const after=applyLegalEvents(questions,essays,[...previous,event],LAWS);
-const invariant=q=>{
- const {amendment,currentAnswer,takeaway,options,...fields}=q;
- return {...fields,options:options.map(({explanation,correction,index,...o})=>o)};
-};
+const omit=(value,excluded)=>Object.fromEntries(Object.entries(value).filter(([key])=>!excluded.includes(key)));
+const invariant=q=>({...omit(q,['amendment','currentAnswer','takeaway','options']),options:q.options.map(o=>omit(o,['explanation','correction','index']))});
 const old=new Map(before.questions.map(q=>[q.id,q]));
 const selected=new Set(event.patches.map(p=>p.targetId));
 assert.deepEqual([...selected].sort(),Object.keys(evidence.targets).sort());
