@@ -1,0 +1,197 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "04d80ce3979d823e0c015e745154b2a674042617",
+  "scope": [
+    "T1 investigation112_04 題C精確審核路徑",
+    "L2 investigation115_38 已讀論文參考文獻追原典"
+  ],
+  "newRequests": 7,
+  "newFullPdfs": 1,
+  "retrievals": [
+    {
+      "key": "ly10259",
+      "url": "https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/102/59/LCIDC01_1025901_00006.pdf",
+      "retrievedAt": "2026-12-17T16:12:25.600168+00:00",
+      "response": "403 https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/102/59/LCIDC01_1025901_00006.pdf text/html;charset=UTF-8",
+      "exitCode": 22,
+      "bytes": 0,
+      "sha256": null,
+      "rawPath": null
+    },
+    {
+      "key": "cpu-wiretap",
+      "url": "https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E9%80%9A%E8%A8%8A%E7%9B%A3%E5%AF%9F",
+      "retrievedAt": "2026-12-17T16:12:51.440717+00:00",
+      "response": "200 https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E9%80%9A%E8%A8%8A%E7%9B%A3%E5%AF%9F text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 138762,
+      "sha256": "a2ff00a6e3772b6f45684b9ac7e4e2da17b61d51e7d55e9a1c239947f2158a27",
+      "rawPath": "/tmp/police-t1-cpu-wiretap",
+      "textPath": "/tmp/police-t1-cpu-wiretap.txt"
+    },
+    {
+      "key": "cpu-3251",
+      "url": "https://libir.cpu.edu.tw/articles/3251",
+      "retrievedAt": "2026-12-17T16:13:15.447438+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/3251 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 32630,
+      "sha256": "33469ce52f84e4d8961ec02ff81bed6f945cb7eb32f981c6b9afc26cad1d7b1e",
+      "rawPath": "/tmp/police-t1-cpu-3251",
+      "textPath": "/tmp/police-t1-cpu-3251.txt"
+    },
+    {
+      "key": "cpu-3251.pdf",
+      "url": "https://libir.cpu.edu.tw/articles/3251/attachments/21446/download",
+      "retrievedAt": "2026-12-17T16:13:27.347841+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/3251/attachments/21446/download application/pdf",
+      "exitCode": 0,
+      "bytes": 10571891,
+      "sha256": "2a1ac3d2519bac15a7ce9555985c5438e2e14d0a5ab85ed6c49f706179d1c101",
+      "rawPath": "/tmp/police-t1-cpu-3251.pdf",
+      "textPath": "/tmp/police-t1-cpu-3251.pdf.txt"
+    },
+    {
+      "key": "crossref-book",
+      "url": "https://api.crossref.org/works?query.bibliographic=Jesus+Mena+2003+Investigative+Data+Mining+for+Security+and+Criminal+Detection&rows=3",
+      "retrievedAt": "2026-12-17T16:14:36.050826+00:00",
+      "response": "200 https://api.crossref.org/works?query.bibliographic=Jesus+Mena+2003+Investigative+Data+Mining+for+Security+and+Criminal+Detection&rows=3 application/json",
+      "exitCode": 0,
+      "bytes": 21125,
+      "sha256": "bdf4396e6cf3ac716bc43b5c888a74927de5a693e8ab9e6b91c124b660e47cc8",
+      "rawPath": "/tmp/police-l2-crossref-book",
+      "textPath": "/tmp/police-l2-crossref-book.txt"
+    },
+    {
+      "key": "google-books",
+      "url": "https://www.googleapis.com/books/v1/volumes?q=intitle%3AInvestigative+Data+Mining+for+Security+and+Criminal+Detection+inauthor%3AMena&maxResults=3",
+      "retrievedAt": "2026-12-17T16:14:58.903771+00:00",
+      "response": "429 https://www.googleapis.com/books/v1/volumes?q=intitle%3AInvestigative+Data+Mining+for+Security+and+Criminal+Detection+inauthor%3AMena&maxResults=3 application/json; charset=UTF-8",
+      "exitCode": 22,
+      "bytes": 0,
+      "sha256": null,
+      "rawPath": null
+    },
+    {
+      "key": "openlibrary-metadata",
+      "url": "https://openlibrary.org/search.json?title=Investigative+Data+Mining+for+Security+and+Criminal+Detection&author=Mena&limit=2",
+      "retrievedAt": "2026-12-17T16:15:19.172670+00:00",
+      "response": "200 https://openlibrary.org/search.json?title=Investigative+Data+Mining+for+Security+and+Criminal+Detection&author=Mena&limit=2 application/json",
+      "exitCode": 0,
+      "bytes": 497,
+      "sha256": "0b3e804bd6774d0b3cb3211de9686fe21fed468b8f35ccb5be707e7ba19f0ea2",
+      "rawPath": "/tmp/police-l2-openlibrary-metadata",
+      "textPath": "/tmp/police-l2-openlibrary-metadata.txt"
+    }
+  ],
+  "existingFailedReportReadWithoutRetry": [
+    {
+      "key": "telecom-ly102",
+      "url": "https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/102/57/LCIDC01_1025701_00002.pdf",
+      "retrievedAt": "2026-12-04T03:10:28.444555+00:00",
+      "response": "403 200 text/html;charset=UTF-8",
+      "exitCode": 22,
+      "sha256": null,
+      "bytes": 0,
+      "rawPath": null,
+      "textPath": null
+    }
+  ],
+  "T1": {
+    "oldReportDecision": "102卷57期已存2026-12-04 HTTP403紀錄，沒有重試。",
+    "newReportDecision": "102卷59期本次HTTP403，未取得正文，不能用Muse摘要宣稱獨讀。停止PPG兩份入口。",
+    "selectedArticle": "李文章2010.9《通訊監察偵查技術之研究》，警學叢刊41卷2期187–218頁",
+    "articleUrl": "https://libir.cpu.edu.tw/articles/3251",
+    "publicFulltextDecision": "該文章實際下載連結沒有requires-member-auth，公開HTTP200；與3374受限全文分開，沒有繞過任何限制。",
+    "readPdfPages": [
+      7,
+      8,
+      12,
+      13,
+      15,
+      30,
+      31
+    ],
+    "readPaperPages": [
+      193,
+      194,
+      198,
+      199,
+      201,
+      216,
+      217
+    ],
+    "excerpts": [
+      {
+        "pdfPage": 12,
+        "paperPage": 198,
+        "text": "通常聲請單位聲准通訊監察後，必須將通訊監察書送交（投單）建置機關，並依偵查需求決定執行方式（委託代錄、現譯快報或自行收帶）。"
+      },
+      {
+        "pdfPage": 15,
+        "paperPage": 201,
+        "text": "所謂連結分析係指應用所有相關的人、事、物或資料，針對偵查疑點加以連結，進行查證。"
+      },
+      {
+        "pdfPage": 30,
+        "paperPage": 216,
+        "text": "如何應用連結分析（Link Analysis）、資料探勘（Data Mining）和社會網絡分析（Social Network Analysis）等技術來擷取譯文內含的偵查情資（Mena，2003）。"
+      },
+      {
+        "pdfPage": 31,
+        "paperPage": 217,
+        "text": "Mena, J. (2003), “Investigative Data Mining for Security and Criminal Detection”, U.S.: Butterworth Heinemann."
+      }
+    ],
+    "adoption": "不採為T1題C完整證據：文章有歷史投單／建置機關與譯文流程，沒有科長及指定投單系統路徑，亦非112當期完整行政規定。題目未改。"
+  },
+  "L2": {
+    "newRouteReason": "新讀3251紙216–217直接列Mena2003原書，循已確認引文追原典，非重跑連結分析泛搜尋。",
+    "crossref": "3筆結果都非指定書，未追無關DOI。",
+    "googleBooks": "HTTP429，未取得內容；停止，不改帳號、金鑰、網域或路徑重試。",
+    "openLibrary": "書目1筆，Jesus Mena，首版2003，works/OL8834085W、cover_edition_key OL15387042M；no_ebook、has_fulltext=false。只作原書定位，沒有讀到原書正文。",
+    "openLibraryResult": {
+      "numFound": 1,
+      "start": 0,
+      "numFoundExact": true,
+      "num_found": 1,
+      "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+      "q": "",
+      "offset": null,
+      "docs": [
+        {
+          "author_key": [
+            "OL3025076A"
+          ],
+          "author_name": [
+            "Jesus Mena"
+          ],
+          "cover_edition_key": "OL15387042M",
+          "cover_i": 10065304,
+          "ebook_access": "no_ebook",
+          "edition_count": 2,
+          "first_publish_year": 2003,
+          "has_fulltext": false,
+          "key": "/works/OL8834085W",
+          "language": [
+            "eng"
+          ],
+          "public_scan_b": false,
+          "title": "Investigative data mining for security and criminal detection"
+        }
+      ]
+    },
+    "currentEvidence": "Mena2003是可追原始書目，尚不能宣稱三分法出自該書。",
+    "nextSingleAction": "直接讀已回傳的OpenLibrary版本OL15387042M.json取得正式ISBN及出版者資訊；僅找出版者提供的合法預覽／試閱。未有正文則保留待核，不取借閱限制內文或非官方全文轉載。"
+  },
+  "questionMutations": 0,
+  "learningDataWrites": 0,
+  "cleared": 0,
+  "countsAfter": {
+    "choice": 86,
+    "essay": 4
+  },
+  "curatedEvents": 76,
+  "publication": "Git only; single integration conversation publishes"
+}

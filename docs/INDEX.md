@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（102 份）
+## 法規查證與證據（103 份）
+
+- [legal-research-2026-12-18-t1-l2.json](legal-research-2026-12-18-t1-l2.json)（通訊監察指定缺口及原論文引文追Mena2003，續L2出版者試閱）
 
 - [legal-research-2026-12-18-l1-f1.md](legal-research-2026-12-18-l1-f1.md)（L1／V1／F1已讀、受限與停止路徑；下一步T1）
 - [legal-research-2026-12-18-l1-link-targets.json](legal-research-2026-12-18-l1-link-targets.json)（兩查詢、兩篇34頁及錄影原典明確限制）
