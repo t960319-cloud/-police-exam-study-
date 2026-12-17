@@ -30,7 +30,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（91 份）
+## 法規查證與證據（93 份）
+
+- [legal-review-2026-12-17-g1.md](legal-review-2026-12-17-g1.md)（G1第7點核心承接驗收、來源86／5及下一步G2）
+- [legal-review-2026-12-17-g1.json](legal-review-2026-12-17-g1.json)（原題快照、來源定位、歷史hash與採納決定）
 
 - [LEGAL-CHECKPOINT.md](LEGAL-CHECKPOINT.md)（第一個未完成步驟、已讀頁次、停止路徑與續作順序）
 - [legal-recovery-2026-12-17-source-checkpoint.json](legal-recovery-2026-12-17-source-checkpoint.json)（143筆取文索引、官方原文定位、原UTC／hash及尚未採納的研究）

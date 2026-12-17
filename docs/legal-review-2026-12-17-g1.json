@@ -1,0 +1,242 @@
+{
+  "eventId": "legal-review-20261217-g1",
+  "baselineGit": "0287369c923ed2b683c12a056922f2110093633a",
+  "checkedAt": "2026-12-17",
+  "historyEventCount": 73,
+  "historyCanonicalSha256": "946ecf8659df6e2cbaad9b6b7b9a9ed6e7d1f3e18647a200ec575bc32aeac767",
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "beforeMergedSnapshots": [
+    {
+      "id": "duty110_22",
+      "subject": "警察勤務",
+      "topic": "weapons",
+      "title": "用槍後現場即時處置",
+      "stem": "依警察人員使用槍械規範規定，警察人員使用槍械後，應於用槍現場採取之即時處置，不包括下列何者？",
+      "options": [
+        {
+          "text": "將經過情形報告該管長官",
+          "explanation": "105規範第7點第3款要求將經過報告該管長官；歷史與現行警械使用條例第10條亦要求用械後即時報告，警棍指揮例外與本題槍械不同。這不是等機關調查結束才報告。",
+          "correction": "保留A；用槍經過即時報告，後續調查義務由相應機關依規定辦理。",
+          "trueStatement": true,
+          "index": 0
+        },
+        {
+          "text": "即時追捕其他嫌犯並通報相關單位",
+          "explanation": "105規範第7點三項沒有「即時追捕其他嫌犯」；B是本題不包括項。這不是禁止依法追捕。第8點及現行法律另規範機關調查輔助，亦不能取代現場救護保全。",
+          "correction": "保留B；追捕須另依權限、風險及分工，不能用它替代明定的現場處置。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "通報並協助保全現場及蒐集證據",
+          "explanation": "105規範第7點第2款直接列通報並協助保全現場及蒐集證據。現場保全與現行第10條之1死亡或重傷爭議調查、第10條之3所屬機關調查，是不同層次，不能等爭議成立才保全。",
+          "correction": "保留C；立即保全可供事後調查，兩者不能互相替代。",
+          "trueStatement": true,
+          "index": 2
+        },
+        {
+          "text": "現場有人員傷亡時，應迅速通報救護或送醫，並作必要之保護或戒護",
+          "explanation": "105規範第7點第1款及現行法律第10條之2均要求迅速救護或送醫及必要保護戒護。第10條之3要求所屬機關接報後調查並提供涉訟輔助與諮商，並未以先認定用械違法為前提。",
+          "correction": "保留D；任何符合條文的現場傷亡先辦救護，不等待死亡重傷爭議調查或違法判定。",
+          "trueStatement": true,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [
+        "w6"
+      ],
+      "difficulty": "基礎",
+      "target": "錯誤",
+      "verified": true,
+      "origin": "110年內軌四等・警察勤務概要・第22題",
+      "paperYear": 110,
+      "paperTrack": "內軌",
+      "paperNumber": 22,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "review",
+        "law": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）；全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）；全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3；全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+        "checkedAt": "2026-12-08",
+        "note": "已完成所引105.8.4槍械規範第7點完整三項的四選項逐項驗收。警專學報111.6正文將該版列為出版當時的現行規範，並有完整附錄，支持明示版本內的對照；這不是2026完整現行命令或逐次沿革的證明。現行適用及後續修訂仍留複查，保留原題、真假判斷及官方給分。111.10.19法律修正及警員現場處置、機關調查輔助、死亡重傷爭議調查的差異持續保留。",
+        "oldRule": "本題既有105規範與現行救護條文，本輪新增91.6.26歷史全文及111.10.19沿革對照，並補第10條之1的死亡／重傷爭議門檻與第10條之3機關接獲通報後義務，避免把所有調查都解成同一觸發條件。法律修正不改110給分；槍械規範本身最新全文及沿革仍未齊。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "newRule": "所引105版本的四選項對照已核；完整現行版本及後續沿革仍列複查。",
+        "sources": [
+          {
+            "title": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）",
+            "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+          },
+          {
+            "title": "全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）",
+            "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080042&lnndate=20020626&lser=001"
+          },
+          {
+            "title": "全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+          },
+          {
+            "title": "全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+            "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080042"
+          }
+        ],
+        "effectiveStatus": "mixed"
+      },
+      "takeaway": "現場救護報告、所屬機關調查輔助、死亡重傷爭議調查，各有不同主體及門檻。",
+      "sources": [
+        {
+          "title": "考選部110年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "警專學報111年6月第7卷第7期・附錄二105.8.4警察人員使用槍械規範全文（頁27—28）",
+          "url": "https://educate.tpa.edu.tw/var/file/4/1004/img/390/507012084.pdf"
+        },
+        {
+          "title": "全國法規資料庫・警械使用條例111.10.19修正現行全文第10至10條之3",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+        },
+        {
+          "title": "全國法規資料庫・91.6.26警械使用條例歷史全文（110年考試時版本）",
+          "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080042&lnndate=20020626&lser=001"
+        },
+        {
+          "title": "全國法規資料庫・警械使用條例沿革（111.10.19增訂第10條之1至之3）",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080042"
+        }
+      ],
+      "currentAnswer": "保留官方答案B。105.8.4槍械規範第7點的現場三項為救護及保護戒護、現場證據保全、向長官報告。新增對讀91.6.26歷史法律與111.10.19修法沿革，釐清現行第10條之2為現場救護、第10條之3為所屬機關調查及輔助，第10條之1另限死亡或重傷爭議的專家調查機制；不能把這三個層次混成警員必須先追捕或先等調查才救護。 本輪驗收限上述105版本的完整原文對照；後續沿革及完整現行適用仍列複查，未因所引版本已核而移出複查清單。"
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "f254069c67914aaf55c346cb9ee09ba90c2e8c7401534007fd7e8e702e92f8f4",
+  "choiceCoreReviewCleared": [
+    "duty110_22"
+  ],
+  "newVerifiedBooleanCount": 0,
+  "updatedOptions": 4,
+  "countsAfter": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 61,
+    "essaysNotVerified": 5
+  },
+  "sourceEvidence": [
+    {
+      "id": "cpu9437",
+      "title": "員警執行職務使用警械國家賠償責任之研究",
+      "author": "蔡昌和",
+      "journal": "中央警察大學學報第63期",
+      "nominalPublication": "民國115年／2026-07（期刊首頁年及書目月分別確認）",
+      "submissionDate": "115.3.15",
+      "acceptedDate": "115.5.10",
+      "articlePageRange": "57–73（實18頁含末尾空白紙74）",
+      "articlePage": {
+        "key": "article9437",
+        "url": "https://libir.cpu.edu.tw/articles/9437",
+        "retrievedAt": "2026-12-17T00:02:35.335304+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/9437 text/html; charset=utf-8",
+        "exitCode": 0,
+        "bytes": 39020,
+        "sha256": "a9c6f33955ab7dc1f1b23065635c51ed4400a8e414fa2796919ac8d49310fe7f",
+        "rawPath": "/tmp/police-cpu-guns-article9437",
+        "textPath": "/tmp/police-cpu-guns-article9437.txt"
+      },
+      "pdf": {
+        "key": "pdf9437",
+        "url": "https://libir.cpu.edu.tw/articles/9437/attachments/38884/download",
+        "retrievedAt": "2026-12-17T00:03:14.347692+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/9437/attachments/38884/download application/pdf",
+        "exitCode": 0,
+        "bytes": 621995,
+        "sha256": "5c216e26f32341a3b9018e124d3ba8b1174b6cbe2609af6793d0d813a8e81cc4",
+        "rawPath": "/tmp/police-cpu-guns-pdf9437",
+        "textPath": "/tmp/police-cpu-guns-pdf9437.txt"
+      },
+      "evidenceClass": "官方警大期刊學術論文，完整刊載之正式轉錄；非警政署函附件原件",
+      "finding": "一般法規介紹段明載112.09.22修正第6點、函號1120011240，並全文列第5點及新第6點4款。",
+      "revisionFootnote10": "105年8月4日內政部警政署警署刑司字第1050005258號函訂定；112年9月22日內政部警政署警署刑司字第1120011240號函修正第6點規定。",
+      "scopeOfRevision": "原文為「修正第6點規定」，沒有省略號，也不是裁判節引；未額外寫「僅」字。一般修正沿革記法可確認該次修正對象是第6點。",
+      "currentnessContext": "實5/紙61先明稱111年修正警械使用條例為「現行」，隨後同節「三、員警用槍之時機、方法及相關規範」一般性介紹條例及槍械規範；實6/紙62正文「（二）警察人員使用槍械規範[10]規定：」以現在式列第5、第6點作執法準則，註10記105訂定及112修正；「參、案例分析與討論」至實7/紙63才開始。本證據非從105/109個案適用舊法推論未修。",
+      "currentnessLimit": "未逐字稱「現行警察人員使用槍械規範」，亦未重印第2、3、7點。可作115年當期一般規範介紹及112修正對象之官方刊物承接，不能冒稱115年主管機關確認函或115年全規範原件。"
+    },
+    {
+      "id": "cpu883",
+      "title": "警察用槍合理性之審查要素－簡評警械使用條例2022年修正案",
+      "author": "劉耀明",
+      "journal": "警大法學論集第44期",
+      "nominalPublication": "112年04月／2023-04",
+      "articlePageRange": "53–132（80實頁）",
+      "articlePage": {
+        "key": "article883",
+        "url": "https://libir.cpu.edu.tw/articles/883",
+        "retrievedAt": "2026-12-17T00:02:48.927257+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/883 text/html; charset=utf-8",
+        "exitCode": 0,
+        "bytes": 39697,
+        "sha256": "e72368bbc95063915bd6013eb7fbf2f47f47f8ddda1c3d342334c3420d91acbf",
+        "rawPath": "/tmp/police-cpu-guns-article883",
+        "textPath": "/tmp/police-cpu-guns-article883.txt"
+      },
+      "pdf": {
+        "key": "pdf883",
+        "url": "https://libir.cpu.edu.tw/articles/883/attachments/7600/download",
+        "retrievedAt": "2026-12-17T00:03:20.000131+00:00",
+        "response": "200 https://libir.cpu.edu.tw/articles/883/attachments/7600/download application/pdf",
+        "exitCode": 0,
+        "bytes": 973095,
+        "sha256": "20e1f9e883233d3ab60cf90ade12c54e9af4fa4a521372b9721050eb44c25ee8",
+        "rawPath": "/tmp/police-cpu-guns-pdf883",
+        "textPath": "/tmp/police-cpu-guns-pdf883.txt"
+      },
+      "evidenceClass": "官方警大期刊完整逐字轉錄相應規範點，非僅摘要；非警政署函附件原件",
+      "versionLimit": "論文以105函頒規範為引用對象，名義刊期112.04。不能僅憑112論文日期斷言當時已配合111修法改完第6點；需合用9437記載112.09修正第6點之沿革。",
+      "point7": {
+        "pdfPage": 11,
+        "printedPage": 63,
+        "text": "警察人員使用槍械後，應於用槍現場為下列之即時處置：（一）現場有人員傷亡時，應迅速通報救護或送醫，並作必要之保護或戒護。（二）通報並協助保全現場及蒐集證據。（三）將經過情形報告該管長官。",
+        "extent": "完整引導句及3款；正文明載2016.8.4及1050005258函下達，並說新法第10條之2係將既有實務運作方式入法。"
+      },
+      "point3Locator": {
+        "pdfPage": 74,
+        "printedPage": 126,
+        "footnote": 165,
+        "extent": "完整引導句、4款、使用對象4子目，沒有刪節號。"
+      },
+      "point3Summary": "第3點四款完整轉錄；對象之暴力／危害及武器、酒毒、心理狀態，現場人數、密集程度及替代方式可行性。未在本保存包採納為申論已核。"
+    }
+  ],
+  "priorFullTextEvidence": "legal-sources/finishupload-scope-excerpt.txt",
+  "priorFullTextAudit": "legal-evidence-2026-12-08-finishupload.json",
+  "newSearchRequests": 0,
+  "newSourceRetrievals": 0,
+  "cachedOriginalsShaRechecked": true,
+  "adoptionDecision": {
+    "adopted": true,
+    "scope": "本題第7點三款的完整清單及明示版本承接，不驗收全部用槍程序。",
+    "reason": "已有105完整原文，112官方期刊完整轉錄相同三款；115官方期刊一般規範段精確記112修正第6點及函號。以正面修正對象及當期規範介紹承接，不由查無新版或個案適用舊法推論。",
+    "missingButNotClaimed": "1120011240函附件、完整修正對照表及115主管機關全本仍未取得；未問的第6點全文不是本題第7點清單的必要驗收範圍。",
+    "evidenceLabel": "官方學校刊物完整轉錄與修正記錄，未冒充警政署函附件。"
+  },
+  "publication": "Git交付、待單一整合窗口；本對話不發布",
+  "learningDataWrites": 0,
+  "validation": {
+    "curatedHistoryAndG1": "passed",
+    "fourPaperCollections": "passed",
+    "sourceHostsAnd16CreditCombinations": "passed",
+    "studyPriorities": "passed (6 tests)",
+    "typescriptNoEmit": "passed",
+    "productionBuild": "passed",
+    "localDocumentLinksAndJson": "passed",
+    "gitDiffCheck": "passed",
+    "sourceSiteBranchRead": "ba2572bd8bf10dabdcebc18190e4ecbc1fb99939; read only, 10 local commits ahead at preflight",
+    "learningDataWrites": 0
+  }
+}
