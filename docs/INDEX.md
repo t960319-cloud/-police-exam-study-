@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（117 份）
+## 法規查證與證據（118 份）
+
+- [legal-research-2026-12-18-p9-population-checkpoint.json](legal-research-2026-12-18-p9-population-checkpoint.json)（治安顧慮人口作業規定正常全名四類0筆；停舊93引文，續P10監視影像用途）
 
 - [legal-research-2026-12-18-p8-ait-checkpoint.json](legal-research-2026-12-18-p8-ait-checkpoint.json)（內湖AIT原件定位及外交部正常精確查詢0筆；續P9動態通報作業規定）
 

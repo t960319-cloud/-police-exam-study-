@@ -1,0 +1,228 @@
+{
+  "generatedAt": "2026-12-18T08:53:33.052366+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P9",
+  "baselineGit": "66dc4fba20457c14af0949c6d301e582135a5718",
+  "targets": [
+    "duty113_10",
+    "law112-inner-21"
+  ],
+  "primaryTarget": "duty113_10",
+  "officialAnswersPreserved": {
+    "duty113_10": "C",
+    "law112-inner-21": "C"
+  },
+  "singleGap": "治安顧慮人口查訪作業規定完整官方原件與113／115版本；主核8(三)他轄通報、12暫停及聯繫、22複查分工，關聯5保密及中性轉達界線。",
+  "previousEvidence": [
+    "docs/legal-research-2026-12-16-choice87-duty.md",
+    "docs/legal-research-2026-12-16-choice87-law.md"
+  ],
+  "cachedSearchScope": "先查保存docs JSON取文／表單紀錄，沒有可重現此全名之NPA正常表單請求或完整作業規定存本；Muse雖稱曾名稱檢索，未記正常表單請求，本次僅補一筆可重現查詢，之後停止。快取精確詞只得112考題及93年系統介紹，不改當年與現行。",
+  "cachedReads": [
+    {
+      "evidenceFile": "docs/legal-evidence-2026-11-20-plus50.json",
+      "matchedRecords": [
+        {
+          "key": "cib-connection",
+          "url": "https://www.cib.npa.gov.tw/ch/app/data/doc?module=wg128&detailNo=791537917238472704&type=s",
+          "retrievedAt": "2026-11-20T09:06:29.204850+00:00",
+          "response": 200,
+          "sha256": "5ed627916294f24059b0fc734785fc34c4d1ff118c669593e46d5c40999f58ed",
+          "rawPath": "/tmp/police-plus50-duty-scene-cib-connection.raw",
+          "textPath": "/tmp/police-plus50-duty-scene-cib-connection.txt"
+        }
+      ],
+      "readScope": "僅精確詞附近段落；93年系統與舊19／14／15／21點（文字2045–2105行），或112考卷第9題。不是113／115完整作業規定。"
+    },
+    {
+      "evidenceFile": "docs/legal-evidence-2026-12-08-finishupload.json",
+      "matchedRecords": [
+        {
+          "rawPath": "/tmp/police-finishupload-cpu-duty112.pdf",
+          "textPath": "/tmp/police-finishupload-cpu-duty112.pdf.txt",
+          "sha256": "2f0e514ea74bf559b1aaafdd0ffbb0a3c93d53c7cd6a89164f06cdfd1b5d84dc"
+        }
+      ],
+      "readScope": "僅精確詞附近段落；93年系統與舊19／14／15／21點（文字2045–2105行），或112考卷第9題。不是113／115完整作業規定。"
+    }
+  ],
+  "retrievals": [
+    {
+      "key": "p9-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T08:51:23.938988+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "cc32b86fb3ff207cd7da152b4fe7164c08f55a18ba4c0bbb0388609fa53a8946",
+      "rawPath": "/workspace/police-legal-research/p9-20261218/p9-fresh-form",
+      "textPath": "/workspace/police-legal-research/p9-20261218/p9-fresh-form.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p9-fresh-form.html"
+    },
+    {
+      "key": "p9-population-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "治安顧慮人口查訪作業規定"
+        ],
+        [
+          "Keywords",
+          "治安顧慮人口查訪作業規定"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-18T08:51:25.763139+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10078,
+      "sha256": "6b7fe97e58444dc6034ba202ae76034e3cc7b0791c600886234ec5520f556ae4",
+      "rawPath": "/workspace/police-legal-research/p9-20261218/p9-population-search",
+      "textPath": "/workspace/police-legal-research/p9-20261218/p9-population-search.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p9-population-search.html"
+    }
+  ],
+  "requestScope": "實際MainSearch正常表單取得新CSRF與cookie後，依實際Search/Result action POST；分類沿預設全選、名稱L及條文D、現行O及廢止X、不限日期，精確全名一次。公開查詢值保留，CSRF值省略，cookie不提交。",
+  "readScope": "完整結果區：法規名稱0、條文內容0、行政函令0、地方法規0；HTTP200／無符合之查詢結果。",
+  "decision": {
+    "adoptIntoQuestions": false,
+    "reason": "此查詢沒有作業規定原文；舊93介紹不是113版、母法查訪辦法不能補作業規定細部數字及分工。0筆不是規定不存在或不公開之證明。",
+    "missingForChoice": "B分工、C暫停及定期聯繫要件、D一個月／三個月門檻均待正式原文；保留原C給分，不用弱教材改寫成已核結論。",
+    "relatedConfidentialityGap": "law112-inner-21仍缺直接規定或函釋處理不揭露列管身分的中性轉達，未以一般保密要求推一切轉達禁止。"
+  },
+  "stoppedPaths": [
+    "本次全名正常表單已做，不重送、改同義詞重跑或重讀已採母法。",
+    "既存93年系統介紹、112考卷和弱107勘誤不當113／115原件；不重讀作新進度。"
+  ],
+  "counts": {
+    "newHttp": 2,
+    "newContentQueries": 1,
+    "newlyVerifiedQuestions": 0,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 81,
+    "questionChanges": 0,
+    "learningDataWrites": 0
+  },
+  "next": {
+    "checkpoint": "P10",
+    "target": "duty110_13",
+    "singleGap": "治安／交通流量監視設備轉用交通舉發的直接官方函釋或正式說明；不是私人影像檢舉或員警親見違規佐證個案。",
+    "action": "先讀既存此題／Muse勤務組及MOJ函釋取得索引；有直接存本直讀，未有才沿既存官方函釋頁實際檢索連結確認表單。只補針對交通舉發、蒐集目的及正當程序的未試精確查詢，不重跑FJUD受阻入口、已採一般17條或682／1635個案。",
+    "versionBoundary": "110考試命題依據與115現行說明分列；取得未必即解除整題，先逐字核。"
+  },
+  "publication": "純研究Git；正式仍v69（80整理），來源81整理未重發。"
+}
