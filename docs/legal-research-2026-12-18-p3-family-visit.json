@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-18",
+  "task": "P3 scene112-05家暴定期訪查精確缺口",
+  "baselineGit": "42eb6f9646d6346c640775b843027cdca19c3b88",
+  "plannedQueryNotExecuted": "接手讀快照及Muse後確認111.12.14一般訪查規定28點、112修正及114家暴SOP均已取得採納；真正未補的是C家暴專項列管條件，不再查一般規定全名。沒有重送NPA家庭暴力三分類舊查詢。",
+  "cacheFinding": {
+    "method": "僅在既存文字檔正規化空白定位題C精確片語，7份匹配為家暴母法重複存本、官方試題、摘要與舊裁判；不是7份新原典。",
+    "result": "母法第30條第2款與C使用相同風險字眼，但其法律效果是第29條第2、3項逕行拘提／簽發拘票之審酌事項，不能替代定期訪查名單。此適用區別目前C詳解未寫，可精確補充但不能核清C。"
+  },
+  "source": {
+    "title": "家庭暴力防治法所存112年12月6日修正版全文",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071",
+    "downloadedAt": "2026-12-11T06:33:05.064876+00:00",
+    "rawPath": "/tmp/police-review109-essays-lawscene-evidence/family.html",
+    "textPath": "/tmp/police-review109-essays-lawscene-evidence/family.txt",
+    "sha256": "3d514773d9c5de0e53e33214ea772cbef1edf193fb68663881cfdccd4de0c8ed",
+    "bytes": 109927,
+    "repositoryOriginal": "docs/legal-sources/2026-12-11-family-violence112.html",
+    "version": "112.12.6修正公布之所存全文；未重下載，不以此較晚版直接倒證112考試當時或冒稱本日新取全文。",
+    "readScope": [
+      "第29條第2、3項",
+      "第30條前言與第2款"
+    ],
+    "verbatim": [
+      "檢察官、司法警察官或司法警察依前條第二項、第三項規定逕行拘提或簽發拘票時，應審酌一切情狀，尤應注意下列事項：",
+      "二、被告或犯罪嫌疑人有長期連續實施家庭暴力或有違反保護令之行為、酗酒、施用毒品或濫用藥物之習慣。"
+    ]
+  },
+  "adoptionPending": "P3-A只補C的「拘提風險審酌不等於定期訪查要件」法源適用界線，所引版日期明載，未取得家暴專項列管原件仍待核。",
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 79
+  },
+  "newHttpRequests": 0,
+  "questionMutations": 0,
+  "nextSingleAction": "P3-A：按已存母法29／30條補scene112-05 C一項適用界線，不改原官方A。原題／給分／其他1008項保護、歷史重播與建置通過後commit＋push；不重計先前B性侵專門規則或111一般規定。"
+}

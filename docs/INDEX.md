@@ -32,6 +32,8 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-research-2026-12-18-p3-family-visit.json](legal-research-2026-12-18-p3-family-visit.json)（未重查已得28點、家暴法30拘提與定期訪查之別，續P3-A）
+
 - [legal-research-2026-12-18-p2-criminal-opinion.json](legal-research-2026-12-18-p2-criminal-opinion.json)（1120410刑事廳函／意見6頁原件、採否及P3訪查）
 
 - [legal-review-2026-12-18-p1a-apply.md](legal-review-2026-12-18-p1a-apply.md)（1選項直接出處補證，非新法理或整題核清）
