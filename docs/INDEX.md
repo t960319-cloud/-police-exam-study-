@@ -32,6 +32,10 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-review-2026-12-18-p1a-apply.md](legal-review-2026-12-18-p1a-apply.md)（1選項直接出處補證，非新法理或整題核清）
+- [legal-review-2026-12-18-p1a-apply.json](legal-review-2026-12-18-p1a-apply.json)（前快照／78筆歷史／原件SHA及採納層級）
+- [legal-review-2026-12-18-p1a-audit.json](legal-review-2026-12-18-p1a-audit.json)（原始1009項及官方給分保護、其餘1008項不變）
+
 - [legal-research-2026-12-18-q2-supervision.json](legal-research-2026-12-18-q2-supervision.json)（督察正常0結果、修正日期摘要矛盾及已取原文來源補證P1-A）
 
 - [legal-research-2026-12-18-q1-crime-report.json](legal-research-2026-12-18-q1-crime-report.json)（三題刑案報告全名正常0結果、停止及Q2督察原件）

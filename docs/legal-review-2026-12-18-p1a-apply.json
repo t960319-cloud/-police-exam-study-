@@ -1,0 +1,172 @@
+{
+  "eventId": "legal-source-20261218-p1a",
+  "baselineGit": "cf72ffab6afee5f59435caf6d4f0761d9ded7ed7",
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "historyEventCount": 78,
+  "historyCanonicalSha256": "b1517e27e3be04c60859a3001298b512fd4497b22a6deb8925f408ebe2a90309",
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "beforeMergedSnapshots": [
+    {
+      "id": "investigation114_20",
+      "subject": "犯罪偵查",
+      "paperSubject": "犯罪偵查",
+      "topic": "procedure",
+      "title": "辯護自由溝通",
+      "stem": "依憲法法庭 112 年憲判字第 9 號判決（搜索律師事務所案），關於辯護人與被告（包括犯罪嫌疑人） 間不受干預自由溝通之權利，下列敘述何者正確？",
+      "options": [
+        {
+          "text": "刑事訴訟法未對律師事務所之搜索、扣押設有特別之程序規定，已違反憲法正當法律程序原則之意旨",
+          "explanation": "判決主文二及理由44段認現有規範經整體觀察，在對立於第三人地位律師事務所搜索的程序面尚符憲法要求；並非因沒有獨立特別程序條文就宣告程序違憲。",
+          "correction": "A錯把主文一對秘密溝通資料未排除搜索扣押的違憲，混成主文二的程序違憲結論；兩者須分開。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "以正式委任辯護人為前提，不及於委任前之溝通內容",
+          "explanation": "理由37段明示秘密溝通權應擴張及於可能受追訴而預先尋求律師協助的潛在犯罪嫌疑人，不以已正式成為刑事被告或簽妥委任為絕對門檻。",
+          "correction": "B應改成及於具辯護法律協助目的之委任前溝通；一般非辯護業務文件是否受保護須另外判斷。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "包含被告為與辯護人溝通，而自行製作及保管之辯護文件資料",
+          "explanation": "依112憲判9理由38，雙方秘密溝通紀錄及律師因此製作之文件資料均受保護；理由39使用溝通紀錄及因此而生資料的概括用語。可由保障目的推論部分被告準備文件亦有保護必要，但多數理由未直接處理「被告自行製作且仍自行保管」這一完整情形。",
+          "correction": "原官方C及trueStatement保留；本項解釋屬目的性涵攝，不能標示找到判決同文。仍須確認辯護溝通關聯、尚未溝通文件的適用條件及例外；不把原始犯罪證物或僅寄放律師之物概括豁免。",
+          "trueStatement": true,
+          "index": 2
+        },
+        {
+          "text": "縱有事證足認辯護人有湮滅、偽造、變造證據之虞，亦不得限制",
+          "explanation": "理由39段明定有事證足認律師或辯護人有湮滅、偽造、變造證據或勾串共犯、證人等情形時，上開對第三人律師事務所的限制即不適用；權利並非可藉以妨害司法。",
+          "correction": "D不能使用「縱有事證亦不得」的絕對說法；須具體核實該例外，不得僅憑抽象懷疑就全面否定秘密溝通保障。",
+          "trueStatement": false,
+          "index": 3
+        }
+      ],
+      "answer": 2,
+      "acceptedAnswers": [
+        2
+      ],
+      "lawIds": [],
+      "difficulty": "基礎",
+      "target": "正確",
+      "verified": false,
+      "origin": "114年內軌四等｜犯罪偵查概要｜第20題",
+      "paperYear": 114,
+      "paperTrack": "內軌",
+      "paperNumber": 20,
+      "answerStatus": "官方最終答案已核",
+      "amendment": {
+        "status": "review",
+        "law": "憲法法庭112年憲判字第9號判決主文及理由全文；刑事訴訟法現行全文（115.5.13修正；本次重新取得）",
+        "checkedAt": "2026-11-29",
+        "note": "本輪重讀112憲判9主文及理由37至44。理由38先明列雙方溝通紀錄及律師因此製作的文件，39再概括秘密溝通所生資料；並未直接列明仍由被告自行製作、保管而尚未交付的文件。原稿把這個目的性涵攝寫成已封閉缺口，證據強度不足，現改回待核。保護目的的解釋保留且明標推論，原題、trueStatement及官方給分維持。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+        "oldRule": "已實讀憲判1129主文及理由1至44段，直接核A、B、D及秘密溝通文件核心範圍；C「被告自行製作及保管」未在所讀多數理由中找到同等精確明文，保留該特定延伸範圍待核，不以答案鍵補成裁判原句。 本輪補足A～D逐項說明，保留原題、原選項及官方初始／最終給分；補充與法源已核分別計數，查核日不是修法日。",
+        "newRule": "秘密自由溝通保護須看資料與辯護溝通的關聯及法定例外，不以正式委任或檔案保管位置作唯一界線。",
+        "sources": [
+          {
+            "title": "憲法法庭112年憲判字第9號判決主文及理由全文",
+            "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=345006"
+          },
+          {
+            "title": "刑事訴訟法現行全文（115.5.13修正；本次重新取得）",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          }
+        ],
+        "effectiveStatus": "unverified"
+      },
+      "takeaway": "秘密自由溝通保護須看資料與辯護溝通的關聯及法定例外，不以正式委任或檔案保管位置作唯一界線。",
+      "sources": [
+        {
+          "title": "考選部・114年官方原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=114060&q=1&s=1206&t=Q"
+        },
+        {
+          "title": "考選部・原始標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=114060&q=1&s=1206&t=S"
+        },
+        {
+          "title": "考選部・最終答案清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=114060&t=A"
+        },
+        {
+          "title": "考選部・更正答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=114060&q=1&s=1206&t=M"
+        },
+        {
+          "title": "憲法法庭112年憲判字第9號判決主文及理由全文",
+          "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=345006"
+        },
+        {
+          "title": "憲法法庭112年憲判字第9號官方判決彙編PDF",
+          "url": "https://cons.judicial.gov.tw/download/download.aspx?id=433359"
+        },
+        {
+          "title": "刑事訴訟法現行全文（115.5.13修正；本次重新取得）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+        }
+      ],
+      "currentAnswer": "保留114年官方答案C。112憲判9直接可核A、B、D及秘密辯護溝通資料核心範圍；C「被告自行製作及保管」可依保護目的提出解釋，但目前來源未直接處理這一特定事實，不能據此升為全題已核。"
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "6e75d1be6cd771d996ba43bb7cf61fbb75cb2a1e3a6da50bfddb8befe32c6afc",
+  "targets": [
+    "investigation114_20"
+  ],
+  "changedOptions": {
+    "investigation114_20": [
+      2
+    ]
+  },
+  "sourceEvidence": [
+    {
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-1129-huang-concurrence.pdf",
+      "sha256": "b60bffef32ef6f7cc412ad3d865eca08d80cc09588d6300086446ae7ec03a059",
+      "url": "https://cons.judicial.gov.tw/download/download.aspx?id=459447",
+      "downloadedAt": "2026-12-18T00:56:20.522357+00:00",
+      "readPage": 5,
+      "title": "憲法法庭112年憲判字第9號・黃虹霞協同意見書頁5二(三)（個別意見，非多數理由）",
+      "sourceLevel": "個別協同意見，不是多數理由",
+      "quotation": "不包括其他刑事被告交付律師、辯護人者，比如委託保管之物件等。"
+    }
+  ],
+  "countsAfter": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 62,
+    "essaysNotVerified": 4
+  },
+  "curatedEventsAfter": 79,
+  "completedSourceCorroborations": 1,
+  "newExplanatoryLegalPropositions": 0,
+  "newlyClearedQuestions": 0,
+  "newlyClearedEssays": 0,
+  "newSourceRequestsInAdoption": 0,
+  "learningDataWrites": 0,
+  "versionBoundary": "112年協同原件為114試題原有說明補出處，不是115年新增法律；沒有改原題／官方C或將個別意見冒稱多數明文。",
+  "siteSourcePreflight": {
+    "siteHead": "5b31eec030d9cd2a0575fa6983ca40ed91c1b7d8",
+    "readOnlyFetch": true,
+    "siteOnlyCommit": "5b31eec",
+    "siteOnlyFiveCodeFilesAlreadyPresentInGit": true,
+    "sitePush": false,
+    "deployment": false
+  },
+  "checks": {
+    "state": "passed",
+    "commands": [
+      "node --experimental-strip-types scripts/check-curated-updates.mjs",
+      "node --experimental-strip-types scripts/check-legal-updates.mjs",
+      "node --experimental-strip-types /workspace/police-legal-research/audit-p1a.mjs",
+      "pnpm build",
+      "git diff --check"
+    ],
+    "auditEvidence": "docs/legal-review-2026-12-18-p1a-audit.json",
+    "sourcePageAndHash": "頁5二(三)逐字引文／PDF SHA均一致",
+    "buildResult": "成功，含既有chunk及代理提示，未部署",
+    "corpusProtection": "910選擇／66申論／33法條卡原題與所有官方給分保持，其他1008項全相同"
+  },
+  "nextSingleAction": "P2：只取已存112憲判9官方正文列出的司法院刑事廳1120410補充意見書（download id459481），核是否直接討論被告自製自持文件或附修法條文；先查保存紀錄，已讀則不重取。這是審理時機關意見，不當多數理由或現行法。缺件的加給兩PDF收到即優先逐字核，其他舊失敗路徑不重跑。"
+}
