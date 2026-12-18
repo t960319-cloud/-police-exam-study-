@@ -53,6 +53,54 @@
     "essayReview": 4,
     "curatedEvents": 78
   },
-  "stopped": "這份10頁已讀完；不得重讀當新進度。舊459449詹協同已取讀，不重取。",
-  "nextSingleAction": "P1-2只取既存官方正文頁直接列的黃虹霞協同意見書459447，核是否直接討論被告自製自持文件。若僅個人見解，須明示層級；不冒稱多數明文或據此自行減待核。"
+  "stopped": "這份10頁已讀完；不得重讀當新進度。舊459449詹協同已取讀，不重取。 林448、黃447兩份新協同共22頁已讀並保存，不再重讀。",
+  "nextSingleAction": "Q1：查既存取文紀錄是否已用NPA正常法規表單全名查「各級警察機關處理刑案逐級報告紀律規定」。若沒有，只查此全名一次；有實際結果才讀全文／沿革，目標duty112_14、duty114_07、investigation110_32。不得重跑已停PPG或把105／110歷史片段冒稱115現行。",
+  "huangStep": {
+    "source": {
+      "key": "p1-huang-concurrence",
+      "url": "https://cons.judicial.gov.tw/download/download.aspx?id=459447",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T00:56:20.522357+00:00",
+      "response": "200 https://cons.judicial.gov.tw/download/download.aspx?id=459447 application/pdf",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 324990,
+      "sha256": "b60bffef32ef6f7cc412ad3d865eca08d80cc09588d6300086446ae7ec03a059",
+      "rawPath": "/workspace/police-legal-research/v2-20261218/p1-huang-concurrence",
+      "textPath": "/workspace/police-legal-research/v2-20261218/p1-huang-concurrence.txt"
+    },
+    "repositoryOriginal": "docs/legal-sources/2026-12-18-1129-huang-concurrence.pdf",
+    "version": "112年6月16日黃虹霞大法官協同意見書；個別意見，不是多數理由或後續修法",
+    "readPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "findings": [
+      {
+        "pages": "2",
+        "assessment": "認為律師自為／共為被告情形不直接適用本判決前提，但作者依相同論理認亦有秘匿特權；屬明示個別延伸見解，非C自製自持文件的多數明文。"
+      },
+      {
+        "pages": "5二(三)",
+        "verbatim": "不包括其他刑事被告交付律師、辯護人者，比如委託保管之物件等。",
+        "assessment": "有助區分溝通文件與寄放原始證物，但現有詳解已明寫此界線，不能重計新補充或代缺口。"
+      },
+      {
+        "pages": "7–12",
+        "assessment": "附件是其他憲法裁判整理，未見被告自製自持情形。"
+      }
+    ],
+    "adoption": "未找到C指定情形直接明文；不新增重複的一般界線詳解，不解除待核。"
+  }
 }
