@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "7c88d01199f8ff786c5009645a12dd1ce90c93ba",
+  "task": "S2 duty111_22國別直接資料",
+  "originalQuestionBoundary": "官方D為②新加坡③中華民國④日本；尚缺①英國、②新加坡、④日本同一勤務部署分類。不能用行政集權／地方分權推論。",
+  "existingCacheCheck": "查保存的legal來源文件、取文JSON與暫存檔名，沒有政府出國報告URL或新加坡／日本／英國相關原文存本；沒有重讀只談台灣的113學報。",
+  "retrieval": {
+    "key": "s2-outbound-entry",
+    "url": "https://report.nat.gov.tw/ReportFront/",
+    "method": "GET",
+    "formFields": null,
+    "retrievedAt": "2026-12-18T00:46:58.389886+00:00",
+    "response": "000 https://report.nat.gov.tw/ReportFront/ ",
+    "exitCode": 22,
+    "error": "curl: (22) The requested URL returned error: 403",
+    "bytes": 0,
+    "sha256": null,
+    "rawPath": null
+  },
+  "result": "入口請求工具回報403、response000、無正文；尚未執行新加坡＋警察搜尋，不能記成搜尋0筆或無相關報告。",
+  "questionMutations": 0,
+  "learningDataWrites": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "nextSingleAction": "N1：按Cloud Runtime Networking指引，只對這個入口做一次HEAD連線診斷，分開http_code與http_connect並讀非敏感拒絕原因標頭。若代理／站台明示robots、WAF或政策限制即停止，不換代理、header或路徑；只有證明屬執行權限問題且工具允許時才走核准權限流程。不得把診斷當取得法規原件。"
+}
