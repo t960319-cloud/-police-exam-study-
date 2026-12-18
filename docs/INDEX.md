@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（118 份）
+## 法規查證與證據（119 份）
+
+- [legal-research-2026-12-18-p10-monitor-index.json](legal-research-2026-12-18-p10-monitor-index.json)（監視錄影正常函釋索引7＋3、表單修正及下一步FE264145全文）
 
 - [legal-research-2026-12-18-p9-population-checkpoint.json](legal-research-2026-12-18-p9-population-checkpoint.json)（治安顧慮人口作業規定正常全名四類0筆；停舊93引文，續P10監視影像用途）
 

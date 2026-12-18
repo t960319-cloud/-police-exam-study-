@@ -1,0 +1,174 @@
+{
+  "generatedAt": "2026-12-18T08:58:07.322765+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P10-1",
+  "baselineGit": "cf676e0f887021f20fb8417cb0e7b2ff34e1d552",
+  "target": "duty110_13",
+  "singleGap": "治安／交通流量監視影像轉交通舉發之直接官方說明與110／115適用界線；一般17條與私人影像／親見違規個案不重作新證。",
+  "previousEvidence": [
+    "docs/legal-research-2026-12-16-choice87-duty.md",
+    "docs/legal-review-2026-12-18-p4a-apply.json"
+  ],
+  "cachedCheck": "先核此題原詳解及Muse，查既存快取純文字：未見針對目的拘束之MOJ直接函釋；另6份詞命中屬A2肇逃調查、酒駕／槍械或指認個案，沒有作為此題新採納。已存法務部綜合查詢HTML提供實際LawQuery.aspx連結。",
+  "retrievals": [
+    {
+      "key": "moj-monitor-form",
+      "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "method": "GET",
+      "query": null,
+      "retrievedAt": "2026-12-18T08:55:27.713707+00:00",
+      "status": 200,
+      "finalUrl": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 76489,
+      "sha256": "a1c8f24a685bc6dd9c7bb30082e685bb01dbd9f13df23c8088bdefd7a5f2a213",
+      "rawPath": "/workspace/police-legal-research/p10-20261218/moj-monitor-form.html",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-monitor-form.html"
+    },
+    {
+      "key": "moj-monitor-result",
+      "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "method": "POST",
+      "query": {
+        "ctl00$cp_content$txtKW": "監視錄影",
+        "etype5": "etype5",
+        "etype3": "etype3",
+        "lawname": "1",
+        "lawcontant": "2",
+        "lawnow": "on",
+        "lawfei": "on",
+        "ctl00$cp_content$btn_search": "送出查詢"
+      },
+      "retrievedAt": "2026-12-18T08:55:29.942128+00:00",
+      "status": 200,
+      "finalUrl": "https://mojlaw.moj.gov.tw/Error.aspx?errID=3",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 9146,
+      "sha256": "0269306b8e0fa2463c4909aeafc930ee3267c4e9184f014bf656f04588bdcdaa",
+      "rawPath": "/workspace/police-legal-research/p10-20261218/moj-monitor-result.html",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-monitor-result.html"
+    },
+    {
+      "key": "moj-monitor-form2",
+      "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "method": "GET",
+      "query": null,
+      "retrievedAt": "2026-12-18T08:56:38.704351+00:00",
+      "status": 200,
+      "finalUrl": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 76489,
+      "sha256": "792251ed4f0cc49e28fac9dce1cff63f7bd4fdbaaf32067ae2009649aeb60533",
+      "rawPath": "/workspace/police-legal-research/p10-20261218/moj-monitor-form2.html",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-monitor-form2.html"
+    },
+    {
+      "key": "moj-monitor-result2",
+      "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "method": "POST",
+      "query": {
+        "etype5": "etype5",
+        "etype3": "etype3",
+        "ctl00$cp_content$txtKW": "監視錄影",
+        "lawname": "1",
+        "lawcontant": "2",
+        "ctl00$cp_content$txtStartDate": "",
+        "ctl00$cp_content$txtEndDate": "",
+        "ctl00$cp_content$tbLNumber": "",
+        "lawnow": "on",
+        "lawfei": "on",
+        "ctl00$cp_content$btn_search": "送出查詢",
+        "ctl00$cp_content$Hivalue": "",
+        "ctl00$cp_content$nowTime": "",
+        "ctl00$cp_content$HiWidth": "1280",
+        "ctl00$cp_content$checkboxValue": ""
+      },
+      "retrievedAt": "2026-12-18T08:56:41.620283+00:00",
+      "status": 200,
+      "finalUrl": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&type=&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 31222,
+      "sha256": "544436cdaa8a1d44d20de878e4b38a6410e3d6c5296b36fada87027a063e574a",
+      "rawPath": "/workspace/police-legal-research/p10-20261218/moj-monitor-result2.html",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-monitor-result2.html"
+    }
+  ],
+  "formCorrection": {
+    "firstResponse": "HTTP200轉Error.aspx?errID=3，正文參數錯誤，非查詢0筆。",
+    "correction": "依新表單送出所有正常成功控制項（含空白日期／文號、隱藏狀態）、實際勾選行政函釋etype5／法規諮詢etype3、名稱及全文、現行及廢止，並補同頁Referer及checkForm設定的版面寬度1280；沒有改搜尋詞、代理、TLS或偽造身分。寬度僅響應式排版參數，非實際瀏覽器驗收。",
+    "effectiveResult": "正常LawResult.aspx：行政函釋7、法規諮詢意見3；目前頁顯示7行政函釋，3諮詢只知索引數、尚未讀列。",
+    "keyword": "監視錄影",
+    "normalRecipe": "retrievals[3].query是可重現公開欄位；新會話仍須正常取新隱藏狀態及cookie，舊token不重用。"
+  },
+  "observedLinks": [
+    {
+      "text": "行政函釋7",
+      "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996%u9304%u5f71&LawType=etype5"
+    },
+    {
+      "text": "法規諮詢意見3",
+      "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996%u9304%u5f71&LawType=etype3"
+    },
+    {
+      "text": "依日期新到舊排序",
+      "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996%u9304%u5f71&LawType=&sort=1"
+    },
+    {
+      "text": "依日期舊到新排序",
+      "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996%u9304%u5f71&LawType=&sort=2"
+    },
+    {
+      "text": "法務部矯正署 法矯署安字第 10601034090 號",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE298494&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5"
+    },
+    {
+      "text": "法務部 法律字第 10603502190 號",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE295466&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5"
+    },
+    {
+      "text": "法務部 法矯字第 10304004960 號",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE273500&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5"
+    },
+    {
+      "text": "法務部 法律字第 10203511550 號",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE264145&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5"
+    },
+    {
+      "text": "法務部 法律字第 10203502790 號",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE257544&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5"
+    },
+    {
+      "text": "法務部 法律字第 1000014276 號",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE240667&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5"
+    },
+    {
+      "text": "法務部 法律字第 0999009760 號",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE231468&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5"
+    }
+  ],
+  "readScope": "完整正常結果頁及7件行政函釋標題／日期／要旨；未讀7篇全文，未把3件諮詢當已核原文。結果頁法規整編截止2026/12/11。",
+  "candidateDecision": "102.12.4法律字10203511550（FE264145）要旨提個資15／16之法定職務必要範圍與特定目的，值得直接讀全文；尚不知道是否對應題示監視／交通使用，未先採認。其餘6行政函釋題旨是矯正戒護、救護錄影、個資疑義或金融影像，暫不擴讀。",
+  "stoppedPaths": [
+    "首次參數錯誤已作正常欄位修正，不將失敗當0筆；正常同詞結果已得，不重送查詢。",
+    "FJUD既受拒入口、682／1635個案及一般警職17條不重跑。"
+  ],
+  "counts": {
+    "newHttp": 4,
+    "postAttempts": 2,
+    "effectiveContentQueries": 1,
+    "newlyVerifiedQuestions": 0,
+    "questionChanges": 0,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 81,
+    "learningDataWrites": 0
+  },
+  "next": {
+    "checkpoint": "P10-2",
+    "target": "duty110_13",
+    "action": "先核保存索引是否已有FE264145原件；有則直讀，沒有才循observedLinks中10203511550實際官方URL取一次全文，核是否直接對應治安／流量影像轉交通舉發及其所引正式原件。只有要旨不能採納。",
+    "actualUrl": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE264145&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5",
+    "versionBoundary": "102函與110題／115現行分列；先讀全文、效力註記及適用法律，不把日期早於考試等同已核現行。"
+  },
+  "publication": "只Git研究；正式仍v69（80整理），來源81整理未重發。"
+}
