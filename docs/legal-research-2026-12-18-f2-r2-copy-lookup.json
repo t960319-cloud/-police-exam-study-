@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "recordedAtUTC": "2026-12-18 00:29:16 UTC",
+  "requestTimestampBoundary": "工具未提供各次API取得UTC，以上僅為結果保存時間。",
+  "baselineGit": "c7c26871d01837c2705d17b3adc484ac8152ee95",
+  "task": "F2／R2指定原件PDF檔名比對",
+  "sourceClass": "Google Drive元資料，非規範原件",
+  "queries": [
+    {
+      "fileNameContains": "鑑識手冊",
+      "pdfOnly": true,
+      "itemType": "document",
+      "metadataOnly": true,
+      "returnedCount": 0,
+      "hasNextPageToken": false,
+      "isError": false
+    },
+    {
+      "fileNameContains": "道路交通事故處理規範",
+      "pdfOnly": true,
+      "itemType": "document",
+      "metadataOnly": true,
+      "returnedCount": 0,
+      "hasNextPageToken": false,
+      "isError": false
+    }
+  ],
+  "outcome": "兩個限定檔名查詢均0、無分頁cursor，未讀檔案正文或取得副本。不推整個Drive所有命名與內容均無原件。",
+  "newOriginals": 0,
+  "questionMutations": 0,
+  "newlyCleared": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "nextSingleAction": "R3：只按另個未完成精確原件名稱「偵查犯罪手冊」或「對質筆錄」各做一次PDF檔名元資料比對，目的為115手冊附件十三。若匹配，先核MIME、官方文件標頭及版本、是否實際含附件；不以講義或姓名不明轉載冒充原件。無匹配即保存停止，不改查關鍵字全文或整個Drive。",
+  "publication": "No Drive write, Sites deployment or learning-data write"
+}
