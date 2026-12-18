@@ -1,0 +1,186 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "92ecc460d8252e8baace6fff6a631afb8a6b83b8",
+  "task": "R1 scene110-07 B重大／A1事故通知刑事或鑑識支援現場蒐證專條",
+  "newRequests": 1,
+  "retrieval": {
+    "key": "npa-traffic-norm-search",
+    "url": "https://ou3.npa.gov.tw/law/Search/Result",
+    "method": "POST",
+    "formFields": [
+      [
+        "__RequestVerificationToken",
+        "[normal public CSRF token omitted]"
+      ],
+      [
+        "cbType",
+        "all"
+      ],
+      [
+        "cbType",
+        "13"
+      ],
+      [
+        "cbType",
+        "02"
+      ],
+      [
+        "cbType",
+        "04"
+      ],
+      [
+        "cbType",
+        "06"
+      ],
+      [
+        "cbType",
+        "11"
+      ],
+      [
+        "cbType",
+        "03"
+      ],
+      [
+        "cbType",
+        "08"
+      ],
+      [
+        "cbType",
+        "19"
+      ],
+      [
+        "cbType",
+        "05"
+      ],
+      [
+        "cbType",
+        "16"
+      ],
+      [
+        "cbType",
+        "14"
+      ],
+      [
+        "cbType",
+        "24"
+      ],
+      [
+        "cbType",
+        "09"
+      ],
+      [
+        "cbType",
+        "28"
+      ],
+      [
+        "cbType",
+        "27"
+      ],
+      [
+        "CategoryID",
+        "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+      ],
+      [
+        "StartDate",
+        ""
+      ],
+      [
+        "EndDate",
+        ""
+      ],
+      [
+        "cbSearchItems",
+        "L"
+      ],
+      [
+        "cbSearchItems",
+        "D"
+      ],
+      [
+        "SearchItems",
+        "L,D"
+      ],
+      [
+        "cbState",
+        "O"
+      ],
+      [
+        "cbState",
+        "X"
+      ],
+      [
+        "State",
+        "O,X"
+      ],
+      [
+        "txtKeywords",
+        "道路交通事故處理規範"
+      ],
+      [
+        "Keywords",
+        "道路交通事故處理規範"
+      ],
+      [
+        "ReferenceNumber",
+        ""
+      ]
+    ],
+    "retrievedAt": "2026-12-18T00:15:46.373302+00:00",
+    "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+    "exitCode": 0,
+    "error": "",
+    "bytes": 10060,
+    "sha256": "1330f36288a0eda7233cf4618f495d3b54b6575351a73827a3bbd1289691e5c5",
+    "rawPath": "/workspace/police-legal-research/v2-20261218/npa-traffic-norm-search",
+    "textPath": "/workspace/police-legal-research/v2-20261218/npa-traffic-norm-search.txt",
+    "repoResponsePath": "docs/legal-sources/2026-12-18-road-accident-npa-search.html"
+  },
+  "queryResult": "正常HTTP200，法規名稱0、條文內容0、行政函令0、地方法規0，顯示無符合查詢結果。這只代表本次NPA資料庫查詢，不推規範不存在。",
+  "newSourceClass": "官方搜尋回應，不是道路事故規範原件；已保存原HTML以免重跑。",
+  "existingOriginalRead": {
+    "recordFile": "/tmp/police-fast-essays-prior-essays.json",
+    "key": "traffic113",
+    "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969",
+    "retrievedAt": "2026-12-04T03:05:44.737239+00:00",
+    "sha256": "6c716ef09fd4ba99b6606c2efb5cf15abfa0556e1ada6d9e2affdd526faac148",
+    "bytes": 142353,
+    "rawPath": "/tmp/police-finish50-law-b2-traffic-rule-1",
+    "textPath": "/tmp/police-finish50-law-b2-traffic-rule-1.txt",
+    "repoOriginalPath": "docs/legal-sources/2026-12-18-road-accident113-partial.pdf",
+    "sourceClass": "警專交通管理科官方部分修正附件；非全本",
+    "versionAsPreviouslyAudited": "前批官方公告標113.10.21；本PDF正文無日期，不由檔案時間另推修法日。",
+    "readPdfPages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "sections": [
+      "第2點定義",
+      "第2之1點交通事故認定",
+      "第15點跡證與酒駕採驗",
+      "第20點A3照片製圖適用門檻",
+      "第49點建檔審核及補正"
+    ],
+    "directQuotePoint15_1": "現場遺留物有化驗鑑定必要者，請刑事或鑑識人員收存送驗。",
+    "decision": "未採作B專條：第15點第1款的化驗必要／遺留物收存送驗，沒有完整寫B重大或A1事故之立即通知及支援現場蒐證，不能擴張代替。第20點只列A3照片製圖適用門檻，也不是四申論之一缺的現場照片及返所繪圖完整注意事項。"
+  },
+  "outcome": {
+    "questionMutations": 0,
+    "newlyCleared": 0,
+    "countsAfter": {
+      "choiceReview": 86,
+      "essayReview": 4,
+      "curatedEvents": 78
+    },
+    "learningDataWrites": 0,
+    "publication": "No Sites write or deployment"
+  },
+  "stopPaths": [
+    "不重送NPA正式全名查詢。",
+    "不重讀這份4頁部分修正當成取得全本。",
+    "不以收存送驗、一般事故派遣或原題給分替代B完整專條。"
+  ],
+  "nextSingleAction": "A1-4保持等原件副本；獨立下一步只查已可用的連接檔案來源是否保存使用者提過兩PDF，僅以1130000001c及危險職務加給表精確詞做元資料查詢。未連接或沒有匹配即明寫，不登入瀏覽器或廣搜私人資料；取得匹配副本後核官方標頭、表名、附則4／6／9及舊技術表適用對象。R1只有得到指定全本或相關完整條點與版本頁才續核。"
+}

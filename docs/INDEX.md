@@ -30,7 +30,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（109 份）
+## 法規查證與證據（111 份）
+
+- [legal-research-2026-12-18-r1-traffic.json](legal-research-2026-12-18-r1-traffic.json)（正常0結果、部分修正不替專條、原UTC及下一步副本查詢）
+- [R1官方搜尋回應HTML](legal-sources/2026-12-18-road-accident-npa-search.html)（搜尋0結果，非規範原件）
 
 - [legal-review-2026-12-18-v2-apply.md](legal-review-2026-12-18-v2-apply.md)（1題1選項無線電配備數量／版本採納，下一步R1）
 - [legal-review-2026-12-18-v2-apply.json](legal-review-2026-12-18-v2-apply.json)（78筆整理、前快照、原件SHA及原題／給分保護）
@@ -153,7 +156,9 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（90 份）
+## 法規原文節錄（91 份）
+
+- [113道路事故規範部分修正原PDF](legal-sources/2026-12-18-road-accident113-partial.pdf)（既存4頁原UTC保留；不是全本）
 
 - [115配備標準完整七條HTML](legal-sources/2026-12-18-equipment115-current.html)（第5條每人一臺）
 - [配備標準三筆沿革及附件頁HTML](legal-sources/2026-12-18-equipment-version-history.html)（108訂定／108修4、5、6／115修3）
