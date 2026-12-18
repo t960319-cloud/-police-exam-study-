@@ -1,0 +1,240 @@
+{
+  "generatedAt": "2026-12-18T09:17:05.914Z",
+  "eventId": "legal-review-20261218-p10a",
+  "baselineGit": "d2bea4c5cb9d066a1c6fee2911a4d2116ec3f0bf",
+  "targets": [
+    "duty110_13"
+  ],
+  "changedOptions": {
+    "duty110_13": [
+      1,
+      2
+    ]
+  },
+  "supplementedQuestions": 1,
+  "changedOptionCount": 2,
+  "newWholeItemsVerified": 0,
+  "countsBefore": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 62,
+    "essaysNotVerified": 4
+  },
+  "countsAfter": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 62,
+    "essaysNotVerified": 4
+  },
+  "curatedEventsBefore": 81,
+  "curatedEventsAfter": 82,
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "historyCanonicalSha256": "eb02d6905a86c071b29f577bfc1109aa698385eb40ce1819d3ab87279c911f44",
+  "beforeMergedSnapshots": [
+    {
+      "id": "duty110_13",
+      "subject": "警察勤務",
+      "topic": "powers",
+      "title": "城市監視器與目的拘束",
+      "stem": "警察機關為維護治安暨交通工作，運用監視錄影設備已相當普及，下列敘述何者正確？",
+      "options": [
+        {
+          "text": "警察對於經常發生犯罪案件之公共場所，為維護治安之必要，得協調相關機關裝設監視器。所蒐集之資料，應一律於資料製作完成時起 1 年內銷毀，不得延長之",
+          "explanation": "警職法第10條第2項對治安監視資料設一年銷毀上限，但因調查犯罪嫌疑或其他違法行為而有保存必要者是例外；並非所有影像永不例外地一年內銷毀。第18條是一般規則，不能用其五年期限取代第10條。",
+          "correction": "刪去「一律」及「不得延長」；先確認資料是依哪項職權蒐集，再審查保存例外。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "道路交通管理處罰條例第 7 條之 2 規定略以：汽車駕駛人「經以科學儀器取得證據資料證明其行為違規」，當場不能或不宜攔截製單舉發者，得逕行舉發。故可利用城市普遍架設之監視錄影設備來取締交通違規",
+          "explanation": "道交條例第7條之2第1項第7款規範科學儀器舉發，但條文開頭仍要求當場不能或不宜攔截製單。符合這項程序也不當然解決既有治安影像的目的外利用問題。",
+          "correction": "依法舉發與依法調用影像分兩層審查；不能因設備會錄影就跳過其中一層。",
+          "trueStatement": false,
+          "index": 1
+        },
+        {
+          "text": "基於目的拘束原則，警察機關為監控治安與交通流量而於街道普遍架設之監視錄影設備，不得用以取締交通違規",
+          "explanation": "C是110年官方給分。警職法第17條要求法定職掌的必要範圍及用途與特定蒐集目的相符，法律有特別規定時才例外。題示交通流量監測不能直接等同交通違規舉發。",
+          "correction": "把考題中的概括敘述限在題示用途；有特別法或個案佐證時另判，不背成所有監視影像都不能用。",
+          "trueStatement": true,
+          "index": 2
+        },
+        {
+          "text": "利用城市架設之監視錄影設備取締交通違規，尚無違反正當程序原則之疑慮",
+          "explanation": "臺北高等行政法院地方庭114年度交字第682號的情形，是員警先親見違規、示意停車，並有影像佐證；不能據此推論任何調閱影像都沒有程序疑義。",
+          "correction": "先問有沒有現場觀察、以何法調用、是否符合舉發程序。把佐證個案和常態科技執法分開。",
+          "trueStatement": false,
+          "index": 3
+        }
+      ],
+      "answer": 2,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "正確",
+      "verified": false,
+      "origin": "110年內軌四等・警察勤務概要・第13題",
+      "paperYear": 110,
+      "paperTrack": "內軌",
+      "paperNumber": 13,
+      "answerStatus": "官方最終答案已核（無更正紀錄）",
+      "amendment": {
+        "status": "review",
+        "law": "警察職權行使法現行全文；考選部110年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊",
+        "checkedAt": "2026-12-07",
+        "note": "新補114年度交字第682號的事實與界線：員警現場目睹違規並示意停車，未能攔停，密錄器及路口影像為佐證。此案不能證成治安監視設備可常態取締，也不是本題110年命題所據裁判。保留當年C；本題所據裁判及目的外使用依據仍待核。 保留原題、原選項及當年官方給分，查核日期不是修法日。",
+        "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
+        "newRule": "治安監視資料受目的限制；保存期限有例外，取締用途須另外查法源及程序。",
+        "sources": [
+          {
+            "title": "警察職權行使法第10、17、18條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+          },
+          {
+            "title": "道路交通管理處罰條例第7條之2",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7-2&pcode=K0040012"
+          },
+          {
+            "title": "臺北高等行政法院地方庭114年度交字第682號判決・員警親見與影像佐證",
+            "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPTA%2C114%2C%E4%BA%A4%2C682%2C20250620%2C1"
+          },
+          {
+            "title": "考選部110年內軌四等警察勤務概要原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+          },
+          {
+            "title": "考選部標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+          },
+          {
+            "title": "考選部最終答案及更正清冊",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+          }
+        ],
+        "effectiveStatus": "unverified"
+      },
+      "takeaway": "能保存不等於能改作他用；看到影像也不等於符合逕行舉發要件。",
+      "sources": [
+        {
+          "title": "考選部110年內軌四等警察勤務概要原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+        },
+        {
+          "title": "考選部最終答案及更正清冊",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+        },
+        {
+          "title": "警察職權行使法現行全文",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        }
+      ],
+      "currentAnswer": "當年官方C不變。現行判斷依序查蒐集目的、利用是否必要且符合目的或有特別法依據、個案舉發程序、影像證明力。區分當場目擊後調影像佐證與單靠一般治安監視器常態取締。"
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "d1babc77229b1a8e1c3a0fa39d3e81fc568cda689b783569aa861caada93e09f",
+  "sourceEvidence": [
+    {
+      "title": "moj10703513160",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE315633&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype5",
+      "retrievedAt": "2026-12-18T09:05:54.471434+00:00",
+      "sha256": "260df8f5e04017a83add2ac41a89b4ff6c5cdf9000c0995eac2f3d57867ae993",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-p10-moj10703513160.html"
+    },
+    {
+      "title": "moj10302509360",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE283839&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3",
+      "retrievedAt": "2026-12-18T09:05:54.471801+00:00",
+      "sha256": "58aeb08c797c30ef26814a98f166432f63ecd084973a8dd4369daf962e3e50f5",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-p10-moj10302509360.html"
+    },
+    {
+      "title": "privacy-history",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0050021",
+      "retrievedAt": "2026-12-18T09:08:50.111381+00:00",
+      "sha256": "7755bed86d1f05de0c4c8ce54c31985ac2e66a88a85b71ee6d73fa943b8f4749",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-p10-privacy-history.html"
+    },
+    {
+      "title": "privacy-children",
+      "url": "https://law.moj.gov.tw/LawClass/LawSlaveAll.aspx?pcode=I0050021",
+      "retrievedAt": "2026-12-18T09:08:50.111717+00:00",
+      "sha256": "4e44371acbc80b5532d1f12956ac4b0a417d80ccfcfd4610f78f153ddbc02577",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-p10-privacy-children.html"
+    },
+    {
+      "title": "privacy-cached-current",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+      "retrievedAt": "2026-12-07T22:55:19.683873+00:00",
+      "sha256": "1f04e67b75b3124f40f639303b860def3b4d54234fe26b5d0ec714f09c8341a8",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-p10-cached-personal-data.html"
+    },
+    {
+      "title": "privacy-enforcement105",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022",
+      "retrievedAt": "2026-12-18T09:11:54.438367+00:00",
+      "sha256": "51256bce0c35fb0330dd1030bba05546ea2da9578077a7b658eec0b618c47254",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-p10-privacy-enforcement105.html"
+    },
+    {
+      "title": "privacy-enforcement-history",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0050022",
+      "retrievedAt": "2026-12-18T09:12:22.980801+00:00",
+      "sha256": "804bd37dc79e4b0f196f5cae6c765c7def79508d2ebd80d8e8e562a9f6a12f3f",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-p10-privacy-enforcement-history.html"
+    }
+  ],
+  "researchEvidence": [
+    "docs/legal-research-2026-12-18-p10-monitor-index.json",
+    "docs/legal-research-2026-12-18-p10-privacy-versions.json"
+  ],
+  "preflight": {
+    "githubMain": "d2bea4c5cb9d066a1c6fee2911a4d2116ec3f0bf",
+    "siteBranchMain": "0f5b797fdd01e3b6147c6682c7e96486a8a28ae5",
+    "localOnlyCommits": 20,
+    "siteOnlyCommits": 0,
+    "version": 69,
+    "access": "public",
+    "method": "native get_site plus fresh repo credential; hidden-stdin authenticated readonly Git fetch; no Sites push or publication"
+  },
+  "remainingGap": "原題城市治安／交通流量監視影像轉交通舉發之直接涵攝原件，不能由ETC不同事實或自治規則一般意見代替。",
+  "learningDataWrites": 0,
+  "publication": "Git only; formal v69 retains80 curated events.",
+  "appliedEventCanonicalSha256": "25465cf7460bdb774636a816eb0aac44f6b9ee16a885feede5e44903def9cec1",
+  "validation": {
+    "checkedAt": "2026-12-18T09:20:11.776Z",
+    "curated": {
+      "command": "node --experimental-strip-types scripts/check-curated-updates.mjs",
+      "exitCode": 0,
+      "logSha256": "0668915612d870e5f6b0831ac727c5f627857240fbca58bf8c19a757b18bfd9d"
+    },
+    "integrity": {
+      "command": "node --experimental-strip-types /workspace/police-legal-research/audit-p10a.mjs",
+      "exitCode": 0,
+      "evidence": "docs/legal-review-2026-12-18-p10a-audit.json",
+      "rawItems": 1009,
+      "otherItemsUnchanged": 1008,
+      "changedOptions": 2,
+      "historicalEventsUnchanged": 81,
+      "officialScoringPreserved": true
+    },
+    "build": {
+      "command": "pnpm build",
+      "exitCode": 0,
+      "logSha256": "364b4f7d61c1cd960d43294f82525dc84c6536b33ad74ab4613e137ac0d9b1af",
+      "note": "vinext build complete；既有靜態路由分類提示保留，未當作帳號登入／正式寫入驗收。"
+    }
+  },
+  "nextCheckpoint": {
+    "id": "P11",
+    "target": "duty113_11",
+    "singleGap": "112.4.21警署後字1120094542號所頒槍械彈藥查核清點作業程序完整官方原件，尤其C每日服勤一次以上／代理及A／B／D承接；113考試年及115版本。",
+    "action": "先讀既存Muse勤務組該題與保存取得索引；有完整SOP存本直接讀，沒有才核是否已做NPA正常全名查詢。已有可重現紀錄不重送；未試才按正常表單以完整正式名稱查一次，有實際原件沿全文／沿革核，無結果保存停止。",
+    "doNotRepeat": "113訴1074裁判引用不是完整SOP，不重讀當新進度；不要把法警規範、一般警械法律或舊清點頻率代替指定原件。",
+    "returnOnOriginal": "P8內湖AIT圖、P9人口作業規定及P10城市監視直接原件到手即優先回核。"
+  }
+}

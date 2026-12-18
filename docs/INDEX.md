@@ -30,7 +30,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（120 份）
+## 法規查證與證據（123 份）
+
+- [legal-review-2026-12-18-p10a-apply.md](legal-review-2026-12-18-p10a-apply.md)（監視影像1題2選項補強；待核86／4、Git82整理）
+- [legal-review-2026-12-18-p10a-apply.json](legal-review-2026-12-18-p10a-apply.json)（81歷史／新前快照、Git／Sites及7原件SHA）
+- [legal-review-2026-12-18-p10a-audit.json](legal-review-2026-12-18-p10a-audit.json)（全1009原題給分保護、其餘1008項不變）
 
 - [legal-research-2026-12-18-p10-privacy-versions.json](legal-research-2026-12-18-p10-privacy-versions.json)（母法及細則9／施行日版本完成，103差異分列，待採兩選項）
 
