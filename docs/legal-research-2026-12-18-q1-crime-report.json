@@ -1,0 +1,151 @@
+{
+  "checkedAt": "2026-12-18",
+  "task": "Q1三題共用刑案逐級報告原件",
+  "questionIds": [
+    "duty112_14",
+    "duty114_07",
+    "investigation110_32"
+  ],
+  "previousRecordCheck": "查保存JSON中formFields／query／request／searchQuery／searchParams，未有此正式全名NPA正常表單查詢紀錄；沒有重跑Muse一般搜尋或PPG。",
+  "retrieval": {
+    "key": "q1-crime-report-search",
+    "url": "https://ou3.npa.gov.tw/law/Search/Result",
+    "method": "POST",
+    "formFields": [
+      [
+        "__RequestVerificationToken",
+        "[normal public CSRF token omitted]"
+      ],
+      [
+        "cbType",
+        "all"
+      ],
+      [
+        "cbType",
+        "13"
+      ],
+      [
+        "cbType",
+        "02"
+      ],
+      [
+        "cbType",
+        "04"
+      ],
+      [
+        "cbType",
+        "06"
+      ],
+      [
+        "cbType",
+        "11"
+      ],
+      [
+        "cbType",
+        "03"
+      ],
+      [
+        "cbType",
+        "08"
+      ],
+      [
+        "cbType",
+        "19"
+      ],
+      [
+        "cbType",
+        "05"
+      ],
+      [
+        "cbType",
+        "16"
+      ],
+      [
+        "cbType",
+        "14"
+      ],
+      [
+        "cbType",
+        "24"
+      ],
+      [
+        "cbType",
+        "09"
+      ],
+      [
+        "cbType",
+        "28"
+      ],
+      [
+        "cbType",
+        "27"
+      ],
+      [
+        "CategoryID",
+        "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+      ],
+      [
+        "StartDate",
+        ""
+      ],
+      [
+        "EndDate",
+        ""
+      ],
+      [
+        "cbSearchItems",
+        "L"
+      ],
+      [
+        "cbSearchItems",
+        "D"
+      ],
+      [
+        "SearchItems",
+        "L,D"
+      ],
+      [
+        "cbState",
+        "O"
+      ],
+      [
+        "cbState",
+        "X"
+      ],
+      [
+        "State",
+        "O,X"
+      ],
+      [
+        "txtKeywords",
+        "各級警察機關處理刑案逐級報告紀律規定"
+      ],
+      [
+        "Keywords",
+        "各級警察機關處理刑案逐級報告紀律規定"
+      ],
+      [
+        "ReferenceNumber",
+        ""
+      ]
+    ],
+    "retrievedAt": "2026-12-18T00:58:12.826944+00:00",
+    "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+    "exitCode": 0,
+    "error": "",
+    "bytes": 10132,
+    "sha256": "95f2d5528d600e56ed149f48e8977388e1a25c77288ac958680eab4f690cdb14",
+    "rawPath": "/workspace/police-legal-research/v2-20261218/q1-crime-report-search",
+    "textPath": "/workspace/police-legal-research/v2-20261218/q1-crime-report-search.txt"
+  },
+  "resultText": "法規名稱0 條文內容0 行政函令0 地方法規0 無符合之查詢結果，請重新查詢",
+  "resultBoundary": "正常HTTP200查詢無匹配；不代表內部規定不存在或所有官方來源無原件。未取得110／112／115全文、遲報專條或複查小組原件。",
+  "adoption": "未新增可採原文，未改題；既有官方給分及版本限制保留。",
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "stopped": "本全名NPA查詢已做一次，不重送或用縮詞逐次碰查；既存片段不重讀當新進度。",
+  "nextSingleAction": "Q2：先核保存紀錄是否對「警察機關勤務督察實施規定」做過NPA正常全名表單；未試才一次查詢。若有結果讀全文及沿革，可同時補四題與112／115督察申論；若無結果即保存，不以113學報已讀段落代完整第3點。"
+}

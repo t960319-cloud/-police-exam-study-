@@ -32,6 +32,8 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-research-2026-12-18-q1-crime-report.json](legal-research-2026-12-18-q1-crime-report.json)（三題刑案報告全名正常0結果、停止及Q2督察原件）
+
 - [legal-research-2026-12-18-p1-privilege.json](legal-research-2026-12-18-p1-privilege.json)（林俊益協同意見10頁原件及自製自持缺口；續黃虹霞意見）
 
 - [legal-research-2026-12-18-n1-connect.json](legal-research-2026-12-18-n1-connect.json)（CONNECT代理拒絕與來源HTTP分級、停止入口及P1）
