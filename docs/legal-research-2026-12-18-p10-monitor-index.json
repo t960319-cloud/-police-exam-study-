@@ -153,7 +153,7 @@
     "FJUD既受拒入口、682／1635個案及一般警職17條不重跑。"
   ],
   "counts": {
-    "newHttp": 6,
+    "newHttp": 8,
     "postAttempts": 2,
     "effectiveContentQueries": 1,
     "newlyVerifiedQuestions": 0,
@@ -164,15 +164,16 @@
     "learningDataWrites": 0
   },
   "next": {
-    "checkpoint": "P10-4",
+    "checkpoint": "P10-5",
     "target": "duty110_13",
-    "action": "前正常查詢只含行政函釋etype5與法規諮詢etype3，尚未查法律問題座談qtype；按已保存正常表單Recipe新取狀態後，僅查該實際類別、名稱與全文、現行及廢止、詞「監視」一次。讀結果題旨，直接對應城市治安／流量監視轉交通舉發才循實際全文。",
-    "whyNew": "不是重送前兩類或同義詞盲搜：qtype是已觀測官方獨立來源類別；「監視」同時涵蓋原題錄影監視與監視錄影兩種詞序，避免先前整詞限制漏讀該類。",
+    "action": "先前行政函釋／諮詢只查整詞監視錄影，仍可能漏掉原題錄影監視詞序；依同一正常表單Recipe，僅補這兩類以「監視」一次，不含已停座談。只讀未重複結果題旨，直接處理城市治安／流量影像轉交通舉發才循全文，沒有則停止詞形擴展。",
+    "whyNew": "P10-4獨立座談類已停；本步覆蓋前兩類尚未查的相反詞序，有限一次補全而非持續換詞盲查。",
     "formUrl": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
-    "actualCheckbox": {
-      "qtype": "qtype"
+    "actualCheckboxes": {
+      "etype5": "etype5",
+      "etype3": "etype3"
     },
-    "onNoMatch": "保存範圍與實際結果後停止，不回跑FJUD或以一般原則替代直接涵攝。"
+    "stoppedAfterThis": "不再輪換監視器／錄影等詞重跑MOJ；保留直接原件缺口。"
   },
   "publication": "只Git研究；正式仍v69（80整理），來源81整理未重發。",
   "fullTextStep": {
@@ -198,7 +199,7 @@
     "versionBoundary": "102.12.4函，來源頁未標廢但不是115監視交通直接說明；未聲稱110題命題所據。",
     "stopped": "本函全文已讀，不再重取或追其議會查勤前函當交通原件。"
   },
-  "updatedAt": "2026-12-18T09:01:08.475857+00:00",
+  "updatedAt": "2026-12-18T09:02:43.303770+00:00",
   "consultationStep": {
     "checkpoint": "P10-3",
     "retrieval": {
@@ -252,5 +253,96 @@
       }
     ],
     "decision": "本組7行政函釋＋3諮詢未定位直接對應原文，停止同組全文擴讀／重送。未以任何一般個資原則解除本題。"
+  },
+  "workshopStep": {
+    "checkpoint": "P10-4",
+    "retrievals": [
+      {
+        "key": "moj-workshop-form",
+        "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+        "method": "GET",
+        "query": null,
+        "retrievedAt": "2026-12-18T09:01:26.128665+00:00",
+        "status": 200,
+        "finalUrl": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 76489,
+        "sha256": "e4cf3e83a3304a934480af3d1290c0ee2a27d08d23123e7ac303327f08bc8009",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-workshop-form.html",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-workshop-form.html"
+      },
+      {
+        "key": "moj-workshop-result",
+        "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+        "method": "POST",
+        "query": {
+          "qtype": "qtype",
+          "ctl00$cp_content$txtKW": "監視",
+          "lawname": "1",
+          "lawcontant": "2",
+          "ctl00$cp_content$txtStartDate": "",
+          "ctl00$cp_content$txtEndDate": "",
+          "ctl00$cp_content$tbLNumber": "",
+          "lawnow": "on",
+          "lawfei": "on",
+          "ctl00$cp_content$btn_search": "送出查詢",
+          "ctl00$cp_content$Hivalue": "",
+          "ctl00$cp_content$nowTime": "",
+          "ctl00$cp_content$HiWidth": "1280",
+          "ctl00$cp_content$checkboxValue": ""
+        },
+        "retrievedAt": "2026-12-18T09:01:28.150342+00:00",
+        "status": 200,
+        "finalUrl": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=qtype&search=3&valid=3&star=&end=&number=&type=&kw=%e7%9b%a3%e8%a6%96",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 24230,
+        "sha256": "8c817072c94192d5aa793c2950f405dceb45177f05d350f615aa1880d5f94d87",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-workshop-result.html",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-workshop-result.html"
+      }
+    ],
+    "observedLinks": [
+      {
+        "text": "法律問題座談5",
+        "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=qtype&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=qtype"
+      },
+      {
+        "text": "依日期新到舊排序",
+        "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=qtype&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=&sort=1"
+      },
+      {
+        "text": "依日期舊到新排序",
+        "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=qtype&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=&sort=2"
+      },
+      {
+        "text": "法檢字第 10704509380 號",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=B,20180416,001&type=q&kw=%e7%9b%a3%e8%a6%96"
+      },
+      {
+        "text": "法檢字第 0940803419 號",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=B,20050824,001&type=q&kw=%e7%9b%a3%e8%a6%96"
+      },
+      {
+        "text": "法務部（86）法檢（二）字第 044422 號",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=B,19970000,067&type=q&kw=%e7%9b%a3%e8%a6%96"
+      },
+      {
+        "text": "法務部（73）法檢（二）字第 513 號",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=B,19840300,001&type=q&kw=%e7%9b%a3%e8%a6%96"
+      },
+      {
+        "text": "法務部司法實務研究會第 53 期",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=B,19110000,055&type=q&kw=%e7%9b%a3%e8%a6%96"
+      }
+    ],
+    "readScope": "完整正常結果頁五件法律問題座談之標題／日期／要旨，非五件全文核讀。",
+    "subjects": [
+      "性侵保護管束科技設備破壞與現行犯",
+      "刑法監護處分／羈押折抵",
+      "精神疾病無罪監護折抵",
+      "互助會款掉落占取罪名",
+      "選舉投票權起算"
+    ],
+    "decision": "均非城市治安／流量監視轉交通舉發，停止座談類，不取無關全文、不以字詞命中當新證。"
   }
 }
