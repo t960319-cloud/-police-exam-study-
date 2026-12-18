@@ -285,6 +285,8 @@
 
 ## 發布與正式站證據（32 份）
 
+- [production-legal-checkpoint-release-2026-12-18.json](production-legal-checkpoint-release-2026-12-18.json)（v69正式成功、同源0f5b797、80整理／83事件及86／4回讀）
+
 - [正式站 v67 帳號驗收紀錄](production-account-acceptance-2026-12-16.md)
 
 - [authenticated-sync-validation-2026-11-13.md](authenticated-sync-validation-2026-11-13.md)

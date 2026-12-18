@@ -1272,3 +1272,12 @@
 - 使用既存2026-12-11原文，原UTC／SHA保持，0新HTTP；正式學習資料不寫。Sites唯讀預檢短期憑證到期，依原生工具換發後成功fetch，仍5b31eec；五檔首頁改動Git均已具，沒有推Sites或部署。
 - 驗證全部過：check-curated-updates（80事件、1009項歷史）、[採納前後保護](docs/legal-review-2026-12-18-p3a-audit.json)（原始hash及全部給分不變、其餘1008項同、僅C一項補充）、原HTML SHA／第30條逐字、pnpm build、JSON／本地連結與diff。16組給分在本輪P1-A已過，評分程式及原題給分未再變，未重跑當新檢查。
 - 下一步P4按已存全文實際沿革URL，先查存本／已試紀錄，再核112考試前第29／30條版本；沒有存本才直接取回一次，不把版本對照當解除家暴專項待核。
+
+### 2026-12-18：先發布已驗收法規成果・v69正式成功（TODO-20261117-LEGAL）
+
+- 使用者本次明確「那就發佈吧」「先發佈」，依當次指示完成既有正式站發布；未改後續單一窗口規則。開工main=7dd33a8、工作區乾淨，共用環境觀測current且unrestricted／enforced；平台實讀原v68／5b31eec部署已成功，訂正舊狀態仍記v67。
+- 正常合併保留Sites首頁祖先為0f5b797，完整tracked tree與7dd33a8相同，無程式／資料更動。GitHub及Sites兩邊讀回同SHA，沿用已過80筆／1009項資料保護與成功建置，未因祖先整合重跑不變測項。188檔發布包核全部80筆編入，原DB綁定／公開權限保持。
+- 原生save產生v69，deploy_site_version回succeeded：`appgdep_6b24d3adbe948191b994e23bcfc2dffc`；正式網址沿用https://police-exam-study.middlelapwing4.chatgpt.site。[完整同源、原生結果、打包及回讀證據](docs/production-legal-checkpoint-release-2026-12-18.json)。本機無site-workflow.mjs，使用既有Git＋dist打包及原生保存／部署，不將Git推送當發布。
+- 正式GET兩頁50＋33＝83事件，80筆整理與Git全同，原75歷史不變；全910選擇／66申論／33卡重播完全相符，原始hash及官方全部給分保持。8筆已驗收整理正式上線；G1、G2先前已核成果使正式待核87／5→86／4，不重計為本次新研究。
+- 首頁與session匿名HTTP／CONNECT均200；未寫學習資料、改正式DB或清紀錄，未重做正式帳號登入／寫入驗收。研究下一步仍P4，斷點已更新，不重查或重發。發布記錄的純文件提交不再另建網站版本。
+- 驗證：原生版本69／來源0f5b797及succeeded URL、公開權限保持、83事件與1009項重播、既有75歷史、HTTP健康、JSON／本地連結及diff均通過。
