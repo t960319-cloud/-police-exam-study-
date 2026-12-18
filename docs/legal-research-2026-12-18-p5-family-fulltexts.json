@@ -70,7 +70,7 @@
     "essayReview": 4,
     "curatedEvents": 80
   },
-  "nextSingleAction": "P5-4：直接循historyStep.nextOldOriginal官方110.5.27歷史全文連結取原件，先核第19條是否與C定期風險對象直接對應。未讀前不預設；只有舊19對應題目才接已觀察113對照表核刪因，不先擴讀全部舊版本。P4母法版本結論待同批採納。",
+  "nextSingleAction": "P6：只核行政機關辦法D0080021的實際沿革連結（sources內已存），此前pcode存本檢查已為無。讀第14條何時刪除：若112考試前已刪，止此支線；若112仍在，才循實際該期歷史全文核14。未讀前不預設與C有關，不展開全部舊版。P4母法29／30當年版本正面成果仍待採納。",
   "historyStep": {
     "retrieval": {
       "key": "family-enforcement-history",
@@ -98,5 +98,25 @@
       "text": "條文對照表",
       "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000371342&lan=C&type=1&date=20240703"
     }
+  },
+  "preExamStep": {
+    "retrieval": {
+      "key": "family-enforcement110",
+      "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0050072&lnndate=20210527&lser=001",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T08:22:56.552982+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0050072&lnndate=20210527&lser=001 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 48076,
+      "sha256": "39c539d36753c94ccc02abdbde68d1bdfc9884c0de87033fdb0223e21c6ea7c9",
+      "rawPath": "/workspace/police-legal-research/p5-20261218/family-enforcement110",
+      "textPath": "/workspace/police-legal-research/p5-20261218/family-enforcement110.txt"
+    },
+    "repositoryOriginal": "docs/legal-sources/2026-12-18-family-enforcement110.html",
+    "readLocation": "110.5.27歷史全文第18–20條，重點第19；全文目標風險字詞定位。",
+    "verbatimArticle19": "家庭暴力罪及違反保護令罪之告訴人，依刑事訴訟法第二百三十六條之一第一項或第二百七十一條之一第一項規定委任代理人到場者，應提出委任書狀。",
+    "result": "原19是告訴人委任代理人應提委任書狀，與C定期查訪無關。此支線停止，不取113對照表或擴讀其他細則舊版，不能把舊19冒稱查訪依據。"
   }
 }
