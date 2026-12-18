@@ -13,7 +13,7 @@
 
 ## 目前可執行步驟（優先於下方歷史下一步）
 
-**最新第一個可執行N1連線分級診斷**：S2政府出國報告入口工具403／000、無正文；內容搜尋尚未執行，[紀錄](legal-research-2026-12-18-s2-country.json)。按Cloud Runtime Networking只做原URL一次HEAD，分辨http_connect與http_code，查看非敏感拒絕原因標頭；明示robots／WAF／政策限制立即停止，不換代理／header／路徑。只有確證是執行權限且工具允許才走核准流程，不當取得原件。
+**N1已完成，下一步P1**：一次HEAD確認`http_connect=403`、`http_code=000`、exit56，屬代理CONNECT拒絕，未連到來源HTTP；沒有細分拒因，不能稱網站WAF或原件不存在。[診斷](legal-research-2026-12-18-n1-connect.json)。代理已可達且設定unrestricted／enforced，沒有沙箱連不到代理的證據，不提權／改代理取同一來源。停止入口；P1直接讀既存86題快照及Muse法規組，確認`law114-inner-20`的官方立法理由／解釋文是否有尚未嘗試且可直讀的新路徑；不重讀已核判決37–44段。題庫未改，仍86／4、78筆整理。
 
 下方S2／S1指令為本批已做歷史，優先按上段接續。
 

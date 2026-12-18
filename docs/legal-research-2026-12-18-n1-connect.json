@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-18",
+  "baselineGit": "924f186a08be75eb19a037727e8119eb5e5115d4",
+  "task": "N1來源連線分級診斷",
+  "request": {
+    "url": "https://report.nat.gov.tw/ReportFront/",
+    "method": "HEAD",
+    "retrievedAt": "2026-12-18T00:52:44.482864+00:00",
+    "httpCode": "000",
+    "httpConnect": "403",
+    "exitCode": 56,
+    "error": "curl: (56) CONNECT tunnel failed, response 403",
+    "safeHeaders": {
+      "status": "HTTP/1.1 403 Forbidden",
+      "content-type": "text/plain",
+      "server": "envoy",
+      "date": "Fri, 18 Dec 2026 00:52:44 GMT"
+    },
+    "headerSha256": "d3e382bc7e20601c68e8ed7680938ffa299013afc9e2694cab41cd2f48aaaa0d"
+  },
+  "classification": "代理CONNECT階段拒絕；未到來源HTTP，未取得正文，也未執行內容查詢。標頭沒有細分拒絕原因，不能推為網站WAF或原件不存在。",
+  "environmentObservation": {
+    "observationsCurrent": true,
+    "networkMode": "unrestricted",
+    "networkState": "enforced"
+  },
+  "stopBoundary": "代理已可達，沒有證據是沙箱無權連到代理；不走沙箱提權或更換代理、URL、header取得同一被拒來源。停止此入口，保留待核。",
+  "questionMutations": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "nextSingleAction": "P1：直接讀目前保存的86題待核快照與Muse對應法規組，核law114-inner-20既讀判決／現行刑訴證據範圍；只有尚未嘗試的官方立法理由或解釋文直接原件可供補充時，才接該路徑，不重讀判決37至44段或已停入口。"
+}

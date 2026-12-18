@@ -1285,3 +1285,9 @@
 - [S2紀錄](docs/legal-research-2026-12-18-s2-country.json)已保存，未改題，仍86／4、78筆整理。N1僅按環境Networking指引對原URL一次HEAD分CONNECT與來源回覆；明示robots／WAF／政策即停，不換代理／路徑。未部署或寫學習資料。
 
 - S2保存驗證通過：入口受拒／內容搜尋未執行分級、JSON／連結、應用及題庫無變更、diff；純研究不重建。
+
+### 2026-12-18：N1確認代理CONNECT拒絕，續P1（TODO-20261117-LEGAL）
+
+- 原政府出國報告入口只做一次正常HEAD，CONNECT403／來源HTTP000、exit56；標頭未細分拒絕原因。不是官方網站搜尋0，也不能稱網站WAF；沒有取得原件。
+- 環境觀測current、unrestricted／enforced；代理已可達，沒有沙箱無法連代理的證據，不走提權或改代理／header／URL重試被拒來源。停止該入口。
+- [診斷證據](docs/legal-research-2026-12-18-n1-connect.json)已保存；題庫未改，仍86／4、78筆整理。下一步P1只讀既存題目與Muse證據，核law114-inner-20尚未嘗試的官方立法理由／解釋原件，不重做舊判決段落。未部署／寫學習資料。

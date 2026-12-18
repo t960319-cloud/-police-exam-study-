@@ -32,6 +32,8 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-research-2026-12-18-n1-connect.json](legal-research-2026-12-18-n1-connect.json)（CONNECT代理拒絕與來源HTTP分級、停止入口及P1）
+
 - [legal-research-2026-12-18-s2-country.json](legal-research-2026-12-18-s2-country.json)（入口受拒非查0、國別分類界線及N1單次診斷）
 
 - [legal-research-2026-12-18-s1-publisher.json](legal-research-2026-12-18-s1-publisher.json)（原書出版者公開頁受拒、停止及下一步S2國別原文）
