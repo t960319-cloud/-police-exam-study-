@@ -1,0 +1,519 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- 響應式網頁設定：若後端設定不開啟響應式網頁效果，則不顯示以下這一行 -->
+    <meta name="viewport" content="width=590" /><title>
+	法務部-綜合查詢
+</title>
+    <!--[if lt IE 9]>
+    <script src="/js/html5shiv.min.js"></script>
+    <![endif]-->
+    <link href="favicon.png" rel="icon" type="image/png" /><link href="css/bootstrap.min.css" rel="stylesheet" /><link href="css/font-awesome.min.css" rel="stylesheet" type="text/css" media="screen" /><link href="css/bootstrap-icons.min.css" rel="stylesheet" type="text/css" /><link href="css/layout.css" rel="stylesheet" type="text/css" media="screen" /><link href="css/table.css" rel="stylesheet" type="text/css" media="screen" /><link href="css/style_moj.css" rel="stylesheet" type="text/css" media="all" /><link href="css/printweb.css" rel="stylesheet" type="text/css" media="print" /><link href="css/tinybox.css" rel="stylesheet" type="text/css" media="all" />
+    <script src="/js/jquery-3.7.1.min.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        //避免XFS攻擊
+        try {
+            if (top.location.host != window.location.host)
+                top.location = window.location;
+        }
+        catch (err) {
+            top.location = window.location;
+        }
+    </script>
+
+    <noscript><span style="color:#fff;">您的瀏覽器不支援JavaScript功能，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript狀態</span></noscript>
+    
+    <link href="css/proton/style.css" rel="stylesheet">
+    <link href="css/jquery-ui-autocomplete.css" rel="stylesheet">
+    <link href="css/jquery.treeview.css" rel="stylesheet">
+    <script>
+
+        function check_type(t) { t.checked = true; }
+        function uncheck_type(t) { t.checked = false; }
+        function select_all_type() {
+            var f = document.getElementById("form1");
+            if (f.alltype.checked) {
+                check_type(f.law);
+                check_type(f.ftype);
+                check_type(f.jtype);
+                
+                check_type(f.etype5);
+                
+                check_type(f.ctype);
+                check_type(f.etype3);
+                check_type(f.qtype);
+                check_type(f.etype4);
+            } else {
+                uncheck_type(f.law);
+                uncheck_type(f.ftype);
+                uncheck_type(f.jtype);
+
+                
+                uncheck_type(f.etype5);
+                
+                uncheck_type(f.ctype);
+                uncheck_type(f.etype3);
+                uncheck_type(f.qtype);
+                uncheck_type(f.etype4);
+            }            
+        }
+
+        function select_type() {
+            var f = document.getElementById("form1");
+            if ((f.law.checked) && (f.ftype.checked) && (f.jtype.checked)   && (f.etype5.checked)  && (f.ctype.checked) && (f.etype3.checked) && (f.qtype.checked) && (f.etype4.checked)) {
+                check_type(f.alltype);
+            } else {
+                uncheck_type(f.alltype);
+            }            
+        }
+
+    </script>
+</head>
+<body id="body">
+    <form method="post" action="./LawQuery.aspx" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D8E6E90A" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="E0Wj1upsBr4+qyl+6V+9o5mZVwWausXV79UGiyDVR+sKEf7uovIfaRMNkLuYIr+zzpF6xZy7+seK17YjfcmKq7nvZ1g5aCs8jHjoJh9uml7H5k/5Hfwu/TEgP+pupnr6YygUinKpuw1p87mxe6s7yMMp5/Hkb1BCBhsDrglJSdgluj1QggZXQthDzAiAiSCPK83u9ogWMrHBIzu5u6vBJlo43wH/wPONRw3Y6a1uqWBqCsJqX1m0I+u6ZQWtB1ieq5hkNGsgdnIHFE5MIE72aw8M7f5ZfkxIJdQXN/rKBTGk+rZpFlXJS7Qm40pLh70lppZ6pw==" />
+        <a href="#content" id="AM" class="sr-only sr-only-focusable A1">跳到主要內容區塊</a>
+        <header>
+			<div class="navbar navbar-expand-md navbar-dark navbar-default">
+				<div class="nav-system">主管法規查詢系統</div>
+				<div class="header-con">
+					<!-- 上方選單 -->
+					<div class="collapse navbar-collapse header-nav">
+						<ul class="nav navbar-nav">
+							<li><a href="#U" id="AU" name="U" title="功能區塊" accesskey="U">:::</a></li>
+							<li><a href="/SiteMap.aspx">網站導覽</a></li>
+							<li><a href="/index.aspx">回首頁</a></li>
+							<li><a href="/ENG/index.aspx">English</a></li>
+						</ul>
+					</div>
+					<div class="navbar-header">
+						<!-- logo 圖片-->
+						<h1 class="logo">
+							<a href="/index.aspx" title="法務部主管法規查詢系統：回首頁">
+								<img src="/images/logo.png" width="320" height="90" alt="法務部logo：回主管法規查詢系統首頁"></a>
+						</h1>
+						<!-- 系統名稱Banner -->
+						<div class="sys-name">
+							<img src="/images/logo_system.png" width="320" height="90" alt="主管法規查詢系統 Laws and Regulations Retrieving System">
+						</div>
+						<button type="button" class="navbar-toggler myNavbar" data-bs-toggle="collapse" data-bs-target="#myNavbar" aria-controls="myNavbar" aria-expanded="false" aria-label="功能選單">
+							<span class="navbar-toggler-icon"></span>
+						</button>
+					</div>
+                </div>
+				<!-- myNavbar 主選單 -->
+				<nav class="collapse navbar-collapse menu" id="myNavbar" role="navigation">
+					<div class="menu-con">
+						<ul>
+							<li class="active"><a href="/index.aspx">最新訊息</a></li>
+							<li><a href="/LawCategoryMain.aspx?type=M" id="hlLawCategory">法規體系</a></li>
+							
+							<li><a href="/LawQuery.aspx">綜合查詢</a></li>
+							<li><a href="/DraftForum.aspx">草案預告</a></li>
+							
+							<li><a href="/WebList.aspx">相關網站</a></li>
+							
+							<!-- 小螢幕才會顯示 -->
+							<li class="topmenu visible-xs"><a href="/SiteMap.aspx">網站導覽</a></li>
+							<li class="topmenu visible-xs"><a href="/index.aspx">回首頁</a></li>
+							<li class="topmenu visible-xs"><a href="/ENG/index.aspx">English</a></li>
+						</ul>
+						<div class="clearfix"></div>
+					</div>
+				</nav>
+            </div>
+        </header>
+
+        
+        <!-- 主要內容 -->
+        <div class="container-fluid con-bg">
+            <div class="content-con" id="content" role="main">
+                <a href="#C" id="AC" name="C" title="內容區塊" accesskey="C">:::</a>
+        
+                
+
+    <ol class="breadcrumb">
+        現在位置：
+        <li>綜合查詢</li>
+    </ol>
+    <div class="text-con">
+        <div class="text-title">
+            <h2><i class="bi bi-geo-alt-fill"></i>
+                綜合查詢</h2>
+        </div>
+        <div class="row">
+            <div class="col-md-3 left">
+                <div class="well leftCategory">
+                    <a href="#" role="button" class="btn btn-xs" id="btnCateAll" aria-pressed="false" aria-label="全選">全選</a>
+                    <div id="tree">
+                        <ul><li> <input name=cbCategoryIDA0100 type="checkbox" id=cbCategoryIDA0100 value=A0100 class="parent-item"><a href="javascript:void(0);" role="button" aria-pressed="false" aria-label="收合 法務部部內各單位"><label for=cbCategoryIDA0100>法務部部內各單位</label></a><ul><li> <input name=cbCategoryIDA0102 type="checkbox" id=cbCategoryIDA0102 value=A0102 class="parent-item"><label for=cbCategoryIDA0102>綜合規劃司</label></li><li> <input name=cbCategoryIDA0101 type="checkbox" id=cbCategoryIDA0101 value=A0101 class="parent-item"><label for=cbCategoryIDA0101>法制司</label></li><li> <input name=cbCategoryIDA0103 type="checkbox" id=cbCategoryIDA0103 value=A0103 class="parent-item"><label for=cbCategoryIDA0103>法律事務司</label></li><li> <input name=cbCategoryIDA0104 type="checkbox" id=cbCategoryIDA0104 value=A0104 class="parent-item"><label for=cbCategoryIDA0104>檢察司</label></li><li> <input name=cbCategoryIDA0106 type="checkbox" id=cbCategoryIDA0106 value=A0106 class="parent-item"><label for=cbCategoryIDA0106>保護司</label></li><li> <input name=cbCategoryIDA0114 type="checkbox" id=cbCategoryIDA0114 value=A0114 class="parent-item"><label for=cbCategoryIDA0114>國際及兩岸法律司</label></li><li> <input name=cbCategoryIDA0109 type="checkbox" id=cbCategoryIDA0109 value=A0109 class="parent-item"><label for=cbCategoryIDA0109>秘書處</label></li><li> <input name=cbCategoryIDA0110 type="checkbox" id=cbCategoryIDA0110 value=A0110 class="parent-item"><label for=cbCategoryIDA0110>人事處</label></li><li> <input name=cbCategoryIDA0111 type="checkbox" id=cbCategoryIDA0111 value=A0111 class="parent-item"><label for=cbCategoryIDA0111>會計處</label></li><li> <input name=cbCategoryIDA0112 type="checkbox" id=cbCategoryIDA0112 value=A0112 class="parent-item"><label for=cbCategoryIDA0112>統計處</label></li><li> <input name=cbCategoryIDA0113 type="checkbox" id=cbCategoryIDA0113 value=A0113 class="parent-item"><label for=cbCategoryIDA0113>資訊處</label></li></ul></li><li> <input name=cbCategoryIDA0600 type="checkbox" id=cbCategoryIDA0600 value=A0600 class="parent-item"><a href="javascript:void(0);" role="button" aria-pressed="false" aria-label="收合 檢察機關"><label for=cbCategoryIDA0600>檢察機關</label></a><ul><li> <input name=cbCategoryIDA0601 type="checkbox" id=cbCategoryIDA0601 value=A0601 class="parent-item"><label for=cbCategoryIDA0601>最高檢察署</label></li><li> <input name=cbCategoryIDA0602 type="checkbox" id=cbCategoryIDA0602 value=A0602 class="parent-item"><label for=cbCategoryIDA0602>臺灣高等檢察署</label></li><li> <input name=cbCategoryIDA0604 type="checkbox" id=cbCategoryIDA0604 value=A0604 class="parent-item"><label for=cbCategoryIDA0604>臺灣高等檢察署臺中檢察分署</label></li><li> <input name=cbCategoryIDA0605 type="checkbox" id=cbCategoryIDA0605 value=A0605 class="parent-item"><label for=cbCategoryIDA0605>臺灣高等檢察署臺南檢察分署</label></li><li> <input name=cbCategoryIDA0606 type="checkbox" id=cbCategoryIDA0606 value=A0606 class="parent-item"><label for=cbCategoryIDA0606>臺灣高等檢察署高雄檢察分署</label></li><li> <input name=cbCategoryIDA0607 type="checkbox" id=cbCategoryIDA0607 value=A0607 class="parent-item"><label for=cbCategoryIDA0607>臺灣高等檢察署花蓮檢察分署</label></li><li> <input name=cbCategoryIDA0603 type="checkbox" id=cbCategoryIDA0603 value=A0603 class="parent-item"><label for=cbCategoryIDA0603>臺灣高等檢察署智慧財產檢察分署</label></li><li> <input name=cbCategoryIDA0608 type="checkbox" id=cbCategoryIDA0608 value=A0608 class="parent-item"><label for=cbCategoryIDA0608>臺灣臺北地方檢察署</label></li><li> <input name=cbCategoryIDA0609 type="checkbox" id=cbCategoryIDA0609 value=A0609 class="parent-item"><label for=cbCategoryIDA0609>臺灣士林地方檢察署</label></li><li> <input name=cbCategoryIDA0610 type="checkbox" id=cbCategoryIDA0610 value=A0610 class="parent-item"><label for=cbCategoryIDA0610>臺灣新北地方檢察署</label></li><li> <input name=cbCategoryIDA0611 type="checkbox" id=cbCategoryIDA0611 value=A0611 class="parent-item"><label for=cbCategoryIDA0611>臺灣桃園地方檢察署</label></li><li> <input name=cbCategoryIDA0612 type="checkbox" id=cbCategoryIDA0612 value=A0612 class="parent-item"><label for=cbCategoryIDA0612>臺灣新竹地方檢察署</label></li><li> <input name=cbCategoryIDA0613 type="checkbox" id=cbCategoryIDA0613 value=A0613 class="parent-item"><label for=cbCategoryIDA0613>臺灣苗栗地方檢察署</label></li><li> <input name=cbCategoryIDA0614 type="checkbox" id=cbCategoryIDA0614 value=A0614 class="parent-item"><label for=cbCategoryIDA0614>臺灣臺中地方檢察署</label></li><li> <input name=cbCategoryIDA0615 type="checkbox" id=cbCategoryIDA0615 value=A0615 class="parent-item"><label for=cbCategoryIDA0615>臺灣彰化地方檢察署</label></li><li> <input name=cbCategoryIDA0616 type="checkbox" id=cbCategoryIDA0616 value=A0616 class="parent-item"><label for=cbCategoryIDA0616>臺灣南投地方檢察署</label></li><li> <input name=cbCategoryIDA0617 type="checkbox" id=cbCategoryIDA0617 value=A0617 class="parent-item"><label for=cbCategoryIDA0617>臺灣雲林地方檢察署</label></li><li> <input name=cbCategoryIDA0618 type="checkbox" id=cbCategoryIDA0618 value=A0618 class="parent-item"><label for=cbCategoryIDA0618>臺灣嘉義地方檢察署</label></li><li> <input name=cbCategoryIDA0619 type="checkbox" id=cbCategoryIDA0619 value=A0619 class="parent-item"><label for=cbCategoryIDA0619>臺灣臺南地方檢察署</label></li><li> <input name=cbCategoryIDA0620 type="checkbox" id=cbCategoryIDA0620 value=A0620 class="parent-item"><label for=cbCategoryIDA0620>臺灣高雄地方檢察署</label></li><li> <input name=cbCategoryIDA0630 type="checkbox" id=cbCategoryIDA0630 value=A0630 class="parent-item"><label for=cbCategoryIDA0630>臺灣橋頭地方檢察署</label></li><li> <input name=cbCategoryIDA0621 type="checkbox" id=cbCategoryIDA0621 value=A0621 class="parent-item"><label for=cbCategoryIDA0621>臺灣屏東地方檢察署</label></li><li> <input name=cbCategoryIDA0622 type="checkbox" id=cbCategoryIDA0622 value=A0622 class="parent-item"><label for=cbCategoryIDA0622>臺灣臺東地方檢察署</label></li><li> <input name=cbCategoryIDA0623 type="checkbox" id=cbCategoryIDA0623 value=A0623 class="parent-item"><label for=cbCategoryIDA0623>臺灣花蓮地方檢察署</label></li><li> <input name=cbCategoryIDA0624 type="checkbox" id=cbCategoryIDA0624 value=A0624 class="parent-item"><label for=cbCategoryIDA0624>臺灣宜蘭地方檢察署</label></li><li> <input name=cbCategoryIDA0625 type="checkbox" id=cbCategoryIDA0625 value=A0625 class="parent-item"><label for=cbCategoryIDA0625>臺灣基隆地方檢察署</label></li><li> <input name=cbCategoryIDA0626 type="checkbox" id=cbCategoryIDA0626 value=A0626 class="parent-item"><label for=cbCategoryIDA0626>臺灣澎湖地方檢察署</label></li><li> <input name=cbCategoryIDA0627 type="checkbox" id=cbCategoryIDA0627 value=A0627 class="parent-item"><label for=cbCategoryIDA0627>福建高等檢察署金門檢察分署</label></li><li> <input name=cbCategoryIDA0628 type="checkbox" id=cbCategoryIDA0628 value=A0628 class="parent-item"><label for=cbCategoryIDA0628>福建金門地方檢察署</label></li><li> <input name=cbCategoryIDA0629 type="checkbox" id=cbCategoryIDA0629 value=A0629 class="parent-item"><label for=cbCategoryIDA0629>福建連江地方檢察署</label></li></ul></li><li> <input name=cbCategoryIDA0200 type="checkbox" id=cbCategoryIDA0200 value=A0200 class="parent-item" ><label for=cbCategoryIDA0200>法務部調查局</label></li><li> <input name=cbCategoryIDA0700 type="checkbox" id=cbCategoryIDA0700 value=A0700 class="parent-item"><a href="javascript:void(0);" role="button" aria-pressed="false" aria-label="收合 行政執行機關"><label for=cbCategoryIDA0700>行政執行機關</label></a><ul><li> <input name=cbCategoryIDA0701 type="checkbox" id=cbCategoryIDA0701 value=A0701 class="parent-item"><label for=cbCategoryIDA0701>法務部行政執行署</label></li><li> <input name=cbCategoryIDA0702 type="checkbox" id=cbCategoryIDA0702 value=A0702 class="parent-item"><label for=cbCategoryIDA0702>法務部行政執行署臺北分署</label></li><li> <input name=cbCategoryIDA0703 type="checkbox" id=cbCategoryIDA0703 value=A0703 class="parent-item"><label for=cbCategoryIDA0703>法務部行政執行署士林分署</label></li><li> <input name=cbCategoryIDA0704 type="checkbox" id=cbCategoryIDA0704 value=A0704 class="parent-item"><label for=cbCategoryIDA0704>法務部行政執行署新北分署</label></li><li> <input name=cbCategoryIDA0705 type="checkbox" id=cbCategoryIDA0705 value=A0705 class="parent-item"><label for=cbCategoryIDA0705>法務部行政執行署桃園分署</label></li><li> <input name=cbCategoryIDA0706 type="checkbox" id=cbCategoryIDA0706 value=A0706 class="parent-item"><label for=cbCategoryIDA0706>法務部行政執行署新竹分署</label></li><li> <input name=cbCategoryIDA0707 type="checkbox" id=cbCategoryIDA0707 value=A0707 class="parent-item"><label for=cbCategoryIDA0707>法務部行政執行署臺中分署</label></li><li> <input name=cbCategoryIDA0708 type="checkbox" id=cbCategoryIDA0708 value=A0708 class="parent-item"><label for=cbCategoryIDA0708>法務部行政執行署彰化分署</label></li><li> <input name=cbCategoryIDA0709 type="checkbox" id=cbCategoryIDA0709 value=A0709 class="parent-item"><label for=cbCategoryIDA0709>法務部行政執行署嘉義分署</label></li><li> <input name=cbCategoryIDA0710 type="checkbox" id=cbCategoryIDA0710 value=A0710 class="parent-item"><label for=cbCategoryIDA0710>法務部行政執行署臺南分署</label></li><li> <input name=cbCategoryIDA0711 type="checkbox" id=cbCategoryIDA0711 value=A0711 class="parent-item"><label for=cbCategoryIDA0711>法務部行政執行署高雄分署</label></li><li> <input name=cbCategoryIDA0712 type="checkbox" id=cbCategoryIDA0712 value=A0712 class="parent-item"><label for=cbCategoryIDA0712>法務部行政執行署屏東分署</label></li><li> <input name=cbCategoryIDA0713 type="checkbox" id=cbCategoryIDA0713 value=A0713 class="parent-item"><label for=cbCategoryIDA0713>法務部行政執行署花蓮分署</label></li><li> <input name=cbCategoryIDA0714 type="checkbox" id=cbCategoryIDA0714 value=A0714 class="parent-item"><label for=cbCategoryIDA0714>法務部行政執行署宜蘭分署</label></li></ul></li><li> <input name=cbCategoryIDA0900 type="checkbox" id=cbCategoryIDA0900 value=A0900 class="parent-item" ><label for=cbCategoryIDA0900>法務部廉政署</label></li><li> <input name=cbCategoryIDA0800 type="checkbox" id=cbCategoryIDA0800 value=A0800 class="parent-item"><a href="javascript:void(0);" role="button" aria-pressed="false" aria-label="收合 矯正機關"><label for=cbCategoryIDA0800>矯正機關</label></a><ul><li> <input name=cbCategoryIDA0850 type="checkbox" id=cbCategoryIDA0850 value=A0850 class="parent-item"><label for=cbCategoryIDA0850>法務部矯正署</label></li><li> <input name=cbCategoryIDA0801 type="checkbox" id=cbCategoryIDA0801 value=A0801 class="parent-item"><label for=cbCategoryIDA0801>法務部矯正署臺北監獄</label></li><li> <input name=cbCategoryIDA0802 type="checkbox" id=cbCategoryIDA0802 value=A0802 class="parent-item"><label for=cbCategoryIDA0802>法務部矯正署桃園監獄（桃園看守所、桃園少觀所合署辦公） </label></li><li> <input name=cbCategoryIDA0803 type="checkbox" id=cbCategoryIDA0803 value=A0803 class="parent-item"><label for=cbCategoryIDA0803>法務部矯正署桃園女子監獄（桃園女子戒治所合署辦公） </label></li><li> <input name=cbCategoryIDA0852 type="checkbox" id=cbCategoryIDA0852 value=A0852 class="parent-item"><label for=cbCategoryIDA0852>法務部矯正署八德外役監獄</label></li><li> <input name=cbCategoryIDA0804 type="checkbox" id=cbCategoryIDA0804 value=A0804 class="parent-item"><label for=cbCategoryIDA0804>法務部矯正署新竹監獄</label></li><li> <input name=cbCategoryIDA0805 type="checkbox" id=cbCategoryIDA0805 value=A0805 class="parent-item"><label for=cbCategoryIDA0805>法務部矯正署臺中監獄</label></li><li> <input name=cbCategoryIDA0806 type="checkbox" id=cbCategoryIDA0806 value=A0806 class="parent-item"><label for=cbCategoryIDA0806>法務部矯正署臺中女子監獄（臺中女子戒治所合署辦公） </label></li><li> <input name=cbCategoryIDA0807 type="checkbox" id=cbCategoryIDA0807 value=A0807 class="parent-item"><label for=cbCategoryIDA0807>法務部矯正署彰化監獄</label></li><li> <input name=cbCategoryIDA0808 type="checkbox" id=cbCategoryIDA0808 value=A0808 class="parent-item"><label for=cbCategoryIDA0808>法務部矯正署雲林監獄</label></li><li> <input name=cbCategoryIDA0809 type="checkbox" id=cbCategoryIDA0809 value=A0809 class="parent-item"><label for=cbCategoryIDA0809>法務部矯正署雲林第二監獄（雲林看守所、雲林少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0810 type="checkbox" id=cbCategoryIDA0810 value=A0810 class="parent-item"><label for=cbCategoryIDA0810>法務部矯正署嘉義監獄</label></li><li> <input name=cbCategoryIDA0811 type="checkbox" id=cbCategoryIDA0811 value=A0811 class="parent-item"><label for=cbCategoryIDA0811>法務部矯正署臺南監獄</label></li><li> <input name=cbCategoryIDA0851 type="checkbox" id=cbCategoryIDA0851 value=A0851 class="parent-item"><label for=cbCategoryIDA0851>法務部矯正署臺南第二監獄</label></li><li> <input name=cbCategoryIDA0812 type="checkbox" id=cbCategoryIDA0812 value=A0812 class="parent-item"><label for=cbCategoryIDA0812>法務部矯正署明德外役監獄</label></li><li> <input name=cbCategoryIDA0813 type="checkbox" id=cbCategoryIDA0813 value=A0813 class="parent-item"><label for=cbCategoryIDA0813>法務部矯正署高雄監獄</label></li><li> <input name=cbCategoryIDA0814 type="checkbox" id=cbCategoryIDA0814 value=A0814 class="parent-item"><label for=cbCategoryIDA0814>法務部矯正署高雄第二監獄（高雄看守所合署辦公） </label></li><li> <input name=cbCategoryIDA0815 type="checkbox" id=cbCategoryIDA0815 value=A0815 class="parent-item"><label for=cbCategoryIDA0815>法務部矯正署高雄女子監獄（高雄女子戒治所合署辦公） </label></li><li> <input name=cbCategoryIDA0816 type="checkbox" id=cbCategoryIDA0816 value=A0816 class="parent-item"><label for=cbCategoryIDA0816>法務部矯正署屏東監獄</label></li><li> <input name=cbCategoryIDA0817 type="checkbox" id=cbCategoryIDA0817 value=A0817 class="parent-item"><label for=cbCategoryIDA0817>法務部矯正署臺東監獄（臺東看守所、臺東少觀所合署辦公） </label></li><li> <input name=cbCategoryIDA0853 type="checkbox" id=cbCategoryIDA0853 value=A0853 class="parent-item"><label for=cbCategoryIDA0853>法務部矯正署武陵外役監獄</label></li><li> <input name=cbCategoryIDA0818 type="checkbox" id=cbCategoryIDA0818 value=A0818 class="parent-item"><label for=cbCategoryIDA0818>法務部矯正署花蓮監獄</label></li><li> <input name=cbCategoryIDA0819 type="checkbox" id=cbCategoryIDA0819 value=A0819 class="parent-item"><label for=cbCategoryIDA0819>法務部矯正署自強外役監獄</label></li><li> <input name=cbCategoryIDA0820 type="checkbox" id=cbCategoryIDA0820 value=A0820 class="parent-item"><label for=cbCategoryIDA0820>法務部矯正署宜蘭監獄（宜蘭看守所、宜蘭少觀所合署辦公） </label></li><li> <input name=cbCategoryIDA0821 type="checkbox" id=cbCategoryIDA0821 value=A0821 class="parent-item"><label for=cbCategoryIDA0821>法務部矯正署基隆監獄</label></li><li> <input name=cbCategoryIDA0822 type="checkbox" id=cbCategoryIDA0822 value=A0822 class="parent-item"><label for=cbCategoryIDA0822>法務部矯正署澎湖監獄（澎湖看守所、澎湖少觀所合署辦公） </label></li><li> <input name=cbCategoryIDA0823 type="checkbox" id=cbCategoryIDA0823 value=A0823 class="parent-item"><label for=cbCategoryIDA0823>法務部矯正署綠島監獄</label></li><li> <input name=cbCategoryIDA0824 type="checkbox" id=cbCategoryIDA0824 value=A0824 class="parent-item"><label for=cbCategoryIDA0824>法務部矯正署金門監獄（連江看守所、金門看守所、金門少觀所合署辦公） </label></li><li> <input name=cbCategoryIDA0825 type="checkbox" id=cbCategoryIDA0825 value=A0825 class="parent-item"><label for=cbCategoryIDA0825>法務部矯正署新店戒治所</label></li><li> <input name=cbCategoryIDA0826 type="checkbox" id=cbCategoryIDA0826 value=A0826 class="parent-item"><label for=cbCategoryIDA0826>法務部矯正署臺中戒治所（臺中少觀所合署辦公） </label></li><li> <input name=cbCategoryIDA0827 type="checkbox" id=cbCategoryIDA0827 value=A0827 class="parent-item"><label for=cbCategoryIDA0827>法務部矯正署高雄戒治所（高雄少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0828 type="checkbox" id=cbCategoryIDA0828 value=A0828 class="parent-item"><label for=cbCategoryIDA0828>法務部矯正署臺東戒治所</label></li><li> <input name=cbCategoryIDA0829 type="checkbox" id=cbCategoryIDA0829 value=A0829 class="parent-item"><label for=cbCategoryIDA0829> 法務部矯正署泰源監獄</label></li><li> <input name=cbCategoryIDA0830 type="checkbox" id=cbCategoryIDA0830 value=A0830 class="parent-item"><label for=cbCategoryIDA0830> 法務部矯正署東成監獄</label></li><li> <input name=cbCategoryIDA0831 type="checkbox" id=cbCategoryIDA0831 value=A0831 class="parent-item"><label for=cbCategoryIDA0831>法務部矯正署岩灣技能訓練所</label></li><li> <input name=cbCategoryIDA0832 type="checkbox" id=cbCategoryIDA0832 value=A0832 class="parent-item"><label for=cbCategoryIDA0832>敦品中學</label></li><li> <input name=cbCategoryIDA0833 type="checkbox" id=cbCategoryIDA0833 value=A0833 class="parent-item"><label for=cbCategoryIDA0833>勵志中學</label></li><li> <input name=cbCategoryIDA0834 type="checkbox" id=cbCategoryIDA0834 value=A0834 class="parent-item"><label for=cbCategoryIDA0834>誠正中學</label></li><li> <input name=cbCategoryIDA0835 type="checkbox" id=cbCategoryIDA0835 value=A0835 class="parent-item"><label for=cbCategoryIDA0835>明陽中學</label></li><li> <input name=cbCategoryIDA0836 type="checkbox" id=cbCategoryIDA0836 value=A0836 class="parent-item"><label for=cbCategoryIDA0836>法務部矯正署臺北看守所</label></li><li> <input name=cbCategoryIDA0837 type="checkbox" id=cbCategoryIDA0837 value=A0837 class="parent-item"><label for=cbCategoryIDA0837>法務部矯正署臺北女子看守所</label></li><li> <input name=cbCategoryIDA0838 type="checkbox" id=cbCategoryIDA0838 value=A0838 class="parent-item"><label for=cbCategoryIDA0838>法務部矯正署新竹看守所（新竹少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0839 type="checkbox" id=cbCategoryIDA0839 value=A0839 class="parent-item"><label for=cbCategoryIDA0839>法務部矯正署苗栗看守所（苗栗少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0840 type="checkbox" id=cbCategoryIDA0840 value=A0840 class="parent-item"><label for=cbCategoryIDA0840>法務部矯正署臺中看守所</label></li><li> <input name=cbCategoryIDA0841 type="checkbox" id=cbCategoryIDA0841 value=A0841 class="parent-item"><label for=cbCategoryIDA0841>法務部矯正署彰化看守所（彰化少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0842 type="checkbox" id=cbCategoryIDA0842 value=A0842 class="parent-item"><label for=cbCategoryIDA0842>法務部矯正署南投看守所（南投少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0843 type="checkbox" id=cbCategoryIDA0843 value=A0843 class="parent-item"><label for=cbCategoryIDA0843>法務部矯正署嘉義看守所（嘉義少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0844 type="checkbox" id=cbCategoryIDA0844 value=A0844 class="parent-item"><label for=cbCategoryIDA0844>法務部矯正署臺南看守所</label></li><li> <input name=cbCategoryIDA0845 type="checkbox" id=cbCategoryIDA0845 value=A0845 class="parent-item"><label for=cbCategoryIDA0845>法務部矯正署屏東看守所（屏東少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0846 type="checkbox" id=cbCategoryIDA0846 value=A0846 class="parent-item"><label for=cbCategoryIDA0846>法務部矯正署花蓮看守所（花蓮少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0847 type="checkbox" id=cbCategoryIDA0847 value=A0847 class="parent-item"><label for=cbCategoryIDA0847>法務部矯正署基隆看守所（基隆少觀所合署辦公）</label></li><li> <input name=cbCategoryIDA0848 type="checkbox" id=cbCategoryIDA0848 value=A0848 class="parent-item"><label for=cbCategoryIDA0848>法務部矯正署臺北少年觀護所</label></li><li> <input name=cbCategoryIDA0849 type="checkbox" id=cbCategoryIDA0849 value=A0849 class="parent-item"><label for=cbCategoryIDA0849>法務部矯正署臺南少年觀護所</label></li></ul></li><li> <input name=cbCategoryIDA0300 type="checkbox" id=cbCategoryIDA0300 value=A0300 class="parent-item" ><label for=cbCategoryIDA0300>法務部司法官學院</label></li><li> <input name=cbCategoryIDA0500 type="checkbox" id=cbCategoryIDA0500 value=A0500 class="parent-item" ><label for=cbCategoryIDA0500>法務部法醫研究所</label></li></ul>   
+                    </div>
+                </div>
+                <p class="help-block hidden-xs"><i class="bi bi-info-circle-fill"></i>本項適用於檢索「法規」時勾選</p>
+            </div>
+            <div class="col-md-9 col-sm-12">
+                <table class="table table-bordered tab-qry">
+                    <div id="cp_content_pOuter">
+	
+                    
+                    <tr>
+                        <td class="th">資料類別</td>
+                        <td><fieldset><legend>資料類別</legend>
+                            <span><input id="all" name="alltype" type="checkbox" onclick="select_all_type()" /><label for="all">全選</label></span><br />
+                            <span><input id="law07" name="law" value="law" onclick="select_type()"" type="checkbox" /><label for="law07">法規</label></span>
+                            <span><input id="law02" name="etype5" value="etype5" onclick="select_type()" type="checkbox" /><label for="law02">行政函釋</label></span>
+                            <span><input id="law04" name="etype3" value="etype3" onclick="select_type()" type="checkbox" /><label for="law04">法規諮詢意見</label></span>
+                            <span><input id="law05" name="qtype" value="qtype" onclick="select_type()" type="checkbox" /><label for="law05">法律問題座談</label></span>
+                            <span><input id="law06" name="etype4" value="etype4" onclick="select_type()" type="checkbox" /><label for="law06">聲明異議決定書</label></span>
+                            <span><input id="law08" name="ftype" value="ftype" onclick="select_type()" type="checkbox" /><label for="law08">憲法法庭判決</label></span>                            
+                            <span><input id="law03" name="ctype" value="ctype" onclick="select_type()" type="checkbox" /><label for="law03">大法官解釋</label></span>
+                            <span><input id="law01" name="jtype" value="jtype" onclick="select_type()" type="checkbox" /><label for="law01">判例</label></span>
+							</fieldset>
+                        </td>
+                    </tr>
+                    
+</div>
+                    
+                    
+                    <tr>
+                        <td class="th"><label for="cp_content_txtKW">檢索字詞</label></td>
+                        <td>
+                            <div class="row">
+                                <div class="col-md-8 col-sm-12">
+                                    <input name="ctl00$cp_content$txtKW" type="text" maxlength="128" id="cp_content_txtKW" class="form-control" placeholder="請輸入檢索字詞" />                                    
+                                    <p class="help-block hidden-xs"><i class="bi bi-info-circle-fill"></i>檢索字詞設定方式，敬請參閱﹝輔助說明﹞</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <a href="KeyWordHelp.aspx" target="_blank" rel="noopener noreferrer" title="另開［輔助說明］新視窗" class="btn btn-default btn-help">
+                                        <i class="bi bi-question-circle-fill"></i>&nbsp;輔助說明</a>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="th">檢索項目</td>
+                        <td><fieldset><legend>檢索項目</legend>
+                            <span><input id="lawname" name="lawname" value="1" type="checkbox" /><label for="lawname">法規名稱</label></span>
+                            <span><input id="lawcontant" name="lawcontant" value="2" type="checkbox" /><label for="lawcontant">條文內容</label></span>
+							</fieldset>
+                            <p class="help-block hidden-xs"><i class="bi bi-info-circle-fill"></i>本項適用於檢索「法規」時勾選</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="th"><label>期　　間</label></td>
+                        <td>
+                            <div class="row">
+                                <div class="col-sm-1 text-date">自</div>
+                                <div class="col-sm-3 law-date">
+                                    <input name="ctl00$cp_content$txtStartDate" type="text" maxlength="7" id="cp_content_txtStartDate" class="form-control" placeholder="YYYMMDD" title="開始日期" />                                    
+                                </div>
+                                <div class="col-sm-1 text-date">至</div>
+                                <div class="col-sm-3 law-date">
+                                    <input name="ctl00$cp_content$txtEndDate" type="text" maxlength="7" id="cp_content_txtEndDate" class="form-control" placeholder="YYYMMDD" title="結束日期" />                                    
+                                </div>
+                            </div>
+                            <p class="help-block hidden-xs"><i class="bi bi-info-circle-fill"></i>請輸民國年月日共七碼，例如：0940526</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="th"><label for="cp_content_tbLNumber">發文文號</label></td>
+                        <td>
+                            <div class="row">
+                                <div class="col-sm-8">
+                                    <input name="ctl00$cp_content$tbLNumber" type="text" maxlength="20" id="cp_content_tbLNumber" class="form-control" placeholder="請填入發文文號的號（半形數字）" />                                    
+                                </div>
+                            </div>
+                            <p class="help-block hidden-xs"><i class="bi bi-info-circle-fill"></i>例如：華總一義字第 09400212541 號令，請填「09400212541」查詢</p>
+                            <p class="help-block hidden-xs">
+                                <i class="bi bi-info-circle-fill"></i>部分「法律問題座談」無「發文字號」，請輸入「會議名稱」即可查詢。
+                            <br />
+                                例如：「91年度北區法律座談會」「95年度署處聲明異議實務問題研討會」。
+                            </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="th">有效狀態</td>
+                        <td><fieldset><legend>有效狀態</legend>
+                            <span><input id="lawnow" name="lawnow" type="checkbox" checked="checked" /><label for="lawnow">現行法規</label></span>
+                            <span><input id="lawfei" name="lawfei" type="checkbox" checked="checked" /><label for="lawfei">已廢止法規</label></span>
+							</fieldset>
+                        </td>
+                    </tr>
+                </table>
+                <div class="clearfix"></div>
+                <p class="btnZone">               
+                    <input type="submit" name="ctl00$cp_content$btn_search" value="送出查詢" onclick="return checkForm();" id="cp_content_btn_search" class="btn btn-default" />
+                    <button type="reset" class="btn btn-default">
+                        清除重填</button>
+                </p>
+                <input type="hidden" name="ctl00$cp_content$Hivalue" id="cp_content_Hivalue" />
+                <input type="hidden" name="ctl00$cp_content$nowTime" id="cp_content_nowTime" />
+                <input type="hidden" name="ctl00$cp_content$HiWidth" id="cp_content_HiWidth" />
+                <input type="hidden" name="ctl00$cp_content$checkboxValue" id="cp_content_checkboxValue" />
+            </div>
+        </div>
+    </div>
+    <!-- text-con end -->
+
+            </div>
+            <div class="clearfix"></div>
+        </div>
+        <!-- container-fluid 主要內容結束 -->
+
+        <footer>
+            <div class="footer-con">
+                <a href="#Z" id="AF" name="Z" title="網站資訊區塊" accesskey="Z">:::</a>
+                <div class="clearfix"></div>
+                <div class="copyrights">
+					<a href="Copyright.aspx">政府網站資料開放宣告</a> │ 
+					<a href="Privacy.aspx">隱私權保護宣告</a> │ 
+					<a href="https://www.moj.gov.tw/2204/2645/2700/" target="_blank" rel="noreferrer noopener" title="另開新視窗">資訊安全政策</a>		
+				</div>
+                <ul class="address">
+                    <li>法務部本部：100204 台北市重慶南路一段130號　電話總機：(02)2191-0189</li>
+                    <li>本網站提供法規之最新動態及資料檢索，不提供法律諮詢服務。</li>
+                    <li>本網站法規資料若與機關公布文字有所不同，仍以公布之書面資料為準。</li>
+                    <li>資料庫內容雙週五定期更新，法規整編資料截止日：2026/12/11</li>
+                </ul>
+				<ul class="logo-box">
+                    
+                    <li><a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20250620093458" title="無障礙網站（另開新視窗）" target="_blank" rel="noopener noreferrer">
+                        <img src="/images/accessabilityAA.png" border="0" width="88" height="31" alt="通過AA無障礙網頁檢測">
+                    </a></li>
+                    
+                </ul>
+                <div class="visitors" style="color: #444; display:none;">
+                    瀏覽人數：216810112（自民國106年6月1日起）
+                </div>
+            </div>
+			<p id="gotop"><a href="#content">回上方</a></p>
+        </footer>
+    </form>
+</body>
+</html>
+<script src="/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="/js/app.js" type="text/javascript"></script>
+<script src="/js/tinybox.js" type="text/javascript"></script>
+<script type="text/javascript">
+    $(function () {
+        ChangeFunUrl();
+        //question();
+        $(window).resize(function () {
+            ChangeFunUrl();
+            //question();
+        });
+    });
+    
+    function ChangeFunUrl() {
+        //依據頁面寬度切換功能
+        if ($(window).width() < 767) {
+            $("#hlLawCategory").attr("href", "LawCategoryMain.aspx?type=M");
+            $("#hlCommonUsed").attr("href", "CommonUsedMain.aspx?type=M");
+        }
+        else {
+            $("#hlLawCategory").attr("href", "LawCategoryMain.aspx");
+            $("#hlCommonUsed").attr("href", "CommonUsedMain.aspx");
+        }
+    }
+</script>
+<script type="text/javascript">
+    window.onresize = function (event) { SetWidthHeight(); }
+    window.onload = function (event) {
+        SetWidthHeight();
+    }
+
+    //取螢幕寬度
+    function SetWidthHeight() {
+        var width = (window.innerWidth > 0) ? window.innerWidth : screen.width;
+        var height = (window.innerHeight > 0) ? window.innerHeight : screen.height;
+        //var page =  getPageName();
+        //if (page == "law.aspx" ||
+        //        page == "fintcontent.aspx")
+        //    return;
+
+        $.ajax({
+            type: 'POST',
+            url: "WindowSize.ashx",
+            data: { 'Width': width, 'Height': height },
+            contentType: "application/json; charset=utf-8",
+            dataType: "json"
+        }).done(function (data) {
+            if (data.isFirst) {
+                //window.location.reload();
+            };
+        }).fail(function (xhr) {
+            //alert("Problem to retrieve browser size.");
+        });
+    }
+    //取得目前網頁名稱
+    function getPageName() {
+        var path = window.location.pathname;
+        return path.split("/").pop().toLowerCase();
+    }
+</script>
+
+
+    <script src="/js/jstree.min.js"></script>
+    <script src="/js/jquery-ui.min.js" type="text/javascript"></script>
+    <script src="/js/jquery.treeview.js"></script>
+    <script src="/js/FYLS.js"></script>
+    <script type="text/javascript">
+        //$(function () {
+        //    CheckAllItems("#ctl00_cp_content_all", "input[name^='ctl00$cp_content$chkLawTypes']");
+        //});
+        $(function () {
+            $("#tree > ul").treeview({
+                collapsed: true,
+                animated: "fast",
+                persist: "location",
+                toggle: function () {
+
+                    if (this.className.indexOf('collapsable') >= 0) {
+                        $(this).find('.sr-only').text('已展開');
+                    }
+
+                    if (this.className.indexOf('expandable') >= 0) {
+                        $(this).find('.sr-only').text('已收合');
+                    }
+                }
+            });
+            $("#btnCateAll").on("click keypress", function (event) {
+                event.preventDefault();
+                var bCheckAll = false;
+                if ($(this).text() == "全選") {
+                    bCheckAll = true;
+                    $(this).text("取消全選");
+                }
+                else {
+                    bCheckAll = false;
+                    $(this).text("全選");
+                }
+                $("input[name^='cbCategoryID']").each(function () {
+                    $(this).prop("checked", bCheckAll);
+                });
+            });
+            $(".parent-item").on("click keypress", function (event) {
+                $(this).parent().find("ul li input[type=checkbox]").prop("checked", $(this).prop("checked"));
+                
+            });
+            $("#cp_content_txtKW").autocomplete({
+                source: function (request, response) {
+                    $.getJSON("GetRecomList.ashx", { term: request.term }, response);
+                },
+                minLength: 1, //至少輸入幾個字元才開始給提示
+                messages: { noResults: '', results: function () { } }//不顯示結果文字
+            });
+
+            $("#btnQuery").on("click", function () {
+                //取得樹狀選單選取的ID
+                //alert($("#tree").jstree(true).get_checked().join(','));
+                location.href = "LawResult.aspx";
+                return false;
+            });
+        });
+
+        document.querySelectorAll('a[role="button"]').forEach(btn => {
+            btn.addEventListener('click', function () {
+                // 檢查按鈕內容是否為 "全選"，如果是則跳過
+                if (this.textContent.trim() === "全選") return;
+                if (this.textContent.trim() === "取消全選") return;
+
+                let isExpanded = this.getAttribute('aria-pressed') === 'true';
+                this.setAttribute('aria-pressed', isExpanded ? 'false' : 'true');
+                this.setAttribute('aria-label', isExpanded ? '收合 ' + this.textContent.trim() : '展開 ' + this.textContent.trim());
+            });
+        });
+
+    </script>
+     <script>
+         function saveClock() {
+
+         }
+         function saveParm() {
+
+         }
+
+         function checkForm() {                          
+             if (!CheckDate($("#cp_content_txtStartDate").val()))
+             {
+                 alert("開始日期格式錯誤")
+                 return false;
+             }
+             if (!CheckDate($("#cp_content_txtEndDate").val())) {
+                 alert("結束日期格式錯誤")
+                 return false;
+             }
+             if (!checkKw($("#cp_content_txtKW").val()))
+             {
+                 alert("關鍵字不可有特殊符號")
+                 return false;
+             }
+
+             var KW = $.trim($("#cp_content_txtKW").val());
+             //全文檢索字詞格式綜合判斷
+             if (KW != "" && !validKeys(KW) ) {
+                 alert("檢索字詞格式錯誤！請檢查後重新輸入！")
+                 return false;
+             }
+             if (KW != "" &&isFullWidthText(KW)) {
+                 alert("檢索字詞格式錯誤！請檢查後重新輸入！")
+                 return false;
+             }
+             var Lnumber = $.trim($("#cp_content_tbLNumber").val());
+             if (Lnumber != "" && isFullWidthText(Lnumber)) {
+                 alert("發文文號格式錯誤！請檢查後重新輸入！")
+                 return false;
+             }
+             if (!checkKw($("#cp_content_tbLNumber").val())) {
+                 alert("發文文號不可有特殊符號")
+                 return false;
+             }
+         
+
+             function isFullWidthText(text) {
+                 for (let i = 0; i < text.length; i++) {
+                     const charCode = text.charCodeAt(i);
+                     if ((charCode >= 0xFF01 && charCode <= 0xFF60) ||
+                         (charCode >= 0xFFE0 && charCode <= 0xFFE6)) {
+                         continue;
+                     }
+                     return false;
+                 }
+                 return true;
+             }
+
+             document.getElementById("cp_content_HiWidth").value = $(window).width(); 
+             var favorite = [];
+            $("input[name^='cbCategoryID']:checked").each(function () {
+                favorite.push($(this).val());
+            });
+            if (favorite.length > 0)
+                $("#cp_content_Hivalue").val(favorite.join(','));
+             return true;
+             
+         }
+         function checkKw(DataStr) {
+             var arr = ["<script>", "iframe", "<", ">", "%", "/", "javascript", "alert", " %3Cscript%3Ealert('XSS')%3C/script%3E", "document", "cookie", "\">", "img src", "@", "=", ";","*","'","~","`","#","$","%","^","*","_","=","\\",">","<","/","?","[","]","{","}","：","；","，","‧","\""];
+             for (var i in arr) {
+                 if (DataStr.indexOf(arr[i]) > -1)
+                     return false;
+             }
+             return true;
+         }
+         function CheckDate(DateStr) {
+             if (DateStr == "")             
+                 return true;             
+             //長度不等於7
+             if (DateStr.length != 7)             
+                 return false             
+             if (isNaN(DateStr)) 
+                 return false                         
+             return true;
+         }
+     </script>
+

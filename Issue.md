@@ -1372,3 +1372,8 @@
 ### 2026-12-18｜P10-4座談類檢查
 
 - 正常座談5件未對應交通舉發，停止；[8次原HTTP／SHA](docs/legal-research-2026-12-18-p10-monitor-index.json)、JSON及diff通過。下一詞序補全限定一次，沒有改題或部署。
+
+
+### 2026-12-18｜P10-5完整索引檢查
+
+- 六結果分頁47列與兩實際原件URL保存，停止換詞；[15次HTTP證據](docs/legal-research-2026-12-18-p10-monitor-index.json)SHA、JSON、47列及diff通過。只有索引不當全文或解除待核；下一步兩精確原文。

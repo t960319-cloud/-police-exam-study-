@@ -153,9 +153,9 @@
     "FJUD既受拒入口、682／1635個案及一般警職17條不重跑。"
   ],
   "counts": {
-    "newHttp": 8,
-    "postAttempts": 2,
-    "effectiveContentQueries": 1,
+    "newHttp": 15,
+    "postAttempts": 4,
+    "effectiveContentQueries": 3,
     "newlyVerifiedQuestions": 0,
     "questionChanges": 0,
     "remainingChoice": 86,
@@ -164,16 +164,14 @@
     "learningDataWrites": 0
   },
   "next": {
-    "checkpoint": "P10-5",
+    "checkpoint": "P10-6",
     "target": "duty110_13",
-    "action": "先前行政函釋／諮詢只查整詞監視錄影，仍可能漏掉原題錄影監視詞序；依同一正常表單Recipe，僅補這兩類以「監視」一次，不含已停座談。只讀未重複結果題旨，直接處理城市治安／流量影像轉交通舉發才循全文，沒有則停止詞形擴展。",
-    "whyNew": "P10-4獨立座談類已停；本步覆蓋前兩類尚未查的相反詞序，有限一次補全而非持續換詞盲查。",
-    "formUrl": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
-    "actualCheckboxes": {
-      "etype5": "etype5",
-      "etype3": "etype3"
-    },
-    "stoppedAfterThis": "不再輪換監視器／錄影等詞重跑MOJ；保留直接原件缺口。"
+    "action": "先查保存索引是否已有FE315633／FE283839原件，有則直讀、無才各循上述兩實際官方URL取一次全文。核ETC函有無直接城市治安／流量監視論述，及自治規則能否作目的外利用依據；採與不採分列，不把ETC直接當城市監視。",
+    "actualUrls": [
+      "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE315633&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype5",
+      "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE283839&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3"
+    ],
+    "versionBoundary": "107／103函與110題、115現行分列；效力及後引規定核後才能採納，原給分C保持。"
   },
   "publication": "只Git研究；正式仍v69（80整理），來源81整理未重發。",
   "fullTextStep": {
@@ -199,7 +197,7 @@
     "versionBoundary": "102.12.4函，來源頁未標廢但不是115監視交通直接說明；未聲稱110題命題所據。",
     "stopped": "本函全文已讀，不再重取或追其議會查勤前函當交通原件。"
   },
-  "updatedAt": "2026-12-18T09:02:43.303770+00:00",
+  "updatedAt": "2026-12-18T09:05:31.314365+00:00",
   "consultationStep": {
     "checkpoint": "P10-3",
     "retrieval": {
@@ -344,5 +342,383 @@
       "選舉投票權起算"
     ],
     "decision": "均非城市治安／流量監視轉交通舉發，停止座談類，不取無關全文、不以字詞命中當新證。"
+  },
+  "wordOrderStep": {
+    "checkpoint": "P10-5",
+    "retrievals": [
+      {
+        "key": "moj-wordorder-form",
+        "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+        "method": "GET",
+        "query": null,
+        "retrievedAt": "2026-12-18T09:03:01.934704+00:00",
+        "status": 200,
+        "finalUrl": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 76489,
+        "sha256": "7ce143a48cf4f200d07bd4c20ae1d0d83773d46215f2bc69c2016d45d98f9000",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-form.html",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-wordorder-form.html"
+      },
+      {
+        "key": "moj-wordorder-result",
+        "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+        "method": "POST",
+        "query": {
+          "etype5": "etype5",
+          "etype3": "etype3",
+          "ctl00$cp_content$txtKW": "監視",
+          "lawname": "1",
+          "lawcontant": "2",
+          "ctl00$cp_content$txtStartDate": "",
+          "ctl00$cp_content$txtEndDate": "",
+          "ctl00$cp_content$tbLNumber": "",
+          "lawnow": "on",
+          "lawfei": "on",
+          "ctl00$cp_content$btn_search": "送出查詢",
+          "ctl00$cp_content$Hivalue": "",
+          "ctl00$cp_content$nowTime": "",
+          "ctl00$cp_content$HiWidth": "1280",
+          "ctl00$cp_content$checkboxValue": ""
+        },
+        "retrievedAt": "2026-12-18T09:03:04.485075+00:00",
+        "status": 200,
+        "finalUrl": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&type=&kw=%e7%9b%a3%e8%a6%96",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 39945,
+        "sha256": "9d351a90df05f9fa19a0d254abe86b704f1642ec9169d2a5ef505217fee45b9c",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-result.html",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-wordorder-result.html"
+      },
+      {
+        "key": "moj-wordorder-admin2",
+        "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&LawType=etype5&CategoryID=&iPageSize=10&page=2",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:03:44.292767+00:00",
+        "response": "200 https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&LawType=etype5&CategoryID=&iPageSize=10&page=2 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 51316,
+        "sha256": "b4cf8c73689b0110851c2b8dd124aef39dc007b27afac43d6accf447083030c7",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-admin2",
+        "textPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-admin2.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-wordorder-admin2.html"
+      },
+      {
+        "key": "moj-wordorder-admin4",
+        "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&LawType=etype5&CategoryID=&iPageSize=10&page=4",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:03:44.293370+00:00",
+        "response": "200 https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&LawType=etype5&CategoryID=&iPageSize=10&page=4 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 31757,
+        "sha256": "3efb669c28859a2185e7f916850584c4232fb5238c5df20170114dcc3193ee8e",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-admin4",
+        "textPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-admin4.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-wordorder-admin4.html"
+      },
+      {
+        "key": "moj-wordorder-consult1",
+        "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=etype3",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:03:44.293592+00:00",
+        "response": "200 https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=etype3 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 37378,
+        "sha256": "ce90673d6fc8c9ec90a75a6dfa689ef24b593c5956fd71fe6dc086b047630070",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-consult1",
+        "textPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-consult1.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-wordorder-consult1.html"
+      },
+      {
+        "key": "moj-wordorder-admin3",
+        "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&LawType=etype5&CategoryID=&iPageSize=10&page=3",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:04:13.000879+00:00",
+        "response": "200 https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&LawType=etype5&CategoryID=&iPageSize=10&page=3 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 36096,
+        "sha256": "49d57556598cab3555ce83e5732f4b81011633f76d674caf0465dff2b8fdc5b5",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-admin3",
+        "textPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-admin3.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-wordorder-admin3.html"
+      },
+      {
+        "key": "moj-wordorder-consult2",
+        "url": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&LawType=etype3&CategoryID=&iPageSize=10&page=2",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:04:13.001649+00:00",
+        "response": "200 https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&LawType=etype3&CategoryID=&iPageSize=10&page=2 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 24145,
+        "sha256": "763a3f8401452be6f326c2fde27c3c2a8c3dda5e89940fc895975a367e16bb2b",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-consult2",
+        "textPath": "/workspace/police-legal-research/p10-20261218/moj-wordorder-consult2.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj-wordorder-consult2.html"
+      }
+    ],
+    "indexRows": [
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部矯正署 法矯署安字第 11504001130 號 發文日期：115.03.24 要 旨：為強化應變機制及危機處理能力，預防收容人利用開啟舍房門危害戒護安 全及外力強行入侵事件，請各矯正機關重行衡酌機關警力配置、收容特性 及設施設備建置情形等，檢視修正所訂定「夜間及例假日開啟舍房門」作 業程序，並衡酌戒護安全需求，實施演練，強化應變機制及危機處理能力",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部 法律字第 11403512580 號 發文日期：114.10.27 要 旨：人民申請閱覽或複印者，應視其是否為行政程序進行中之案卷而適用不同 之規定，由行政機關視具體個案情況，分別依行政程序法第 46 條、檔案 法第 18 條或政府資訊公開法第 18 條等相關規定決定是否提供。又申請 閱覽或複印之相關資料其中若包含個人資料保護法第 2 條第 1 款所規 定之「個人資料」者，則尚應適用個人資料保護法相關規定",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部矯正署法務部矯正署 法矯署安字第 11204001770 號 發文日期：112.04.11 要 旨：各矯正機關辦理收容人違規調查訪談事宜，請依說明所示辦理",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部矯正署 法矯署安字第 11101094420 號 發文日期：112.01.13 要 旨：各少年矯正機關如遇有少年觸犯刑罰法律時，應確實依少事法相關規定， 主動向該管少年法院（庭）報告，俾落實少事法揭示之少年法院先議權， 維護收容少年權益",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部 法保決字第 10805502860 號 發文日期：108.03.05 要 旨：有關貴署所陳 107 年度「督核轄區地方檢察署辦理易服社會勞動暨尿液 採驗作業稽核執行情形報告」一案之說明",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部 法律字第 10703513160 號 發文日期：107.09.04 要 旨：法務部就「以 ETC 系統取締車輛超速」，涉及個人資料保護法適用疑義 及道路交通管理處罰條例等規定之說明",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部 法律字第 10703506760 號 發文日期：107.05.15 要 旨：個人資料保護法第 15、20 條規定參照，地方法院檢察署為偵辦案件目的 ，屬於執行法定職務，且公文業已表明案號、蒐集必要範圍以及「除由貴 校提供外，別無其他方式得以查知持卡人之資訊」，符合上述規定，而得 為個人資料蒐集及處理；另學校協助檢察機關偵查犯罪需要提供個人資料 ，符合「為增進公共利益所必要」，至提供範圍則依檢察機關偵查案件必 要範圍而定",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部 法律字第 10703500190 號 發文日期：107.05.02 要 旨：強制執行如係由執行機關指定機關內人員履行者，係屬「直接強制」，而 非屬行政執行法規定「代履行」，第 29 條第 1 項所稱「指定人員」， 除其他法律對於行為義務之執行另有規定者外，原則上不包含執行機關內 之人員",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部矯正署 法矯署安字第 10601034090 號 發文日期：106.05.19 要 旨：有關各矯正機關對於進出戒護區人員（含員工），除有免予檢查者外一律 實施檢查之應行注意事項相關事宜",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-result",
+        "indexText": "法務部 法律字第 10603502190 號 發文日期：106.02.15 要 旨：消防機關人員基於消防行政特定目的，如於執行法定職務必要範圍內，得 蒐集、處理緊急傷病患個人資料，亦符合得免為告知情形，惟考量消防機 關人員以隱蔽式錄影器錄存執行緊急救護勤務過程，可能涉及蒐集大量且 較具隱私性個人資料，建議於緊急醫療救護法中明定緊急醫療救護人員得 攝影救護過程情形及應遵守事項等規定，以資明確",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "法務部行政執行署 104度署聲議字第 149 號 發文日期：104.10.02 要 旨：按「送達，於應受送達人之住居所、事務所或營業所為之。但在行政機關 辦公處所或他處會晤應受送達人時，得於會晤處所為之。」「於應送達處 所不獲會晤應受送達人時，得將文書付與有辨別事理能力之同居人、受雇 人或應送達處所之接收郵件人員。」「書面之行政處分自送達相對人…… 起；……依送達……之內容對其發生效力。」行政程序法第 72 條第 1 項、第 73 條第 1 項及第 110 條第 1 項分別定有明文。故書面之行 政處分送達於相對人之住居所不獲會晤應受送達人時，得將文書付與有辨 別事理能力之同居人、受雇人或應送達處所之接收郵件人員。而所謂送達 ，係使相對人知悉行政機關文書之內容，或使其居於可知悉狀態之行為； 所稱「住居所」係民法上概念（民法第 20 條至第 24 條參照），指當事 人依一定事實，足認以久住之意思，住於一定之地域者，即為設定其住所 於該地；至所謂「一定事實」，包括戶籍登記、居住情形等，尤以戶籍登 記資料為主要依據，但不以登記為要件。因此，無論係應受送達人留於行 政機關之通訊住址等，如得依個案一定事實，據以認為係應受送達人之住 居所者，即符合行政程序法之送達規定。在行政爭訟或司法訴訟程序中， 辨認當事人住、居所最好之標準，並非戶籍設定之事實，而是「當事人在 書狀內主動填報之地址」。（法務部中華民國《下同》97 年 2 月 26 日法律字第 0960049967 號、98 年 8 月 24 日法律字第 0980028066 號函釋、最高行政法院 96 年度裁字第 809 號裁定意旨參照）。又代收 送達雖不合法，而於其轉交本人時起，仍應視為合法送達（最高法院 19 年抗字第 46 號判例參照）。查行政院海岸巡防署海岸巡防總局中部地區 巡防局嘉義機動查緝隊第一分隊查獲本件違規事實通知異議人到案說明時 ，異議人陳稱現住地址為嘉義縣○○鄉○○村○○ 6 號之 1（下稱系爭 地址）。是本件移送機關囑請郵務機構將罰鍰處分書送達至系爭地址，因 未獲會晤異議人本人，於 103 年 6 月 27 日由其同居人（送達人於送 達證書填載同居人女兒代）丙○○簽收，嗣因異議人屆期未履行，移送機 關再囑請郵務機構將催繳函送達至系爭地址，亦因未獲會晤異議人本人， 於 104 年 3 月 26 日由其同居人（送達人於送達證書填載同居人兄代 ）丁○○簽收，揆諸首揭規定、法務部函釋及最高行政法院裁定意旨，罰 鍰處分書及催繳函已合法送達異議人。又查，異議人不服罰鍰處分，於 103 年 7 月 25 日向移送機關提出民事聲明訴願狀（下稱訴願狀），並 載明由移送機關轉呈上級機關（即財政部）。該訴願狀載明「為不服嘉義 縣政府府財稅菸字第 1030119214 號（按即罰鍰處分書）依法提起訴願： 壹、依裁罰內容為：……相關監視影像、通聯紀錄及調查筆錄等等……」 等語，觀其內容，明確指出訴願之罰鍰處分書文號及事實欄所載之部分事 實，且異議人自承前揭訴願狀確由其簽章無誤，故即令丙○○及丁○○， 並非異議人之同居人，由交付郵務送達證書無法證明罰鍰處分書已合法送 達異議人，惟由異議人之訴願狀記載內容，亦可認定代收人丙○○最遲於 103 年 7 月 25 日已將罰鍰處分書轉交異議人，則依前揭判例意旨，仍 應視為已合法送達。準此，異議人未於收到罰鍰處分書起 30 日內履行義 務，移送機關另以催繳函限異議人於文到 15 日內繳清罰鍰，異議人逾期 仍未履行，移送機關遂移送行政執行分署執行。行政執行分署形式上審查 ，認符合移送執行之要件，依法執行，並無不合。",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "廢法務部 法矯字第 10304004960 號 發文日期：103.11.05 要 旨：司法警察（官）前往矯正機關詢問收容人應行注意事項",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "法務部 法律字第 10303510860 號 發文日期：103.10.03 要 旨：政府資訊公開法第 13、18 條、刑事訴訟法第 245 條規參照，警察機關 於偵查程序所保有路口監視器（警察機關建置）、民間監視（錄）器或行 車紀錄器錄影音資料，如已無偵查不公開規定適用，仍應回歸適用政府資 訊公開法，由警察機關於依職權審認確無限制公開或不予提供事由存在者 ，或因情事變更已無限制公開或拒絕提供必要者，應依申請提供或閱覽",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "法務部 法律字第 10300511510 號 發文日期：103.02.24 要 旨：政府資訊公開法第 3、18 條、個人資料保護法第 5、16 條規定參照， 警察機關於具體個案申請提供員警於民間監視（錄）器取得錄影資料時， 依職權審認有無應限制公開或不予提供事由；又如為「得以間接方式識別 」之個人資料，警察機關如提供，應與蒐集特定目的相符，且屬執行法定 職務必要範圍內，惟仍應注意利用不得逾越特定目的必要範圍，並應蒐集 目的具有正當合理關聯",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "法務部 法律字第 10203511550 號 發文日期：102.12.04 要 旨：個人資料保護法第 15、16 條規定參照，公務機關對於個人資料蒐集、處 理及利用，如係因執行法定職務者，均應於「必要範圍內」始得為之；且 應尊重當事人權益，依誠實及信用方法為之，不得逾越特定目的必要範圍 ，並應與蒐集目的具有正當合理關聯",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "法務部 法律字第 10203502790 號 發文日期：102.03.27 要 旨：法務部就「網路上公布親友照片或影片」、「將第三人之電話提供予友人 」、「將行車記錄器畫面放到網路上」、「大樓或宿舍公布監視錄影器錄 下之侵入者影像」、「公司在榮譽榜上公布得獎員工之姓名」「登報道歉 刊登被害人姓名或其他個人資料」、「擔任保險業務員者，利用手機上通 訊錄邀親友購買保險」、「村里設置聯絡電話簿」等個人資料保護法適用 疑義之說明",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "法務部 法律字第 1000021485 號 發文日期：100.11.15 要 旨：行使民法第 258 條契約解除權，於解除契約意思表示發生效力後，契約 效力自始歸於消滅，當不得任意撤銷，惟解除契約意思表示如有法定撤銷 事由，縱在解除契約意思表示發生效力以後，則無不許撤銷之理",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "廢法務部 法律字第 1000014276 號 發文日期：100.06.09 要 旨：參照電腦處理個人資料保護法第 3 條第 7 款規定，非該法上之「非公 務機關」，目前尚無該法之適用。又科技公司所研發之車牌辨識系統，如 僅錄存不特定自然人影像，且不足以識別個人資料，則其統設置亦尚無該 法之適用",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "法務部 法律字第 0999039006 號 發文日期：099.10.14 要 旨：按民法上「適法之無因管理」，係指管理事務，利於本人，且並不違反本 人明示或可得推知之意思者而言，其法律效果依民法第 176 條第 1 項 規定，管理人若為本人支出必要或有益費用，或負擔債務，或受損害時， 得請求本人償還其費用及自支出時起之利息，或清償其所負擔之債務，或 賠償其損害",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin2",
+        "indexText": "法務部 法律字第 0999009760 號 發文日期：099.04.13 要 旨：內政部警政署提案修正「金融機構安全維護管理辦法」第 5 條之規定， 擬將金融機構「營業處所前道路」納入攝錄範圍，其取得之資料須為建立 個人資料檔案而取得足資識別該個人之影像資料，予以電腦處理者，始有 電腦處理個人資料保護法之適用；反之，若尚無建立個人資料檔案，且僅 錄存不特定自然人影像而未予識別該個人以前，相關監視錄影系統之設置 管理問題，則應無該法之適用",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-admin4",
+        "indexText": "法務部 （89）法矯字第 023040 號 發文日期：089.07.21 要 旨：有關對罹患愛滋病與傳染病收容人妥為醫療及處置之改善措施",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin4",
+        "indexText": "法務部 （87）法律字第 000390 號 發文日期：087.07.09 要 旨：有關因應公元兩千年資訊年序危機可能引發大量法律糾紛之處理方式，並 研提其所涉及國家賠償問題之因應措施疑義",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin4",
+        "indexText": "法務部 （83）法監字第 20153 號 發文日期：083.09.16 要 旨：加強監院所戒護安全防範事故發生依說明事項辦理",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin4",
+        "indexText": "法務部 （83）法監字第 10747 號 發文日期：083.05.26 要 旨：提示加強精神病分監戒護管理方案",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin4",
+        "indexText": "法務部 （71）法保字第 1394 號 發文日期：071.02.09 要 旨：外國籍假釋犯在遣送出境前應如何執行保護管束案",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin4",
+        "indexText": "前司法行政部 （42）台令參字第 502 號 發文日期：042.02.02 要 旨：查軍事犯監外勞動服役實施辦法第五條 (已修正) 規定「勞動服役隊於工 作時之管理警戒事項，由該管監獄酌派幹員辦理，必要時得由駐監或當地 警衛部隊派兵協助，部隊機關或地方政府調用者，應由各該部隊機關或地 方政府自行管理戒護」，所謂「管理警戒」或「管理戒護」即將該項人犯 置於公力監督之下之意，此觀於該辦法第七條 (已修正) 規定「監犯服役 時一律施用聯鎖但有殷實保證無脫逃之虞者不在此限」云云，更堪認定。 軍事犯在監外勞動服役，並非即回復其身體之自由，如有在此服役期中以 不法行為回復其自由而脫離公力監督者，即應分別情形依刑法第一百六十 一條各項論處。台灣高雄地方法院首席檢察官原呈所舉甲乙兩說，應以乙 說為當",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 11202535820 號 發文日期：112.12.06 要 旨：法務部就有關「臺中市重大空氣污染管制自治條例」草案之意見",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 11102503600 號 發文日期：111.03.02 要 旨：法務部就有關「再生醫療製劑管理條例」草案之說明",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 10902512560 號 發文日期：109.08.18 要 旨：法務部就有關苗栗縣政府就「苗栗縣監視系統設置管理辦法」修正條文第 15 條之回復意見乙案之意見",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 10902507630 號 發文日期：109.05.25 要 旨：法務部就有關貴部所詢「桃園市營建剩餘土石方管理自治條例」部分條文 修正草案第 9 條第 2 項是否牴觸政府資訊公開法第 18 條規定乙案之 意見",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 10802516930 號 發文日期：108.10.01 要 旨：法務部就有關「托嬰中心監視錄影設備及其資訊管理利用辦法」訂定草案 一案之意見",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 10702505360 號 發文日期：107.03.26 要 旨：有關行政院「糾纏行為防制法」草案，法務部就保護法益、裁罰明確性及 「糾纏行為」成立構成要件妥適性等相關法制意見說明",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 10602516040 號 發文日期：106.09.14 要 旨：法務部就「細胞及基因治療產品管理法草案」一案之意見",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 10502519200 號 發文日期：105.11.11 要 旨：直轄市法規就違反地方自治事項行政業務者，得規定處以罰鍰或其他種類 行政罰，該其他行政罰種類限於勒令停工、停止營業、吊扣執照或其他「 一定期限內」限制或禁止為一定行為之不利處分；另法制用語上，在一定 期間內必須行為者使用「屆期」，表達已過一定期限事實則使用「逾期」",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法制字第 10302509360 號 發文日期：103.04.09 要 旨：監視系統錄得影像資料，如能辨識該車輛所有權人或使用人，就該資料利 用應符合個人資料保護法第 16 條規定，地方自治團體如訂定自治規則有 關「利用」該等資料之規定，如係指蒐集目的以外之利用，則該規定不符 前開法律第 16 條第 1 款所稱「法律明文規定」",
+        "topicalLocatorMatch": true
+      },
+      {
+        "sourceKey": "moj-wordorder-consult1",
+        "indexText": "法務部 法律決字第 10100628220 號 發文日期：101.10.02 要 旨：行政訴訟法第 212、214、216 條等規定參照，如未於法定期間內提起上 訴救濟，於上訴期間屆滿時，即已確定，自應受判決拘束",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "臺灣臺北地方法院檢察署 （95）律聯字第 09510000006 號 發文日期：095.01.05 要 旨：檢送「94 年度台北地區法院檢察署檢察官與律師座談會」紀錄，研討有 關律師協助委任人研擬民事損害賠償或償權債務之解決方案等案",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "法務部 法令字第 0941115775 號 發文日期：094.09.15 要 旨：修正「政風機構配合機關辦理採購應行注意事項」",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "臺灣高等法院檢察署 檢文廉字第 0939907974 號 發文日期：093.07.08 要 旨：修正「臺灣高等法院檢察署暨所屬各級法院檢察署候訊室候保室應行注意 事項」並自即日起適用",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "法務部 法監字第 0910902585 號 發文日期：091.10.25 要 旨：各矯正機關應加強戒護勤務以防範事故發生",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "廢法務部 法矯字第 0910900248 號 發文日期：091.01.28 要 旨：整列法務部實施 90 年各矯正機關囚情動態評鑑之缺失彙整，矯正機關應 確實檢討改進",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "法務部 （90）法總決字第 047267 號 發文日期：090.12.20 要 旨：檢送「機關檔案點收作業要點」各要點各乙份",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "法務部 （90）法規決字第 034824 號 發文日期：090.09.14 要 旨：檢送「災害緊急通報作業規定」",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "法務部 （90）法矯決字第 000661 號 發文日期：090.05.17 要 旨：為改善戒護安全設備，有關「中控電動管制門」規劃及設計請依說明事項 辦理",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "法務部 （89）法矯字第 022713 號 發文日期：089.09.18 要 旨：有關台北看守所收容人自殺案及該所對患有法定傳染病之收容人處置情形 、調查意見及檢討改善措施",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-admin3",
+        "indexText": "法務部 （89）法矯字第 001511 號 發文日期：089.09.08 要 旨：檢送「法務部所屬各監所辦理作業廠商委託加工業務防弊措施」",
+        "topicalLocatorMatch": false
+      },
+      {
+        "sourceKey": "moj-wordorder-consult2",
+        "indexText": "法務部 法律字第 0999009760 號 發文日期：099.04.13 要 旨：內政部警政署提案修正「金融機構安全維護管理辦法」第 5 條之規定， 擬將金融機構「營業處所前道路」納入攝錄範圍，其取得之資料須為建立 個人資料檔案而取得足資識別該個人之影像資料，予以電腦處理者，始有 電腦處理個人資料保護法之適用；反之，若尚無建立個人資料檔案，且僅 錄存不特定自然人影像而未予識別該個人以前，相關監視錄影系統之設置 管理問題，則應無該法之適用",
+        "topicalLocatorMatch": true
+      }
+    ],
+    "categoryCounts": {
+      "administrative": 36,
+      "consultation": 11
+    },
+    "readScope": "單一正常查詢及其4行政函釋／2諮詢實際分頁，47列完整索引文字保存；先以交通／道路／目的／警察等片語定位題旨，未宣稱47篇全文均讀或47個新法源。7＋3舊結果屬本組子集，未重算或重讀全文。",
+    "candidateOriginalLinks": [
+      {
+        "text": "法務部 法律字第 10703513160 號",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE315633&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype5"
+      },
+      {
+        "text": "法務部 法制字第 10302509360 號",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE283839&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3"
+      }
+    ],
+    "decision": "兩候選需全文核對：10703513160 ETC超速與10302509360車主可識別監視影像目的外利用／地方規則。ETC尚非城市監視事實，不能先認為結清；其他結果多為戒護／公開／個資一般議題，不擴讀全文。",
+    "stopped": "MOJ詞形檢索與此47列分頁已完成，後續只沿已得精確原件及實際引用，不再換詞廣查／重送。"
   }
 }

@@ -1,0 +1,517 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- 響應式網頁設定：若後端設定不開啟響應式網頁效果，則不顯示以下這一行 -->
+    <meta name="viewport" content="width=590" /><title>
+	法務部-綜合查詢結果
+</title>
+    <!--[if lt IE 9]>
+    <script src="/js/html5shiv.min.js"></script>
+    <![endif]-->
+    <link href="favicon.png" rel="icon" type="image/png" /><link href="css/bootstrap.min.css" rel="stylesheet" /><link href="css/font-awesome.min.css" rel="stylesheet" type="text/css" media="screen" /><link href="css/bootstrap-icons.min.css" rel="stylesheet" type="text/css" /><link href="css/layout.css" rel="stylesheet" type="text/css" media="screen" /><link href="css/table.css" rel="stylesheet" type="text/css" media="screen" /><link href="css/style_moj.css" rel="stylesheet" type="text/css" media="all" /><link href="css/printweb.css" rel="stylesheet" type="text/css" media="print" /><link href="css/tinybox.css" rel="stylesheet" type="text/css" media="all" />
+    <script src="/js/jquery-3.7.1.min.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        //避免XFS攻擊
+        try {
+            if (top.location.host != window.location.host)
+                top.location = window.location;
+        }
+        catch (err) {
+            top.location = window.location;
+        }
+    </script>
+
+    <noscript><span style="color:#fff;">您的瀏覽器不支援JavaScript功能，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript狀態</span></noscript>
+    
+    <link href="css/proton/style.css" rel="stylesheet">
+    <link href="css/jquery.treeview.css" rel="stylesheet">
+</head>
+<body id="body">
+    <form method="post" action="./LawResult.aspx?id=&amp;check=etype5%2cetype3&amp;search=3&amp;valid=3&amp;star=&amp;end=&amp;number=&amp;kw=%u76e3%u8996&amp;LawType=etype3" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="3A0507AE" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="x9rx3AQ1xh47EnodO6DoXFflBt2CcPKG7I4TfzhIiWzFBgpjdhdOVs+rEYG1DuxnUeHmxLQV8Ru6GJuI7nrf7s0uiBmQF3iyoVmbhhXwsCyc0ZjQt9fs96FhHNgCfO/eczzU7Z8oOlkU5kRGejcY8aXX3J8pHTbWDxYxB+3OH91Hnq10VNzwzCFqdzAAM8CnI2wbPS59JNIHpzVtGv1zrhK+XVc=" />
+        <a href="#content" id="AM" class="sr-only sr-only-focusable A1">跳到主要內容區塊</a>
+        <header>
+			<div class="navbar navbar-expand-md navbar-dark navbar-default">
+				<div class="nav-system">主管法規查詢系統</div>
+				<div class="header-con">
+					<!-- 上方選單 -->
+					<div class="collapse navbar-collapse header-nav">
+						<ul class="nav navbar-nav">
+							<li><a href="#U" id="AU" name="U" title="功能區塊" accesskey="U">:::</a></li>
+							<li><a href="/SiteMap.aspx">網站導覽</a></li>
+							<li><a href="/index.aspx">回首頁</a></li>
+							<li><a href="/ENG/index.aspx">English</a></li>
+						</ul>
+					</div>
+					<div class="navbar-header">
+						<!-- logo 圖片-->
+						<h1 class="logo">
+							<a href="/index.aspx" title="法務部主管法規查詢系統：回首頁">
+								<img src="/images/logo.png" width="320" height="90" alt="法務部logo：回主管法規查詢系統首頁"></a>
+						</h1>
+						<!-- 系統名稱Banner -->
+						<div class="sys-name">
+							<img src="/images/logo_system.png" width="320" height="90" alt="主管法規查詢系統 Laws and Regulations Retrieving System">
+						</div>
+						<button type="button" class="navbar-toggler myNavbar" data-bs-toggle="collapse" data-bs-target="#myNavbar" aria-controls="myNavbar" aria-expanded="false" aria-label="功能選單">
+							<span class="navbar-toggler-icon"></span>
+						</button>
+					</div>
+                </div>
+				<!-- myNavbar 主選單 -->
+				<nav class="collapse navbar-collapse menu" id="myNavbar" role="navigation">
+					<div class="menu-con">
+						<ul>
+							<li class="active"><a href="/index.aspx">最新訊息</a></li>
+							<li><a href="/LawCategoryMain.aspx?type=M" id="hlLawCategory">法規體系</a></li>
+							
+							<li><a href="/LawQuery.aspx">綜合查詢</a></li>
+							<li><a href="/DraftForum.aspx">草案預告</a></li>
+							
+							<li><a href="/WebList.aspx">相關網站</a></li>
+							
+							<!-- 小螢幕才會顯示 -->
+							<li class="topmenu visible-xs"><a href="/SiteMap.aspx">網站導覽</a></li>
+							<li class="topmenu visible-xs"><a href="/index.aspx">回首頁</a></li>
+							<li class="topmenu visible-xs"><a href="/ENG/index.aspx">English</a></li>
+						</ul>
+						<div class="clearfix"></div>
+					</div>
+				</nav>
+            </div>
+        </header>
+
+        
+        <!-- 主要內容 -->
+        <div class="container-fluid con-bg">
+            <div class="content-con" id="content" role="main">
+                <a href="#C" id="AC" name="C" title="內容區塊" accesskey="C">:::</a>
+        
+                
+    <ol class="breadcrumb">
+        現在位置：
+        <li>綜合查詢結果</li>
+    </ol>
+    <div class="text-con">
+        <div class="text-title">
+            <h2><i class="bi bi-geo-alt-fill"></i>綜合查詢結果</h2>
+        </div>
+        
+                <div class="row">
+                    <div class="col-md-3 left">
+                        <div class="well leftResult">
+                            <h3>資料類別</h3>
+                            <ul>
+                                <li><a  href="LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=etype5">行政函釋<span class="badge">36</span></a></li><li><a style="background-color:#057b7c;color:white" href="LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=etype3">法規諮詢意見<span class="badge">11</span></a></li>
+                            </ul>
+                        </div>
+                        <div id="tree">
+                            
+                        </div>
+                        
+                        
+                    </div>
+                    <div class="col-md-9 col-sm-12">
+                        <div class="law-result">
+                             <h3><i class="bi bi-chevron-right"></i>資料類別：法規諮詢意見 11 筆</h3>
+                        </div>
+                        
+                        <div class="btn-group pull-right" style="margin: 2px 0;">
+                            <button id="cp_content_dropdownSort" type="button" class="btn btn-default btn-sm dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="true"> 依日期新到舊排序</button>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownSort">
+                                
+                                        <li><a class="dropdown-item" href="LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=etype3&sort=1"> 依日期新到舊排序</a></li>
+                                    
+                                        <li><a class="dropdown-item" href="LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996&LawType=etype3&sort=2">依日期舊到新排序</a></li>
+                                    
+                            </ul>
+                        </div>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                                <table class="table table-hover table-extent law-content">
+                                    <tbody>
+                            
+                                <tr>
+                                    <td>1.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE388092&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 11202535820 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>112.12.06</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_0">
+                                            <b>要　　旨：</b><pre title="內容">法務部就有關「臺中市重大空氣污染管制自治條例」草案之意見</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>2.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE366619&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 11102503600 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>111.03.02</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_1">
+                                            <b>要　　旨：</b><pre title="內容">法務部就有關「再生醫療製劑管理條例」草案之說明</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>3.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE342686&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 10902512560 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>109.08.18</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_2">
+                                            <b>要　　旨：</b><pre title="內容">法務部就有關苗栗縣政府就「苗栗縣<mark>監視</mark>系統設置管理辦法」修正條文第
+15  條之回復意見乙案之意見</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>4.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE350895&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 10902507630 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>109.05.25</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_3">
+                                            <b>要　　旨：</b><pre title="內容">法務部就有關貴部所詢「桃園市營建剩餘土石方管理自治條例」部分條文
+修正草案第 9  條第 2  項是否牴觸政府資訊公開法第 18 條規定乙案之
+意見</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>5.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE341264&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 10802516930 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>108.10.01</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_4">
+                                            <b>要　　旨：</b><pre title="內容">法務部就有關「托嬰中心<mark>監視</mark>錄影設備及其資訊管理利用辦法」訂定草案
+一案之意見</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>6.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE312479&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 10702505360 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>107.03.26</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_5">
+                                            <b>要　　旨：</b><pre title="內容">有關行政院「糾纏行為防制法」草案，法務部就保護法益、裁罰明確性及
+「糾纏行為」成立構成要件妥適性等相關法制意見說明</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>7.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE306476&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 10602516040 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>106.09.14</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_6">
+                                            <b>要　　旨：</b><pre title="內容">法務部就「細胞及基因治療產品管理法草案」一案之意見</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>8.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE293526&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 10502519200 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>105.11.11</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_7">
+                                            <b>要　　旨：</b><pre title="內容">直轄市法規就違反地方自治事項行政業務者，得規定處以罰鍰或其他種類
+行政罰，該其他行政罰種類限於勒令停工、停止營業、吊扣執照或其他「
+一定期限內」限制或禁止為一定行為之不利處分；另法制用語上，在一定
+期間內必須行為者使用「屆期」，表達已過一定期限事實則使用「逾期」</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>9.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE283839&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法制字第 10302509360 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>103.04.09</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_8">
+                                            <b>要　　旨：</b><pre title="內容"><mark>監視</mark>系統錄得影像資料，如能辨識該車輛所有權人或使用人，就該資料利
+用應符合個人資料保護法第 16 條規定，地方自治團體如訂定自治規則有
+關「利用」該等資料之規定，如係指蒐集目的以外之利用，則該規定不符
+前開法律第 16 條第 1  款所稱「法律明文規定」</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td>10.</td>
+                                    <td>
+                                        <div>
+                                            <b>發文字號：</b>
+                                            <a href="LawContentExShow.aspx?id=FE251833&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3">法務部 法律決字第 10100628220 號</a> 
+                                        </div>
+                                        <div><b>發文日期：</b><span>101.10.02</span></div>
+                                        <div id="cp_content_rpt_etype_EdataDiv_9">
+                                            <b>要　　旨：</b><pre title="內容">行政訴訟法第 212、214、216  條等規定參照，如未於法定期間內提起上
+訴救濟，於上訴期間屆滿時，即已確定，自應受判決拘束</pre>
+                                        </div>
+                                    </td>
+                                </tr>
+                            
+                                </tbody>
+                        </table>
+                        <div id="cp_content_rpt_etype_pager1_plPager" class="PageBar">
+	
+<div class="pageZone">
+    <ul class="pager">
+        <li id="cp_content_rpt_etype_pager1_liFirst" class="disabled hidden-xs"><a id="cp_content_rpt_etype_pager1_hlFirst" class="aspNetDisabled">第一頁</a></li>
+        <li id="cp_content_rpt_etype_pager1_liPriv" class="disabled"><a id="cp_content_rpt_etype_pager1_hlPriv" class="aspNetDisabled">上一頁</a></li>
+        <li id="cp_content_rpt_etype_pager1_liNext" class=""><a id="cp_content_rpt_etype_pager1_hlNext" href="/LawResult.aspx?id=&amp;check=etype5,etype3&amp;search=3&amp;valid=3&amp;star=&amp;end=&amp;number=&amp;kw=%e7%9b%a3%e8%a6%96&amp;sort=&amp;LawType=etype3&amp;CategoryID=&amp;iPageSize=10&amp;page=2">下一頁</a></li>
+        <li id="cp_content_rpt_etype_pager1_liLast" class="hidden-xs"><a id="cp_content_rpt_etype_pager1_hlLast" href="/LawResult.aspx?id=&amp;check=etype5,etype3&amp;search=3&amp;valid=3&amp;star=&amp;end=&amp;number=&amp;kw=%e7%9b%a3%e8%a6%96&amp;sort=&amp;LawType=etype3&amp;CategoryID=&amp;iPageSize=10&amp;page=2">最末頁</a></li>
+        <li class="pageinfo">共 11 筆，頁次：1 / 2<div class="pageno hidden-xs">
+            ，<label for="cp_content_rpt_etype_pager1_ddlGoPage">每頁顯示</label>
+            <select name="ctl00$cp_content$rpt_etype$ctl11$pager1$ddlGoPage" id="cp_content_rpt_etype_pager1_ddlGoPage" class="ChSize">
+		<option selected="selected" value="/LawResult.aspx?id=&amp;check=etype5,etype3&amp;search=3&amp;valid=3&amp;star=&amp;end=&amp;number=&amp;kw=%e7%9b%a3%e8%a6%96&amp;sort=&amp;LawType=etype3&amp;CategoryID=&amp;page=1&amp;iPageSize=10">10</option>
+		<option value="/LawResult.aspx?id=&amp;check=etype5,etype3&amp;search=3&amp;valid=3&amp;star=&amp;end=&amp;number=&amp;kw=%e7%9b%a3%e8%a6%96&amp;sort=&amp;LawType=etype3&amp;CategoryID=&amp;page=1&amp;iPageSize=20">20</option>
+		<option value="/LawResult.aspx?id=&amp;check=etype5,etype3&amp;search=3&amp;valid=3&amp;star=&amp;end=&amp;number=&amp;kw=%e7%9b%a3%e8%a6%96&amp;sort=&amp;LawType=etype3&amp;CategoryID=&amp;page=1&amp;iPageSize=30">30</option>
+		<option value="/LawResult.aspx?id=&amp;check=etype5,etype3&amp;search=3&amp;valid=3&amp;star=&amp;end=&amp;number=&amp;kw=%e7%9b%a3%e8%a6%96&amp;sort=&amp;LawType=etype3&amp;CategoryID=&amp;page=1&amp;iPageSize=40">40</option>
+
+	</select>
+            
+            筆</div>
+        </li>
+    </ul>
+</div>
+
+</div>
+                            
+                        
+                        
+                        
+                        
+
+                        
+                        
+                        
+                    </div>
+                </div>
+            
+    </div>
+    <!-- text-con end -->
+
+            </div>
+            <div class="clearfix"></div>
+        </div>
+        <!-- container-fluid 主要內容結束 -->
+
+        <footer>
+            <div class="footer-con">
+                <a href="#Z" id="AF" name="Z" title="網站資訊區塊" accesskey="Z">:::</a>
+                <div class="clearfix"></div>
+                <div class="copyrights">
+					<a href="Copyright.aspx">政府網站資料開放宣告</a> │ 
+					<a href="Privacy.aspx">隱私權保護宣告</a> │ 
+					<a href="https://www.moj.gov.tw/2204/2645/2700/" target="_blank" rel="noreferrer noopener" title="另開新視窗">資訊安全政策</a>		
+				</div>
+                <ul class="address">
+                    <li>法務部本部：100204 台北市重慶南路一段130號　電話總機：(02)2191-0189</li>
+                    <li>本網站提供法規之最新動態及資料檢索，不提供法律諮詢服務。</li>
+                    <li>本網站法規資料若與機關公布文字有所不同，仍以公布之書面資料為準。</li>
+                    <li>資料庫內容雙週五定期更新，法規整編資料截止日：2026/12/11</li>
+                </ul>
+				<ul class="logo-box">
+                    
+                    <li><a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20250620093458" title="無障礙網站（另開新視窗）" target="_blank" rel="noopener noreferrer">
+                        <img src="/images/accessabilityAA.png" border="0" width="88" height="31" alt="通過AA無障礙網頁檢測">
+                    </a></li>
+                    
+                </ul>
+                <div class="visitors" style="color: #444; display:none;">
+                    瀏覽人數：216810173（自民國106年6月1日起）
+                </div>
+            </div>
+			<p id="gotop"><a href="#content">回上方</a></p>
+        </footer>
+    </form>
+</body>
+</html>
+<script src="/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="/js/app.js" type="text/javascript"></script>
+<script src="/js/tinybox.js" type="text/javascript"></script>
+<script type="text/javascript">
+    $(function () {
+        ChangeFunUrl();
+        //question();
+        $(window).resize(function () {
+            ChangeFunUrl();
+            //question();
+        });
+    });
+    
+    function ChangeFunUrl() {
+        //依據頁面寬度切換功能
+        if ($(window).width() < 767) {
+            $("#hlLawCategory").attr("href", "LawCategoryMain.aspx?type=M");
+            $("#hlCommonUsed").attr("href", "CommonUsedMain.aspx?type=M");
+        }
+        else {
+            $("#hlLawCategory").attr("href", "LawCategoryMain.aspx");
+            $("#hlCommonUsed").attr("href", "CommonUsedMain.aspx");
+        }
+    }
+</script>
+<script type="text/javascript">
+    window.onresize = function (event) { SetWidthHeight(); }
+    window.onload = function (event) {
+        SetWidthHeight();
+    }
+
+    //取螢幕寬度
+    function SetWidthHeight() {
+        var width = (window.innerWidth > 0) ? window.innerWidth : screen.width;
+        var height = (window.innerHeight > 0) ? window.innerHeight : screen.height;
+        //var page =  getPageName();
+        //if (page == "law.aspx" ||
+        //        page == "fintcontent.aspx")
+        //    return;
+
+        $.ajax({
+            type: 'POST',
+            url: "WindowSize.ashx",
+            data: { 'Width': width, 'Height': height },
+            contentType: "application/json; charset=utf-8",
+            dataType: "json"
+        }).done(function (data) {
+            if (data.isFirst) {
+                //window.location.reload();
+            };
+        }).fail(function (xhr) {
+            //alert("Problem to retrieve browser size.");
+        });
+    }
+    //取得目前網頁名稱
+    function getPageName() {
+        var path = window.location.pathname;
+        return path.split("/").pop().toLowerCase();
+    }
+</script>
+
+
+	<script src="/js/bootstrap.bundle.min.js" type="text/javascript"></script>
+    <script src="/js/jquery.treeview.js"></script>
+    <script type="text/javascript">
+        $(function () {
+            $("#tree > ul").treeview({
+                collapsed: true,
+                animated: "fast",
+                persist: "location",
+                toggle: function () {
+
+                    if (this.className.indexOf('collapsable') >= 0) {
+                        $(this).find('.sr-only').text('已展開');
+                    }
+
+                    if (this.className.indexOf('expandable') >= 0) {
+                        $(this).find('.sr-only').text('已收合');
+                    }
+                }
+            });
+            $("#tree li").on("click", "a",
+                function () {
+                    if (document.location.href != this) {
+                        document.location.href = this;
+                    }
+                }
+            );
+            $(window).resize(function () {
+                var sType = getParameterByName("type")
+                //alert(sType);
+                //功能頁面切換：依據頁面寬度切換功能
+                if ($(window).width() < 767 && sType == null)
+                    location.href = "LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=&type=M";
+                else if ($(window).width() >= 767 && sType == "M")
+                    location.href = "LawResult.aspx?id=&check=etype5,etype3&search=3&valid=3&star=&end=&number=&kw=%e7%9b%a3%e8%a6%96&sort=";
+            });
+            // var sCategoryID = getParameterByName("CategoryID")
+            //if (sCategoryID == "" || sCategoryID==null) {
+            //    $("#tree > ul a").eq(0).trigger("click");
+            //}
+        });
+    </script>
+    
+
+    <script type="text/javascript">
+        function isLocalUrl(url) {
+            if (!url.startsWith("/") || url.includes("://"))
+                return false;
+            else
+                return true;
+        }
+
+        function isTrustedUrl(url) {
+            try {
+                // Create a URL object to parse and validate
+                const parsedUrl = new URL(url, window.location.origin);
+
+                // Allow only URLs with the same origin as the current page
+                return parsedUrl.origin === window.location.origin;
+            } catch (e) {
+                // If URL parsing fails, the URL is invalid
+                return false;
+            }
+        }
+        $(function () {
+            $(".ChSize").change(function () {
+                //const selectedValue = encodeURI($(this).val());
+                //if (isLocalUrl(selectedValue))
+                //    window.open(encodeURI(decodeURI(selectedValue)), "_self");
+
+                const selectedValue = $(this).val();
+                const decodedValue = decodeURI(selectedValue); // Decode the user-selected value
+                const fullUrl = new URL(decodedValue, window.location.origin); // Resolve the relative path
+
+                if (isTrustedUrl(fullUrl)) {
+                    window.open(fullUrl.href, "_self");
+                }
+            });
+        });
+
+    </script>
+
