@@ -32,6 +32,8 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-research-2026-12-18-p5-family-fulltexts.json](legal-research-2026-12-18-p5-family-fulltexts.json)（兩113.7.3子法全文原件、細則19刪除待核，續P5-3）
+
 - [legal-research-2026-12-18-p5-family-child.json](legal-research-2026-12-18-p5-family-child.json)（官方子法索引及兩個直接原件入口，續P5-2）
 
 - [legal-research-2026-12-18-p4-family-history.json](legal-research-2026-12-18-p4-family-history.json)（29／30條112當年版本子缺口已查清、完整沿革原件及P5細則）

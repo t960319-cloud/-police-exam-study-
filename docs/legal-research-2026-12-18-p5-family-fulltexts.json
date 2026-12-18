@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-18",
+  "task": "P5-2兩家暴子法完整現行原件",
+  "baselineGit": "b340a3b4abf96083f50ac7a47238f88a962098a0",
+  "cacheCheck": "兩實際pcode在既存JSON索引／存本取得紀錄均無原件；先查86候選JSON再直接取文，沒有重送NPA廣義家暴查詢。",
+  "sources": [
+    {
+      "retrieval": {
+        "key": "family-enforcement-rules",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050072",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T08:18:57.034510+00:00",
+        "response": "200 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050072 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 63552,
+        "sha256": "85cc9120403900487de1cc543815e295d5199b7d3c354bff07dc2f0498e84cb7",
+        "rawPath": "/workspace/police-legal-research/p5-20261218/family-enforcement-rules",
+        "textPath": "/workspace/police-legal-research/p5-20261218/family-enforcement-rules.txt"
+      },
+      "repositoryOriginal": "docs/legal-sources/2026-12-18-family-enforcement-rules113.html",
+      "version": "113.7.3修正公布；頁面整編截止115.12.11",
+      "readScope": "全文全部主條、增訂條及刪除條；未只讀摘要。",
+      "observedHistoryLink": {
+        "text": "沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050072"
+      }
+    },
+    {
+      "retrieval": {
+        "key": "family-agency-order-rules",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080021",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T08:18:57.005835+00:00",
+        "response": "200 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080021 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 57048,
+        "sha256": "ac39f53df4448f5626fa2e42aa32a7bfd305a26a8faffdab8c67520cdc5a4078",
+        "rawPath": "/workspace/police-legal-research/p5-20261218/family-agency-order-rules",
+        "textPath": "/workspace/police-legal-research/p5-20261218/family-agency-order-rules.txt"
+      },
+      "repositoryOriginal": "docs/legal-sources/2026-12-18-family-agency-order-rules113.html",
+      "version": "113.7.3修正公布；頁面整編截止115.12.11",
+      "readScope": "全文全部主條、增訂條及刪除條；未只讀摘要。",
+      "observedHistoryLink": {
+        "text": "沿革",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080021"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "document": "施行細則D0050072",
+      "location": "全文、第19條",
+      "result": "現行第19條標刪除，全文未見對C完整風險列舉作為定期訪查對象之直接條文；尚未核刪除時間及原19內容，不能推112年已刪。"
+    },
+    {
+      "document": "行政機關執行保護令及處理家暴案件辦法D0080021",
+      "location": "第10條、14條、全文",
+      "result": "第10條在緊急保護令核發前必要時查訪並告誡相對人，並非C定期列管；第14條現標刪除。無C直接完整定期清單，不以其他協作／保護機制替代。"
+    }
+  ],
+  "adoption": "未改題、不以後來全文之刪除狀態回填112；P4版本結論仍待採。",
+  "questionMutations": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 80
+  },
+  "nextSingleAction": "P5-3只接施行細則第19條：先查其實際沿革URLD0050072既存取得紀錄，有存本直接讀；無才取一次。核19刪除時間及該次修正是否提供舊文連結，再循實際歷史條文查看刪除前19。未知道原文前不預設它就是C，不先擴讀辦法14或所有舊版。"
+}
