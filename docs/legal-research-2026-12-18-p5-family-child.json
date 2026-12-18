@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-18",
+  "task": "P5家暴授權子法定位",
+  "baselineGit": "e11bd2dd2aacdce9330413748b7dd2dd0cf876c0",
+  "retrieval": {
+    "key": "family-child-regulations",
+    "url": "https://law.moj.gov.tw/LawClass/LawSlaveAll.aspx?pcode=D0050071",
+    "method": "GET",
+    "formFields": null,
+    "retrievedAt": "2026-12-18T08:16:48.957682+00:00",
+    "response": "200 https://law.moj.gov.tw/LawClass/LawSlaveAll.aspx?pcode=D0050071 text/html; charset=utf-8",
+    "exitCode": 0,
+    "error": "",
+    "bytes": 39753,
+    "sha256": "6102b1934ca209196dd1cc5e8f3ca7bba13b924040f03e3d2a46301ffdb28855",
+    "rawPath": "/workspace/police-legal-research/p5-20261218/family-child-regulations",
+    "textPath": "/workspace/police-legal-research/p5-20261218/family-child-regulations.txt"
+  },
+  "repositoryOriginal": "docs/legal-sources/2026-12-18-family-child-regulations.html",
+  "sourceLevel": "官方授權子法索引，非兩子法的正文；未據索引解題。",
+  "findings": "母法實際授權子法頁同時列施行細則及行政機關執行保護令及處理家庭暴力案件辦法，兩者索引日期皆113.7.3；需要核正文，不能直接回填112。",
+  "nextActualOriginalLinks": [
+    {
+      "text": "家庭暴力防治法施行細則（民國 113 年 07 月 03 日 ）",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050072"
+    },
+    {
+      "text": "行政機關執行保護令及處理家庭暴力案件辦法（民國 113 年 07 月 03 日 ）",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080021"
+    }
+  ],
+  "questionMutations": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 80
+  },
+  "nextSingleAction": "P5-2：先按兩個實際pcode D0050072／D0080021查保存取文索引及存本。有原件直接讀，沒有才各取一次實際全文；目標警察依母法48條查訪相對人的定期對象／頻率／停止。113現行與112歷史分記，沒有直接條點即保留。P4版本結論待同批採納，不重查已讀母法。"
+}
