@@ -2,7 +2,7 @@
 
 > 查找入口：先看 [目前狀態](STATUS.md) 知道現在做到哪，再依下表分類找文件。法規與發布證據不刪、不搬，避免斷連結；新文件建立時請同步加到本索引對應分類。
 
-最後整理：2026-12-18（Asia/Taipei）
+最後整理：2026-12-19（Asia/Taipei）
 
 ## 快速查找
 
@@ -307,7 +307,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（32 份）
+## 發布與正式站證據（33 份）
+
+- [production-legal-progress-release-2026-12-19.json](production-legal-progress-release-2026-12-19.json)（v70先發布目前進度；正式85事件／82整理、原83歷史與全1009項驗收，研究仍P11）
 
 - [production-legal-checkpoint-release-2026-12-18.json](production-legal-checkpoint-release-2026-12-18.json)（v69正式成功、同源0f5b797、80整理／83事件及86／4回讀）
 
