@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-18",
+  "task": "P1 investigation114_20自製自持辯護文件",
+  "baselineGit": "68b09f9af6ba62c4e20d984c1e9a1e3cdc5a4634",
+  "sourceLead": {
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=345006",
+    "rawPath": "/tmp/last42-methods-const1129-html",
+    "originalRetrievedAt": "2026-11-23T22:12:10.590334+00:00",
+    "sha256": "6f63bc90f7f8675489e3a25a00df321190e787c8480f2d30c7566e1ff232bb4b",
+    "reuse": "只讀既存官方正文頁附件連結，未重新搜尋或重讀多數理由37至44段"
+  },
+  "source": {
+    "key": "p1-lin-concurrence",
+    "url": "https://cons.judicial.gov.tw/download/download.aspx?id=459448",
+    "method": "GET",
+    "formFields": null,
+    "retrievedAt": "2026-12-18T00:55:00.107506+00:00",
+    "response": "200 https://cons.judicial.gov.tw/download/download.aspx?id=459448 application/pdf",
+    "exitCode": 0,
+    "error": "",
+    "bytes": 412324,
+    "sha256": "2ebaf73f5d5d9c4a25f0e4a0c06d7fbfa5a211886e7d53388be93038948c8535",
+    "rawPath": "/workspace/police-legal-research/v2-20261218/p1-lin-concurrence",
+    "textPath": "/workspace/police-legal-research/v2-20261218/p1-lin-concurrence.txt"
+  },
+  "repositoryOriginal": "docs/legal-sources/2026-12-18-1129-lin-concurrence.pdf",
+  "version": "112年6月16日林俊益大法官協同意見書，原判決之外的個別意見，非後續修法或115年現行新規",
+  "readPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "findings": [
+    {
+      "pages": "4–6",
+      "assessment": "論述秘密溝通權為雙方權利，依秘密溝通行使所生文件為核心，律師得拒絕扣押；未直接列被告自製且自行持有、尚未交付的完整情形。"
+    },
+    {
+      "pages": "8–9",
+      "assessment": "重述多數理由39妨害偵查例外及43比例原則，不能補C指定製作者／保管人缺口。"
+    }
+  ],
+  "adoption": "不採作C已找到直接明文，也不將協同意見冒稱多數判決意旨。沒有變更題目或驗證旗標。",
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "stopped": "這份10頁已讀完；不得重讀當新進度。舊459449詹協同已取讀，不重取。",
+  "nextSingleAction": "P1-2只取既存官方正文頁直接列的黃虹霞協同意見書459447，核是否直接討論被告自製自持文件。若僅個人見解，須明示層級；不冒稱多數明文或據此自行減待核。"
+}
