@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-18",
+  "task": "P2刑事廳1120410補充意見原件",
+  "baselineGit": "1ad3c3b20e5ff09cbd2c42acca4b137adb03347b",
+  "retrieval": {
+    "key": "p2-judicial-criminal-supplement",
+    "url": "https://cons.judicial.gov.tw/download/download.aspx?id=459481",
+    "method": "GET",
+    "formFields": null,
+    "retrievedAt": "2026-12-18T01:08:32.673190+00:00",
+    "response": "200 https://cons.judicial.gov.tw/download/download.aspx?id=459481 application/pdf",
+    "exitCode": 0,
+    "error": "",
+    "bytes": 219765,
+    "sha256": "25c7dfc360d09bfcf6e9def2627152aeaa8594b2f25463f46fbae0373ac4fc40",
+    "rawPath": "/workspace/police-legal-research/v2-20261218/p2-judicial-criminal-supplement",
+    "textPath": "/workspace/police-legal-research/v2-20261218/p2-judicial-criminal-supplement.txt"
+  },
+  "repositoryOriginal": "docs/legal-sources/2026-12-18-1120410-judicial-criminal-supplement.pdf",
+  "documentHeader": {
+    "date": "112年4月10日",
+    "referenceNumber": "廳刑一字第1120200529號",
+    "submittedTo": "憲法法庭",
+    "case": "會台字第11067號",
+    "title": "司法院刑事廳補充意見書"
+  },
+  "readPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "pageNote": "PDF1為函，PDF2為空白，PDF3–6為意見書印刷1–4頁。",
+  "sourceLevel": "判決前陳述機關的意見原件，不是112憲判9多數理由或立法後現行規範。",
+  "findings": [
+    {
+      "pages": "PDF5／紙3",
+      "assessment": "提出以第135條保護意旨目的性擴張第133條扣押解釋，未直接列被告自製自持且未交付文件。"
+    },
+    {
+      "pages": "PDF6／紙4",
+      "assessment": "拒絕證言與扣押範圍分開、搜索程序及提出命令未來立法方向；沒有附新增條文或C特定事實處理。"
+    }
+  ],
+  "adoption": "不改題或解除C；既有目的性解釋不重計新補充。此6頁已讀完，不重取。",
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 79
+  },
+  "nextSingleAction": "P3 scene112-05：先讀已存快照與Muse情境組此題，確認尚缺警察勤務區訪查作業規定的精確對象／頻率條點，查過往是否已有NPA正常全名表單查詢；沒有才一次正常全名，若有結果循實際全文及沿革，不把治安顧慮人口辦法與一般訪查規定混用，不重讀已採性侵害加害人辦法。A1-4加給兩PDF收到即優先逐字核。"
+}

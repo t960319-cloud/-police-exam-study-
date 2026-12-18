@@ -32,6 +32,8 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-research-2026-12-18-p2-criminal-opinion.json](legal-research-2026-12-18-p2-criminal-opinion.json)（1120410刑事廳函／意見6頁原件、採否及P3訪查）
+
 - [legal-review-2026-12-18-p1a-apply.md](legal-review-2026-12-18-p1a-apply.md)（1選項直接出處補證，非新法理或整題核清）
 - [legal-review-2026-12-18-p1a-apply.json](legal-review-2026-12-18-p1a-apply.json)（前快照／78筆歷史／原件SHA及採納層級）
 - [legal-review-2026-12-18-p1a-audit.json](legal-review-2026-12-18-p1a-audit.json)（原始1009項及官方給分保護、其餘1008項不變）
