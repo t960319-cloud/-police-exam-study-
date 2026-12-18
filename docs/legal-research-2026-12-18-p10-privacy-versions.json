@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-18T09:11:32.030859+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P10-7a",
+  "baselineGit": "aa9644f387813f947f9201c1e941fe2b7a2525c4",
+  "target": "duty110_13",
+  "parentEvidence": "docs/legal-research-2026-12-18-p10-monitor-index.json",
+  "cachedFullText": {
+    "key": "privacy-cached-current",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+    "retrievedAt": "2026-12-07T22:55:19.683873+00:00",
+    "sha256": "1f04e67b75b3124f40f639303b860def3b4d54234fe26b5d0ec714f09c8341a8",
+    "rawPath": "/tmp/police-nextlegal-current-privacy",
+    "sourceEvidence": "docs/legal-evidence-2026-12-08-nextlegal.json",
+    "repositoryFile": "docs/legal-sources/2026-12-18-p10-cached-personal-data.html",
+    "originalDatabaseCutoff": "115.11.27"
+  },
+  "targetArticleText": {
+    "第5條": "第 5 條 個人資料之蒐集、處理或利用，應尊重當事人之權益，依誠實及信用方法為之，不得逾越特定目的之必要範圍，並應與蒐集之目的具有正當合理之關聯。",
+    "第15條": "第 15 條 公務機關對個人資料之蒐集或處理，除第六條第一項所規定資料外，應有特定目的，並符合下列情形之一者：一、執行法定職務必要範圍內。二、經當事人同意。三、對當事人權益無侵害。",
+    "第16條": "第 16 條 公務機關對個人資料之利用，除第六條第一項所規定資料外，應於執行法定職務必要範圍內為之，並與蒐集之特定目的相符。但有下列情形之一者，得為特定目的外之利用：一、法律明文規定。二、為維護國家安全或增進公共利益所必要。三、為免除當事人之生命、身體、自由或財產上之危險。四、為防止他人權益之重大危害。五、公務機關或學術研究機構基於公共利益為統計或學術研究而有必要，且資料經過提供者處理後或經蒐集者依其揭露方式無從識別特定之當事人。六、有利於當事人權益。七、經當事人同意。"
+  },
+  "retrievals": [
+    {
+      "key": "privacy-history",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0050021",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T09:08:50.111381+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0050021 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 41574,
+      "sha256": "7755bed86d1f05de0c4c8ce54c31985ac2e66a88a85b71ee6d73fa943b8f4749",
+      "rawPath": "/workspace/police-legal-research/p10-20261218/privacy-history",
+      "textPath": "/workspace/police-legal-research/p10-20261218/privacy-history.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p10-privacy-history.html"
+    },
+    {
+      "key": "privacy-children",
+      "url": "https://law.moj.gov.tw/LawClass/LawSlaveAll.aspx?pcode=I0050021",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T09:08:50.111717+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawSlaveAll.aspx?pcode=I0050021 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 79137,
+      "sha256": "4e44371acbc80b5532d1f12956ac4b0a417d80ccfcfd4610f78f153ddbc02577",
+      "rawPath": "/workspace/police-legal-research/p10-20261218/privacy-children",
+      "textPath": "/workspace/police-legal-research/p10-20261218/privacy-children.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p10-privacy-children.html"
+    }
+  ],
+  "readScope": "既存個資法5／15／16與版本／生效註記；新完整沿革5筆（公布、修正與施行命令），授權子法索引只定位施行細則。未把數十其他子法當核讀。",
+  "history": {
+    "recordCount": 5,
+    "lastActAmendment": "114.11.11",
+    "latestDatabaseCutoff": "115.12.11",
+    "item104": {
+      "promulgation": "104.12.30",
+      "number": "10400152861",
+      "articles": "6–8、11、15、16、19、20、41、45、53、54",
+      "commencementOrder": "105.2.25院臺法字1050154280",
+      "effective": "105.3.15"
+    },
+    "item112": "112.5.31修48／56、增1-1，不改5／15／16。",
+    "item114": "114.11.11修1-1、12、18、21、22–26、41、47–49、52、53、55，增1-2／20-1／21-1–21-5／51-1／53-1、刪27；不改5／15／16，施行日期未定。",
+    "item99": "99.5.26修名全文56條，101.9.21院臺法字1010056845令，除6／54外自101.10.1施行。"
+  },
+  "decisions": {
+    "positive": "5於99全文後未再修；15／16於104修、105.3.15施行後未再修，故107函／110題／目前相應三條相同（新沿革截止115.12.11）。原全文仍保留原12/7UTC與11/27整編截止，未改稱新下載。",
+    "boundary103": "103函在104修15／16之前，不能說103／107／110／現行整條完全同版；只可保留其歷史法制意見，並以現行16第1款及待讀細則9再次核其法律位階結論。",
+    "uncommenced": "114新法之尚未施行提示已明列；未由新法欄位推所有條文皆未生效，也不以新主管機關條款填115現行職權。"
+  },
+  "counts": {
+    "newHttp": 2,
+    "reusedCachedOriginals": 1,
+    "cumulativeP10Http": 19,
+    "questionChanges": 0,
+    "newlyVerifiedQuestions": 0,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 81
+  },
+  "stopped": [
+    "個資母法完整沿革及5／15／16已核，不再取99全本或重讀無關114條款。",
+    "兩函／17HTTP父證據不重做；MOJ換詞與FJUD已停。"
+  ],
+  "next": {
+    "checkpoint": "P10-7b",
+    "action": "先核保存取文索引有無I0050022完整施行細則；有則直讀，無才循官方子法索引實際URL取一次。只讀9條及施行條，核其105版本如何銜接110／115，對照103函所引句子；無須擴全部子法。",
+    "actualUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022",
+    "after": "P10-A補duty110_13精確用途／程序與自治規則位階界線，保留官方C及整題review，不以兩函冒充命題裁判。"
+  },
+  "publication": "研究僅Git；正式v69未重發。"
+}
