@@ -70,7 +70,7 @@
     "essayReview": 4,
     "curatedEvents": 80
   },
-  "nextSingleAction": "P6-2：僅循agencyHistoryStep.nextOldOriginal官方104.7.29歷史全文讀第14條；若與C定期查訪直接對應，接113對照表核刪因後採納；若無關就停止這條支線，不展開其餘無關舊版。P4已核母法當年版本成果仍待採。",
+  "nextSingleAction": "P4-A：採納已核家暴法29／30條自96後未修、112當年與所存全文相同之正面版本成果，修正scene112-05 C現有「當年版尚未核」限制；其他定訪專規仍缺，原官方A不變，不解除整題。先核Git／Sites來源後改一題，資料保護與建置通過即commit＋push。之後轉既存scene114-19交通控燈SOP缺口，從保存目錄接續，不重查一般號誌規則或已讀案例。",
   "historyStep": {
     "retrieval": {
       "key": "family-enforcement-history",
@@ -142,5 +142,27 @@
       "text": "歷史條文",
       "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080021&lnndate=20150729&lser=001"
     }
-  }
+  },
+  "agencyPreExamStep": {
+    "retrieval": {
+      "key": "family-agency104",
+      "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080021&lnndate=20150729&lser=001",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T08:25:53.985906+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080021&lnndate=20150729&lser=001 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 45388,
+      "sha256": "30546407e07b64293235a8628899d1ca41ebe5c9fa9773d225816a87a5968fd1",
+      "rawPath": "/workspace/police-legal-research/p5-20261218/family-agency104",
+      "textPath": "/workspace/police-legal-research/p5-20261218/family-agency104.txt"
+    },
+    "repositoryOriginal": "docs/legal-sources/2026-12-18-family-agency104.html",
+    "readLocation": "104.7.29歷史全文第10、13–15條，重點14；題C風險字詞定位。",
+    "article14Meaning": "被害人持保護令與身分證明，向戶政事務所、學校、國稅局申請禁止相對人查閱戶籍、學籍、所得資訊；附未成年人等申請代理及期間變更規則。",
+    "verbatimOpening": "本法第二十一條第一項第四款之執行，應由被害人持憑保護令及身分證明文件，向下列機關、學校申請：",
+    "adoption": "非C定期查訪規範，停止此舊條支線，不取113對照表或其他無關舊版。"
+  },
+  "completedResearchBoundary": "兩現行全文及所追兩舊條均已保存；細則19是委任書狀，行政辦法14是禁止查閱資料，不能冒充定期訪查原件。高風險家暴相對人列為定期訪查對象的專條仍缺。"
 }
