@@ -32,6 +32,8 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-research-2026-12-18-p7-traffic-checkpoint.json](legal-research-2026-12-18-p7-traffic-checkpoint.json)（控燈快取定位／候選不採、原UTC及下一斷點P8內湖AIT圖）
+
 - [legal-review-2026-12-18-p4a-apply.md](legal-review-2026-12-18-p4a-apply.md)（家暴法112當年版本1子缺口採納，定訪專規仍缺）
 - [legal-review-2026-12-18-p4a-apply.json](legal-review-2026-12-18-p4a-apply.json)（80歷史／前快照／原件及81筆驗收）
 - [legal-review-2026-12-18-p4a-audit.json](legal-review-2026-12-18-p4a-audit.json)（原題及官方給分、其餘1008項不變）
