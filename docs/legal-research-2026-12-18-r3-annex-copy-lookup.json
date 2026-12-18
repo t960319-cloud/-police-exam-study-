@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "recordedAtUTC": "2026-12-18 00:32:38 UTC",
+  "requestTimestampBoundary": "工具未提供各次API取得UTC；以上僅為本次結果保存時間。",
+  "baselineGit": "199a2e975fa800f74bf417fd46bdbeb40287404f",
+  "task": "R3 investigation115_27 附件十三對質筆錄原件副本定位",
+  "sourceClass": "Google Drive PDF檔名元資料，非規範原件",
+  "queries": [
+    {
+      "fileNameContains": "偵查犯罪手冊",
+      "pdfOnly": true,
+      "metadataOnly": true,
+      "returnedCount": 0,
+      "hasNextPageToken": false,
+      "isError": false
+    },
+    {
+      "fileNameContains": "對質筆錄",
+      "pdfOnly": true,
+      "metadataOnly": true,
+      "returnedCount": 0,
+      "hasNextPageToken": false,
+      "isError": false
+    }
+  ],
+  "outcome": "兩個檔名限定均0、無cursor；未取得正文、副本或官方版本。只能說本次檔名條件沒有匹配，不能推所有檔名或內容均無該文件。",
+  "newOriginals": 0,
+  "questionMutations": 0,
+  "newlyCleared": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "learningDataWrites": 0,
+  "completedThisTurn": "V2已採納duty111_15 A之108／115第5條與完整沿革，解除每人配發一臺的數量／承接子缺口；未解除整題，舊攜行與車序仍缺。",
+  "blockedDependencies": [
+    {
+      "target": "A1-4 law113-inner-19",
+      "missing": "使用者已找到的完整加給表及1130000001c行政院函實際PDF副本；核附則4／6／9及舊技術表全名／對象。"
+    },
+    {
+      "target": "F2 鑑識手冊題",
+      "missing": "114.7.11修訂相關手冊條點及版本／原函附件；舊103全文不代現行。"
+    },
+    {
+      "target": "R1 scene110-07 B",
+      "missing": "重大或A1事故立即通知刑事／鑑識現場支援專條與完整前後文、版本頁；部分修正第15點只述化驗收存送驗。"
+    },
+    {
+      "target": "R3 investigation115_27",
+      "missing": "115手冊附件十三完整對質筆錄及版本；一般對質權及舊例稿不核四步排序。"
+    }
+  ],
+  "nextSingleAction": "收到上述任一指定原件副本即先核該項，不必等全部；優先A1-4實際PDF交接，核文件標頭／附則及舊表承接。這三組副本定位已停止，不重跑8次Drive精確查詢、已保存NPA文號／全名或失敗公共網址。不把本輪支線缺件擴大宣稱全站所有待核題均無公開來源。",
+  "publication": "Git only; no Drive write, Sites deployment or study-record mutation"
+}
