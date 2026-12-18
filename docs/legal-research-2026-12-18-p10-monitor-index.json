@@ -153,7 +153,7 @@
     "FJUD既受拒入口、682／1635個案及一般警職17條不重跑。"
   ],
   "counts": {
-    "newHttp": 4,
+    "newHttp": 5,
     "postAttempts": 2,
     "effectiveContentQueries": 1,
     "newlyVerifiedQuestions": 0,
@@ -164,11 +164,35 @@
     "learningDataWrites": 0
   },
   "next": {
-    "checkpoint": "P10-2",
+    "checkpoint": "P10-3",
     "target": "duty110_13",
-    "action": "先核保存索引是否已有FE264145原件；有則直讀，沒有才循observedLinks中10203511550實際官方URL取一次全文，核是否直接對應治安／流量影像轉交通舉發及其所引正式原件。只有要旨不能採納。",
-    "actualUrl": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE264145&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5",
-    "versionBoundary": "102函與110題／115現行分列；先讀全文、效力註記及適用法律，不把日期早於考試等同已核現行。"
+    "action": "直接取P10-1已觀測的「法規諮詢意見3」實際結果連結，讀3件標題／要旨，只循直接對應治安／交通流量影像轉用交通舉發的原件；若均無關則停止這組結果，不重讀7件行政函釋或既有私影／目擊個案。",
+    "actualUrl": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&kw=%u76e3%u8996%u9304%u5f71&LawType=etype3",
+    "versionBoundary": "取得索引不是全文；110／115及個資法、警職法各適用界線續分。"
   },
-  "publication": "只Git研究；正式仍v69（80整理），來源81整理未重發。"
+  "publication": "只Git研究；正式仍v69（80整理），來源81整理未重發。",
+  "fullTextStep": {
+    "checkpoint": "P10-2",
+    "retrieval": {
+      "key": "moj10203511550",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE264145&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T08:58:36.299596+00:00",
+      "response": "200 https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE264145&type=E&kw=%e7%9b%a3%e8%a6%96%e9%8c%84%e5%bd%b1&etype=etype5 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 19357,
+      "sha256": "2486bf0bafccb78f4347478fdbefd728e0c66af99a8de3182edc124b454a169a",
+      "rawPath": "/workspace/police-legal-research/p10-20261218/moj10203511550",
+      "textPath": "/workspace/police-legal-research/p10-20261218/moj10203511550.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj10203511550.html"
+    },
+    "readScope": "行政函釋主旨、說明一至三、正副本及效力／資料來源註記完整讀；不只要旨。",
+    "facts": "嘉義市議會要求警局700多名員警超勤加班費及警局大門／側門／車庫／簽到處監錄，含洽公民眾。",
+    "decision": "不採為本題直接原件：比例及特定目的原則雖相關，實際是議會大量取得員警／洽公者個資，沒有治安或交通流量監視轉用交通舉發，不能用一般原則結清直接涵攝缺口。",
+    "versionBoundary": "102.12.4函，來源頁未標廢但不是115監視交通直接說明；未聲稱110題命題所據。",
+    "stopped": "本函全文已讀，不再重取或追其議會查勤前函當交通原件。"
+  },
+  "updatedAt": "2026-12-18T08:59:43.467911+00:00"
 }
