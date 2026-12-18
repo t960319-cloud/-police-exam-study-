@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（111 份）
+## 法規查證與證據（112 份）
+
+- [legal-research-2026-12-18-a14-copy-lookup.json](legal-research-2026-12-18-a14-copy-lookup.json)（四次PDF元資料限定查詢、未得副本及停止界線；不公開私人檔案元資料）
 
 - [legal-research-2026-12-18-r1-traffic.json](legal-research-2026-12-18-r1-traffic.json)（正常0結果、部分修正不替專條、原UTC及下一步副本查詢）
 - [R1官方搜尋回應HTML](legal-sources/2026-12-18-road-accident-npa-search.html)（搜尋0結果，非規範原件）

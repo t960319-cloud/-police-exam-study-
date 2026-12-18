@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "19f14ee27c23ec3897fd74f03cf5b47e273b3053",
+  "task": "A1-4使用者已有原件副本的連接檔案精確查詢",
+  "sourceClass": "Google Drive檔案元資料查詢，非法律原件",
+  "captureTimeBasis": "工具未提供各次請求UTC；第三次查詢後時計為2026-12-18 00:21:15 UTC，不臆造各次精確取得時刻。",
+  "queries": [
+    {
+      "query": "1130000001c",
+      "itemType": "document",
+      "pdfOnly": true,
+      "bestEffortFetch": false,
+      "returnedMetadataCount": 0,
+      "hasNextPageToken": false,
+      "isError": false,
+      "readFileContents": false
+    },
+    {
+      "query": "危險職務加給",
+      "itemType": "document",
+      "pdfOnly": true,
+      "bestEffortFetch": false,
+      "returnedMetadataCount": 0,
+      "hasNextPageToken": false,
+      "isError": false,
+      "readFileContents": false
+    },
+    {
+      "query": "行政院函",
+      "itemType": "document",
+      "pdfOnly": true,
+      "bestEffortFetch": false,
+      "returnedMetadataCount": 5,
+      "hasNextPageToken": true,
+      "isError": false,
+      "readFileContents": false
+    },
+    {
+      "query": "name = 行政院函.pdf",
+      "itemType": "document",
+      "pdfOnly": true,
+      "bestEffortFetch": false,
+      "returnedMetadataCount": 0,
+      "hasNextPageToken": false,
+      "isError": false,
+      "readFileContents": false
+    }
+  ],
+  "interpretation": "前兩個精確詞與最後的已知PDF檔名未返回結果；行政院函廣義詞第一頁返回5項元資料，未見指定文件，不讀正文、不公開檔名或ID、不追大量分頁。只記本次限定查詢未取得副本，不宣稱Drive所有位置均無該原件。",
+  "privacyBoundary": "不將無關私人檔案的名稱、ID、網址、資料夾、修改時間或分頁token寫入公開repo。",
+  "newOriginalsRetrieved": 0,
+  "questionMutations": 0,
+  "newlyCleared": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "publication": "Git research only; no Sites deployment; no Drive write",
+  "nextSingleAction": "F2／R2：只按已指定待核原件的檔名，元資料查PDF名稱包含鑑識手冊、道路交通事故處理規範各一次；若有匹配先核MIME／標頭／版本及原文來源，不將講義或私人筆記當官方原件；無匹配即保存停止。"
+}
