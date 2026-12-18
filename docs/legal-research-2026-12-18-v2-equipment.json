@@ -132,7 +132,7 @@
       "readScope": "首頁實際連結A0002706，以及綜合查詢路徑；未重取首頁。"
     }
   ],
-  "nextSingleAction": "V3：確切文號查0後，只用新讀總說明所列舊原則完整正式名稱「員警執勤之警力數編配及應勤裝備攜行原則」在同一NPA表單查一次；這是名稱欄而非重送文號。若無，保存缺口，先把可採第5條數量與版本補入duty111_15 A，不擴搜／重跑。",
+  "nextSingleAction": "R1 scene110-07 B：舊研究僅有113道路交通事故處理規範部分修正4頁，未取全本；已核已試索引未有NPA表單以「道路交通事故處理規範」完整名稱的查詢。下一步只在既存正常NPA表單查此全名一次，若有結果沿實際全文／沿革連結讀，不猜URL或重查三份舊車禍資料。",
   "publication": "Git research only; no Sites write or deployment",
   "continuations": [
     {
@@ -476,6 +476,147 @@
       },
       "adoptionDecision": "108歷史全文、第5條115現行全文與明列第5條最後修正108.10.29的完整沿革，可核111考試時至115現行之每人無線電配發數量；配發不等同每次攜行，其他111巡邏作業缺口仍保留。尚未更動題庫。",
       "nextAction": "V3：確切文號查0後，只用新讀總說明所列舊原則完整正式名稱「員警執勤之警力數編配及應勤裝備攜行原則」在同一NPA表單查一次；這是名稱欄而非重送文號。若無，保存缺口，先把可採第5條數量與版本補入duty111_15 A，不擴搜／重跑。"
+    },
+    {
+      "step": "V3",
+      "baselineGit": "cbc4376f4d058ebe51046f0c2181edc3d8b5521f",
+      "newRequests": 1,
+      "retrievals": [
+        {
+          "key": "npa-old-carry-name-search",
+          "url": "https://ou3.npa.gov.tw/law/Search/Result",
+          "method": "POST",
+          "formFields": [
+            [
+              "__RequestVerificationToken",
+              "[normal public CSRF token omitted]"
+            ],
+            [
+              "cbType",
+              "all"
+            ],
+            [
+              "cbType",
+              "13"
+            ],
+            [
+              "cbType",
+              "02"
+            ],
+            [
+              "cbType",
+              "04"
+            ],
+            [
+              "cbType",
+              "06"
+            ],
+            [
+              "cbType",
+              "11"
+            ],
+            [
+              "cbType",
+              "03"
+            ],
+            [
+              "cbType",
+              "08"
+            ],
+            [
+              "cbType",
+              "19"
+            ],
+            [
+              "cbType",
+              "05"
+            ],
+            [
+              "cbType",
+              "16"
+            ],
+            [
+              "cbType",
+              "14"
+            ],
+            [
+              "cbType",
+              "24"
+            ],
+            [
+              "cbType",
+              "09"
+            ],
+            [
+              "cbType",
+              "28"
+            ],
+            [
+              "cbType",
+              "27"
+            ],
+            [
+              "CategoryID",
+              "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+            ],
+            [
+              "StartDate",
+              ""
+            ],
+            [
+              "EndDate",
+              ""
+            ],
+            [
+              "cbSearchItems",
+              "L"
+            ],
+            [
+              "cbSearchItems",
+              "D"
+            ],
+            [
+              "SearchItems",
+              "L,D"
+            ],
+            [
+              "cbState",
+              "O"
+            ],
+            [
+              "cbState",
+              "X"
+            ],
+            [
+              "State",
+              "O,X"
+            ],
+            [
+              "txtKeywords",
+              "員警執勤之警力數編配及應勤裝備攜行原則"
+            ],
+            [
+              "Keywords",
+              "員警執勤之警力數編配及應勤裝備攜行原則"
+            ],
+            [
+              "ReferenceNumber",
+              ""
+            ]
+          ],
+          "retrievedAt": "2026-12-18T00:08:37.413040+00:00",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "bytes": 10141,
+          "sha256": "295cc1129b954771b1dd99fc20b43448bcca3405c2ce4026b023623e0da4d004",
+          "rawPath": "/workspace/police-legal-research/v2-20261218/npa-old-carry-name-search",
+          "textPath": "/workspace/police-legal-research/v2-20261218/npa-old-carry-name-search.txt"
+        }
+      ],
+      "result": "依113總說明已載舊原則完整名稱正常查詢，法規名稱／條文／行政函令／地方均0；不是驗證失敗。停止舊文號與正式全名兩查詢，不再換簡稱泛搜。",
+      "adoptionRecordedSeparately": "legal-review-2026-12-18-v2-apply.json",
+      "nextSingleAction": "R1 scene110-07 B：舊研究僅有113道路交通事故處理規範部分修正4頁，未取全本；已核已試索引未有NPA表單以「道路交通事故處理規範」完整名稱的查詢。下一步只在既存正常NPA表單查此全名一次，若有結果沿實際全文／沿革連結讀，不猜URL或重查三份舊車禍資料。"
     }
   ]
 }

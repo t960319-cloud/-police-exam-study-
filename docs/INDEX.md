@@ -30,7 +30,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（107 份）
+## 法規查證與證據（109 份）
+
+- [legal-review-2026-12-18-v2-apply.md](legal-review-2026-12-18-v2-apply.md)（1題1選項無線電配備數量／版本採納，下一步R1）
+- [legal-review-2026-12-18-v2-apply.json](legal-review-2026-12-18-v2-apply.json)（78筆整理、前快照、原件SHA及原題／給分保護）
 
 - [legal-research-2026-12-18-v2-equipment.json](legal-research-2026-12-18-v2-equipment.json)（108配備標準／115第3條新原件、配發與攜行界線及V2-2確切函號）
 

@@ -53217,5 +53217,82 @@
         "currentAnswer": "保留原官方D。新以臺北第11及55條區分所內出勤登錄與勤指線上管制；入網報告不替代簽出，簽出也不替代入網。 本批以111.12.20全國第26點(二)獨核報告勤指中心的對象；口令與完整手冊時序仍未獨核。"
       }
     ]
+  },
+  {
+    "eventId": "legal-review-20261218-v2",
+    "kind": "update",
+    "checkedAt": "2026-12-18",
+    "createdAt": 1797552709070,
+    "summary": "接續官方108／115配備標準全文及完整沿革，補111勤務15題A無線電每人配發一臺的數量與版本依據；配發、攜行及車序分開，保留原題與官方D，未取得當期專項者仍待核。",
+    "sources": [
+      {
+        "title": "全國警察法規資料庫・警察勤務裝備機具配備標準108.10.29歷史全文第5條",
+        "url": "https://ou3.npa.gov.tw/law/Export/LawHistoryContent/F1002303?date=20191029"
+      },
+      {
+        "title": "全國警察法規資料庫・警察勤務裝備機具配備標準115.8.7現行全文第5條",
+        "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1002303"
+      },
+      {
+        "title": "全國警察法規資料庫・配備標準完整沿革（第5條108.10.29修正，115僅修第3條）",
+        "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002303"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "duty111_15",
+        "amendment": {
+          "status": "review",
+          "law": "臺灣警察專科學校・警力數編配及應勤裝備攜行規定113.1.1生效公告；臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點；臺灣警察專科學校・警力數編配及應勤裝備攜行規定總說明與逐點說明；臺灣警察專科學校113.4.29函轉警政署113.4.26修正巡邏簽章程序；臺灣警察專科學校・113.4.26執行巡邏簽章作業程序完整2頁；警察勤務裝備機具配備標準第5條（108歷史、115現行全文及完整沿革）",
+          "checkedAt": "2026-12-18",
+          "note": "新增全國警察法規資料庫直接原件：108.10.29歷史全文及115.8.7現行全文第5條均明定無線電手攜機每人配發一臺；完整沿革列第5條最後修正108.10.29，115僅修第3條，故111考試時及現行的配備數量可直接核對，不再把配發台數列作完全無原件。配發數量、每次執勤攜行義務與兩車帶班車序須分開；108.8.21舊攜行原則以確切函號及正式全名正常查0仍未得，111專項攜行／車序缺口保留。B至D解析沿用既有113原件對照，不冒稱111原文或115全部攜行SOP已核。原題、四選項、真假與官方D全部保持，整題仍待核；查核日不是修法日。",
+          "oldRule": "本題依指定當年行政規則或學理核對官方答案；完整現行規範或來源仍待核，不把歷史答案當現行法律定論。",
+          "newRule": "無線電手攜機配備標準為每人配發一臺；配發、執勤攜行與車內分工分別核對，不能由共乘一車推為共配一臺。",
+          "sources": [
+            {
+              "title": "臺灣警察專科學校・警力數編配及應勤裝備攜行規定113.1.1生效公告",
+              "url": "https://admin.tpa.edu.tw/p/405-1015-8349%2Cc967.php?Lang=zh-tw"
+            },
+            {
+              "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+            },
+            {
+              "title": "臺灣警察專科學校・警力數編配及應勤裝備攜行規定總說明與逐點說明",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZFZMdEt2QXlrT3ROMjlTZU5JcEozNEUvZnBwNmZOYlNjNGpQckUxVXNxblhmNG4wa25jamxTUEZ3YU5HZUJZTmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno3T2RhY0YrWUEvVWQ3ZEE5S010c3pHTG5pT29QbzNoSjNjT3lvZ0hkK01WOWNPcTdPMVdQd2xhTXVML0FnY3Bqdm8wQzMvS1dvVG95NXZ6TEF0ellNSGtmZEIyT3NCUVpWYkdsMUJWMHBDeEtWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+            },
+            {
+              "title": "臺灣警察專科學校113.4.29函轉警政署113.4.26修正巡邏簽章程序",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiMXpHN04rV1NnRWhDQVh5Y29QV2pYUzhMaGFDTFM5RHIyR0luOCtnY1BhRjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRjYUtMaUZDeHJRVmVUVW1LbWw1VWtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+            },
+            {
+              "title": "臺灣警察專科學校・113.4.26執行巡邏簽章作業程序完整2頁",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiM1hURVpsbVF1M2IveUVCb2dnUUhuU3VNSEVoRWFJTFVjTGxOMzRIeitrNjY0WEowRDdacGV0MldZS1p0MUJLR1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=M2JXMlFPU20zV1k3THR5Q1owK3dBYXZRbHQ1TEh1bUw1VVF1Vjc2NElKaVYyRjZaWG9Xa21SZjhRN1N1OHN1YXZ5UUpSRUtaSGZ4SG9zY0tiYnh0VnRGQkRDMnptRXhlU1pDbm5OZlJLMGtwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+            },
+            {
+              "title": "全國警察法規資料庫・警察勤務裝備機具配備標準108.10.29歷史全文第5條",
+              "url": "https://ou3.npa.gov.tw/law/Export/LawHistoryContent/F1002303?date=20191029"
+            },
+            {
+              "title": "全國警察法規資料庫・警察勤務裝備機具配備標準115.8.7現行全文第5條",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1002303"
+            },
+            {
+              "title": "全國警察法規資料庫・配備標準完整沿革（第5條108.10.29修正，115僅修第3條）",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002303"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A依111原官方給分不採。現已直接核得《警察勤務裝備機具配備標準》第5條第1款：無線電手攜機每人配發一臺；108.10.29歷史全文與115.8.7現行全文相同，完整沿革亦列第5條最後修正於108.10.29。這補足111及現行個人配備數量的法規依據；113攜行規定第3點另列巡邏攜帶手攜機，但配發、攜行及車內分工須分開，未冒稱取得111巡邏SOP全文。",
+            "correction": "記「每人配發一臺」，不能把一車一臺當成個人配備標準。至於111一車二人各員實際攜行、駕駛分工及固定車序，仍須當期專條；本補不把113後續規定直接回填111，也不改官方D。"
+          }
+        ],
+        "currentAnswer": "保留官方答案D。新取得113.1.1生效裝備規定第3點，汽巡下車時由帶班人員視治安狀況決定戴防彈頭盔；機巡夜勤及深夜勤均應穿防彈衣。113.4.26巡簽程序另規範兩部機車一前一後、前後得不定時互換，不能把原題C的固定第一／第二車敘述無條件當成今日全程規則。 另直接核108／115配備標準第5條及完整沿革：每人配發一臺無線電手攜機，此配備數量於111及現行均有依據；每次攜行與固定車序仍須另核，不由配發標準替代。"
+      }
+    ]
   }
 ]
