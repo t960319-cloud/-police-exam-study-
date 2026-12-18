@@ -70,7 +70,7 @@
     "essayReview": 4,
     "curatedEvents": 80
   },
-  "nextSingleAction": "P6：只核行政機關辦法D0080021的實際沿革連結（sources內已存），此前pcode存本檢查已為無。讀第14條何時刪除：若112考試前已刪，止此支線；若112仍在，才循實際該期歷史全文核14。未讀前不預設與C有關，不展開全部舊版。P4母法29／30當年版本正面成果仍待採納。",
+  "nextSingleAction": "P6-2：僅循agencyHistoryStep.nextOldOriginal官方104.7.29歷史全文讀第14條；若與C定期查訪直接對應，接113對照表核刪因後採納；若無關就停止這條支線，不展開其餘無關舊版。P4已核母法當年版本成果仍待採。",
   "historyStep": {
     "retrieval": {
       "key": "family-enforcement-history",
@@ -118,5 +118,29 @@
     "readLocation": "110.5.27歷史全文第18–20條，重點第19；全文目標風險字詞定位。",
     "verbatimArticle19": "家庭暴力罪及違反保護令罪之告訴人，依刑事訴訟法第二百三十六條之一第一項或第二百七十一條之一第一項規定委任代理人到場者，應提出委任書狀。",
     "result": "原19是告訴人委任代理人應提委任書狀，與C定期查訪無關。此支線停止，不取113對照表或擴讀其他細則舊版，不能把舊19冒稱查訪依據。"
+  },
+  "agencyHistoryStep": {
+    "retrieval": {
+      "key": "family-agency-history",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080021",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T08:24:48.665062+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0080021 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 39541,
+      "sha256": "d505fff32e56b3a2bf29a4f4ecf99ad2790e49e67dab4db0cda0132cbd34353e",
+      "rawPath": "/workspace/police-legal-research/p5-20261218/family-agency-history",
+      "textPath": "/workspace/police-legal-research/p5-20261218/family-agency-history.txt"
+    },
+    "repositoryOriginal": "docs/legal-sources/2026-12-18-family-agency-history.html",
+    "readLocation": "完整4筆沿革；14刪除時間及實際歷史連結",
+    "versionConclusion": "113.7.3衛部護字1131460664B令才刪14；112年應讀104.7.29全文22條版。96.9.28已由警察機關辦法更名為行政機關辦法，不用舊名稱假造新規。",
+    "oldArticle14NotRead": true,
+    "nextOldOriginal": {
+      "text": "歷史條文",
+      "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0080021&lnndate=20150729&lser=001"
+    }
   }
 }
