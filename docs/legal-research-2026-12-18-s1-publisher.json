@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "e22ee117174e64ac5f0ed908c8a69be2c938bc09",
+  "task": "S1 investigation115_38 原書出版者學術平台公開頁",
+  "existingGrounding": "既存Mena2003原書、ISBN0750676132／9780750676137及CPU3251文獻已核；不重跑舊書目查詢。",
+  "newRouteBoundary": "僅正常請求學術出版平台的公開書目頁，與已停止購書目錄不同資源；沒有重試原域名或改header／代理。此URL依已核ISBN及標題組成，未取得前不宣稱是可讀原典。",
+  "retrieval": {
+    "key": "s1-sciencedirect-book",
+    "url": "https://www.sciencedirect.com/book/9780750676137/investigative-data-mining-for-security-and-criminal-detection",
+    "method": "GET",
+    "formFields": null,
+    "retrievedAt": "2026-12-18T00:41:14.600353+00:00",
+    "response": "000 https://www.sciencedirect.com/book/9780750676137/investigative-data-mining-for-security-and-criminal-detection ",
+    "exitCode": 22,
+    "error": "curl: (22) The requested URL returned error: 403",
+    "bytes": 0,
+    "sha256": null,
+    "rawPath": null
+  },
+  "interpretation": "curl工具回報403，response狀態字串000，未取得正文；不能判定拒絕來自出版平台或連線中介，也不當作原書不存在或搜尋0筆。",
+  "stopDecision": "ScienceDirect此路徑停止，不改網址／header／代理重試，不取限制全文或非官方鏡像。三分法未核，題庫未改。",
+  "questionMutations": 0,
+  "learningDataWrites": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "nextSingleAction": "S2 duty111_22國別：先讀已保存的政府出國報告URL／來源索引，確認有無未讀直接原文；若無，僅以新加坡與警察在政府出國報告資訊網查一次，沿實際連結選直接談警力部署的報告。不得把中央集權／地方分權行政體制或有無警察據點直接等同集中／散在勤務編組。"
+}
