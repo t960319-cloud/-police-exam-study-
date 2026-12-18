@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（113 份）
+## 法規查證與證據（114 份）
+
+- [legal-research-2026-12-18-r3-annex-copy-lookup.json](legal-research-2026-12-18-r3-annex-copy-lookup.json)（附件十三檔名比對無匹配、本輪實質成果與下一個原件依賴）
 
 - [legal-research-2026-12-18-f2-r2-copy-lookup.json](legal-research-2026-12-18-f2-r2-copy-lookup.json)（兩個指定原件檔名無匹配、未讀正文，續R3附件十三）
 
