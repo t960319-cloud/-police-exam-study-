@@ -1,0 +1,693 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- 響應式網頁設定：若後端設定不開啟響應式網頁效果，則不顯示以下這一行 -->
+    <meta id="ctl00_RWDSetup" name="viewport" content="width=590" /><title>
+	外交部主管法規共用系統-法規檢索
+</title><link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" media="screen" /><link href="css/bootstrap-icons.min.css" rel="stylesheet" type="text/css" /><link href="css/layout.css?v=202607031054" rel="stylesheet" type="text/css" media="screen" /><link href="css/table.css?v=202607031054" rel="stylesheet" type="text/css" media="screen" />
+    <!-- 網站樣式設定：依據後端設定樣式編號，讀取對應的CSS檔 -->
+    <link id="ctl00_TemplateID" href="/css/01.css" rel="stylesheet" type="text/css" media="all" /><link href="css/printweb.css" rel="stylesheet" type="text/css" media="print" />
+    <!-- 網頁背景圖設定：若後端自行上傳背景圖，則顯示以下這一行 -->
+    
+
+    <script src="/js/jquery-3.7.1.min.js" type="text/javascript" nonce="3CtuL0HhtUSELSXNXVYuVQ=="></script>
+    <script type="text/javascript" nonce="3CtuL0HhtUSELSXNXVYuVQ==">
+        $(function () {
+            //避免XFS攻擊
+            if (top != self) { top.location = self.location; }
+            //無障礙需求
+            //$("pre").attr("title", "內容");
+        });
+    </script>
+    <noscript><span class="text-white">您的瀏覽器不支援JavaScript功能，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript狀態</span></noscript>
+    
+    
+    <link href="css/jquery-ui-autocomplete.css" rel="stylesheet">
+    <style nonce="3CtuL0HhtUSELSXNXVYuVQ==">
+        /* 1. 樹狀圖基底與導引線 */
+        #tree ul {
+            list-style: none;
+            padding-left: 16px;
+            margin: 0;
+            position: relative;
+        }
+
+        #tree > ul {
+            padding-left: 8px;
+        }
+
+        /* 💡 關鍵修復：將 a 與 label 強制改為 inline，防止長文字整塊掉到下一行 */
+        #tree a, #tree label {
+            display: inline !important;
+            color: #333 !important;
+            text-decoration: none !important;
+            font-size: 16px;
+            font-weight: normal !important;
+            margin: 0 !important;
+            vertical-align: middle;
+            cursor: pointer;
+            word-break: break-all; /* 允許長字串在邊界自然折行 */
+        }
+
+            #tree a:hover {
+                color: #0056b3 !important;
+                text-decoration: underline !important;
+            }
+
+        #tree ul ul {
+            display: none;
+        }
+
+        #tree li {
+            position: relative;
+            padding-left: 16px;
+            margin: 0;
+            line-height: 24px;
+        }
+
+            #tree li::before {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0;
+                bottom: 0;
+                border-left: 1px dotted #666;
+            }
+
+            #tree li::after {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 12px;
+                width: 12px;
+                border-top: 1px dotted #666;
+            }
+
+        #tree > ul > li:first-child::before {
+            top: 12px;
+        }
+
+        #tree li:last-child::before {
+            height: 12px;
+        }
+
+        /* 2. [+] / [-] 方框按鈕 (排在 Checkbox 之前) */
+        .tree-toggle-box {
+            position: relative;
+            z-index: 1;
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            line-height: 9px;
+            text-align: center;
+            border: 1px solid #666;
+            background-color: #fff;
+            color: #333;
+            font-size: 11px;
+            font-family: monospace;
+            font-weight: bold;
+            margin-right: 4px;
+            cursor: pointer;
+            user-select: none;
+            vertical-align: middle;
+        }
+
+        /* 3. Checkbox 對齊微調 */
+        #tree input[type="checkbox"] {
+            vertical-align: middle;
+            margin-right: 4px;
+        }
+        .ui-autocomplete {
+    max-height: 240px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+* html .ui-autocomplete {
+    height: 240px;
+}
+    </style>
+</head>
+<body>
+    <form name="aspnetForm" method="post" action="./LawQuery.aspx" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="d7Exgj32NcQE3rk+qcDASi/tb/jUDaJeHSfHiNBW6aV4AE7/++HajC2ygtVYDLMspVISmMPNKusDqOBtqDU4jIa/IZnrOtQMc7a0QKT103uAFSbdimJyNr4zWlKfGUQVekb9urbNK1gS+R4UnZcEkL2KdTPFd9deaeHJWBE1N3V+I/qiTg3P6fPfiUpPqaWOiKnJA0dU14DqF7sU5Z0XrYdSmjl/av3PZAkpHM7xYLrUXDDpUx8srqStcARBvsf1nM97l1khrr/6DyAYuznTIPjmc1L4Id8I8UbtBa24y7VbnCmXsenPumwHjU4YaEEhzpPAG7JuAEwtbb2cqvZXnGdPUHmJ4ZmCydNzeP155AcE3zr/XquuLctNxTbAZKyYA2xiJUBB4IWtuPMqwFlIXwpl5Vq9aCrQHVvnQ0gro7Xjtb8I8FeEXQExLZ1I/NfMtvgF6/fmUhmu2yV3HIzlIR/PjVWwZXdtQ+li2WM7XEs3LEFfiqf3FZRPYux/y33vn5KfSy61oaWa1EWTboRuNr0ZxZlLAvcTD9jBmEOrv6ULCQpLJKfTKVtvZf/k+EJ7Bx2HW9WjtvJJ4gRGJLcwk40qcO5hco2tp6OtNP2EXACGe5rhN6n0nnQb3SLYt21gx/CPhEMn4PMi7sujTMgpvLjEDH/l2U8jNxySR5nL/bUn/hGqW4JcINLTihwsOQ95I5EXKYqpSrWW+hT+5To6mFwGhkOoMuGs7ASFXtEfucKOwXuW2CdIyWXTYRU4yM12cTpD/4faTDfNnFEYl0p9M1qRYqOwWftkf3SwjwZbuEZalNIUqXoio69JG26PU52iOMrRBiqb4ky7fJ/0PqQXLpTAMP8ajE3QK99G4x3xHLyKHzUwNoBgAZzD5b+e6zovO1yoi5BkdabaNQa9J38wjVtRBbG/tHe118lGw4Y3IQ4KhsOwz+dfeqtQI1DAIkAsMofO8DE17SX+k8hLFovz9JnJ3Jxp+weOwwn9+Dz0EXQA09qcYTD3QLGiosUUjKZulM0JPayiehQIUTL0V3hQb2e/AVYQHWxRenVh/cVfqp0j7g+1ZCj2OxXy1DhbrhaS5kAZowQgnyF8fgYBhUwffbrqx14juNzN352oEImbF7ge1Hqi0qsoIq6B90HjVHhkFMIqNBQdxbkfUJgayiMP6/R19Ro4/LHlbd77YsrOsBw06GImPKYQK0a2HjmIqh80Q2WrmfUpHWdBker39V7lropDUrUKABZQRhyar32TpeT/MopVcIPlbpNJN8skpGE67h4ucDA5KgtXA8YTfR92C+h/sRK52LD3tGMGtYZWf4KPHlOLVMok6WSK3IMMIdPUvO6nrga8zUfQpBNRCFA5K8Dz1DmpxtGANT9FXtM0FJwJFUQBKWVS44sxI57ZpWa6WqVXWgGKKvaI1nHQQFnoQuat1ASoU62M2N21JBhEKA3C/3FyprOBttNuf8KjlqNq72THykon5mIeCIfhDZ6S4AXxP8ACoKF/A7YChfRvOO+YCTaC7P+KqVDDtFL22LoclKR3BYgswgXsyUyNX7Wzv7bVSIZ3IX5tiiyalKEXi7pdbDgQTbdxxYJeaCPJ0r1Pmp0K/hvqvT69lxavdzHrWH39tU3T8YOkl1Lr/iqMQB7Ue6DfVGpjUC9aLBNBh1/mbG0i9uBV0d3Pplu+Y5Db/5A9ah864QExamWS/h84FIcEyC7+6T15RcrJWu69JOl8KQI1fWGd/0g7jKfG9VfnHWLmaP0f46kEhAjrUswetugXtOLXle1FYnBvY/X+V0dFiRvyJMVh4ZhGxKQYawDtPdyfm7JOxF0a5EIE9yPaJgCVykoi8M33Ah4wIXa8OmEXM+kAFE27aDqhE/ns2K7lLluVWiSyqS5bjbIvmNErMCX8p6QDRa+tO+0TPFkXOW0pXIxt3TNy/ooBG7kLYO4Tu/eOgw4cd+0bhTf/q76P7s4B74ShFeR3YOlM7JYX7P1qkTBd4jMwmaTctFlW1jv7R/wTh/1J4+YR2Pu4rIISpi8=" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D8E6E90A" />
+<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="t4XqDxgFNnpizOOVyDwVIg9Wfy+PQe7r16ham/o2+k8yJ5N6PqpqpiSQo2VLtIpTrD65/hIfwd453rDsOpAHwJ1VTuZFBdNND3SVcwAGm5X9Lh6VetocQYyCbC186NU+UjjjQm0mBaK5vLUA5yFXvDQEQltyn+Ko68gXXX4UMkI1Gv+my+tBJfhtnBW4XVCypSmsLUsl5+YHDe037F2HcVHDHP/QCBbK0f/kbvPug2eS1uhIsABIe4PmpveF7DNBYMbFwghjA7VFOSO5xrQs+pGsgU722sQXH1uaGssRZCcK6o6tg4jAY2MyT8TO1hk9F+HCaGGRBSqnmkmVVKXpWNlGYVWXTs6Qm7RAP89HoTcnjWT6A1usXPdkXGTJhkribj4LLypeaNItLwBzBl6INp/g/PGkPppx50x4eOMu0HmTJjz7xZvcV0ed/YuJV8Fi8HBaMjyijXEYOqohXa+MtF/TeUyRR+ixyORGcbdslAfcD/xiTaTVFKxKBeDsiWdpdDOYAkT11na8rsEwhHBQVZh/zPtZlGK68jtxUIt1pSjrAUzVkahiQVrd8l2fSV+hXuVCFY0tatY/YO4zNAs7k/PLFk4ZaLzGKI+YwTQdah4B2xN1fQ5/c8zoQxFx9cqRyxHzLzxcPJ6TQBPWUnB7N1Xa+GlAShZ8WUSfH6PNvso0RJuqKCn0PnDDG9r48XVDxhftnjpW1bZn3H3thveRIGq6mMZYnXpOROHGQx3g2AWtjoDvDLkNwpBnAluut9aY26QX7sYOutaSHGtHOk+RtioyNkU0Uo8gzRAf0hPK+eb5maaiy1S5Y71lunkYjjt6KkFw7tc9TfVFBLYXLCnnRyI/YbDe6Fm1j6TBZbhdjaM=" />
+        
+        <!--<a href="#content" id="AM" class="sr-only sr-only-focusable A1">跳到主要內容區塊</a>-->
+        <header>
+            <div class="navbar navbar-expand-md navbar-default">
+				<a href="#AC" id="AM" class="sr-only sr-only-focusable A1">跳到主要內容區塊</a>
+                <div id="ctl00_h1title" class="nav-system">主管法規查詢系統</div>
+                <div class="header-con">
+                    <!-- 上方選單 -->
+                    <div class="collapse navbar-collapse header-nav">
+                        <ul class="nav navbar-nav">
+                            <li><a href="#U" id="AU" name="U" title="功能區塊" accesskey="U">:::</a></li>
+
+                            <li><a href="SiteMapPage.aspx">網站導覽</a></li>
+                            
+                            <li id="ctl00_Manual_All"><a href="/UseManual/使用手冊20171020.pdf" title="下載使用手冊.pdf">使用手冊</a></li>
+                            
+                            
+                            <li><a href="index.aspx">回首頁</a></li>
+                            <li id="ctl00_Manual_Eng"><a href="EngNewsList.aspx">English</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div class="navbar-header">
+						<ul class="navbar-nav d-md-none m-menu">
+                            <li class="nav-item text-nowrap">
+                                <button type="button" class="navbar-toggler myNavbar" data-bs-toggle="offcanvas" data-bs-target="#myNavbar" aria-controls="myNavbar" aria-expanded="false" aria-label="功能選單">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                            </li>
+                        </ul>
+                        <!-- 領用機關Logo 圖片-->
+                        <h1 class="logo">
+                            <a href="index.aspx" id="ctl00_aUCName" title="外交部主管法規查詢系統：回首頁">
+                                <img src="ImageHandler.ashx?Field=Logo" id="ctl00_imgUCName" width="320" height="90" alt="外交部logo：回主管法規查詢系統首頁" />
+                            </a>
+                        </h1>
+                        <!-- 系統名稱Banner -->
+                        <div class="sys-name">
+                            <img src="images/logo_system.png" id="ctl00_imglogo" width="300" height="90" alt="主管法規查詢系統 Laws and Regulations Retrieving System" />
+                        </div>
+                        <!-- 上方整合查詢 -->
+                        <div class="collapse navbar-collapse search-box">
+                            <div class="navbar-form" role="search">
+                                <div class="input-group">
+                                    <label for="keyword1" class="sr-only">請輸入關鍵字</label>
+                                    <input id="keyword1" type="text" class="form-control" accesskey="S" placeholder="請輸入關鍵字" aria-label="整合查詢">
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" id="btn_searchForm" >整合查詢</button>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+						<ul class="navbar-nav d-md-none m-search">
+                            <li class="nav-item text-nowrap">
+                                <button type="button" class="navbar-toggler mySearch" data-bs-toggle="collapse" data-bs-target="#mySearch" aria-controls="mySearch" aria-expanded="false" aria-label="查詢功能">
+                                    <span class="bi bi-search"></span>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+                <!-- myNavbar 主選單 -->
+                <nav class="offcanvas offcanvas-end menu" id="myNavbar" aria-label="主要功能選單">
+                    <div class="menu-con">
+                        <div class="offcanvas-header">
+                            <div>主管法規查詢系統</div>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="關閉主選單"></button>
+                        </div>
+                        <ul>
+                            <li class="active"><a href="index.aspx">最新訊息</a></li>
+                            <li><a href="LawCategoryMain.aspx?type=M" id="hlLawCategory">法規體系</a></li>
+                            <li><a href="LawQuery.aspx">法規檢索</a></li>
+                            <!-- 人事行政總處客制 -->
+                            <li></li>
+                            <!-- 環保署客制 -->
+                            <li></li>
+                            
+                            <li><a href="DraftForum.aspx">草案預告</a></li>
+                            <li><a href="WebList.aspx">相關網站</a></li>
+                            <!-- 小螢幕才會顯示 -->
+                            <li class="topmenu visible-xs"><a href="SiteMapPage.aspx">網站導覽</a></li>
+                            
+                            <li class="topmenu visible-xs"><a href="/UseManual/使用手冊20171020.pdf" title="下載使用手冊.pdf">使用手冊</a></li>
+                            <li class="topmenu visible-xs"><a href="index.aspx">回首頁</a></li>
+                            <li id="ctl00_Manual_Eng_mobile" class="topmenu visible-xs"><a href="EngNewsList.aspx">English</a></li>
+                            
+                        </ul>
+                        <div class="clearfix"></div>
+                    </div>
+                </nav>
+                <!-- mySearch 整合查詢 小螢幕顯示-->
+                <div class="menu visible-xs" role="navigation">
+                    <div class="collapse navbar-collapse" id="mySearch">
+                        <div class="navbar-form" role="search">
+                            <div class="input-group">
+                                <label for="keyword2" class="sr-only">請輸入關鍵字</label>
+                                <input id="keyword2" type="text" class="form-control" placeholder="請輸入關鍵字">
+                                <button type="button" id="btn_searchForm2" class="btn btn-default" >
+                                    <i class="bi bi-search"><span class="sr-only">整合查詢</span></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主要內容 -->
+        <div class="container-fluid con-bg">
+            <div class="content-con" id="content" role="main">
+                <a href="#C" id="AC" name="C" title="內容區塊" accesskey="C">:::</a>
+                
+    <ol class="breadcrumb">
+        現在位置：
+		<li><span aria-current="page">法規檢索</span></li>
+    </ol>
+    <div class="text-con">
+        <div class="text-title">
+            <h2><i class="bi bi-geo-alt-fill"></i>法規檢索</h2>
+        </div>
+        <div class="row">
+            <div class="col-md-3 left">
+                <div class="well leftCategory">
+                    <!--<a href="#L" id="AL2" name="L" title="左側選單：請以上下鍵選擇法規類別">:::</a>-->
+                    <a href="#" role="button" class="btn btn-xs" id="btnCateAll" aria-pressed="false" aria-label="全選">全選</a>
+                    
+                    <div id="tree">
+                        <ul id="ctl00_cp_content_ulLawCategory"><li><input name="ctl00$cp_content$cbCategoryID02" type="checkbox" id="cbCategoryID02" value="02" class="parent-item" /><a href="#" role="button" aria-pressed="false" aria-label="收合 外交部"><label for="cbCategoryID02">外交部</label></a><ul><li><input name="ctl00$cp_content$cbCategoryID03" type="checkbox" id="cbCategoryID03" value="03" class="parent-item" /><label for="cbCategoryID03">組織類</label></li><li><input name="ctl00$cp_content$cbCategoryID04" type="checkbox" id="cbCategoryID04" value="04" class="parent-item" /><label for="cbCategoryID04">人事類</label></li><li><input name="ctl00$cp_content$cbCategoryID05" type="checkbox" id="cbCategoryID05" value="05" class="parent-item" /><label for="cbCategoryID05">主計類</label></li><li><input name="ctl00$cp_content$cbCategoryID06" type="checkbox" id="cbCategoryID06" value="06" class="parent-item" /><label for="cbCategoryID06">總務類</label></li><li><input name="ctl00$cp_content$cbCategoryID07" type="checkbox" id="cbCategoryID07" value="07" class="parent-item" /><label for="cbCategoryID07">條約類</label></li><li><input name="ctl00$cp_content$cbCategoryID08" type="checkbox" id="cbCategoryID08" value="08" class="parent-item" /><label for="cbCategoryID08">禮賓類</label></li><li><input name="ctl00$cp_content$cbCategoryID09" type="checkbox" id="cbCategoryID09" value="09" class="parent-item" /><label for="cbCategoryID09">研考類</label></li><li><input name="ctl00$cp_content$cbCategoryID10" type="checkbox" id="cbCategoryID10" value="10" class="parent-item" /><label for="cbCategoryID10">檔管類</label></li><li><input name="ctl00$cp_content$cbCategoryID11" type="checkbox" id="cbCategoryID11" value="11" class="parent-item" /><label for="cbCategoryID11">補助類</label></li><li><input name="ctl00$cp_content$cbCategoryID12" type="checkbox" id="cbCategoryID12" value="12" class="parent-item" /><label for="cbCategoryID12">經貿援外類</label></li><li><input name="ctl00$cp_content$cbCategoryID13" type="checkbox" id="cbCategoryID13" value="13" class="parent-item" /><label for="cbCategoryID13">財團法人類</label></li><li><input name="ctl00$cp_content$cbCategoryID14" type="checkbox" id="cbCategoryID14" value="14" class="parent-item" /><label for="cbCategoryID14">領事事務類</label></li><li><input name="ctl00$cp_content$cbCategoryID15" type="checkbox" id="cbCategoryID15" value="15" class="parent-item" /><label for="cbCategoryID15">國際會議及活動類</label></li><li><input name="ctl00$cp_content$cbCategoryID16" type="checkbox" id="cbCategoryID16" value="16" class="parent-item" /><label for="cbCategoryID16">資訊電務</label></li></ul></li></ul>
+                    </div>
+                </div>
+            </div>
+            <input type="hidden" name="ctl00$cp_content$hfldLawCategory" id="ctl00_cp_content_hfldLawCategory" />
+            <div id="ctl00_cp_content_pnlSearchWindow" class="col-md-9 col-sm-12">
+	
+                <table class="table table-bordered tab-qry">
+                    <tr>
+                        <td class="th">法規類別</td>
+
+                        <td id="ctl00_cp_content_tdLawTypeID"><fieldset><legend>法規類別</legend><span><input id="ctl00_cp_content_all" type="checkbox" name="ctl00$cp_content$all" value="all" /><label for="ctl00_cp_content_all">全選</label></span>
+<span><input id="ctl00_cp_content_chkLawTypes1" type="checkbox" name="ctl00$cp_content$chkLawTypes1" value="1" /><label for="ctl00_cp_content_chkLawTypes1">法律</label></span>
+<span><input id="ctl00_cp_content_chkLawTypes3" type="checkbox" name="ctl00$cp_content$chkLawTypes3" value="3" /><label for="ctl00_cp_content_chkLawTypes3">法規命令</label></span>
+<span><input id="ctl00_cp_content_chkLawTypes2" type="checkbox" name="ctl00$cp_content$chkLawTypes2" value="2" /><label for="ctl00_cp_content_chkLawTypes2">行政規則</label></span>
+<span><input id="ctl00_cp_content_chkLawTypes4" type="checkbox" name="ctl00$cp_content$chkLawTypes4" value="4" /><label for="ctl00_cp_content_chkLawTypes4">草案預告</label></span>
+</fieldset></td>
+	
+
+                    </tr>
+                    <tr>
+                        <td class="th">
+                            <label for="ctl00_cp_content_txtKW">檢索字詞</label></td>
+                        <td>
+                            <div class="row">
+                                <div class="col-md-8 col-sm-12">
+                                    <input name="ctl00$cp_content$txtKW" type="text" maxlength="128" id="ctl00_cp_content_txtKW" class="form-control" placeholder="請輸入檢索字詞" />
+                                </div>
+                                <div class="col-md-4">
+                                    <a href="KeyWordHelp.aspx" class="btn btn-default btn-help">
+                                        <i class="bi bi-question-circle-fill"></i>輔助說明</a>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="th">檢索項目</td>
+                        <td>
+                            <fieldset>
+                                <legend>檢索項目</legend>
+                                <span>
+                                    <input id="ctl00_cp_content_chklawname" type="checkbox" name="ctl00$cp_content$chklawname" /><label for="ctl00_cp_content_chklawname">法規名稱</label></span>
+                                <span>
+                                    <input id="ctl00_cp_content_chklawcontent" type="checkbox" name="ctl00$cp_content$chklawcontent" /><label for="ctl00_cp_content_chklawcontent">條文內容</label></span>
+                            </fieldset>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="th">
+                            <label><span class="lsp2em">期</span>間</label></td>
+                        <td>
+                            <div class="row">
+                                <label class="col-sm-1 text-date" for="ctl00_cp_content_txtStartDate">自</label>
+                                <div class="col-sm-3 law-date">
+                                    <input name="ctl00$cp_content$txtStartDate" type="text" maxlength="7" id="ctl00_cp_content_txtStartDate" class="form-control" placeholder="YYYMMDD" title="開始日期（格式YYYMMDD）" />
+                                </div>
+                                <label class="col-sm-1 text-date" for="ctl00_cp_content_txtEndDate">至</label>
+                                <div class="col-sm-3 law-date">
+                                    <input name="ctl00$cp_content$txtEndDate" type="text" maxlength="7" id="ctl00_cp_content_txtEndDate" class="form-control" placeholder="YYYMMDD" title="結束日期（格式YYYMMDD）" />
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="th">
+                            <label for="ctl00_cp_content_tbLNumber">發文文號</label></td>
+                        <td>
+                            <div class="row">
+                                <div class="col-sm-8">
+                                    <input name="ctl00$cp_content$tbLNumber" type="text" maxlength="64" id="ctl00_cp_content_tbLNumber" class="form-control" placeholder="請填入發文文號的號（半形數字）" />
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="th">有效狀態</td>
+                        <td>
+                            <fieldset>
+                                <legend>有效狀態</legend>
+                                <span>
+                                    <input id="ctl00_cp_content_chklawnow" type="checkbox" name="ctl00$cp_content$chklawnow" checked="checked" /><label for="ctl00_cp_content_chklawnow">現行法規</label></span>
+                                <span>
+                                    <input id="ctl00_cp_content_chklawfei" type="checkbox" name="ctl00$cp_content$chklawfei" checked="checked" /><label for="ctl00_cp_content_chklawfei">已廢止法規</label></span>
+                            </fieldset>
+                        </td>
+                    </tr>
+                </table>
+                <div class="clearfix"></div>
+                <p class="btnZone">
+                    <input type="submit" name="ctl00$cp_content$btnQuery" value="送出查詢" id="ctl00_cp_content_btnQuery" class="btn btn-default" />
+                    <button type="reset" class="btn btn-default">清除重填</button>
+                </p>
+            
+</div>
+        </div>
+    </div>
+    <!-- text-con end -->
+    <input type="hidden" name="ctl00$cp_content$hfldWidth" id="ctl00_cp_content_hfldWidth" />
+
+            </div>
+            <div class="clearfix"></div>
+        </div>
+        <!-- 主要內容結束 -->
+
+        <footer>
+
+            
+                    <div class="footer-con">
+                        <a href="#Z" id="AF" name="Z" title="網站資訊區塊" accesskey="Z">:::</a>
+                        <div class="clearfix"></div>
+                        
+                        <ul class="address">
+                            <li>
+                                外交部：10048台北市凱達格蘭大道二號</li>
+                            <li>電話總機：
+                                886-02-2348-2999
+                                傳真電話：</li>
+                            <li>系統版本：<span id="ctl00_lblVersionDate">115.09.10</span></li>
+                            <li>系統更新日期：<span id="ctl00_lblUpdateDate">115.09.23</span></li>
+                            
+                        </ul>
+
+                        <ul class="logo-box">
+                            
+                            
+                            
+                        </ul>
+                        <div id="ctl00_divBrowsingPeople" class="visitors">瀏覽人數：3,319,646</div>
+                    </div>
+                
+            <p id="gotop"><a role="button" href="#">回上方</a></p>
+        </footer>
+    </form>
+</body>
+</html>
+<script src="/js/bootstrap.min.js" type="text/javascript" nonce="3CtuL0HhtUSELSXNXVYuVQ=="></script>
+<script src="/js/app.js" type="text/javascript" nonce="3CtuL0HhtUSELSXNXVYuVQ=="></script>
+<script src="/js/FYLS.js" nonce="3CtuL0HhtUSELSXNXVYuVQ=="></script>
+<script type="text/javascript" nonce="3CtuL0HhtUSELSXNXVYuVQ==">
+    $(function () {
+        ChangeFunUrl();
+        $(window).resize(function () {
+            ChangeFunUrl();
+        });
+    });
+    function ChangeFunUrl() {
+        //功能頁面切換：依據頁面寬度切換功能
+        if ($(window).width() < 767) {
+            $("#hlLawCategory").attr("href", "LawCategoryMain.aspx?type=M");
+        }
+        else {
+            $("#hlLawCategory").attr("href", "LawCategoryMain.aspx");
+        }
+    }
+    function QueryString(name) {
+        var AllVars = window.location.search.substring(1);
+        var Vars = AllVars.split("&");
+        for (i = 0; i < Vars.length; i++) {
+            var Var = Vars[i].split("=");
+            if (Var[0] == name) return Var[1];
+        }
+        return "";
+    }
+    function GlobalCheckForm1() {
+        var keyword = $.trim($("#keyword1").val());
+        //全文檢索字詞不得為空值
+        if (keyword == "") {
+            alert("請輸入「檢索字詞」！");
+            return false;
+        }
+        //全文檢索字詞格式綜合判斷
+        if (keyword != "" && !validKeys(keyword)) {
+            alert("檢索字詞格式錯誤！請檢查後重新輸入！");
+            return false;
+        }
+        if (keyword != "" && isFullWidthText(keyword)) {
+            alert("檢索字詞格式錯誤！請檢查後重新輸入！")
+            return false;
+        }
+        window.open("SearchAllResultList.aspx?KW=" + encodeURIComponent(keyword), "_self");
+    }
+    function isFullWidthText(text) {
+        for (let i = 0; i < text.length; i++) {
+            const charCode = text.charCodeAt(i);
+            if ((charCode >= 0xFF01 && charCode <= 0xFF60) ||
+                (charCode >= 0xFFE0 && charCode <= 0xFFE6)) {
+                continue;
+            }
+            return false;
+        }
+        return true;
+    }
+    function GlobalCheckForm2() {
+        var keyword = $.trim($("#keyword2").val());
+        //全文檢索字詞不得為空值
+        if (keyword == "") {
+            alert("請輸入「檢索字詞」！");
+            return false;
+        }
+        //全文檢索字詞格式綜合判斷
+        if (keyword != "" && !validKeys(keyword)) {
+            alert("檢索字詞格式錯誤！請檢查後重新輸入！");
+            return false;
+        }
+        if (keyword != "" && isFullWidthText(keyword)) {
+            alert("檢索字詞格式錯誤！請檢查後重新輸入！")
+            return false;
+        }
+        window.open("SearchAllResultList.aspx?KW=" + encodeURIComponent(keyword), "_self");
+    }
+</script>
+<script type="text/javascript" nonce="3CtuL0HhtUSELSXNXVYuVQ==">
+    $(document).ready(function () {
+        //註冊整合查詢按鈕2事件
+        $("#btn_searchForm").on("click", function (e) {
+            GlobalCheckForm1();
+            e.preventDefault();
+            return false;
+        });
+
+        //註冊整合查詢按鈕2事件
+        $("#btn_searchForm2").on("click", function (e) {
+            GlobalCheckForm2();
+            e.preventDefault();
+            return false; 
+        });
+        $(document).on("keydown", function (e) {
+            if (e.key === "Enter") {
+                var active = document.activeElement;
+                console.log("目前焦點元素：", active.id);
+                if (active && active.id === "keyword1") {
+                    // 使用者焦點在 Master 的檢索輸入欄位，才觸發整合查詢
+                    GlobalCheckForm1();
+                    e.preventDefault();  // 阻止預設送出表單
+                    return false;
+                }
+                if (active && active.id === "keyword2") {
+                    // 使用者焦點在 Master 的檢索輸入欄位，才觸發整合查詢
+                    GlobalCheckForm2();
+                    e.preventDefault();  // 阻止預設送出表單
+                    return false;
+                }
+            }
+        });
+    });
+</script>
+
+
+    
+    <script src="/js/jquery-ui-autocomplete.min.js" type="text/javascript" nonce="3CtuL0HhtUSELSXNXVYuVQ=="></script>
+    <script src="/js/Common.js" nonce="3CtuL0HhtUSELSXNXVYuVQ=="></script>
+    <script type="text/javascript" nonce="3CtuL0HhtUSELSXNXVYuVQ==">
+
+        $(function () {
+            CheckAllItems("#ctl00_cp_content_all", "input[name^='ctl00$cp_content$chkLawTypes']");
+            $("#ctl00_cp_content_hfldWidth").val($(window).width());
+
+            // 送出查詢按鈕綁定
+            $("#ctl00_cp_content_btnQuery").on('click', function (e) {
+                if (!CheckForm()) {
+                    e.preventDefault();
+                    return false;
+                }
+                return true;
+            });
+
+            // Enter 送出查詢
+            $('#ctl00_cp_content_pnlSearchWindow').on('keypress', function (e) {
+                if (e.which === 13) {
+                    e.preventDefault();
+                    if (CheckForm()) { $('#ctl00_cp_content_btnQuery')[0].click(); }
+                }
+            });
+
+            // ========== 1. 樹狀選單邏輯 (順序修復：[+] ➔ Checkbox ➔ 文字) ==========
+            var $tree = $("#tree > ul");
+            var $parentLis = $tree.find('li:has(ul)');
+
+            // 將 [+] 方框插入在 <li> 最前端 (Checkbox 之前)
+            $parentLis.each(function () {
+                var $li = $(this);
+                if ($li.children('.tree-toggle-box').length === 0) {
+                    $li.prepend('<span class="tree-toggle-box" role="button" aria-label="展開">+</span>');
+                }
+            });
+
+            // 僅點擊 [+] 方框或標題時展開/收合
+            $parentLis.on('click', '> .tree-toggle-box, > a', function (e) {
+                e.preventDefault();
+                var $li = $(this).closest('li');
+                var $childUl = $li.children('ul');
+                var $box = $li.children('.tree-toggle-box');
+                var $a = $li.children('a');
+
+                if ($childUl.length > 0) {
+                    $childUl.slideToggle('fast', function () {
+                        var isExpanded = $childUl.is(':visible');
+
+                        $a.attr('aria-pressed', isExpanded ? 'true' : 'false');
+                        $a.attr('aria-label', (isExpanded ? '收合 ' : '展開 ') + $a.text().trim());
+                        $box.text(isExpanded ? '-' : '+');
+                    });
+                }
+            });
+
+            // ========== 2. 全選 / 取消全選 ==========
+            $("#btnCateAll").on("click keypress", function (event) {
+                event.preventDefault();
+                var bCheckAll = $(this).text() === "全選";
+
+                $("#tree input[type='checkbox']").prop("checked", bCheckAll);
+
+                let btn = event.target;
+                btn.setAttribute("aria-pressed", bCheckAll ? "true" : "false");
+                btn.setAttribute("aria-label", bCheckAll ? "取消全選" : "全選");
+                $(this).text(bCheckAll ? "取消全選" : "全選");
+            });
+
+            // ========== 3. 父層 Checkbox 連動子層 Checkbox ==========
+            $(".parent-item").on("click keypress", function (event) {
+                $(this).parent().find("ul li input[type=checkbox]").prop("checked", $(this).prop("checked"));
+            });
+
+            $("#ctl00_cp_content_txtKW").autocomplete({
+                source: function (request, response) {
+                    $.getJSON("GetRecomList.ashx", { term: request.term }, response);
+                },
+                minLength: 1,
+                messages: { noResults: '', results: function () { } }
+            });
+        });
+
+        // ========== 4. 打包勾選值與表單驗證 ==========
+        function CheckForm() {
+            var favorite = [];
+            $("#tree input[type='checkbox']:checked").each(function () {
+                favorite.push($(this).val());
+            });
+
+            if (favorite.length > 0)
+                $("#ctl00_cp_content_hfldLawCategory").val(favorite.join(','));
+            
+            var KW = $.trim($("#ctl00_cp_content_txtKW").val());
+            if (KW != "" && !validKeys(KW)) {
+                alert("檢索字詞格式錯誤！請檢查後重新輸入！");
+                return false;
+            }
+            if (KW != "" && isFullWidthText(KW)) {
+                alert("檢索字詞格式錯誤！請檢查後重新輸入！");
+                return false;
+            }
+            var Lnumber = $.trim($("#ctl00_cp_content_tbLNumber").val());
+            if (Lnumber != "" && isFullWidthText(Lnumber)) {
+                alert("發文文號格式錯誤！請檢查後重新輸入！");
+                return false;
+            }
+            if (!check_date($.trim($("#ctl00_cp_content_txtStartDate").val()), $.trim($("#ctl00_cp_content_txtEndDate").val()))) {
+                alert("輸入日期期間錯誤！(格式yyymmdd)\n請檢查後重新輸入...");
+                return false;
+            }
+            return true;
+        }
+
+        function isFullWidthText(text) {
+            for (let i = 0; i < text.length; i++) {
+                const charCode = text.charCodeAt(i);
+                if ((charCode >= 0xFF01 && charCode <= 0xFF60) ||
+                    (charCode >= 0xFFE0 && charCode <= 0xFFE6)) {
+                    continue;
+                }
+                return false;
+            }
+            return true;
+        }
+
+        function check_date(sd, ed) {
+            if ((sd != "" && sd.length != 7) || (ed != "" && ed.length != 7))
+                return false;
+
+            if ((isNaN(sd)) || (isNaN(ed)))
+                return false;
+
+            if ((sd != "") || (ed != "")) {
+                sd = transDate(sd, 0);
+                ed = transDate(ed, 1);
+            }
+            if (sd > ed) {
+                return false;
+            }
+            return true;
+        }
+
+        function transDate(dstr, se) {
+            var dt = "";
+            var num = parseInt(dstr, 10);
+            if (se == 0) {
+                if (dstr == "") {
+                    dt = "19110000";
+                } else {
+                    dt = (num + 19110000).toString();
+                }
+            }
+            if (se == 1) {
+                if (dstr == "") {
+                    dt = "99991231";
+                } else {
+                    dt = (num + 19110000).toString();
+                }
+            }
+            return dt;
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            var chkAll = document.getElementById("cp_content_all");
+            if (chkAll) {
+                chkAll.addEventListener("change", function () {
+                    var checked = this.checked;
+                    var checkboxes = document.querySelectorAll("input[type='checkbox'][id^='cp_content_chkLawTypes']");
+                    checkboxes.forEach(function (cb) {
+                        cb.checked = checked;
+                    });
+                });
+            }
+        });
+    </script>
+

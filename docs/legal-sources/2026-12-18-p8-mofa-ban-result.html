@@ -1,0 +1,494 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- 響應式網頁設定：若後端設定不開啟響應式網頁效果，則不顯示以下這一行 -->
+    <meta id="ctl00_RWDSetup" name="viewport" content="width=590" /><title>
+	外交部主管法規共用系統-法規檢索結果
+</title><link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" media="screen" /><link href="css/bootstrap-icons.min.css" rel="stylesheet" type="text/css" /><link href="css/layout.css?v=202607031054" rel="stylesheet" type="text/css" media="screen" /><link href="css/table.css?v=202607031054" rel="stylesheet" type="text/css" media="screen" />
+    <!-- 網站樣式設定：依據後端設定樣式編號，讀取對應的CSS檔 -->
+    <link id="ctl00_TemplateID" href="/css/01.css" rel="stylesheet" type="text/css" media="all" /><link href="css/printweb.css" rel="stylesheet" type="text/css" media="print" />
+    <!-- 網頁背景圖設定：若後端自行上傳背景圖，則顯示以下這一行 -->
+    
+
+    <script src="/js/jquery-3.7.1.min.js" type="text/javascript" nonce="QanP5vKAQ0+zx8OKUcInIg=="></script>
+    <script type="text/javascript" nonce="QanP5vKAQ0+zx8OKUcInIg==">
+        $(function () {
+            //避免XFS攻擊
+            if (top != self) { top.location = self.location; }
+            //無障礙需求
+            //$("pre").attr("title", "內容");
+        });
+    </script>
+    <noscript><span class="text-white">您的瀏覽器不支援JavaScript功能，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript狀態</span></noscript>
+    
+    
+    <style nonce="QanP5vKAQ0+zx8OKUcInIg==">
+        /* 1. 樹狀圖基底與導引線 */
+        #tree ul { list-style: none; padding-left: 16px; margin: 0; position: relative; }
+        #tree > ul { padding-left: 8px; }
+
+        /* 防長文字過長整塊掉到下一行 */
+        #tree a, #tree label {
+            display: inline !important;
+            color: #333 !important;
+            text-decoration: none !important;
+            font-size: 16px;
+            font-weight: normal !important;
+            margin: 0 !important;
+            vertical-align: middle;
+            cursor: pointer;
+            word-break: break-all;
+        }
+        #tree a:hover { color: #0056b3 !important; text-decoration: underline !important; }
+        #tree ul ul { display: none; }
+
+        #tree li { position: relative; padding-left: 16px; margin: 0; line-height: 24px; }
+        #tree li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 1px dotted #666; }
+        #tree li::after { content: ""; position: absolute; left: 0; top: 12px; width: 12px; border-top: 1px dotted #666; }
+        #tree > ul > li:first-child::before { top: 12px; }
+        #tree li:last-child::before { height: 12px; }
+
+        /* 2. [+] / [-] 方框按鈕 */
+        .tree-toggle-box {
+            position: relative;
+            z-index: 1;
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            line-height: 9px;
+            text-align: center;
+            border: 1px solid #666;
+            background-color: #fff;
+            color: #333;
+            font-size: 11px;
+            font-family: monospace;
+            font-weight: bold;
+            margin-right: 4px;
+            cursor: pointer;
+            user-select: none;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <form name="aspnetForm" method="post" action="./LawResult.aspx?NLawTypeID=all&amp;KW=%u7981%u5236%u5340&amp;name=1&amp;content=1&amp;now=1&amp;fei=1" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="XfG6qUGtfCULoo6qMSuFnvgQSz6VjOJPA8hGdjKFRiKI4OSoxV2Uuc9AK6bgr0NoNKqk1HKSt9jND8ljbwRQJrA018di15mW/HWXCyidJ9Onm9rT0pI3jHGCumietYBAt4hjKSBHoRha07IOwZn5YBrDJBS9r7aaDx4yjAr+xaCSTYbtf0+mkJRL/8NAA4kqA1Q//FXZlpyqX9MgzcthZH3w5TjebnHVBNxPN0lcytyLc8QyFyLSM4WK7OVbAMFatz28MAuByJTdzWBESxFKU99SE+EwQRcPYj7qsCxg4Qeh9ljq8B8VaMbF/LrKgHyZNcW1GwnlgenvLoBE9yD6X0meBt9Z7S8H0Mzbqkz8CULlnyAtj+t1XY76RgC9Qb+EPr49mtf39wPMfLzqE1Jm7hAacR/ysZCOERWgUYjytJsxrJvuDgi0uco8TDWY4P3n+FyJKq/+r9+2TWDYC6GTqZY4TpnrOn3Xve7lKga9yKWgBEkMErYrVtnoz689/Gl/NERY4/0ttdtOqbd8ygQ+lD8CDNk1ptgCFtmydmwdKyGCsrJ18jQ8dOh9HiAcj8xUgA7kQLREzpybhbhT3ih3kNptxRWlFan+lHjZCMMjRLwe/ctvvPy1ksGGXgPJBnmbMGTLSF3eog0D1W8gH5w8GlE/bwiqwKnE+hcHDk6/hIW1xk7cJXHEnBPD97EEH85aicM/CluwBJv0n6P3+WHOvxdmlkXThT5jSgtf155onuk7DiA8yuJzXQFr08RJvzy1osUtPRUfbfzEFEBrohkobk5d6axgPzXrtnpTRj9RZrYpgyrdjaVzZ9lBGdqws9FAcuPayRB7DIQFiklHSMMWBb+a7lrE90i6HHn2HPd8AaIzhYHZV3CaSqXjCBnCR2jWGT0F4CyCRkBclp4gkK/tPPYlp1WxY7uAyKrYcLlcLdE2BrLi0TxT+R6DP6oIflFzRvJq/sq3IROp6F6XLYknbueybzWtPRCZAHQKS4jR4pK5GXRLVpFVjs+Yej7vOYEAOJ89eo6hKEjzf6+4XLH2ZSGibbau29Dj5SL753zte60BkZ8J0y7Cqn6uzyrqUXx1DHIRNzm9/YE6WmB5z2AHqw==" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="3A0507AE" />
+<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+        
+        <!--<a href="#content" id="AM" class="sr-only sr-only-focusable A1">跳到主要內容區塊</a>-->
+        <header>
+            <div class="navbar navbar-expand-md navbar-default">
+				<a href="#AC" id="AM" class="sr-only sr-only-focusable A1">跳到主要內容區塊</a>
+                <div id="ctl00_h1title" class="nav-system">主管法規查詢系統</div>
+                <div class="header-con">
+                    <!-- 上方選單 -->
+                    <div class="collapse navbar-collapse header-nav">
+                        <ul class="nav navbar-nav">
+                            <li><a href="#U" id="AU" name="U" title="功能區塊" accesskey="U">:::</a></li>
+
+                            <li><a href="SiteMapPage.aspx">網站導覽</a></li>
+                            
+                            <li id="ctl00_Manual_All"><a href="/UseManual/使用手冊20171020.pdf" title="下載使用手冊.pdf">使用手冊</a></li>
+                            
+                            
+                            <li><a href="index.aspx">回首頁</a></li>
+                            <li id="ctl00_Manual_Eng"><a href="EngNewsList.aspx">English</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div class="navbar-header">
+						<ul class="navbar-nav d-md-none m-menu">
+                            <li class="nav-item text-nowrap">
+                                <button type="button" class="navbar-toggler myNavbar" data-bs-toggle="offcanvas" data-bs-target="#myNavbar" aria-controls="myNavbar" aria-expanded="false" aria-label="功能選單">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                            </li>
+                        </ul>
+                        <!-- 領用機關Logo 圖片-->
+                        <h1 class="logo">
+                            <a href="index.aspx" id="ctl00_aUCName" title="外交部主管法規查詢系統：回首頁">
+                                <img src="ImageHandler.ashx?Field=Logo" id="ctl00_imgUCName" width="320" height="90" alt="外交部logo：回主管法規查詢系統首頁" />
+                            </a>
+                        </h1>
+                        <!-- 系統名稱Banner -->
+                        <div class="sys-name">
+                            <img src="images/logo_system.png" id="ctl00_imglogo" width="300" height="90" alt="主管法規查詢系統 Laws and Regulations Retrieving System" />
+                        </div>
+                        <!-- 上方整合查詢 -->
+                        <div class="collapse navbar-collapse search-box">
+                            <div class="navbar-form" role="search">
+                                <div class="input-group">
+                                    <label for="keyword1" class="sr-only">請輸入關鍵字</label>
+                                    <input id="keyword1" type="text" class="form-control" accesskey="S" placeholder="請輸入關鍵字" aria-label="整合查詢">
+                                    <span class="input-group-btn">
+                                        <button type="button" class="btn btn-default" id="btn_searchForm" >整合查詢</button>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+						<ul class="navbar-nav d-md-none m-search">
+                            <li class="nav-item text-nowrap">
+                                <button type="button" class="navbar-toggler mySearch" data-bs-toggle="collapse" data-bs-target="#mySearch" aria-controls="mySearch" aria-expanded="false" aria-label="查詢功能">
+                                    <span class="bi bi-search"></span>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+                <!-- myNavbar 主選單 -->
+                <nav class="offcanvas offcanvas-end menu" id="myNavbar" aria-label="主要功能選單">
+                    <div class="menu-con">
+                        <div class="offcanvas-header">
+                            <div>主管法規查詢系統</div>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="關閉主選單"></button>
+                        </div>
+                        <ul>
+                            <li class="active"><a href="index.aspx">最新訊息</a></li>
+                            <li><a href="LawCategoryMain.aspx?type=M" id="hlLawCategory">法規體系</a></li>
+                            <li><a href="LawQuery.aspx">法規檢索</a></li>
+                            <!-- 人事行政總處客制 -->
+                            <li></li>
+                            <!-- 環保署客制 -->
+                            <li></li>
+                            
+                            <li><a href="DraftForum.aspx">草案預告</a></li>
+                            <li><a href="WebList.aspx">相關網站</a></li>
+                            <!-- 小螢幕才會顯示 -->
+                            <li class="topmenu visible-xs"><a href="SiteMapPage.aspx">網站導覽</a></li>
+                            
+                            <li class="topmenu visible-xs"><a href="/UseManual/使用手冊20171020.pdf" title="下載使用手冊.pdf">使用手冊</a></li>
+                            <li class="topmenu visible-xs"><a href="index.aspx">回首頁</a></li>
+                            <li id="ctl00_Manual_Eng_mobile" class="topmenu visible-xs"><a href="EngNewsList.aspx">English</a></li>
+                            
+                        </ul>
+                        <div class="clearfix"></div>
+                    </div>
+                </nav>
+                <!-- mySearch 整合查詢 小螢幕顯示-->
+                <div class="menu visible-xs" role="navigation">
+                    <div class="collapse navbar-collapse" id="mySearch">
+                        <div class="navbar-form" role="search">
+                            <div class="input-group">
+                                <label for="keyword2" class="sr-only">請輸入關鍵字</label>
+                                <input id="keyword2" type="text" class="form-control" placeholder="請輸入關鍵字">
+                                <button type="button" id="btn_searchForm2" class="btn btn-default" >
+                                    <i class="bi bi-search"><span class="sr-only">整合查詢</span></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主要內容 -->
+        <div class="container-fluid con-bg">
+            <div class="content-con" id="content" role="main">
+                <a href="#C" id="AC" name="C" title="內容區塊" accesskey="C">:::</a>
+                
+    <ol class="breadcrumb">
+        現在位置：
+		<li><span aria-current="page">法規檢索結果</span></li>
+    </ol>
+    <div class="text-con">
+        <div class="text-title">
+            <h2><i class="bi bi-geo-alt-fill"></i>法規檢索結果</h2>
+        </div>
+        
+                <div class="row">
+                    <div class="col-md-3 left">
+                        <div class="well leftResult">
+                            <h3>法規類別</h3>
+                            <ul id="ctl00_cp_content_ulLawTypeID"><li class="active"><a href="#">全部<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NLawTypeID=1&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">法律<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NLawTypeID=3&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">法規命令<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NLawTypeID=2&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">行政規則<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NLawTypeID=4&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">草案預告<span class="badge">0</span></a></li></ul>
+                        </div>
+                        <div id="ctl00_cp_content_divLawCategory" class="well leftCategory">
+                            <h3>法規體系<!--<a href="#L" id="AL" name="L" title="左側選單：請以上下鍵選擇法規類別">:::</a>-->
+                                
+                            </h3>
+                            <div id="tree">
+                                <ul id="ctl00_cp_content_ulLawCategory"><li><a href="#" role="button" aria-pressed="false" aria-label="收合 外交部">外交部</a><ul><li><a href="LawResult.aspx?NCategoryID=03&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">組織類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=04&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">人事類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=05&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">主計類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=06&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">總務類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=07&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">條約類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=08&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">禮賓類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=09&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">研考類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=10&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">檔管類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=11&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">補助類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=12&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">經貿援外類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=13&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">財團法人類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=14&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">領事事務類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=15&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">國際會議及活動類<span class="badge">0</span></a></li><li><a href="LawResult.aspx?NCategoryID=16&GroupID=&CategoryID=&KW=%e7%a6%81%e5%88%b6%e5%8d%80&name=1&content=1&StartDate=&EndDate=&LNumber=&now=1&fei=1">資訊電務<span class="badge">0</span></a></li></ul></li></ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-9 col-sm-12 hidden-xs">
+                        <div class="law-result">
+                            <h3><i class="bi bi-chevron-right"></i>法規類別：全部
+                                0
+                                筆 </h3>
+                        </div>
+                        
+                        
+                        <div id="ctl00_cp_content_divNoData" class="alert text-danger">
+                            <i class="bi bi-exclamation-circle-fill"></i>
+                            很抱歉，查詢結果無吻合資料。
+                        </div>
+                        
+                    </div>
+                </div>
+            
+    </div>
+    <!-- text-con end -->
+
+            </div>
+            <div class="clearfix"></div>
+        </div>
+        <!-- 主要內容結束 -->
+
+        <footer>
+
+            
+                    <div class="footer-con">
+                        <a href="#Z" id="AF" name="Z" title="網站資訊區塊" accesskey="Z">:::</a>
+                        <div class="clearfix"></div>
+                        
+                        <ul class="address">
+                            <li>
+                                外交部：10048台北市凱達格蘭大道二號</li>
+                            <li>電話總機：
+                                886-02-2348-2999
+                                傳真電話：</li>
+                            <li>系統版本：<span id="ctl00_lblVersionDate">115.09.10</span></li>
+                            <li>系統更新日期：<span id="ctl00_lblUpdateDate">115.09.23</span></li>
+                            
+                        </ul>
+
+                        <ul class="logo-box">
+                            
+                            
+                            
+                        </ul>
+                        <div id="ctl00_divBrowsingPeople" class="visitors">瀏覽人數：3,319,646</div>
+                    </div>
+                
+            <p id="gotop"><a role="button" href="#">回上方</a></p>
+        </footer>
+    </form>
+</body>
+</html>
+<script src="/js/bootstrap.min.js" type="text/javascript" nonce="QanP5vKAQ0+zx8OKUcInIg=="></script>
+<script src="/js/app.js" type="text/javascript" nonce="QanP5vKAQ0+zx8OKUcInIg=="></script>
+<script src="/js/FYLS.js" nonce="QanP5vKAQ0+zx8OKUcInIg=="></script>
+<script type="text/javascript" nonce="QanP5vKAQ0+zx8OKUcInIg==">
+    $(function () {
+        ChangeFunUrl();
+        $(window).resize(function () {
+            ChangeFunUrl();
+        });
+    });
+    function ChangeFunUrl() {
+        //功能頁面切換：依據頁面寬度切換功能
+        if ($(window).width() < 767) {
+            $("#hlLawCategory").attr("href", "LawCategoryMain.aspx?type=M");
+        }
+        else {
+            $("#hlLawCategory").attr("href", "LawCategoryMain.aspx");
+        }
+    }
+    function QueryString(name) {
+        var AllVars = window.location.search.substring(1);
+        var Vars = AllVars.split("&");
+        for (i = 0; i < Vars.length; i++) {
+            var Var = Vars[i].split("=");
+            if (Var[0] == name) return Var[1];
+        }
+        return "";
+    }
+    function GlobalCheckForm1() {
+        var keyword = $.trim($("#keyword1").val());
+        //全文檢索字詞不得為空值
+        if (keyword == "") {
+            alert("請輸入「檢索字詞」！");
+            return false;
+        }
+        //全文檢索字詞格式綜合判斷
+        if (keyword != "" && !validKeys(keyword)) {
+            alert("檢索字詞格式錯誤！請檢查後重新輸入！");
+            return false;
+        }
+        if (keyword != "" && isFullWidthText(keyword)) {
+            alert("檢索字詞格式錯誤！請檢查後重新輸入！")
+            return false;
+        }
+        window.open("SearchAllResultList.aspx?KW=" + encodeURIComponent(keyword), "_self");
+    }
+    function isFullWidthText(text) {
+        for (let i = 0; i < text.length; i++) {
+            const charCode = text.charCodeAt(i);
+            if ((charCode >= 0xFF01 && charCode <= 0xFF60) ||
+                (charCode >= 0xFFE0 && charCode <= 0xFFE6)) {
+                continue;
+            }
+            return false;
+        }
+        return true;
+    }
+    function GlobalCheckForm2() {
+        var keyword = $.trim($("#keyword2").val());
+        //全文檢索字詞不得為空值
+        if (keyword == "") {
+            alert("請輸入「檢索字詞」！");
+            return false;
+        }
+        //全文檢索字詞格式綜合判斷
+        if (keyword != "" && !validKeys(keyword)) {
+            alert("檢索字詞格式錯誤！請檢查後重新輸入！");
+            return false;
+        }
+        if (keyword != "" && isFullWidthText(keyword)) {
+            alert("檢索字詞格式錯誤！請檢查後重新輸入！")
+            return false;
+        }
+        window.open("SearchAllResultList.aspx?KW=" + encodeURIComponent(keyword), "_self");
+    }
+</script>
+<script type="text/javascript" nonce="QanP5vKAQ0+zx8OKUcInIg==">
+    $(document).ready(function () {
+        //註冊整合查詢按鈕2事件
+        $("#btn_searchForm").on("click", function (e) {
+            GlobalCheckForm1();
+            e.preventDefault();
+            return false;
+        });
+
+        //註冊整合查詢按鈕2事件
+        $("#btn_searchForm2").on("click", function (e) {
+            GlobalCheckForm2();
+            e.preventDefault();
+            return false; 
+        });
+        $(document).on("keydown", function (e) {
+            if (e.key === "Enter") {
+                var active = document.activeElement;
+                console.log("目前焦點元素：", active.id);
+                if (active && active.id === "keyword1") {
+                    // 使用者焦點在 Master 的檢索輸入欄位，才觸發整合查詢
+                    GlobalCheckForm1();
+                    e.preventDefault();  // 阻止預設送出表單
+                    return false;
+                }
+                if (active && active.id === "keyword2") {
+                    // 使用者焦點在 Master 的檢索輸入欄位，才觸發整合查詢
+                    GlobalCheckForm2();
+                    e.preventDefault();  // 阻止預設送出表單
+                    return false;
+                }
+            }
+        });
+    });
+</script>
+
+
+    
+    <script src="/js/bootstrap.bundle.min.js" nonce="QanP5vKAQ0+zx8OKUcInIg=="></script>
+    <script type="text/javascript" nonce="QanP5vKAQ0+zx8OKUcInIg==">
+        $(function () {
+
+            let urlParams = new URLSearchParams(window.location.search);
+
+            $.ajax({
+                type: 'post',
+                url: 'LdapValidationCheck.ashx',
+                data: { CategoryID: urlParams.get('NCategoryID') },
+                success: function (data) {
+                    if (data == "1") {
+                        alert("您的要求可能具有潛在攻擊性質，若操作非屬攻擊性質，請稍後再試或洽系統管理員。");
+                    }
+                }
+            });
+
+            // ========== 樹狀選單邏輯 ==========
+            var $tree = $("#tree > ul");
+            var $parentLis = $tree.find('li:has(ul)');
+
+            // 1. 為有子選單的項目加上 [+] 方框與無障礙屬性
+            $parentLis.each(function () {
+                var $li = $(this);
+                if ($li.children('.tree-toggle-box').length === 0) {
+                    $li.prepend('<span class="tree-toggle-box" role="button" aria-label="展開">+</span>');
+                }
+            });
+
+            // 2. 點擊 [+] 或標題時展開/收合
+            $parentLis.on('click', '> .tree-toggle-box, > a', function (e) {
+                var $this = $(this);
+                if ($this.is('a') && $this.siblings('ul').length === 0) return;
+
+                e.preventDefault();
+                var $li = $this.closest('li');
+                var $childUl = $li.children('ul');
+                var $box = $li.children('.tree-toggle-box');
+                var $a = $li.children('a');
+
+                if ($childUl.length > 0) {
+                    $childUl.slideToggle('fast', function () {
+                        var isExpanded = $childUl.is(':visible');
+                        $a.attr('aria-pressed', isExpanded ? 'true' : 'false');
+                        $a.attr('aria-label', (isExpanded ? '收合 ' : '展開 ') + $a.text().trim());
+                        $box.text(isExpanded ? '-' : '+');
+                    });
+                }
+            });
+
+            // 3. 自動展開當前選擇分類
+            var currentCatID = urlParams.get('NCategoryID') || urlParams.get('CategoryID');
+            if (currentCatID) {
+                var $currentLink = $tree.find('a[href*="' + currentCatID + '"]');
+                if ($currentLink.length > 0) {
+                    $currentLink.parents('ul').show();
+                    $currentLink.parents('ul').siblings('.tree-toggle-box').text('-');
+                    $currentLink.parents('ul').siblings('a').attr('aria-pressed', 'true');
+                }
+            }
+
+            // 4. 一般連結點擊處理
+            $("#tree li").on("click", "a", function (e) {
+                if (this.getAttribute('role') === 'button') return;
+                if (document.location.href != this.href && this.href !== "javascript:void(0);" && this.href.indexOf("#") === -1) {
+                    document.location.href = this.href;
+                }
+            });
+
+            // 5. 視窗調整切換
+            $(window).resize(function () {
+                var sType = getParameterByName("type");
+                var resultURL = location.href.replace("", "");
+                if ($(window).width() < 767 && sType == null) {
+                    if (isLocalUrl(resultURL))
+                        window.open(resultURL + "&type=M", "_self");
+                    else if (IsSafeUrl(resultURL))
+                        window.open(resultURL + "&type=M", "_self");
+                }
+                else if ($(window).width() >= 767 && sType == "M") {
+                    var regextype = /[&?\??]type=[M]+&?/;
+                    var resultURL = location.href.replace(regextype, "");
+                    if (isLocalUrl(resultURL))
+                        window.open(resultURL, "_self");
+                    else if (IsSafeUrl(resultURL))
+                        window.open(resultURL, "_self");
+                }
+            });
+        });
+
+        function IsSafeUrl(url) {
+            const allowedDomains = [window.location.hostname];
+            const targetUrl = new URL(url);
+
+            return allowedDomains.includes(targetUrl.hostname);
+        }
+        function isLocalUrl(url) {
+            try {
+                const base = window.location.origin;
+                const targetUrl = new URL(url, base);
+                return targetUrl.origin === base;
+            } catch (e) {
+                return false;
+            }
+        }
+    </script>
+

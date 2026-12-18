@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（116 份）
+## 法規查證與證據（117 份）
+
+- [legal-research-2026-12-18-p8-ait-checkpoint.json](legal-research-2026-12-18-p8-ait-checkpoint.json)（內湖AIT原件定位及外交部正常精確查詢0筆；續P9動態通報作業規定）
 
 - [legal-research-2026-12-18-p7-traffic-checkpoint.json](legal-research-2026-12-18-p7-traffic-checkpoint.json)（控燈快取定位／候選不採、原UTC及下一斷點P8內湖AIT圖）
 
