@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "task": "P4家暴法第29／30條112當年及現行版本",
+  "baselineGit": "25d70c687517cc722f41ce0edc73511f9305e1d7",
+  "cacheCheck": "逐一核docs、workspace研究檔與/tmp既存JSON取得紀錄，未有D0050071 LawHistory可讀原件；不是重跑既有查詢。",
+  "retrieval": {
+    "key": "family-history",
+    "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050071",
+    "method": "GET",
+    "formFields": null,
+    "retrievedAt": "2026-12-18T08:13:49.294509+00:00",
+    "response": "200 https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050071 text/html; charset=utf-8",
+    "exitCode": 0,
+    "error": "",
+    "bytes": 41377,
+    "sha256": "aa092cbf19f86ee993d2adbbacc9fb16f983d570c8beaaa19df82c248c5f93c9",
+    "rawPath": "/workspace/police-legal-research/p4-20261218/family-history",
+    "textPath": "/workspace/police-legal-research/p4-20261218/family-history.txt"
+  },
+  "repositoryOriginal": "docs/legal-sources/2026-12-18-family-violence-history.html",
+  "readLocation": "完整8筆沿革及法規整編截止日",
+  "versionFindings": [
+    {
+      "date": "96.3.28",
+      "reference": "總統華總一義字第09600037771號令",
+      "scope": "修正公布全文66條，含第29／30條。"
+    },
+    {
+      "date": "97.1.9、98.4.22、98.4.29",
+      "scope": "分別修第10、第50、第58條，未含29／30。"
+    },
+    {
+      "date": "104.2.4",
+      "reference": "總統華總一義字第10400014251號令",
+      "scope": "部分條文修正及新增30-1等；修正清單未列第29或第30，新增30-1不等於第30改文。"
+    },
+    {
+      "date": "110.1.27",
+      "reference": "總統華總一義字第11000006201號令",
+      "scope": "只修第58條；112考試前最近整體修正版。"
+    },
+    {
+      "date": "112.12.6",
+      "reference": "總統華總一義字第11200105771號令",
+      "scope": "修正及增訂清單未含第29／30條，故考試前後二條不因本次修法而不同。"
+    }
+  ],
+  "currentSourceBoundary": "12/18取得的官方沿革仍以112.12.6為最後修正日，頁面法規整編截止115.12.11；不把整編截止日冒稱修法日或未經核實宣稱其後絕無新公布。",
+  "positiveConclusion": "第29／30條自96全文修正後，完整沿革所列後續修正均未動；所存112.12.6全文二條能用於112考試當年對照，不再將二條當年版列為完全缺件或要求逐年續用函。",
+  "notProven": "第30條是拘提審酌，不是定期訪查名單；C家暴專項列管、頻率、停止仍缺。此版本研究尚未採入題庫，沒有解除整題。",
+  "questionMutations": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 80
+  },
+  "sourceAlreadyStored": "docs/legal-sources/2026-12-11-family-violence112.html",
+  "nextObservedLink": {
+    "title": "授權子法",
+    "url": "https://law.moj.gov.tw/LawClass/LawSlaveAll.aspx?pcode=D0050071"
+  },
+  "nextSingleAction": "P5：先查既存取文紀錄有無家庭暴力防治法施行細則／母法授權子法頁。有存本直接讀，沒有才沿上列實際授權子法連結讀一次並循實際細則連結。目標家暴定期查訪的直接條點，不重查111一般訪查28點、已讀SOP或把第30條當定訪。版本成果P4待採納另記。"
+}

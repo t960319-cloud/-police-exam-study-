@@ -32,6 +32,8 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-research-2026-12-18-p4-family-history.json](legal-research-2026-12-18-p4-family-history.json)（29／30條112當年版本子缺口已查清、完整沿革原件及P5細則）
+
 - [legal-review-2026-12-18-p3a-apply.md](legal-review-2026-12-18-p3a-apply.md)（1選項：家暴拘提審酌不代定期訪查，版本不倒填）
 - [legal-review-2026-12-18-p3a-apply.json](legal-review-2026-12-18-p3a-apply.json)（前快照／79歷史、原取得UTC／SHA及採納）
 - [legal-review-2026-12-18-p3a-audit.json](legal-review-2026-12-18-p3a-audit.json)（原始1009項及給分保護、其餘1008項不變）
