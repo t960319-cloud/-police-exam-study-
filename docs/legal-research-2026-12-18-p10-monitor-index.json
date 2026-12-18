@@ -153,7 +153,7 @@
     "FJUD既受拒入口、682／1635個案及一般警職17條不重跑。"
   ],
   "counts": {
-    "newHttp": 15,
+    "newHttp": 17,
     "postAttempts": 4,
     "effectiveContentQueries": 3,
     "newlyVerifiedQuestions": 0,
@@ -164,14 +164,10 @@
     "learningDataWrites": 0
   },
   "next": {
-    "checkpoint": "P10-6",
+    "checkpoint": "P10-7",
     "target": "duty110_13",
-    "action": "先查保存索引是否已有FE315633／FE283839原件，有則直讀、無才各循上述兩實際官方URL取一次全文。核ETC函有無直接城市治安／流量監視論述，及自治規則能否作目的外利用依據；採與不採分列，不把ETC直接當城市監視。",
-    "actualUrls": [
-      "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE315633&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype5",
-      "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE283839&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3"
-    ],
-    "versionBoundary": "107／103函與110題、115現行分列；效力及後引規定核後才能採納，原給分C保持。"
+    "action": "先核既存個人資料保護法5／15／16及施行細則9之完整官方存本與沿革，來源URL只用既存實際連結；有存本直讀，無才按已觀測連結取。核103／107、110及115版本，不把已修未施行條文算現行。其後P10-A只採兩函精確界線、仍留直接城市交通涵攝缺口。",
+    "boundary": "不重查已採警職17或道交7之2一般全文；ETC與城市監視分清，未核前不先改題。"
   },
   "publication": "只Git研究；正式仍v69（80整理），來源81整理未重發。",
   "fullTextStep": {
@@ -197,7 +193,7 @@
     "versionBoundary": "102.12.4函，來源頁未標廢但不是115監視交通直接說明；未聲稱110題命題所據。",
     "stopped": "本函全文已讀，不再重取或追其議會查勤前函當交通原件。"
   },
-  "updatedAt": "2026-12-18T09:05:31.314365+00:00",
+  "updatedAt": "2026-12-18T09:07:49.883785+00:00",
   "consultationStep": {
     "checkpoint": "P10-3",
     "retrieval": {
@@ -720,5 +716,60 @@
     ],
     "decision": "兩候選需全文核對：10703513160 ETC超速與10302509360車主可識別監視影像目的外利用／地方規則。ETC尚非城市監視事實，不能先認為結清；其他結果多為戒護／公開／個資一般議題，不擴讀全文。",
     "stopped": "MOJ詞形檢索與此47列分頁已完成，後續只沿已得精確原件及實際引用，不再換詞廣查／重送。"
+  },
+  "exactFullTextStep": {
+    "checkpoint": "P10-6",
+    "priorExactOriginalRecordsFound": 0,
+    "retrievals": [
+      {
+        "key": "moj10703513160",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE315633&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype5",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:05:54.471434+00:00",
+        "response": "200 https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE315633&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype5 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 26031,
+        "sha256": "260df8f5e04017a83add2ac41a89b4ff6c5cdf9000c0995eac2f3d57867ae993",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj10703513160",
+        "textPath": "/workspace/police-legal-research/p10-20261218/moj10703513160.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj10703513160.html"
+      },
+      {
+        "key": "moj10302509360",
+        "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE283839&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:05:54.471801+00:00",
+        "response": "200 https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE283839&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 24368,
+        "sha256": "58aeb08c797c30ef26814a98f166432f63ecd084973a8dd4369daf962e3e50f5",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/moj10302509360",
+        "textPath": "/workspace/police-legal-research/p10-20261218/moj10302509360.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-moj10302509360.html"
+      }
+    ],
+    "readScope": "兩份主旨、說明全段及正副本、效力註記完整讀，非要旨。",
+    "findings": [
+      {
+        "number": "10703513160",
+        "date": "107.9.4",
+        "facts": "高速公路收費ETC資料轉用超速取締。",
+        "directlySupported": "說明二明定收費轉交通舉發是特定目的外利用；三逐審公共利益、必要性、侵害較少方式及可預見性；四另須審查道交7之2立法意旨及法定職務必要範圍，請高公局洽交通部釐清。",
+        "boundary": "不是城市治安／流量監視器，不是宣告所有ETC永久合法或違法，函內列新竹地院105交119只是該案引用，未新取或代替本題原典。"
+      },
+      {
+        "number": "10302509360",
+        "date": "103.4.9",
+        "facts": "苗栗縣政府監視系統設置管理辦法8／15修正法制意見。",
+        "directlySupported": "說明二(二)1：含車號、時間、地點且可比對識別車主／使用人即屬間接識別個資；自治規則不能充個資16條1款的法律明文規定作目的外利用依據。二(二)3：急迫會同調閱也不能跳過個資／檔案／政府資訊公開法要件。",
+        "boundary": "直接針對地方監視系統，但未一概排除個資16其他例外，未直接說明原題所有治安／流量影像交通舉發均禁止；不由此解除整題review。"
+      }
+    ],
+    "adoptionDecision": "兩具體官方來源可補本題用途與舉發程序、自治規則與法律位階的界線；版本先核後採。0整題核清，原官方C不變。",
+    "stopped": "兩函全文已讀；不重取、換詞查MOJ或重讀議會／ETC作另一新進度，不回跑FJUD。"
   }
 }

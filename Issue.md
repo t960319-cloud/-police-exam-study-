@@ -1377,3 +1377,8 @@
 ### 2026-12-18｜P10-5完整索引檢查
 
 - 六結果分頁47列與兩實際原件URL保存，停止換詞；[15次HTTP證據](docs/legal-research-2026-12-18-p10-monitor-index.json)SHA、JSON、47列及diff通過。只有索引不當全文或解除待核；下一步兩精確原文。
+
+
+### 2026-12-18｜P10-6兩函完整核讀檢查
+
+- 完整103地方監視與107ETC原件已取得，[界線及17次HTTP證據](docs/legal-research-2026-12-18-p10-monitor-index.json)保存；JSON／SHA／diff通過。尚未核版本及採納，未將一般界線當整題結清。

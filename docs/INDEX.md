@@ -32,7 +32,7 @@
 
 ## 法規查證與證據（119 份）
 
-- [legal-research-2026-12-18-p10-monitor-index.json](legal-research-2026-12-18-p10-monitor-index.json)（36函釋／11諮詢索引完整保存；停止詞形檢索，續兩精確原件）
+- [legal-research-2026-12-18-p10-monitor-index.json](legal-research-2026-12-18-p10-monitor-index.json)（完整索引與103／107兩函原件；具體採否及版本待採）
 
 - [legal-research-2026-12-18-p9-population-checkpoint.json](legal-research-2026-12-18-p9-population-checkpoint.json)（治安顧慮人口作業規定正常全名四類0筆；停舊93引文，續P10監視影像用途）
 
