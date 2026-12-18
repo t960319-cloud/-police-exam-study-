@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（106 份）
+## 法規查證與證據（107 份）
+
+- [legal-research-2026-12-18-v2-equipment.json](legal-research-2026-12-18-v2-equipment.json)（108配備標準／115第3條新原件、配發與攜行界線及V2-2確切函號）
 
 - [legal-review-2026-12-18-u1.md](legal-review-2026-12-18-u1.md)（3題3選項：全國到場報告、定報／條件免報、出收勤對象）
 - [legal-review-2026-12-18-u1.json](legal-review-2026-12-18-u1.json)（77筆整理、原UTC／SHA／第26點完整頁與全部原題給分保護）
@@ -148,7 +150,10 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（86 份）
+## 法規原文節錄（88 份）
+
+- [108配備標準官方匯出PDF](legal-sources/2026-12-18-equipment108.pdf)（完整七條二頁，含動態匯出時間，原檔保存）
+- [115.8.7第3條修正官方公告原HTML](legal-sources/2026-12-18-equipment115-article3.html)（九款全文及令號）
 
 - [legal-sources/essay5-duty110-excerpt.txt](legal-sources/essay5-duty110-excerpt.txt)
 - [legal-sources/essay5-duty112-excerpt.txt](legal-sources/essay5-duty112-excerpt.txt)

@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "baselineGit": "90bb65bd1bf8117221c78b30fd172e6c87c59613",
+  "task": "V2 duty111_15 A每人無線電的配發／攜行及版本缺口",
+  "countsBeforeAndAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 77
+  },
+  "questionDataMutations": 0,
+  "learningDataWrites": 0,
+  "newlyClearedQuestions": 0,
+  "retrievals": [
+    {
+      "key": "npa-standard-current-page",
+      "url": "https://ou3.npa.gov.tw/law/Law/FlaDetail/F1002303",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-17T23:58:31.497733+00:00",
+      "response": "200 https://ou3.npa.gov.tw/statics/404.html?aspxerrorpath=/law/Law/FlaDetail/F1002303 text/html",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 3494,
+      "sha256": "ad8d914c7d027a7572c45240db9d375ec52d5a26e6226369174a807d0ed6de72",
+      "rawPath": "/workspace/police-legal-research/v2-20261218/npa-standard-current-page",
+      "textPath": "/workspace/police-legal-research/v2-20261218/npa-standard-current-page.txt"
+    },
+    {
+      "key": "npa-standard108",
+      "url": "https://ou3.npa.gov.tw/law/Export/LawHistoryContent/F1002303?date=20191029",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-17T23:57:55.507995+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Export/LawHistoryContent/F1002303?date=20191029 application/pdf",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 209709,
+      "sha256": "042ec909c15d9fae5ed531465faeae7f72b0f09f0fdbcff4023c13942eefe20e",
+      "rawPath": "/workspace/police-legal-research/v2-20261218/npa-standard108",
+      "textPath": "/workspace/police-legal-research/v2-20261218/npa-standard108.txt",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-equipment108.pdf"
+    },
+    {
+      "key": "npa-standard115-amendment",
+      "url": "https://ou3.npa.gov.tw/law/Law/NewsDetail/A0002706",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-17T23:59:38.931103+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Law/NewsDetail/A0002706 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 9971,
+      "sha256": "2bc811d83a6cdc5959772299d79cfc4344319602408d27591b59af7d34145caa",
+      "rawPath": "/workspace/police-legal-research/v2-20261218/npa-standard115-amendment",
+      "textPath": "/workspace/police-legal-research/v2-20261218/npa-standard115-amendment.txt",
+      "repoOriginalPath": "docs/legal-sources/2026-12-18-equipment115-article3.html"
+    },
+    {
+      "key": "tpa-letter108-query",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=mobileptsearch",
+      "method": "POST",
+      "formFields": {
+        "SchKey": "10801291321",
+        "verify_code": "",
+        "verify_hdcode": ""
+      },
+      "retrievedAt": "2026-12-17T23:57:55.508477+00:00",
+      "response": "404 https://admin.tpa.edu.tw/index.php?Action=notfound&msg=FR_Request_Authfailed text/html; charset=UTF-8",
+      "exitCode": 22,
+      "error": "curl: (22) The requested URL returned error: 404",
+      "bytes": 0,
+      "sha256": null,
+      "rawPath": null
+    }
+  ],
+  "adoptableNewOriginals": [
+    {
+      "key": "npa-standard108",
+      "version": "108.10.29歷史全文，七條二頁；非115全本",
+      "sourceClass": "全國警察法規資料庫直接匯出原文",
+      "pdfPageCount": 2,
+      "readPages": [
+        1,
+        2
+      ],
+      "visualPageChecked": 1,
+      "renderingNote": "pdftotext及pdftoppm均發出flate stream警告，退出0；第1頁實際渲染可讀，第5條無線電原文與文字擷取相同。相關範圍不由錯誤訊息臆測。",
+      "page1Text": "全國警察法規資料庫\n                              匯出時間：2026/12/18 07:57:56\n\n\n法規名稱：警察勤務裝備機具配備標準\n修正日期：民國 108 年 10 月 29 日\n\n第 一 條\n本標準依警察勤務條例(以下簡稱本條例)第二十三條第二項規定訂定之。\n警察勤務裝備機具之配備，應依本標準規定辦理；本標準未規定者，適用\n其他法令之規定。\n\n第 二 條\n本標準所稱警察勤務裝備機具，指本條例第七條之勤務執行機構實際從事\n本條例第十一條各項警察勤務所需使用之防護型、蒐證型、通訊型及警械\n等裝備機具。\n前項之裝備機具應由勤務執行機構指定專人妥善管理。\n\n第 三 條\n防護型裝備機具之配備標準如下：\n一、背心式防彈衣：每人配發一件。\n二、防彈頭盔：每二人配發一頂。\n三、反光背心：每人配發一件。\n四、手電筒：每人配發一具。\n五、防護型噴霧器：每人配發一瓶。\n六、警笛：每人配發一個。\n\n第 四 條\n蒐證型裝備機具之配備標準如下：\n一、微型攝影機：每人配發一臺。\n二、攝影機(含照相機功能)：各勤務執行機構配發一臺，每超過十人者，\n  遞增一臺。但因地區治安狀況需要者，得酌予增加。\n\n第 五 條\n通訊型裝備機具之配備標準如下：\n一、無線電手攜機：每人配發一臺。\n二、警用行動電腦：每三人配發一部。但因地區治安狀況需要者，得酌予\n  增加。\n\n第 六 條\n警械裝備機具之配備標準如下：\n一、警棍(含破窗尾蓋)：每人配發一枝。\n二、警槍：每人配發一把。\n",
+      "article5Exact": "通訊型裝備機具之配備標準如下：一、無線電手攜機：每人配發一臺。二、警用行動電腦：每三人配發一部。但因地區治安狀況需要者，得酌予增加。",
+      "boundary": "配發數量與每次巡邏攜行義務是不同問題。此原文可直接補配備數量，不能單獨倒證111年一車二人攜行分工，亦不能由此認定第5條115全文未變。",
+      "durableOriginalReason": "官方匯出PDF含動態匯出時間，重取SHA可能不同；因此原始PDF直接保存於repo，不只保存URL／暫存路徑。"
+    },
+    {
+      "key": "npa-standard115-amendment",
+      "version": "115.8.7警署行字11501376442號令，第3條修正",
+      "sourceClass": "警政署行政組官方修正公告，直接載第3條全文",
+      "readScope": "公告主體、發布期間、修正日期／令號及第3條九款全文",
+      "article3Summary": "中華民國115年8月7日內政部警政署警署行字第11501376442號令修正「警察勤務裝備機具配備標準」第3條。防護型裝備機具新增七、防割手套：每人配發一雙。八、戰術臂盾：每輛巡邏車配發二個，各勤務執行機構配發一個。九、防暴鋼叉：各勤務執行機構配發一枝。但因地區治安狀況需要者，得酌予增加或減少。",
+      "boundary": "只直接證115第3條修正及全文；不能冒作攜行規定或推定第5條歷次沿革。"
+    }
+  ],
+  "failedRoutes": [
+    {
+      "key": "tpa-letter108-query",
+      "classification": "404終點msg=FR_Request_Authfailed，屬請求驗證失敗，不是搜尋0結果；停止此入口，不調整隱藏驗證欄位繞過。"
+    },
+    {
+      "key": "npa-standard-current-page",
+      "classification": "HTTP200導到statics/404.html，未取得現行條文；該路徑由已知網站樣式組成，不是已觀察成功連結，不續猜同類路徑。"
+    }
+  ],
+  "existingEvidenceReused": [
+    {
+      "rawPath": "/tmp/police-verify60-duty2-gear-explained",
+      "urlRole": "113.1.1生效攜行規定總說明及逐點說明",
+      "sha256": "37b9f6e59ae3a4bcd07e1bcc8d17ef278782c71cb64592e8cb0c1cd56c9812a9",
+      "retrievedAt": "2026-11-24T08:34:09.870159+00:00",
+      "readPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "newFinding": "實為新規定與逐點說明兩欄，非新舊條文對照。第1頁明引108.8.21警署行字10801291321號函頒舊原則，可循確切文號補111版；不假稱舊文已取得。"
+    },
+    {
+      "rawPath": "/tmp/police-fast-forensics-ou3-lawhome",
+      "sha256": "742baca96e61313b2e38ca50f76393b797d86663af75b84b154af5250c5743a0",
+      "retrievedAt": "2026-12-15T23:08:05.808116+00:00",
+      "readScope": "首頁實際連結A0002706，以及綜合查詢路徑；未重取首頁。"
+    }
+  ],
+  "nextSingleAction": "V2-2：沿已存全國警察法規綜合查詢表單（/law/Search/MainSearch → /law/Search/Result）正常取得新CSRF與cookie，只查已確認標準全名與10801291321確切函號兩筆；先找現行標準正確連結，另查舊攜行原則。未得不改猜Detail URL，不重試TPA驗證失敗。",
+  "publication": "Git research only; no Sites write or deployment"
+}
