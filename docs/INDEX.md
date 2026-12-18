@@ -32,6 +32,8 @@
 
 ## 法規查證與證據（116 份）
 
+- [legal-research-2026-12-18-q2-supervision.json](legal-research-2026-12-18-q2-supervision.json)（督察正常0結果、修正日期摘要矛盾及已取原文來源補證P1-A）
+
 - [legal-research-2026-12-18-q1-crime-report.json](legal-research-2026-12-18-q1-crime-report.json)（三題刑案報告全名正常0結果、停止及Q2督察原件）
 
 - [legal-research-2026-12-18-p1-privilege.json](legal-research-2026-12-18-p1-privilege.json)（林俊益協同意見10頁原件及自製自持缺口；續黃虹霞意見）

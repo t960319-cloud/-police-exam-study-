@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-18",
+  "task": "Q2勤務督察全名原件",
+  "questionIds": [
+    "duty111_24",
+    "duty113_12",
+    "duty113_22"
+  ],
+  "essayIds": [
+    "duty112_s02",
+    "duty115_s01"
+  ],
+  "scopeCorrection": "前一批Q1下一步口述四題選擇有誤，目前待核實際為上列三題，申論兩題。",
+  "previousQueryCheck": "逐一檢查docs保存JSON中formFields／query／searchQuery／searchParams未有NPA此正式全名條件。沒有重讀113學報已讀段落。",
+  "retrieval": {
+    "key": "q2-supervision-search",
+    "url": "https://ou3.npa.gov.tw/law/Search/Result",
+    "method": "POST",
+    "formFields": [
+      [
+        "__RequestVerificationToken",
+        "[normal public CSRF token omitted]"
+      ],
+      [
+        "cbType",
+        "all"
+      ],
+      [
+        "cbType",
+        "13"
+      ],
+      [
+        "cbType",
+        "02"
+      ],
+      [
+        "cbType",
+        "04"
+      ],
+      [
+        "cbType",
+        "06"
+      ],
+      [
+        "cbType",
+        "11"
+      ],
+      [
+        "cbType",
+        "03"
+      ],
+      [
+        "cbType",
+        "08"
+      ],
+      [
+        "cbType",
+        "19"
+      ],
+      [
+        "cbType",
+        "05"
+      ],
+      [
+        "cbType",
+        "16"
+      ],
+      [
+        "cbType",
+        "14"
+      ],
+      [
+        "cbType",
+        "24"
+      ],
+      [
+        "cbType",
+        "09"
+      ],
+      [
+        "cbType",
+        "28"
+      ],
+      [
+        "cbType",
+        "27"
+      ],
+      [
+        "CategoryID",
+        "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+      ],
+      [
+        "StartDate",
+        ""
+      ],
+      [
+        "EndDate",
+        ""
+      ],
+      [
+        "cbSearchItems",
+        "L"
+      ],
+      [
+        "cbSearchItems",
+        "D"
+      ],
+      [
+        "SearchItems",
+        "L,D"
+      ],
+      [
+        "cbState",
+        "O"
+      ],
+      [
+        "cbState",
+        "X"
+      ],
+      [
+        "State",
+        "O,X"
+      ],
+      [
+        "txtKeywords",
+        "警察機關勤務督察實施規定"
+      ],
+      [
+        "Keywords",
+        "警察機關勤務督察實施規定"
+      ],
+      [
+        "ReferenceNumber",
+        ""
+      ]
+    ],
+    "retrievedAt": "2026-12-18T01:00:29.873893+00:00",
+    "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+    "exitCode": 0,
+    "error": "",
+    "bytes": 10078,
+    "sha256": "b27f1b30ded06859be8eb84746ff329ca2b11c2ffda7b78306375d71f810eb57",
+    "rawPath": "/workspace/police-legal-research/v2-20261218/q2-supervision-search",
+    "textPath": "/workspace/police-legal-research/v2-20261218/q2-supervision-search.txt"
+  },
+  "result": "正常HTTP200，法規名稱0／條文內容0／行政函令0／地方法規0。未取得全文或沿革，不推規定不存在。",
+  "questionMutations": 0,
+  "countsAfter": {
+    "choiceReview": 86,
+    "essayReview": 4,
+    "curatedEvents": 78
+  },
+  "stopped": "此全名正常表單一次已做，不重送或換縮詞碰查。指定第3點、112三類與113四類及1140123663陸一至三仍缺原件。",
+  "documentationCorrection": {
+    "file": "docs/legal-research-2026-12-16-choice87-duty.md",
+    "where": "第278–281行彙總第2點",
+    "issue": "逐題正文12/17已澄清113.2.23為前次修正日期，但文末仍誤稱113.2.23僅修第13點。",
+    "fix": "使結論與已保存正文採否一致，該PDF本次第13點發布日期／文號未載，不以它證成第2／4／6點全程未修。不是新原文或新驗收題數。"
+  },
+  "nextSingleAction": "P1-A：使用已入repo黃虹霞協同頁5，為investigation114_20 C原有「寄放原始物件不概括豁免」界線補上精確直接出處。只算1選項來源補證，不重算新法理或整題已核；明示協同非多數、C自製自持仍缺直接處理。來源保留及原題給分保護後執行資料檢查／建置再推送。"
+}
