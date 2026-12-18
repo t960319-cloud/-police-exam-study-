@@ -70,5 +70,33 @@
     "essayReview": 4,
     "curatedEvents": 80
   },
-  "nextSingleAction": "P5-3只接施行細則第19條：先查其實際沿革URLD0050072既存取得紀錄，有存本直接讀；無才取一次。核19刪除時間及該次修正是否提供舊文連結，再循實際歷史條文查看刪除前19。未知道原文前不預設它就是C，不先擴讀辦法14或所有舊版。"
+  "nextSingleAction": "P5-4：直接循historyStep.nextOldOriginal官方110.5.27歷史全文連結取原件，先核第19條是否與C定期風險對象直接對應。未讀前不預設；只有舊19對應題目才接已觀察113對照表核刪因，不先擴讀全部舊版本。P4母法版本結論待同批採納。",
+  "historyStep": {
+    "retrieval": {
+      "key": "family-enforcement-history",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050072",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-18T08:20:52.277736+00:00",
+      "response": "200 https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050072 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 40289,
+      "sha256": "375e299e08487dea9e8f742fdb88101ecce982bb4dc21d3f83a42f0c9cb9e264",
+      "rawPath": "/workspace/police-legal-research/p5-20261218/family-enforcement-history",
+      "textPath": "/workspace/police-legal-research/p5-20261218/family-enforcement-history.txt"
+    },
+    "repositoryOriginal": "docs/legal-sources/2026-12-18-family-enforcement-history.html",
+    "readLocation": "完整5筆沿革及歷史／對照表實際連結",
+    "positiveVersionFinding": "第19條在113.7.3衛部護字1131460664令才刪除；112考試當時用110.5.27版，該次只修20，不能以現行刪除倒填112。",
+    "notYetKnown": "舊19正文及本次刪除理由尚未讀，不預設與C相同。",
+    "nextOldOriginal": {
+      "text": "歷史條文",
+      "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0050072&lnndate=20210527&lser=001"
+    },
+    "observedLatestComparison": {
+      "text": "條文對照表",
+      "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000371342&lan=C&type=1&date=20240703"
+    }
+  }
 }
