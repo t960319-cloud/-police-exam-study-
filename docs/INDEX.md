@@ -32,7 +32,7 @@
 
 ## 法規查證與證據（120 份）
 
-- [legal-research-2026-12-18-p10-privacy-versions.json](legal-research-2026-12-18-p10-privacy-versions.json)（母法5／15／16之107／110／115版本及103差異，續細則9）
+- [legal-research-2026-12-18-p10-privacy-versions.json](legal-research-2026-12-18-p10-privacy-versions.json)（母法及細則9／施行日版本完成，103差異分列，待採兩選項）
 
 - [legal-research-2026-12-18-p10-monitor-index.json](legal-research-2026-12-18-p10-monitor-index.json)（完整索引與103／107兩函原件；具體採否及版本待採）
 

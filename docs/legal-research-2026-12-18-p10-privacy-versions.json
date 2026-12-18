@@ -74,9 +74,9 @@
     "uncommenced": "114新法之尚未施行提示已明列；未由新法欄位推所有條文皆未生效，也不以新主管機關條款填115現行職權。"
   },
   "counts": {
-    "newHttp": 2,
+    "newHttp": 4,
     "reusedCachedOriginals": 1,
-    "cumulativeP10Http": 19,
+    "cumulativeP10Http": 21,
     "questionChanges": 0,
     "newlyVerifiedQuestions": 0,
     "remainingChoice": 86,
@@ -88,10 +88,66 @@
     "兩函／17HTTP父證據不重做；MOJ換詞與FJUD已停。"
   ],
   "next": {
-    "checkpoint": "P10-7b",
-    "action": "先核保存取文索引有無I0050022完整施行細則；有則直讀，無才循官方子法索引實際URL取一次。只讀9條及施行條，核其105版本如何銜接110／115，對照103函所引句子；無須擴全部子法。",
-    "actualUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022",
-    "after": "P10-A補duty110_13精確用途／程序與自治規則位階界線，保留官方C及整題review，不以兩函冒充命題裁判。"
+    "checkpoint": "P10-A",
+    "target": "duty110_13",
+    "action": "先fetch／核GitHub與Sites來源並保留各方改動，做81事件新baseline；只補B（ETC對照、資料用途與舉發程序分審）及C（識別車主影像個資／自治規則不充法律）的精確來源、同步currentAnswer與版本註記。103／107分版，不改原題給分與review；既有source少於30、event少於40。",
+    "requiredChecks": "原1009項與官方給分全保護、其餘1008項不變、81歷史事件不變、新82事件來源與raw SHA；既有check-curated-updates及建置，結果入repo後commit＋push。",
+    "missingAfter": "仍缺原題城市治安／交通流量監視影像轉交通舉發之直接涵攝原件，不用ETC或自治規則一般意見冒稱已得。",
+    "publication": "本批只Git；正式由既有整合窗口統一。"
   },
-  "publication": "研究僅Git；正式v69未重發。"
+  "publication": "研究僅Git；正式v69未重發。",
+  "enforcementStep": {
+    "checkpoint": "P10-7b",
+    "retrievals": [
+      {
+        "key": "privacy-enforcement105",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:11:54.438367+00:00",
+        "response": "200 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 62757,
+        "sha256": "51256bce0c35fb0330dd1030bba05546ea2da9578077a7b658eec0b618c47254",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/privacy-enforcement105",
+        "textPath": "/workspace/police-legal-research/p10-20261218/privacy-enforcement105.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-privacy-enforcement105.html"
+      },
+      {
+        "key": "privacy-enforcement-history",
+        "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0050022",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-18T09:12:22.980801+00:00",
+        "response": "200 https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0050022 text/html; charset=utf-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 38939,
+        "sha256": "804bd37dc79e4b0f196f5cae6c765c7def79508d2ebd80d8e8e562a9f6a12f3f",
+        "rawPath": "/workspace/police-legal-research/p10-20261218/privacy-enforcement-history",
+        "textPath": "/workspace/police-legal-research/p10-20261218/privacy-enforcement-history.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-18-p10-privacy-enforcement-history.html"
+      }
+    ],
+    "targetArticleText": {
+      "第9條": "第 9 條 本法第六條第一項但書第一款、第八條第二項第一款、第十六條但書第一款、第十九條第一項第一款、第二十條第一項但書第一款所稱法律，指法律或法律具體明確授權之法規命令。",
+      "第31條": "第 31 條 本法第五十二條第一項所稱之公益團體，指依民法或其他法律設立並具備個人資料保護專業能力之公益社團法人、財團法人及行政法人。",
+      "第32條": "第 32 條 本法修正施行前已蒐集或處理由當事人提供之個人資料，於修正施行後，得繼續為處理及特定目的內之利用；其為特定目的外之利用者，應依本法修正施行後之規定為之。",
+      "第33條": "第 33 條 本細則施行日期，由法務部定之。"
+    },
+    "readScope": "全文頁只讀第9及31–33與日期／版本／狀態註記；完整沿革3筆含改管公告。未聲稱其餘條文逐字核讀。",
+    "whyHistory": "第33條僅定施行日由法務部定，不能以105.3.2發布日直接當施行日；遂沿同一頁實際沿革連結核105.3.15施行。",
+    "history105": {
+      "date": "105.3.2",
+      "number": "法令字10503502120",
+      "amended": "9–15、17、18",
+      "effective": "105.3.15"
+    },
+    "history101": "101.9.26法令字10103107360修名全文33條，101.10.1施行。",
+    "positive": "105修正之第9自105.3.15施行，此後沿革沒有再修9，110與目前同；「法律或法律具體明確授權之法規命令」與103函引用句一致。",
+    "boundary103": "9本身在105亦有修，未由相同定義句聲稱103與105整條同版；103是歷史法制意見，其自治規則不充法律之原則可由目前16但書1及細則9重新核。",
+    "conclusion": "P10-A可採2選項的兩層審查及自治規則位階界線，保留ETC與城市監視事實區別、原C給分與整題review。"
+  },
+  "updatedAt": "2026-12-18T09:13:36.185454+00:00"
 }
