@@ -132,6 +132,350 @@
       "readScope": "首頁實際連結A0002706，以及綜合查詢路徑；未重取首頁。"
     }
   ],
-  "nextSingleAction": "V2-2：沿已存全國警察法規綜合查詢表單（/law/Search/MainSearch → /law/Search/Result）正常取得新CSRF與cookie，只查已確認標準全名與10801291321確切函號兩筆；先找現行標準正確連結，另查舊攜行原則。未得不改猜Detail URL，不重試TPA驗證失敗。",
-  "publication": "Git research only; no Sites write or deployment"
+  "nextSingleAction": "V3：確切文號查0後，只用新讀總說明所列舊原則完整正式名稱「員警執勤之警力數編配及應勤裝備攜行原則」在同一NPA表單查一次；這是名稱欄而非重送文號。若無，保存缺口，先把可採第5條數量與版本補入duty111_15 A，不擴搜／重跑。",
+  "publication": "Git research only; no Sites write or deployment",
+  "continuations": [
+    {
+      "step": "V2-2",
+      "baselineGit": "350ba653a45ad8ca0c02b68bd2dbf58eafaec113",
+      "newRequests": 5,
+      "retrievals": [
+        {
+          "key": "npa-search-fresh-form",
+          "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+          "method": "GET",
+          "formFields": null,
+          "retrievedAt": "2026-12-18T00:03:20.602409+00:00",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "bytes": 22587,
+          "sha256": "a413d3106383a8e6f093d62ae9d1f9f156ae8647eef7b1e8621aef5c0efdc586",
+          "rawPath": "/workspace/police-legal-research/v2-20261218/npa-search-fresh-form",
+          "textPath": "/workspace/police-legal-research/v2-20261218/npa-search-fresh-form.txt"
+        },
+        {
+          "key": "npa-standard-search",
+          "url": "https://ou3.npa.gov.tw/law/Search/Result",
+          "method": "POST",
+          "formFields": [
+            [
+              "__RequestVerificationToken",
+              "[normal public CSRF token omitted]"
+            ],
+            [
+              "cbType",
+              "all"
+            ],
+            [
+              "cbType",
+              "13"
+            ],
+            [
+              "cbType",
+              "02"
+            ],
+            [
+              "cbType",
+              "04"
+            ],
+            [
+              "cbType",
+              "06"
+            ],
+            [
+              "cbType",
+              "11"
+            ],
+            [
+              "cbType",
+              "03"
+            ],
+            [
+              "cbType",
+              "08"
+            ],
+            [
+              "cbType",
+              "19"
+            ],
+            [
+              "cbType",
+              "05"
+            ],
+            [
+              "cbType",
+              "16"
+            ],
+            [
+              "cbType",
+              "14"
+            ],
+            [
+              "cbType",
+              "24"
+            ],
+            [
+              "cbType",
+              "09"
+            ],
+            [
+              "cbType",
+              "28"
+            ],
+            [
+              "cbType",
+              "27"
+            ],
+            [
+              "CategoryID",
+              "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+            ],
+            [
+              "StartDate",
+              ""
+            ],
+            [
+              "EndDate",
+              ""
+            ],
+            [
+              "cbSearchItems",
+              "L"
+            ],
+            [
+              "cbSearchItems",
+              "D"
+            ],
+            [
+              "SearchItems",
+              "L,D"
+            ],
+            [
+              "cbState",
+              "O"
+            ],
+            [
+              "cbState",
+              "X"
+            ],
+            [
+              "State",
+              "O,X"
+            ],
+            [
+              "txtKeywords",
+              "警察勤務裝備機具配備標準"
+            ],
+            [
+              "Keywords",
+              "警察勤務裝備機具配備標準"
+            ],
+            [
+              "ReferenceNumber",
+              ""
+            ]
+          ],
+          "retrievedAt": "2026-12-18T00:03:22.687799+00:00",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "bytes": 12096,
+          "sha256": "4cc63779db896f97829be33fa926b7bf6fc71e48a3b427926f69c544ef74373c",
+          "rawPath": "/workspace/police-legal-research/v2-20261218/npa-standard-search",
+          "textPath": "/workspace/police-legal-research/v2-20261218/npa-standard-search.txt"
+        },
+        {
+          "key": "npa-letter108-search",
+          "url": "https://ou3.npa.gov.tw/law/Search/Result",
+          "method": "POST",
+          "formFields": [
+            [
+              "__RequestVerificationToken",
+              "[normal public CSRF token omitted]"
+            ],
+            [
+              "cbType",
+              "all"
+            ],
+            [
+              "cbType",
+              "13"
+            ],
+            [
+              "cbType",
+              "02"
+            ],
+            [
+              "cbType",
+              "04"
+            ],
+            [
+              "cbType",
+              "06"
+            ],
+            [
+              "cbType",
+              "11"
+            ],
+            [
+              "cbType",
+              "03"
+            ],
+            [
+              "cbType",
+              "08"
+            ],
+            [
+              "cbType",
+              "19"
+            ],
+            [
+              "cbType",
+              "05"
+            ],
+            [
+              "cbType",
+              "16"
+            ],
+            [
+              "cbType",
+              "14"
+            ],
+            [
+              "cbType",
+              "24"
+            ],
+            [
+              "cbType",
+              "09"
+            ],
+            [
+              "cbType",
+              "28"
+            ],
+            [
+              "cbType",
+              "27"
+            ],
+            [
+              "CategoryID",
+              "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+            ],
+            [
+              "StartDate",
+              ""
+            ],
+            [
+              "EndDate",
+              ""
+            ],
+            [
+              "cbSearchItems",
+              "L"
+            ],
+            [
+              "cbSearchItems",
+              "D"
+            ],
+            [
+              "SearchItems",
+              "L,D"
+            ],
+            [
+              "cbState",
+              "O"
+            ],
+            [
+              "cbState",
+              "X"
+            ],
+            [
+              "State",
+              "O,X"
+            ],
+            [
+              "txtKeywords",
+              ""
+            ],
+            [
+              "Keywords",
+              ""
+            ],
+            [
+              "ReferenceNumber",
+              "10801291321"
+            ]
+          ],
+          "retrievedAt": "2026-12-18T00:03:23.813664+00:00",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "bytes": 9753,
+          "sha256": "00c0ac357ee465b9df335c5cf8b0c84318a5746c76d0a05d1278683e1100d7f1",
+          "rawPath": "/workspace/police-legal-research/v2-20261218/npa-letter108-search",
+          "textPath": "/workspace/police-legal-research/v2-20261218/npa-letter108-search.txt"
+        },
+        {
+          "key": "npa-standard-current-base",
+          "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002303",
+          "method": "GET",
+          "formFields": null,
+          "retrievedAt": "2026-12-18T00:04:08.221682+00:00",
+          "response": "200 https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002303 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "bytes": 10829,
+          "sha256": "054a3549e6ecc7ce9e6e9d9e76fd57adb5bffb1b084b67ae070200938bfdb04c",
+          "rawPath": "/workspace/police-legal-research/v2-20261218/npa-standard-current-base",
+          "textPath": "/workspace/police-legal-research/v2-20261218/npa-standard-current-base.txt",
+          "repoOriginalPath": "docs/legal-sources/2026-12-18-equipment-version-history.html"
+        },
+        {
+          "key": "npa-standard-current-all",
+          "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1002303",
+          "method": "GET",
+          "formFields": null,
+          "retrievedAt": "2026-12-18T00:04:53.254771+00:00",
+          "response": "200 https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1002303 text/html; charset=utf-8",
+          "exitCode": 0,
+          "error": "",
+          "bytes": 14882,
+          "sha256": "e774d330ad36ff72ae4c545553143c43fb5ea45d16cdc5bb02c6af544c85fea3",
+          "rawPath": "/workspace/police-legal-research/v2-20261218/npa-standard-current-all",
+          "textPath": "/workspace/police-legal-research/v2-20261218/npa-standard-current-all.txt",
+          "repoOriginalPath": "docs/legal-sources/2026-12-18-equipment115-current.html"
+        }
+      ],
+      "queryResults": [
+        {
+          "key": "npa-standard-search",
+          "result": "法規名稱1、條文內容0、行政函令0、地方法規0；唯一結果修正日115.8.7，實際連結LawDetailBase/F1002303。"
+        },
+        {
+          "key": "npa-letter108-search",
+          "result": "發文文號10801291321，含現行／廢止，正常HTTP200「無符合之查詢結果」。這是真正0結果，不代表函或原則不存在，不重跑。"
+        }
+      ],
+      "directlyReadNewOriginals": {
+        "currentFulltext": {
+          "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1002303",
+          "readScope": "115.8.7修正全文第1至7條，特別比對第3、5條。",
+          "article5": "通訊型裝備機具之配備標準如下：一、無線電手攜機：每人配發一臺。二、警用行動電腦：每三人配發一部。但因地區治安狀況需要者，得酌予增加。"
+        },
+        "versionHistory": {
+          "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002303",
+          "readScope": "法規名稱、現行修正日、完整三筆沿革及官方附件實際連結。",
+          "entries": [
+            "108.2.11警署行字10800533493號令訂定",
+            "108.10.29警署行字10801516083號令修正第4、5、6條",
+            "115.8.7警署行字11501376442號令修正第3條"
+          ],
+          "attachmentNameBoundary": "115附件題名1150821與公告1150807不同，尚未取附件；修正日期只採正文及完整沿革的115.8.7，不由檔名改日期。"
+        }
+      },
+      "adoptionDecision": "108歷史全文、第5條115現行全文與明列第5條最後修正108.10.29的完整沿革，可核111考試時至115現行之每人無線電配發數量；配發不等同每次攜行，其他111巡邏作業缺口仍保留。尚未更動題庫。",
+      "nextAction": "V3：確切文號查0後，只用新讀總說明所列舊原則完整正式名稱「員警執勤之警力數編配及應勤裝備攜行原則」在同一NPA表單查一次；這是名稱欄而非重送文號。若無，保存缺口，先把可採第5條數量與版本補入duty111_15 A，不擴搜／重跑。"
+    }
+  ]
 }

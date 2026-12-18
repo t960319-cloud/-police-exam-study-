@@ -150,7 +150,10 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（88 份）
+## 法規原文節錄（90 份）
+
+- [115配備標準完整七條HTML](legal-sources/2026-12-18-equipment115-current.html)（第5條每人一臺）
+- [配備標準三筆沿革及附件頁HTML](legal-sources/2026-12-18-equipment-version-history.html)（108訂定／108修4、5、6／115修3）
 
 - [108配備標準官方匯出PDF](legal-sources/2026-12-18-equipment108.pdf)（完整七條二頁，含動態匯出時間，原檔保存）
 - [115.8.7第3條修正官方公告原HTML](legal-sources/2026-12-18-equipment115-article3.html)（九款全文及令號）
