@@ -315,7 +315,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（33 份）
+## 發布與正式站證據（34 份）
+
+- [production-legal-p12a-release-2026-12-19.json](production-legal-p12a-release-2026-12-19.json)（v71補充1題3選項；正式86事件／83整理、原85歷史及全1009項，續P13）
 
 - [production-legal-progress-release-2026-12-19.json](production-legal-progress-release-2026-12-19.json)（v70先發布目前進度；正式85事件／82整理、原83歷史與全1009項驗收，研究仍P11）
 

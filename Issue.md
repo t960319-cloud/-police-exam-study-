@@ -1442,3 +1442,9 @@
 
 - [1題3選項補強](docs/legal-review-2026-12-19-p12a-apply.md)保留全國原件缺口與原D。83事件、原1009給分／82歷史及其餘1008項不變、原件SHA及建置通過。
 - 本地來源紀錄Node同步Git EPERM、audit沿用前日檔名ENOENT均已修正後完成，沒有重套事件；[實際驗收](docs/legal-review-2026-12-19-p12a-audit.json)通過。JSON／SHA／局部連結及diff通過，學習資料寫入0。續同一窗口發布，研究斷點P13。
+
+
+### 2026-12-19｜v71正式發布與回讀檢查
+
+- 原生v71 succeeded，GitHub／Site來源同ba08146；[正式證據](docs/production-legal-p12a-release-2026-12-19.json)保存。正式86事件／83整理逐筆相符、原85保持、1009項重播與全部給分及其餘1008項保持，首頁／session均200。
+- 原hosting／migration／DB綁定／公開權限保持，學習資料寫入0；未重新帳號登入或寫入驗收。JSON／archive SHA／數量／局部連結及diff通過。發布待辦完成，法律待核86／4不減，研究斷點P13。

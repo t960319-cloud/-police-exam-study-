@@ -8,13 +8,15 @@
 - 唯一正式入口：https://police-exam-study.middlelapwing4.chatgpt.site
 - Sites project_id：`appgprj_6af12822277881919dd2fcce0d109104`，沿用既有 Site 與正式 D1。
 - GitHub 共同來源：https://github.com/t960319-cloud/-police-exam-study- ，分支 `main`。其他 AI／對話一律從 GitHub 最新 `main` 抓取資料同時運作，不以舊快照為準。
-- 已發布版本：**v70**，來源為 [`76fb18e`](https://github.com/t960319-cloud/-police-exam-study-/commit/76fb18ed571d6a8de3552ff9df57a38b52b6fda4)。依使用者本次要求先發布目前進度，12/18 23:59（臺北）部署succeeded、12/19 00:00後正式回讀通過；[發布證據](production-legal-progress-release-2026-12-19.json)。82整理／85事件與全1009項相符，原DB／公開存取保持；後續純文件提交不等於再次部署。
+- 已發布版本：**v71**，來源為 [`ba08146`](https://github.com/t960319-cloud/-police-exam-study-/commit/ba08146a1858310069b48c6d568d42c22ea3503b)。2026-12-19沿用同一整合窗口完成，原生部署succeeded；[發布與正式回讀證據](production-legal-p12a-release-2026-12-19.json)。83整理／86事件及全1009項相符，原85事件、DB／公開存取保持；後續純文件提交不等於再次部署。
 - 內容規模：910 道選擇題、66 道申論、33 張法條與程序卡；110～115 年歷屆原卷 30 份（870 選擇、54 申論）。
 - 文件查找入口：[INDEX.md](INDEX.md)
 
 ## 尚未解決（依優先順序）
 
 ### 1. 法規內容待核（高、進行中，TODO-20261117-LEGAL）
+
+- **v71補充已發布，研究續P13**：GitHub／Sites同源ba08146、原生部署succeeded，正式86事件／83整理與全1009項重播一致，原85事件及給分／其餘1008項保持。[正式證據](production-legal-p12a-release-2026-12-19.json)。P12-A的1題3選項出處／範圍補強已上線，不重發；新增整題核清0，仍**86／4**。P11清點及P12設置要點全國原件仍缺，下一P13共用全國備勤SOP先核存本／已試，既停入口不重跑。原DB／權限保留，學習資料寫入0；未重新帳號登入驗收。下方待發布／v70為當時歷史。
 
 - **P12-A已採1題3選項，待同一窗口發布，研究續P13**：`duty111_20`A／B／D補FAQ直接出處與檢討對象、六款不等六類及91函／110文章／115網站日期；不是101全國原件，原D／C及待核保持。[成果](legal-review-2026-12-19-p12a-apply.md)、[保護驗收](legal-review-2026-12-19-p12a-audit.json)。83事件／82歷史、原1009及其餘1008項與來源／建置均過；新增整題核清0，仍**86／4、83整理**。P13接114_21／115_25全國備勤SOP，先核存本及已試正常全名，未試才一次，不以地方細則或值班修正代備勤原件。正式當時v70之82整理，接同一窗口發布。
 
