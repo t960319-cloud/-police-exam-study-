@@ -1431,3 +1431,8 @@
 ### 2026-12-19｜P12-2全站入口檢查
 
 - NPA全站只有Google CSE／進階搜尋，依既停路徑不請求；[首頁證據](docs/legal-research-2026-12-19-p12-patrol-box.json)JSON／SHA／diff通過。續已存地方FAQ範圍核對，未宣稱找到全國設置要點。
+
+
+### 2026-12-19｜P12-3FAQ原文與日期分級檢查
+
+- B／D官方地方FAQ與A對象已核，末款位置不算第六類地點；[原件及91／110／115日期](docs/legal-research-2026-12-19-p12-patrol-box.json)JSON／SHA／diff通過。101全國原件仍缺，P12-A僅有限補充，不先解除待核。

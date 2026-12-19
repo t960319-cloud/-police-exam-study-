@@ -32,7 +32,7 @@
 
 ## 法規查證與證據（125 份）
 
-- [legal-research-2026-12-19-p12-patrol-box.json](legal-research-2026-12-19-p12-patrol-box.json)（設置要點0筆及功能核對；全站外接Google停止，續已存地方FAQ分級）
+- [legal-research-2026-12-19-p12-patrol-box.json](legal-research-2026-12-19-p12-patrol-box.json)（設置要點0筆及功能核對、官方FAQ原件與六款／五類補正；待有限採3選項）
 
 - [legal-research-2026-12-19-p11-gun-count.json](legal-research-2026-12-19-p11-gun-count.json)（清點SOP全名0筆、13頁64則目錄完整保存；缺原件停止，續巡邏箱設置要點）
 

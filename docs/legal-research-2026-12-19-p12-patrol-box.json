@@ -330,7 +330,7 @@
   "decision": "指定要點全文仍缺；91年原則／110地方FAQ與101非官方PDF不能混成全國現行原件。官方D及現有C直接引文保持，未改題。",
   "currentOriginalD": "治安要點及交通衝要處所是設置巡邏箱地點的選項之一",
   "counts": {
-    "newHttp": 5,
+    "newHttp": 6,
     "newLegalContentQueries": 1,
     "technicalPositiveControlQueries": 1,
     "newlyVerifiedQuestions": 0,
@@ -345,11 +345,11 @@
     "113巡簽SOP已採原件、P11最新法令13頁目錄已查，不重讀。"
   ],
   "next": {
-    "checkpoint": "P12-3",
+    "checkpoint": "P12-A",
     "target": "duty111_20",
-    "action": "直接核已保存的高雄市政府警察局巡邏箱FAQ（先查原始存本及取得UTC／SHA，有則直讀，遺失才從既有URL復原）；只核隱密性、治安交通選點與其91原則／110更新日期範圍，判定可否有限補B／D行政說明。",
-    "knownUrl": "https://kcpd.kcg.gov.tw/News_Content.aspx?n=5F8EC3AB5EFB207D&sms=DC9F1DF79D7CA1A0&s=966F84B3611C4991&Create=1",
-    "boundary": "不是101全國要點原件；不得因110資料更新日就證明91規則當時仍有效，也不得把巡邏箱位置檢討與巡邏區線週期混為同一法源。只作分級說明，整題不先解除。"
+    "action": "先核Git／Sites來源，保存82事件新baseline；僅採FAQ可直接支持的A檢討對象區分、B／D地方官方說明與91／110／115日期界線，不改原D、真假或review。C既核5–10分鐘原樣保持。跑原1009題給分／82歷史及其餘1008項保護、來源驗證與建置後commit＋push。",
+    "boundary": "不是解除整題；不以FAQ冒充全國101全文，也不將單純六款／五類差當修法事實。",
+    "publication": "本次補充與正式更新沿用既有單一整合窗口及授權；保留原DB／公開存取及學習資料。"
   },
   "publication": "本批研究只Git，正式v70之82整理不重發。",
   "siteSearchEntryStep": {
@@ -368,5 +368,41 @@
     "stopped": "NPA全站入口是已停Google，停止此支線；不猜自建Search URL。",
     "newHttp": 0
   },
-  "updatedAt": "2026-12-19T01:10:30.342835+00:00"
+  "updatedAt": "2026-12-19T01:13:56.968267+00:00",
+  "faqReadStep": {
+    "checkpoint": "P12-3",
+    "retrieval": {
+      "key": "kaohsiung-box-faq",
+      "url": "https://kcpd.kcg.gov.tw/News_Content.aspx?n=5F8EC3AB5EFB207D&sms=DC9F1DF79D7CA1A0&s=966F84B3611C4991&Create=1",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-19T01:11:20.312218+00:00",
+      "response": "200 https://kcpd.kcg.gov.tw/News_Content.aspx?n=5F8EC3AB5EFB207D&sms=DC9F1DF79D7CA1A0&s=966F84B3611C4991&Create=1 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 160530,
+      "sha256": "f639045e5e45142f17ed4cdccbc1762860cb9aaae7b4a8b91f5dfddf93b8a2ed",
+      "rawPath": "/workspace/police-legal-research/p12-20261219/kaohsiung-box-faq",
+      "textPath": "/workspace/police-legal-research/p12-20261219/kaohsiung-box-faq.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p12-kaohsiung-box-faq.html"
+    },
+    "reasonForDirectGet": "Muse只有已知官方URL與摘要，保存取得索引與raw搜尋沒有原件；直接取既有URL一次，不重做搜尋或冒稱有前次原文SHA。",
+    "title": "請問巡邏箱要如何設置及申請？",
+    "readScope": "文章資料更新時間與正文一至四全部，包括二(一)至(六)；全站頁尾更新日期另識別。",
+    "dates": {
+      "citedLetter": "91.4.1警署行字0910054319號",
+      "articleUpdated": "110.11.15 14:58",
+      "siteFooterUpdated": "115.12.16",
+      "retrievedAt": "2026-12-19T01:11:20.312218+00:00"
+    },
+    "preciseFindings": {
+      "B": "二(六)懸掛位置，應注意隱密。",
+      "D": "二(一)治安要點及交通衝要處所。",
+      "AObjectBoundary": "三所述是依原則選定設置巡邏箱線之地點，警察局每6個月定期檢討；不能未說明即當本題巡邏區(線)全國規範之同一條文。",
+      "classificationCorrection": "二(一)至(五)列處所，(六)是懸掛位置注意事項；六款不等於六種地點，不能只比101摘要五類就推實質修法。"
+    },
+    "decision": "可有限補A法源對象區分、B／D地方官方公開說明出處與史料範圍；不是101要點全文，不因文章110更新或網站115頁尾日期，就推91函及全國101／111／115效力已核。原D計分及review不變。",
+    "missing": "101年全國設置及巡簽要點2–4點官方原件與111／115承接仍缺。",
+    "newHttp": 1
+  }
 }
