@@ -32,7 +32,7 @@
 
 ## 法規查證與證據（129 份）
 
-- [legal-research-2026-12-19-p13-standby.json](legal-research-2026-12-19-p13-standby.json)（備勤全名0及既存原件範圍；續有限新標題／副本定位）
+- [legal-research-2026-12-19-p13-standby.json](legal-research-2026-12-19-p13-standby.json)（備勤全名／精確索引／副本條件均未得全本；既停路徑不重跑，續越區原件）
 
 - [legal-review-2026-12-19-p12a-apply.md](legal-review-2026-12-19-p12a-apply.md)（巡邏箱1題3選項有限補強；86／4、83整理）
 - [legal-review-2026-12-19-p12a-apply.json](legal-review-2026-12-19-p12a-apply.json)（82歷史／新前快照、來源SHA與實際驗收）

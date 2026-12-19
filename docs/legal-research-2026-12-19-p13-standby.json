@@ -1,7 +1,7 @@
 {
-  "recordedAt": "2026-12-19T15:15:38.569392+00:00",
+  "recordedAt": "2026-12-19T15:22:23.398267+00:00",
   "timezone": "Asia/Taipei",
-  "checkpoint": "P13-1",
+  "checkpoint": "P13-2",
   "baselineGit": "70620489324554b59e02df1cf4380281f498e6f8",
   "targets": [
     "duty114_21",
@@ -160,6 +160,21 @@
       "rawPath": "/workspace/police-legal-research/p13-20261219/p13-standby-search",
       "textPath": "/workspace/police-legal-research/p13-20261219/p13-standby-search.txt",
       "repositoryFile": "docs/legal-sources/2026-12-19-p13-standby-search.html"
+    },
+    {
+      "key": "serp-standby-exact",
+      "url": "https://www.bing.com/search?q=%22%E5%9F%B7%E8%A1%8C%E5%82%99%E5%8B%A4%E5%8B%A4%E5%8B%99%E4%BD%9C%E6%A5%AD%E7%A8%8B%E5%BA%8F%22+%28site%3Agov.tw+OR+site%3Aedu.tw%29&count=20",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-19T15:16:29.618954+00:00",
+      "response": "200 https://www.bing.com/search?q=%22%E5%9F%B7%E8%A1%8C%E5%82%99%E5%8B%A4%E5%8B%A4%E5%8B%99%E4%BD%9C%E6%A5%AD%E7%A8%8B%E5%BA%8F%22+%28site%3Agov.tw+OR+site%3Aedu.tw%29&count=20 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 95009,
+      "sha256": "5706be6af96e05e296490714eb3c4303bbb2563a0ae1b0d74861c4b9bd644b41",
+      "rawPath": "/workspace/police-legal-research/p13-20261219/serp-standby-exact",
+      "textPath": "/workspace/police-legal-research/p13-20261219/serp-standby-exact.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p13-standby-index.html"
     }
   ],
   "result": "NPA正常全名200，名稱／條文／行政函令／地方四類0；沿用P12已正向控制通過的正常表單欄位，純中文名稱沒有字串轉換差異。只證本次範圍。",
@@ -172,26 +187,50 @@
   },
   "decision": "指定112原件仍缺，不以113／114個案、109舊釋疑、113校卷、地方細則或弱轉載替代全文；不新增核清。",
   "counts": {
-    "newHttp": 2,
-    "newContentQueries": 1,
+    "newHttp": 3,
+    "newContentQueries": 2,
     "remainingChoice": 86,
     "remainingEssay": 4,
     "curatedEvents": 83,
     "questionChanges": 0,
     "newlyVerifiedQuestions": 0,
-    "learningDataWrites": 0
+    "learningDataWrites": 0,
+    "newDriveMetadataQueries": 1
   },
   "stopped": [
     "備勤正常NPA全名已查，不重送。",
     "Gazette同全名0及後續403／1010、NPA全站外接Google429等既停入口不重試。",
-    "舊釋疑及個案已採部分不重算。"
+    "舊釋疑及個案已採部分不重算。",
+    "P13-2精確標題Bing普通HTML官／校域0，停止本條件，不重送RSS／Google。",
+    "第9個不同Drive條件備勤PDF／Word元資料0，無下一頁，停止本條件。"
   ],
   "next": {
-    "checkpoint": "P13-2",
-    "action": "有限一次精確標題之普通Bing HTML官方／公立學校域索引，以及一次已連接Drive檔名含備勤、PDF／Word元資料副本定位；互相獨立，結果有實際原件才核。",
-    "serpBoundary": "舊普通Bing HTML對刑事鑑識手冊114是0結果、不是驗證或拒絕；本次查不同備勤原件精確標題，不重跑已停RSS／Google／驗證頁、不改代理或headers。若本次被拒或不相關即停，不當法規原件。",
-    "driveBoundary": "只新檔名條件備勤及PDF／Word，metadata-only，不重跑之前8個不同檔名查詢，不廣搜私人內容、不把無關檔名寫入公開Git。",
-    "adoptionBoundary": "任何副本先核正式文件標頭／完整性／函號／版本；不存在原件證據就保持待核，不以數量目標改旗標。"
+    "checkpoint": "P14-1",
+    "targets": [
+      "investigation115_02"
+    ],
+    "singleGap": "警察機關通報越區辦案應行注意事項完整官方原件及115版次，尤其A刑事局偵防中心、C其他專業機關路徑。",
+    "action": "先核Muse偵查組與已存全部來源／正常請求是否包含精確全名；有完整存本直讀，沒有且未查該正式全名才正常NPA表單一次。先取該注意事項，不用手冊一般越區原則或個案替代。",
+    "standbyResumeCondition": "收到全國112備勤SOP原件／官方轉發實際連結時直接回核，不再從已停備勤入口重搜。"
   },
-  "publication": "本步純研究Git，正式v71之83整理不重發。"
+  "publication": "本步純研究Git，正式v71之83整理不重發。",
+  "indexResult": {
+    "query": "\"執行備勤勤務作業程序\" (site:gov.tw OR site:edu.tw)",
+    "results": 0,
+    "readScope": "正常HTML自然回應明載沒有符合的結果，無結果標題；不是官方法規原件。",
+    "decision": "該精確標題官／校域查詢停止；不換詞盲試，不推出文件不存在。"
+  },
+  "driveMetadataLookup": {
+    "recordedAt": "2026-12-19T15:22:23.398267+00:00",
+    "retrievedAt": null,
+    "timestampBoundary": "工具未回傳請求取得時間，僅記本次結果保存時間。",
+    "bestEffortFetch": false,
+    "itemType": "document",
+    "condition": "trashed = false and (mimeType = 'application/pdf' or mimeType = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' or mimeType = 'application/msword') and name contains '備勤'",
+    "topn": 10,
+    "results": 0,
+    "nextPageTokenPresent": false,
+    "isError": false,
+    "readScope": "只查名稱及檔案類型；無檔案匹配、無正文讀取，無私人元資料公開或Drive寫入。"
+  }
 }
