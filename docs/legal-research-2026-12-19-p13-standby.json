@@ -1,0 +1,197 @@
+{
+  "recordedAt": "2026-12-19T15:15:38.569392+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P13-1",
+  "baselineGit": "70620489324554b59e02df1cf4380281f498e6f8",
+  "targets": [
+    "duty114_21",
+    "duty115_25"
+  ],
+  "officialAnswersPreserved": {
+    "duty114_21": "A",
+    "duty115_25": "B"
+  },
+  "singleGap": "全國執行備勤勤務作業程序完整原件、112.6.19函頒識別及114／115版本；跨班續辦、聯繫對象、公文傳送、完整工作清單。",
+  "priorCheck": "保存docs／workspace JSON表單未有備勤全名可重現NPA請求；純文字正規化命中均是既有個案、考卷、舊釋疑或名稱目錄，無112全本。既有Gazette全文查詢0筆已存，不重送。",
+  "retrievals": [
+    {
+      "key": "p13-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-19T15:12:09.729084+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "5258643df0a5a97e7f324eea74e1e421062a5e5bab908a0c251ed5ceb4d6a599",
+      "rawPath": "/workspace/police-legal-research/p13-20261219/p13-fresh-form",
+      "textPath": "/workspace/police-legal-research/p13-20261219/p13-fresh-form.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p13-fresh-form.html"
+    },
+    {
+      "key": "p13-standby-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "執行備勤勤務作業程序"
+        ],
+        [
+          "Keywords",
+          "執行備勤勤務作業程序"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-19T15:12:11.156850+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10060,
+      "sha256": "8039759fa68882b0c592c8e66e9c64a67836fe34bafd2d3a7751da35c995c5f5",
+      "rawPath": "/workspace/police-legal-research/p13-20261219/p13-standby-search",
+      "textPath": "/workspace/police-legal-research/p13-20261219/p13-standby-search.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p13-standby-search.html"
+    }
+  ],
+  "result": "NPA正常全名200，名稱／條文／行政函令／地方四類0；沿用P12已正向控制通過的正常表單欄位，純中文名稱沒有字串轉換差異。只證本次範圍。",
+  "reusedGazette": {
+    "sourceEvidence": "docs/legal-recovery-2026-12-17-fastall-frontier.json",
+    "rawPath": "/tmp/police-fast-duty-gazette-backup",
+    "downloadedAt": "2026-12-15T23:06:15.845794+00:00",
+    "sha256": "abdd3bbfe2035ab2ed2ee0872b6438ef737f3c624c4c95e97f7351c9118d3bf3",
+    "readScope": "只確認既有全文查詢執行備勤勤務作業程序之結果區共0筆；未重研公報或重送已停入口。"
+  },
+  "decision": "指定112原件仍缺，不以113／114個案、109舊釋疑、113校卷、地方細則或弱轉載替代全文；不新增核清。",
+  "counts": {
+    "newHttp": 2,
+    "newContentQueries": 1,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 83,
+    "questionChanges": 0,
+    "newlyVerifiedQuestions": 0,
+    "learningDataWrites": 0
+  },
+  "stopped": [
+    "備勤正常NPA全名已查，不重送。",
+    "Gazette同全名0及後續403／1010、NPA全站外接Google429等既停入口不重試。",
+    "舊釋疑及個案已採部分不重算。"
+  ],
+  "next": {
+    "checkpoint": "P13-2",
+    "action": "有限一次精確標題之普通Bing HTML官方／公立學校域索引，以及一次已連接Drive檔名含備勤、PDF／Word元資料副本定位；互相獨立，結果有實際原件才核。",
+    "serpBoundary": "舊普通Bing HTML對刑事鑑識手冊114是0結果、不是驗證或拒絕；本次查不同備勤原件精確標題，不重跑已停RSS／Google／驗證頁、不改代理或headers。若本次被拒或不相關即停，不當法規原件。",
+    "driveBoundary": "只新檔名條件備勤及PDF／Word，metadata-only，不重跑之前8個不同檔名查詢，不廣搜私人內容、不把無關檔名寫入公開Git。",
+    "adoptionBoundary": "任何副本先核正式文件標頭／完整性／函號／版本；不存在原件證據就保持待核，不以數量目標改旗標。"
+  },
+  "publication": "本步純研究Git，正式v71之83整理不重發。"
+}

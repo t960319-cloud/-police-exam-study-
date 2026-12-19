@@ -1448,3 +1448,8 @@
 
 - 原生v71 succeeded，GitHub／Site來源同ba08146；[正式證據](docs/production-legal-p12a-release-2026-12-19.json)保存。正式86事件／83整理逐筆相符、原85保持、1009項重播與全部給分及其餘1008項保持，首頁／session均200。
 - 原hosting／migration／DB綁定／公開權限保持，學習資料寫入0；未重新帳號登入或寫入驗收。JSON／archive SHA／數量／局部連結及diff通過。發布待辦完成，法律待核86／4不減，研究斷點P13。
+
+
+### 2026-12-19｜P13-1查詢檢查
+
+- 備勤全名正常200四類0，只證本次範圍；[原件與已停公報](docs/legal-research-2026-12-19-p13-standby.json)JSON／SHA／diff通過。兩題仍缺指定112全本，不以既採片段核清，續P13-2兩項有限定位。
