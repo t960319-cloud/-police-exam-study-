@@ -215,20 +215,230 @@
     "寒假實習計畫僅學習項目，停止全文擴讀，不能當115程序。"
   ],
   "next": {
-    "checkpoint": "P11-2",
+    "checkpoint": "P11-3",
     "target": "duty113_11",
-    "action": "先查保存檔的換行／空白正規化全名匹配，再循已取得111.7.25出退勤領繳SOP之官方來源索引／同後勤類目錄，只找未試實際清點全文URL或存本。既存領繳SOP不重取重讀當清點SOP；有實際未試官方原件才取，沒有則明寫指定原件缺口並停止此路徑。",
-    "knownRelatedOriginals": [
+    "action": "先取既存官方urlPrefix將PAGE換為2的實際目錄分頁（非猜文章ID）；正常200且有目錄才續同模板、實際總頁數範圍內尚未取用的3–13頁。只抽清點／槍彈相關實際附件線索；取得原件連結先查既有取文紀錄，有存本讀、未試才取。沒有相關原件即停止此目錄，不改同義詞盲搜。",
+    "actualFirstUrl": "https://admin.tpa.edu.tw/p/412-1015-967-2.php?Lang=zh-tw",
+    "observedPaginationTemplate": "https://admin.tpa.edu.tw/p/412-1015-967-PAGE.php?Lang=zh-tw",
+    "observedPageLimit": 13,
+    "stopOnFailure": "若頁次回非目錄／404／防護，記真實回應，不盲取其餘頁或繞過。",
+    "boundary": "111領繳已採不重取；清點SOP112及113／115承接仍未核，不由目錄標題改成verified。"
+  },
+  "publication": "本批純研究Git，正式v70之82整理不重發，研究仍86／4。",
+  "localLocationStep": {
+    "checkpoint": "P11-2",
+    "cachedSources": [
       {
-        "title": "警專行政警察科公開警政署111.7.25出退勤領繳械彈作業程序全文3頁",
-        "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScXlZRGE1UkVNY0F5ZHhuYVd5YXFRdGQ4dG45Z3BTTVRuM1IxZjlNREtaU2h4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=TVVPa3dYb0psZFVNY0N2NWV6M1JpNVQyM3ZucUFaWFlWU1EzTUVLSFJhMGhRdFJUamhIN0tDNGpGOUh1QkdZRmRxTitHSTV1V1kvKzBhZFBKRGRrbjNGVlkrWVRFWTUremhpQ2NyQ0dQWHd1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+        "key": "tpa-sopentry",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7809,c967.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-07T22:44:46.318228+00:00",
+        "sha256": "9da9e681cbb54e21e1ecf194b2112c6eb7e0ebf8fa48edf0e4ec7937a572734e",
+        "rawPath": "/tmp/police-nextlegal-duty-tpa-sopentry",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-cached-sop-entry.html"
       },
       {
-        "title": "警專行政警察科公開111.7.25出退勤領繳械彈作業程序修正總說明及規定對照表",
-        "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScFNPVExzbVZMNlFtWTl2SHBrU01yTmExSnNkMytyRkNWSEttaUpyb1JvTWh4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dC9FeXdVOEkyOFlCdGRBOGQ3UmdPLzZrYzN1U0VwVVJhZ0FvSHRiOU90NVJTR0d3WStPb0lXVzFHY3ZYRFp0QUFzZzd4ZlFiNWNrNzZacmxsMk5mN2FCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+        "key": "tpa-duty-index",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967.php?Lang=zh-tw",
+        "retrievedAt": "2026-12-09T00:44:29.263229+00:00",
+        "sha256": "4fe0a730f6cf19af4dfe03474cab70a0e96b49b84ca47b2d49b8d8feb195120f",
+        "rawPath": "/tmp/police-recheck90-root-resume-tpa-duty-index",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-cached-law-index.html"
       }
     ],
-    "boundary": "名稱相近兩個不同SOP，不互代；不得猜頁碼／檔案ID或重跑TPA已驗證失敗入口。"
+    "localInventory": {
+      "exactOriginalRecords": [
+        {
+          "record": "docs/legal-evidence-2026-12-08-nextlegal.json",
+          "key": "guns111-0",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScXlZRGE1UkVNY0F5ZHhuYVd5YXFRdGQ4dG45Z3BTTVRuM1IxZjlNREtaU2h4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=TVVPa3dYb0psZFVNY0N2NWV6M1JpNVQyM3ZucUFaWFlWU1EzTUVLSFJhMGhRdFJUamhIN0tDNGpGOUh1QkdZRmRxTitHSTV1V1kvKzBhZFBKRGRrbjNGVlkrWVRFWTUremhpQ2NyQ0dQWHd1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967",
+          "retrievedAt": "2026-12-07T22:45:18.018954+00:00",
+          "sha256": "850ce39148ce17a33cd5050a346c6bc594198528ff78d9e19eeeeb297e42ad87",
+          "rawPath": "/tmp/police-nextlegal-duty-guns111-0",
+          "textPath": "/tmp/police-nextlegal-duty-guns111-0.txt"
+        },
+        {
+          "record": "docs/legal-evidence-2026-12-08-nextlegal.json",
+          "key": "guns111-1",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScFNPVExzbVZMNlFtWTl2SHBrU01yTmExSnNkMytyRkNWSEttaUpyb1JvTWh4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dC9FeXdVOEkyOFlCdGRBOGQ3UmdPLzZrYzN1U0VwVVJhZ0FvSHRiOU90NVJTR0d3WStPb0lXVzFHY3ZYRFp0QUFzZzd4ZlFiNWNrNzZacmxsMk5mN2FCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967",
+          "retrievedAt": "2026-12-07T22:45:18.019231+00:00",
+          "sha256": "f3b98cf13246628bef1f7c9cf8a3620af2a67e6a3baab0a814e47ce48500a179",
+          "rawPath": "/tmp/police-nextlegal-duty-guns111-1",
+          "textPath": "/tmp/police-nextlegal-duty-guns111-1.txt"
+        },
+        {
+          "record": "docs/legal-evidence-2026-12-06-finish50.json",
+          "key": "guns111-20",
+          "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScXlZRGE1UkVNY0F5ZHhuYVd5YXFRdGQ4dG45Z3BTTVRuM1IxZjlNREtaU2h4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=TVVPa3dYb0psZFVNY0N2NWV6M1JpNVQyM3ZucUFaWFlWU1EzTUVLSFJhMGhRdFJUamhIN0tDNGpGOUh1QkdZRmRxTitHSTV1V1kvKzBhZFBKRGRrbjNGVlkrWVRFWTUremhpQ2NyQ0dQWHd1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967",
+          "retrievedAt": "2026-12-04T03:09:25.938647+00:00",
+          "sha256": "850ce39148ce17a33cd5050a346c6bc594198528ff78d9e19eeeeb297e42ad87",
+          "rawPath": "/tmp/police-finish50-law-b5-guns111-20",
+          "textPath": "/tmp/police-finish50-law-b5-guns111-20.txt"
+        }
+      ],
+      "textCachesScanned": 3121,
+      "normalizedOnlyMatches": [
+        "/tmp/police-nextlegal-duty-decision-clear-0.txt",
+        "/tmp/police-nextlegal-duty-decision-clear-1.txt",
+        "/tmp/police-nextlegal-duty-decision-clear-2.txt",
+        "/tmp/police-nextlegal-duty-decision-clear-4.txt",
+        "/tmp/police-nextlegal-duty-decision-clear-3.txt"
+      ],
+      "parentMatches": [
+        "/tmp/police-s1-pending.json",
+        "/tmp/police-nextlegal-duty-tpa-sopentry",
+        "/tmp/police-u1-pending.json",
+        "/tmp/police-all87-pending.json",
+        "/tmp/police-next87-live-page2.json",
+        "/tmp/police-next87-pending.json",
+        "/tmp/police-finish50-law-b5-urls.json",
+        "/tmp/police-select89-live-before-page2.json",
+        "/tmp/police-finish50-law-b5-retrievals.json",
+        "/tmp/police-all87-resume-live-before-page2.json",
+        "/tmp/police-fastall20261216-pending.json",
+        "/tmp/police-follow89-review.json",
+        "/tmp/police-select89-pending.json",
+        "/tmp/police-a13-review.json",
+        "/tmp/police-finish50-resume-law-revalidated.json",
+        "/tmp/police-finish50-law-b3-guns111-entry",
+        "/tmp/police-g2-review.json",
+        "/tmp/police-muse-resume-review.json",
+        "/tmp/police-all87-resume-live-page2.json",
+        "/tmp/police-nextlegal-draft-duty.json",
+        "/tmp/police-review109-duty-result.json",
+        "/tmp/police-review109-review.json",
+        "/tmp/police-all87-duty-tpa-gun7809",
+        "/tmp/police-nextlegal-live-page1.json",
+        "/tmp/police-follow89-pending.json",
+        "/tmp/police-finishupload-live-before-page2.json",
+        "/tmp/police-nextlegal-live-page2.json",
+        "/tmp/police-g2-pending.json",
+        "/tmp/police-review109-live-before-page2.json",
+        "/tmp/police-review109-resumed-review.json",
+        "/tmp/police-recheck90-pending.json",
+        "/tmp/police-recheck90-live-page2.json",
+        "/tmp/police-v2apply-pending.json",
+        "/tmp/police-review109-resumed-pending.json",
+        "/tmp/police-g1-review.json",
+        "/tmp/police-follow89-live-page2.json",
+        "/tmp/police-fastall20261216-duty-scope.json",
+        "/tmp/police-v2-pending.json",
+        "/tmp/police-all87-duty-retrievals2.json",
+        "/tmp/police-review109-pending.json",
+        "/tmp/police-v2-review.json",
+        "/tmp/police-v2apply-review.json",
+        "/tmp/police-nextlegal-expected-evidence.json",
+        "/tmp/police-close-b2-review.json",
+        "/tmp/police-all87-review.json",
+        "/tmp/police-select89-live-page2.json",
+        "/tmp/police-recheck90-review.json",
+        "/tmp/police-all87-resume-pending.json",
+        "/tmp/police-link115-review.json",
+        "/tmp/police-finishupload-pending.json",
+        "/tmp/police-link115-pending.json",
+        "/tmp/police-finishupload-live-page2.json",
+        "/tmp/police-review109-resumed-live-page2.json",
+        "/tmp/police-follow89-live-before-page2.json",
+        "/tmp/police-nextlegal-duty-retrievals.json",
+        "/tmp/police-all87-duty-jobs4.json",
+        "/tmp/police-u1-review.json",
+        "/tmp/police-muse-resume-pending.json",
+        "/tmp/police-recheck90-live-before-page2.json",
+        "/tmp/police-close-b2-pending.json",
+        "/tmp/police-s1-review.json",
+        "/tmp/police-fastall20261216-review.json",
+        "/tmp/police-next87-live-before-page2.json",
+        "/tmp/police-all87-duty-retrievals4.json",
+        "/tmp/police-select89-live-before-page1.json",
+        "/tmp/police-select89-candidates-duty.json",
+        "/tmp/police-a13-pending.json",
+        "/tmp/police-review109-resumed-expected-evidence.json",
+        "/tmp/police-nextlegal-duty-links.json",
+        "/tmp/police-all87-resume-review.json",
+        "/tmp/police-next87-review.json",
+        "/tmp/police-review109-resumed-live-before-page2.json",
+        "/tmp/police-g1-pending.json",
+        "/tmp/police-all87-lawscene-questions.json",
+        "/tmp/police-finish50-live-page1.json",
+        "/tmp/police-fastall20261216-lawscene-scope.json",
+        "/tmp/police-nextlegal-pending.json",
+        "/tmp/police-next87-training-target-snapshots.json",
+        "/tmp/police-finish50-draft-law-scene.json",
+        "/tmp/police-finish50-expected-evidence.json",
+        "/tmp/police-complete93-expected-evidence.json",
+        "/tmp/police-complete93-candidates-law-scene.json",
+        "/tmp/police-select89-candidates-law-scene.json",
+        "/tmp/police-finish50-live-page2.json",
+        "/tmp/police-complete93-live-before-page2.json",
+        "/tmp/police-complete93-law-scene-reviewed19.json",
+        "/tmp/police-complete93-pending.json",
+        "/tmp/police-complete93-live-page2.json",
+        "/tmp/police-nextlegal-live-before-page2.json"
+      ]
+    },
+    "readScope": "3121既存純文字只做換行／空白全名定位；新增5命中均為既存保訓會決定書（只核標題），不算全文核讀或完整SOP。三份同一領繳公告去重讀實際附件／導覽，確定只兩個領繳PDF，不是清點SOP。",
+    "sourceCatalogCorrection": "所到是行政警察科「最新法令」目錄，不是專屬後勤目錄；原目錄13頁、目前存本HTML只顯示首頁5筆。",
+    "cachedIndexPosts": [
+      {
+        "title": "1151105執行路檢攔檢追緝車輛作業程序修正總說明",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10353,c967.php?Lang=zh-tw"
+      },
+      {
+        "title": "1151105修正「執行路檢攔檢追緝車輛作業程序」警政署來文",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10355,c967.php?Lang=zh-tw"
+      },
+      {
+        "title": "1151105執行路檢攔檢追緝車輛作業程序修正規定",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10354,c967.php?Lang=zh-tw"
+      },
+      {
+        "title": "1151031取締酒後駕車作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10352,c967.php?Lang=zh-tw"
+      },
+      {
+        "title": "1141111增訂並修正刑事訴訟法條文",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10329,c967.php?Lang=zh-tw"
+      }
+    ],
+    "observedPagination": {
+      "urlPrefix": "https://admin.tpa.edu.tw/p/412-1015-967-PAGE.php?Lang=zh-tw",
+      "totalPageAtOriginalRetrieval": 13,
+      "currentPageAtOriginalRetrieval": 1,
+      "readPages": [
+        1
+      ],
+      "notYetReadPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sourceScriptKeys": [
+        "urlPrefix",
+        "totalPage:13",
+        "currentPage:1",
+        "Op:getpartlist"
+      ],
+      "instruction": "PAGE是官方腳本明示的頁次模板，按已觀測1–13範圍實際分頁，不猜文章或檔案ID。"
+    },
+    "previousDifferentFailedRoute": {
+      "url": "https://admin.tpa.edu.tw/p/403-1015-967-1.php?Lang=zh-tw",
+      "retrievedAt": "2026-12-15T23:06:01.083757+00:00",
+      "response": "404",
+      "evidence": "docs/legal-recovery-2026-12-17-fastall-frontier.json",
+      "decision": "不重試；本次實際腳本提供412分頁，是不同且有官方依據的頁次路徑，不是重送403路徑或繞過防護。"
+    },
+    "archivePriorCheck": "保存URL／query紀錄未有412目錄數字分頁或mobilecgmolist請求；之前403路徑404已另記，沒有重送。",
+    "decision": "目前未有清點全文，但已定位可續讀的實際官方目錄分頁；先保存，再取尚未讀頁次，不把5筆首頁當整個資料庫。",
+    "newHttp": 0,
+    "cumulativeHttp": 2
   },
-  "publication": "本批純研究Git，正式v70之82整理不重發，研究仍86／4。"
+  "updatedAt": "2026-12-19T00:57:20.835994+00:00"
 }
