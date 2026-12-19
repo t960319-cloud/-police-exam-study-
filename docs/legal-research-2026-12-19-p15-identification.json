@@ -1,7 +1,7 @@
 {
-  "recordedAt": "2026-12-19T15:32:13.534739+00:00",
+  "recordedAt": "2026-12-19T15:36:23.164055+00:00",
   "timezone": "Asia/Taipei",
-  "checkpoint": "P15-1",
+  "checkpoint": "P15-2",
   "baselineGit": "b06b1d61039b94866f981206a0badf86a8eb3f97",
   "targets": [
     "investigation110_28",
@@ -201,17 +201,97 @@
     "remainingChoice": 86,
     "remainingEssay": 4,
     "curatedEvents": 83,
-    "learningDataWrites": 0
+    "learningDataWrites": 0,
+    "cpuHttp": 0
   },
   "stopped": [
     "正常精確全名已保存，不重送NPA GET或POST。",
     "司法改革頁實際HTML無附件入口，不猜下載URL或把摘要當原件。",
-    "舊最高院／監察院／地檢文章的既採內容不重算新法源，舊RSS及FJUD已停入口不重跑。"
+    "舊最高院／監察院／地檢文章的既採內容不重算新法源，舊RSS及FJUD已停入口不重跑。",
+    "警大libir兩個指認索引已試及7題名範圍已存；2020論文24頁舊PDF不補109.8.14後條文，不重取／重查。"
   ],
   "next": {
-    "checkpoint": "P15-2",
-    "action": "先核保存請求有無警大libir指認學術索引查詢；若未試，只對已保存正常journals查詢介面用指認定位一次，目標為含完整注意事項附件且有可核版次的官方公開論文／原件；如標題無關／驗證／無全文即停止，不從個案重頭查。",
-    "boundary": "僅學術索引定位未讀官方原件；學術分析或轉引不自動等於完整函附件，110／115版本仍須逐題核。"
+    "checkpoint": "原件到件核對－P15／P13／P14",
+    "dependency": "指定完整官方函附件／PDF副本，或未嘗試且實際可定位的官方轉發原件連結；本輪沒有新可讀原件入口。",
+    "priority": "先完整109修正指認注意事項及後續沿革，再112備勤SOP、115越區注意事項；任一先到即核，不等三份全部到齊。",
+    "action": "從所到原件指定條點開始，核文件標頭、完整性、版次及原UTC／SHA；通知與拘捕等候例外、備勤跨班／公文／聯繫、越區A／C逐項對照，充分才改題解除；保留原給分，驗收後commit＋push，網站由同一窗口發布並回讀。",
+    "noRepeat": "已停NPA全名、既有索引／個案／舊論文不重跑。其餘81選擇／4申論缺件仍依原Muse及補件清單處理，不宣稱已核清。"
   },
-  "publication": "純研究及研究稿校訂，網站詳解未改，正式v71不重發。"
+  "publication": "純研究及研究稿校訂，網站詳解未改，正式v71不重發。",
+  "reusedCpuSources": [
+    {
+      "key": "cpu-identification-search",
+      "url": "https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E6%8C%87%E8%AA%8D%E7%8A%AF%E7%BD%AA%E5%AB%8C%E7%96%91%E4%BA%BA",
+      "retrievedAt": "2026-12-17T00:02:10.100058+00:00",
+      "response": "200 https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E6%8C%87%E8%AA%8D%E7%8A%AF%E7%BD%AA%E5%AB%8C%E7%96%91%E4%BA%BA text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 45823,
+      "sha256": "49face67ddcbf4681ddc2a611eb4adde352992c1580586b7798950eabf15e1aa",
+      "rawPath": "/tmp/police-close-root-cpu-identification-search",
+      "textPath": "/tmp/police-close-root-cpu-identification-search.txt"
+    },
+    {
+      "key": "cpu-identification-short-search",
+      "url": "https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E6%8C%87%E8%AA%8D",
+      "retrievedAt": "2026-12-17T00:02:49.234008+00:00",
+      "response": "200 https://libir.cpu.edu.tw/journals?search_source=home&main_scope=all&main_keyword=%E6%8C%87%E8%AA%8D text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 138322,
+      "sha256": "ea605e98fedb10b870e8afc5098b2598d0c782b32a39272130f57b12920d3fdf",
+      "rawPath": "/tmp/police-close-root-cpu-identification-short-search",
+      "textPath": "/tmp/police-close-root-cpu-identification-short-search.txt"
+    },
+    {
+      "key": "cpu-identification-article",
+      "url": "https://libir.cpu.edu.tw/articles/2959",
+      "retrievedAt": "2026-12-17T00:03:24.075433+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2959 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 30168,
+      "sha256": "9c1404f9f2c13035d90cba2579a1a35f26f8e6c6de9623bd45937346439ef75d",
+      "rawPath": "/tmp/police-close-root-cpu-identification-article",
+      "textPath": "/tmp/police-close-root-cpu-identification-article.txt"
+    },
+    {
+      "key": "cpu-identification-pdf",
+      "url": "https://libir.cpu.edu.tw/articles/2959/attachments/21079/download",
+      "retrievedAt": "2026-12-17T00:03:25.321194+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/2959/attachments/21079/download application/pdf",
+      "exitCode": 0,
+      "bytes": 1314478,
+      "sha256": "7a3ed3563ff176f7c7dc1a95a29a98596088e6c2058c9097cb0124c2043cde94",
+      "rawPath": "/tmp/police-close-root-cpu-identification-pdf",
+      "textPath": "/tmp/police-close-root-cpu-identification-pdf.txt"
+    }
+  ],
+  "cpuResult": {
+    "newHttp": 0,
+    "priorSourceIndex": "docs/legal-recovery-2026-12-17-source-checkpoint.json",
+    "lookupDecision": "發現12/17已正常查過指認犯罪嫌疑人（0）及指認（7），故本次不重送。",
+    "readScope": "完整核短詞索引7個題名／年份與2020實證研究書目、既有24頁PDF抽取文本之題涉字詞及前後文；非重新全文研究或法律原件。",
+    "newestRelevantArticle": {
+      "title": "警察偵查階段指認程序之實證研究",
+      "author": "施志鴻",
+      "published": "警學叢刊50卷6期，109年6月，49–72頁",
+      "pages": 24,
+      "pdfCreationMetadata": "2020-05-18T01:55:50Z；僅PDF製作資訊，不當正式生效日。",
+      "attachmentUrl": "https://libir.cpu.edu.tw/articles/2959/attachments/21079/download",
+      "dateDecision": "出版早於109.8.14修正，不能供109修正後完整原件或115版本承接。",
+      "targetedTextResult": "既有抽取文本31,312個去空白字元，未命中辯護人／應待／四小時／附錄；沒有得到本次指定等候及例外條文。"
+    },
+    "olderTitles": "另6篇為2011／2009／2004／1998／1997，沒有更新的109修正原件；不為本缺口取無關全文。",
+    "conclusion": "停止兩個已試索引條件與該舊論文支線，不換詞重查或把論文當完整注意事項。"
+  },
+  "validation": {
+    "recordedAt": "2026-12-19T15:36:23.164055+00:00",
+    "json": "passed",
+    "newAndReusedRepositoryHtmlSha256": 8,
+    "cpuReusedRawSha256": 4,
+    "editedMarkdownLocalReferencesCheckedBeforeThisSave": 23,
+    "brokenLocalReferences": 0,
+    "curatedEvents": 83,
+    "appAndScoringFilesUnchangedSince": "70620489324554b59e02df1cf4380281f498e6f8",
+    "build": "not rerun: documentation only; no app/data changes",
+    "formalSite": "v71 unchanged; no deployment or learning-data writes"
+  }
 }

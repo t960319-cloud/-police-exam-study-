@@ -32,7 +32,7 @@
 
 ## 法規查證與證據（131 份）
 
-- [legal-research-2026-12-19-p15-identification.json](legal-research-2026-12-19-p15-identification.json)（指認全名0；Muse兩題補回已採109修正與115官方主文，完整等候專條仍缺）
+- [legal-research-2026-12-19-p15-identification.json](legal-research-2026-12-19-p15-identification.json)（指認全名0、已試學術索引／舊文範圍保存；Muse兩題補正，等候完整原件仍缺）
 
 - [legal-research-2026-12-19-p14-crossdistrict.json](legal-research-2026-12-19-p14-crossdistrict.json)（越區注意事項正常全名0及已存目錄界線；待A／C完整原件，續指認兩題）
 
