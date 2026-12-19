@@ -1,0 +1,234 @@
+{
+  "generatedAt": "2026-12-19T00:52:07.486434+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P11-1",
+  "baselineGit": "58abaea2fe36b4b8d3cc0cca889e67ddef741c5b",
+  "target": "duty113_11",
+  "officialAnswerPreserved": "D",
+  "singleGap": "112.4.21警署後字1120094542號槍械彈藥查核清點作業程序完整官方原件；尤其C服勤時段一次以上／代理，以及A／B／D至113／115承接。",
+  "previousEvidence": [
+    "docs/legal-research-2026-12-16-choice87-duty.md",
+    "docs/legal-review-2026-12-18-p10a-apply.json",
+    "docs/production-legal-progress-release-2026-12-19.json"
+  ],
+  "priorQueryCheck": "已查保存docs JSON取得／formFields／query，未見可重現之此完整名稱正常NPA表單請求；本次只補一次，不重送。",
+  "cachedTrainingRead": {
+    "sourceEvidence": "docs/legal-evidence-2026-12-15-budget-sources.json",
+    "rawPath": "/tmp/police-next87-training-tpa-practice115winter-file",
+    "retrievedAt": "2026-12-15T08:26:52.691433+00:00",
+    "sha256": "5bd159d94a95f5b3b825cbb4b0784722fa713d772f8033d2cd0a4e17b278dd03",
+    "textPath": "/tmp/police-next87-training-tpa-practice115winter-file.txt",
+    "textSha256": "7a279385277a3c811915d8acccb680c3ed0339cc5834e41a4381461cb374a2cd",
+    "title": "臺灣警察專科學校專44期寒假實習計畫（DOCX）",
+    "readScope": "六、後勤類前後段落，只列應熟悉之清點及領繳SOP名稱，不是SOP正文。DOCX無PDF頁號，未以純文字formfeed的頁1冒稱正式頁次。",
+    "decision": "不採作當期清點專條原件；舊公報及個案引文只辨識非全本，不重採作115全文。"
+  },
+  "retrievals": [
+    {
+      "key": "p11-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-19T00:49:36.700754+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "45c749e4239b7897501bcc7830bc38a8f84662b41aa9a2aa3844b203f134dedf",
+      "rawPath": "/workspace/police-legal-research/p11-20261219/p11-fresh-form",
+      "textPath": "/workspace/police-legal-research/p11-20261219/p11-fresh-form.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p11-fresh-form.html"
+    },
+    {
+      "key": "p11-gun-count-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "槍械彈藥查核清點作業程序"
+        ],
+        [
+          "Keywords",
+          "槍械彈藥查核清點作業程序"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-19T00:49:38.868658+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10078,
+      "sha256": "df99d1a8023e3ca6e48c56ddb480cdec9400c6a032a708a692649de390b190a2",
+      "rawPath": "/workspace/police-legal-research/p11-20261219/p11-gun-count-search",
+      "textPath": "/workspace/police-legal-research/p11-20261219/p11-gun-count-search.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p11-gun-count-search.html"
+    }
+  ],
+  "readScope": "正常Search/Result完整結果區：法規名稱0、條文內容0、行政函令0、地方法規0；兩HTTP200。預設全部分類、名稱與條文、現行及廢止、不限日期；CSRF正常取得且值不入證據，cookie不提交。",
+  "decision": "此查詢未取得全文，不表示規定不存在／未公開；不以考題C或113訴1074部分引用代替原件，不把舊每日上下午頻率改為115結論。",
+  "researchCorrection": "Muse原稱C用語顯示經112修正，改成考題與舊引文不同尚不能反推出112修正C全文；112函修正日期與C內容證明分開。",
+  "questionSnapshot": {
+    "id": "duty113_11",
+    "answer": 3,
+    "verified": false,
+    "options": [
+      {
+        "text": "領槍應放置領槍證，還槍時取回，不得槍與證同時存放或無槍無證",
+        "trueStatement": true
+      },
+      {
+        "text": "值班人員應清點核對「員警出入及領用槍彈無線電手提電腦登記簿」內，登記領用及歸還之槍 號、彈藥數量（印記）是否相符及是否符合勤務派遣",
+        "trueStatement": true
+      },
+      {
+        "text": "所長或其職務代理人每日服勤時段應親自清點查核一次以上，並應檢視庫存彈藥封存情形",
+        "trueStatement": true
+      },
+      {
+        "text": "領用及歸還人員，應於值勤臺應勤簿冊電子化系統內登記槍號、彈藥數量",
+        "trueStatement": false
+      }
+    ],
+    "remainingGap": "新增113、114年保訓會原件與111.7.25領繳SOP完整原件：A原先欠完整槍證文字，現有直接條點；B補總數與印記必須分別查核；D補111版本人登記及值班交接的不同流程。C原解析原樣保留，不能將領繳SOP混稱查核清點SOP，亦不將較舊每日上下午頻率移作115年規定。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。"
+  },
+  "counts": {
+    "newHttp": 2,
+    "newContentQueries": 1,
+    "newlyVerifiedQuestions": 0,
+    "questionChanges": 0,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 82,
+    "learningDataWrites": 0
+  },
+  "stopped": [
+    "本次清點SOP正常全名已查，不重送或換同義詞重跑。",
+    "113訴1074、113公審000792、114公審000311及舊107每日上下午夜班引文不重讀當完整原件。",
+    "寒假實習計畫僅學習項目，停止全文擴讀，不能當115程序。"
+  ],
+  "next": {
+    "checkpoint": "P11-2",
+    "target": "duty113_11",
+    "action": "先查保存檔的換行／空白正規化全名匹配，再循已取得111.7.25出退勤領繳SOP之官方來源索引／同後勤類目錄，只找未試實際清點全文URL或存本。既存領繳SOP不重取重讀當清點SOP；有實際未試官方原件才取，沒有則明寫指定原件缺口並停止此路徑。",
+    "knownRelatedOriginals": [
+      {
+        "title": "警專行政警察科公開警政署111.7.25出退勤領繳械彈作業程序全文3頁",
+        "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScXlZRGE1UkVNY0F5ZHhuYVd5YXFRdGQ4dG45Z3BTTVRuM1IxZjlNREtaU2h4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=TVVPa3dYb0psZFVNY0N2NWV6M1JpNVQyM3ZucUFaWFlWU1EzTUVLSFJhMGhRdFJUamhIN0tDNGpGOUh1QkdZRmRxTitHSTV1V1kvKzBhZFBKRGRrbjNGVlkrWVRFWTUremhpQ2NyQ0dQWHd1OW1GYVp3K0VLdEx4a2ZHcWhYck0=&cg=967"
+      },
+      {
+        "title": "警專行政警察科公開111.7.25出退勤領繳械彈作業程序修正總說明及規定對照表",
+        "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=Z1VGOGg0elZOUmJySmNpLzNPSHNScFNPVExzbVZMNlFtWTl2SHBrU01yTmExSnNkMytyRkNWSEttaUpyb1JvTWh4RnZPQ2V0OVptWXMzUkU2OFNhaWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dC9FeXdVOEkyOFlCdGRBOGQ3UmdPLzZrYzN1U0VwVVJhZ0FvSHRiOU90NVJTR0d3WStPb0lXVzFHY3ZYRFp0QUFzZzd4ZlFiNWNrNzZacmxsMk5mN2FCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=967"
+      }
+    ],
+    "boundary": "名稱相近兩個不同SOP，不互代；不得猜頁碼／檔案ID或重跑TPA已驗證失敗入口。"
+  },
+  "publication": "本批純研究Git，正式v70之82整理不重發，研究仍86／4。"
+}

@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（123 份）
+## 法規查證與證據（124 份）
+
+- [legal-research-2026-12-19-p11-gun-count.json](legal-research-2026-12-19-p11-gun-count.json)（清點SOP正常全名四類0筆，修正112內容推認；續官方同類目錄）
 
 - [legal-review-2026-12-18-p10a-apply.md](legal-review-2026-12-18-p10a-apply.md)（監視影像1題2選項補強；待核86／4、Git82整理）
 - [legal-review-2026-12-18-p10a-apply.json](legal-review-2026-12-18-p10a-apply.json)（81歷史／新前快照、Git／Sites及7原件SHA）
