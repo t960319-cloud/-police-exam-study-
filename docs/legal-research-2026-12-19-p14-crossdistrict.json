@@ -1,0 +1,228 @@
+{
+  "recordedAt": "2026-12-19T15:28:10.951659+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P14-1／2",
+  "baselineGit": "2773b6bd720691303f86aa8bf38c39e58be9f6b1",
+  "targets": [
+    "investigation115_02"
+  ],
+  "officialAnswerPreserved": "D",
+  "singleGap": "注意事項完整官方原件及115版次，尤其A刑事局偵防中心與C其他專業機關通報路徑；D事後補報既有核對不重算。",
+  "priorCheck": {
+    "fullCacheCandidates": 51,
+    "decision": "正規化51份命中只是既採個案、舊手冊轉引、原考卷／待核快照及地方規則，沒有指定注意事項完整原件；沒有重取個案。",
+    "priorNpaBoundary": "11/20摘要已說名稱查詢無原規則，但未保存精確全名正常請求；本次用已正向控制的正常表單保存可重現全名／四類結果，不宣稱此前從未查過。",
+    "priorGazette": "11/12指定全名0已保存，不重送；法規組／舊FJUD等已試入口不重跑。"
+  },
+  "retrievals": [
+    {
+      "key": "p14-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-19T15:23:47.722438+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "3b8260634e0344cc068aec1ad07b47bd0fce94d18b828107115b810f82540430",
+      "rawPath": "/workspace/police-legal-research/p14-20261219/p14-fresh-form",
+      "textPath": "/workspace/police-legal-research/p14-20261219/p14-fresh-form.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p14-fresh-form.html"
+    },
+    {
+      "key": "p14-crossdistrict-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "警察機關通報越區辦案應行注意事項"
+        ],
+        [
+          "Keywords",
+          "警察機關通報越區辦案應行注意事項"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-19T15:23:49.544848+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10114,
+      "sha256": "f0c1de3c10e3f5f4ac2134d0d2a5151af13f305c056e47fe73ef3898121daffd",
+      "rawPath": "/workspace/police-legal-research/p14-20261219/p14-crossdistrict-search",
+      "textPath": "/workspace/police-legal-research/p14-20261219/p14-crossdistrict-search.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p14-crossdistrict-search.html"
+    }
+  ],
+  "normalNpaResult": "HTTP200，法規名稱／條文／行政函令／地方法規四類0；僅本次查詢範圍，不推原件不存在。",
+  "reusedSources": [
+    {
+      "key": "crime-law-index",
+      "url": "https://crime.tpa.edu.tw/p/412-1016-968.php?Lang=zh-tw",
+      "retrievedAt": "2026-12-07T12:12:27.896068+00:00",
+      "response": "200 200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "error": "",
+      "sha256": "4dc2ec7c02681d296f0dea57faa01d2182b7052e66ab46d001658bebfc5a17b1",
+      "bytes": 19880,
+      "rawPath": "/tmp/police-complete93-forensics-crime-law-index",
+      "textPath": "/tmp/police-complete93-forensics-crime-law-index.txt",
+      "use": "discovery only; not cited as substantive new law or technical evidence",
+      "group": "forensics"
+    },
+    {
+      "url": "https://crime.tpa.edu.tw/p/412-1016-176.php?Lang=zh-tw",
+      "retrievedAt": "2026-12-07T12:12:39.281735+00:00",
+      "response": "200 text/html; charset=UTF-8",
+      "exitCode": 0,
+      "sha256": "18d702b23090c79292365cf9e6fa686822e17d27a477e223a12611c9a727dc2d",
+      "bytes": 38198,
+      "rawPath": "/tmp/police-complete93-inv-tpa-oldlist",
+      "textPath": "/tmp/police-complete93-inv-tpa-oldlist.txt",
+      "key": "tpa-oldlist",
+      "group": "investigation"
+    }
+  ],
+  "catalogScope": {
+    "latestLaw": "既存刑事科968目錄腳本totalPage=1，僅115手冊一則；不是行政科967的13頁。指定完整注意事項未附，手冊31點一般越區原則已採不重算。",
+    "relatedLaws": "既存176相關法規全區是憲法／刑訴／警職等母法連結，無指定注意事項附件；0新目錄請求。",
+    "versionBoundary": "不以手冊31點、地方細則或個案引用冒充完整注意事項，115版次仍缺。"
+  },
+  "decision": "指定原件及A／C精確路徑仍缺，0改題／0新增整題核清。",
+  "counts": {
+    "newHttp": 2,
+    "newContentQueries": 1,
+    "reusedCatalogHttp": 0,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 83,
+    "questionChanges": 0,
+    "newlyVerifiedQuestions": 0,
+    "learningDataWrites": 0
+  },
+  "stopped": [
+    "本注意事項正常NPA全名已存，不重送。",
+    "刑事科968一頁及176母法目錄已讀，不重新爬同目錄或把已採115手冊當新附件。",
+    "既停公報／FJUD／TPA驗證入口不重試；不猜文章或附件ID。"
+  ],
+  "resumeCondition": "收到完整注意事項官方實際URL／副本時直接回核A／C及版次。",
+  "next": {
+    "checkpoint": "P15-1",
+    "targets": [
+      "investigation110_28",
+      "investigation115_17"
+    ],
+    "singleGap": "警察機關實施指認犯罪嫌疑人注意事項完整官方原件及107／110／115版次，通知到場與受拘捕者等候例外須分開。",
+    "action": "先讀Muse及既存請求；不重取最高院111台上231等已讀個案。精確正式全名未有可重現正常查詢才一次查NPA，有原件才逐條與沿革對照，無則保存停止。"
+  },
+  "publication": "純研究，正式v71不重發。"
+}

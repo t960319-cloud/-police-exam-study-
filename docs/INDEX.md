@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（129 份）
+## 法規查證與證據（130 份）
+
+- [legal-research-2026-12-19-p14-crossdistrict.json](legal-research-2026-12-19-p14-crossdistrict.json)（越區注意事項正常全名0及已存目錄界線；待A／C完整原件，續指認兩題）
 
 - [legal-research-2026-12-19-p13-standby.json](legal-research-2026-12-19-p13-standby.json)（備勤全名／精確索引／副本條件均未得全本；既停路徑不重跑，續越區原件）
 
