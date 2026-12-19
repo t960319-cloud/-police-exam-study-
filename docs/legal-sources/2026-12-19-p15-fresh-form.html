@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+
+<html lang="zh-Hant-TW">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>綜合查詢-全國警察法規資料庫</title>
+    <link href="/law/favicon.png" rel="icon" type="image/png" />
+    <link href="/law/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="/law/css/jquery-ui.min.css" rel="stylesheet" />
+    <link href="/law/css/animate.min.css" rel="stylesheet" />
+    <link href="/law/css/bundlescss?v=loJAupOyMI31MgviNJj2Cpb6CLg4xkS1u0g5H2_OBSU1" rel="stylesheet"/>
+
+    <link href="/law/css/mobile.css" rel="stylesheet" media="screen"  />
+    <link href="/law/css/bundlescssprint?v=VqzOrwtsLgQIlOK8lM8u0ioFWU4tG4qG_JTIC2Ou1Is1" rel="stylesheet" type="text/css" media="print" />
+
+    
+</head>
+
+<body>
+    <noscript><div class="noscript">很抱歉，網站的某些功能在JavaScript沒有啟用的狀態下無法正常使用。</div></noscript>
+    <header>
+        <a href="#content" id="gotocenter" title="跳到主要內容" class="sr-only sr-only-focusable">跳到主要內容</a>
+        <div class="container">
+            <nav class="navbar navbar-expand-md navbar-dark">
+                <h1 class="logo">
+                    <a href="/law/" title="全國警察法規資料庫：回首頁"><img src="/law/images/logo_npa.png" alt="全國警察法規資料庫"></a>
+                </h1>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="選單">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end top-menu" id="navbarCollapse">
+                    <a href="#U" id="AU" name="U" title="功能選單" accesskey="U">:::</a>
+                    <ul class="navbar-nav" aria-label="右上方功能選單">
+                        <li class="nav-item"><a class="nav-link" href="/law/">回首頁</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/law/Sitemap/Index">網站導覽</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <div class="menu">
+            <div class="container">
+                <nav class="navbar navbar-expand-md navbar-dark">
+                    <div class="collapse navbar-collapse justify-content-center menu-nav" id="navbarCollapse">
+                        <ul class="navbar-nav" aria-label="主要功能選單">
+                            <li class="nav-item"><a class="nav-link" href="/law/">最新訊息</a></li>
+                            <li class="nav-item"><a class="nav-link" href="/law/Law/LawList" id="LawCategory">法規瀏覽</a></li>
+                            <li class="nav-item active"><a class="nav-link" href="/law/Search/MainSearch">綜合查詢</a></li>
+                            <li class="nav-item"><a class="nav-link" href="/law/Search/DraftList">法案預告及動態</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要內容 -->
+    <div id="content" class="p-title">
+        <div class="container">
+            <a href="#C" id="AC" name="C" title="內容區塊" accesskey="C">:::</a>
+            <h2>綜合查詢</h2>
+        </div>
+    </div>
+    <main class="container">
+        
+
+
+<ol class="breadcrumb">
+    現在位置：
+    <li class="breadcrumb-item active" aria-current="page">綜合查詢</li>
+</ol>
+
+<div class="text-con wow fadeInDown animated mb-4">
+    <section class="law-search mt-2">
+	<span style="color:#C03;"><i class="bi bi-exclamation-circle-fill"></i> 本單元內容查詢、期間或發文文號欄位，需擇一輸入查詢條件，且可搭配複合查詢。</span>
+<form action="/law/Search/Result" id="SearchForm" method="post"><input name="__RequestVerificationToken" type="hidden" value="ZQTRau-rFNX6sTGvTU7u3ebbreEaHjeDnAZP8_EkEWQ4K-BBLy0sQ5whpQ9o5F52k1ONExca_aQMJI-TNmaS28bgzpDbpuDW5Wh-IqywONY1" />                <div class="form-group row no-gutters align-items-center">
+                    <label class="col-md-2 col-form-label">法規類別<span class="memo">（可複選）</span></label>
+                    <div class="col-md-10">
+						<fieldset><legend>法規類別</legend>
+							<div class="form-check form-check-inline">
+								<input type="checkbox" class="form-check-input" id="cbTypeAll" name="cbType" value="all" checked>
+								<label class="form-check-label" for="cbTypeAll">全選</label>
+							</div>
+							<div class="items">
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType1" value="13" checked>
+										<label class="form-check-label" for="cbType1" title="選取組織" >組織</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType2" value="02" checked>
+										<label class="form-check-label" for="cbType2" title="選取行政" >行政</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType3" value="04" checked>
+										<label class="form-check-label" for="cbType3" title="選取保安" >保安</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType4" value="06" checked>
+										<label class="form-check-label" for="cbType4" title="選取教育" >教育</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType5" value="11" checked>
+										<label class="form-check-label" for="cbType5" title="選取國際" >國際</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType6" value="03" checked>
+										<label class="form-check-label" for="cbType6" title="選取交通" >交通</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType7" value="08" checked>
+										<label class="form-check-label" for="cbType7" title="選取後勤" >後勤</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType8" value="19" checked>
+										<label class="form-check-label" for="cbType8" title="選取保防" >保防</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType9" value="05" checked>
+										<label class="form-check-label" for="cbType9" title="選取防治" >防治</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType10" value="16" checked>
+										<label class="form-check-label" for="cbType10" title="選取督察" >督察</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType11" value="14" checked>
+										<label class="form-check-label" for="cbType11" title="選取人事" >人事</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType12" value="24" checked>
+										<label class="form-check-label" for="cbType12" title="選取法制" >法制</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType13" value="09" checked>
+										<label class="form-check-label" for="cbType13" title="選取刑事" >刑事</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType14" value="28" checked>
+										<label class="form-check-label" for="cbType14" title="選取地方警察規章" >地方警察規章</label>
+									</div>
+									<div class="form-check form-check-inline">
+										<input type="checkbox" name="cbType" class="form-check-input" id="cbType15" value="27" checked>
+										<label class="form-check-label" for="cbType15" title="選取署屬機關內規" >署屬機關內規</label>
+									</div>
+								<input type="hidden" name="CategoryID" id="CategoryID">
+							</div>
+						</fieldset>
+                    </div>
+                </div>
+            <div class="form-group row no-gutters keyword">
+                <label for="txtKeywords" class="col-md-2 col-form-label">內容查詢</label>
+                <div class="col-md-10">
+                    <input type="text" id="txtKeywords" name="txtKeywords" class="form-control" placeholder="請輸入檢索字詞" size="40" maxlength="128" value="">
+                    <a href="/law/Search/KeyWordHelp" target="_blank" class="btn btn-outline-secondary btn-help ml-1" title="另開新視窗">輔助說明</a>
+                    <input type="hidden" name="Keywords" id="Keywords">
+                </div>
+            </div>
+            <div class="form-group row no-gutters date">
+                <label class="col-md-2 col-form-label"><span style="letter-spacing:2em;">期</span>間</label>
+                <div class="col-md-10">
+					<fieldset><legend>期間</legend>
+						<span class="date-group">
+						<label for="StartDate">自</label>
+						<input type="text" id="StartDate" name="StartDate" class="form-control ml-1 datepicker" placeholder="YYYMMDD" title="開始日期" size="11" maxlength="7" autocomplete="off" />
+						</span>
+						<span class="date-group">
+						<label for="EndDate">至</label>
+						<input type="text" id="EndDate" name="EndDate" class="form-control ml-1 datepicker" placeholder="YYYMMDD" title="結束日期" size="11" maxlength="7" autocomplete="off" />
+						</span>
+						<small class="form-text">請輸入民國 (3碼) 年 (2碼) 月 (2碼) 日共七碼，例如：0900620</small>
+					</fieldset>
+                </div>
+            </div>
+            <div class="form-group row no-gutters law-no">
+                <label for="ReferenceNumber" class="col-md-2 col-form-label">發文文號</label>
+                <div class="col-md-10">
+                    <input type="text" id="ReferenceNumber" name="ReferenceNumber" class="form-control" placeholder="請輸入發文文號" size="30" maxlength="128" value=""><span class="ml-2">號</span>
+                    <small class="form-text">例如：華總一義字第09400212541號令，請填「09400212541」查詢。</small>
+                </div>
+            </div>
+            <div class="form-group row no-gutters align-items-center">
+                <label class="col-md-2 col-form-label">檢索項目</label>
+                <div class="col-md-10">
+					<fieldset><legend>檢索項目</legend>
+						<div class="form-check form-check-inline">
+							<input type="checkbox" id="cbSearchItems1" name="cbSearchItems" class="form-check-input" value="L" 
+								   checked>
+							<label class="form-check-label" for="cbSearchItems1">法規名稱</label>
+						</div>
+						<div class="form-check form-check-inline">
+							<input type="checkbox" id="cbSearchItems2" name="cbSearchItems" class="form-check-input" value="D" 
+								   checked>
+							<label class="form-check-label" for="cbSearchItems2">法條內容</label>
+						</div>
+						<input type="hidden" name="SearchItems" id="SearchItems">
+					</fieldset>
+                </div>
+            </div>
+            <div class="form-group row no-gutters align-items-center">
+                <label class="col-md-2 col-form-label">有效狀態</label>
+                <div class="col-md-10">
+					<fieldset><legend>有效狀態</legend>
+						<div class="form-check form-check-inline">
+							<input type="checkbox" id="cbState1" name="cbState" class="form-check-input" value="O" 
+								   checked>
+							<label class="form-check-label" for="cbState1">現行法規</label>
+						</div>
+						<div class="form-check form-check-inline">
+							<input type="checkbox" id="cbState2" name="cbState" class="form-check-input" value="X"
+								   >
+							<label class="form-check-label" for="cbState2">已廢止法規</label>
+						</div>
+						<input type="hidden" name="State" id="State">
+					</fieldset>
+                </div>
+            </div>
+            <div class="btnZone mt-4">
+                <input id="btnSubmit" type="submit" class="btn btn-success" value="送出查詢">
+                <input class="btn btn-secondary" type="reset" value="清除重填">
+            </div>
+</form>
+    </section>
+</div>
+
+
+    </main>
+    <!-- 主要內容結束 -->
+
+    <footer>
+        <div class="footer-con">
+            <div class="container">
+                <a href="#Z" id="AZ" name="Z" title="網站資訊區塊" accesskey="Z">:::</a>
+                <div class="footer-main">
+                    <div class="logo-box">
+                        <img src="/law/images/logo_npa_b.png" width="225" height="70" alt="內政部警政署">
+                        <ul class="qrcode">
+                            <li><img src="/law/images/qrcodenpa.png" width="68" height="68" alt="警政署QR Code"><span>警政署</span></li>
+                            <li><img src="/law/images/qrcodeios.png" width="68" height="68" alt="警政服務APP(iOS QR Code)"><span>ios版本</span></li>
+                            <li><img src="/law/images/qrcodeios.png" width="68" height="68" alt="警政服務APP(Android QR Code)"><span>Android版本</span></li>
+                        </ul>
+                    </div>
+                    <div class="footer-info">
+                        <p>本網站係提供法規之最新動態資訊及資料檢索，並不提供法規及法律諮詢之服務。</p>
+                        <p>若有任何法律上的疑義，建議可逕向發布法規之主管機關或單位洽詢。</p>
+                        <p>本網站法規資料若與各法規主管機關或單位之公布文字有所不同，仍以各法規主管機關或單位之公布資料為準。</p>
+                        <p>本網站由本署法制室維運管理，法規資料並以本署或其他相關警察機關主管之法規為範圍。</p>
+                        <p>內政部警政署版權所有</p>
+                        <p>總機：<a href="tel:0223219011">02-2321-9011</a> [本電話僅具受話功能，無法顯示來電號碼，請勿受騙]</p>
+                        <p>地址：100009 臺北市中正區忠孝東路1段7號 <a href="https://goo.gl/maps/We1kECFHZr9U4Pxj6" target="_blank" title="Google Map（另開新視窗）">【地圖(Map)】</a></p>
+                        <p>本署各單位服務時間：08:30-17:30</p>
+                        <p>本網站建議使用Google Chrome瀏覽器，最佳瀏覽解析度：1024x768</p>
+                    </div>
+                </div>
+                <div class="Accessibility">
+                    	<a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20260325135053" target="_blank" rel="noopener" title="無障礙網站（另開新視窗）">
+    				<img src="/law/images/AA.png" width="88" height="31" alt="通過AA無障礙網頁檢測">
+			</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyrights">
+            <div class="container">
+                <div class="links">
+                    <a href="https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&amp;id=895&amp;serno=1057af14-0d7d-464c-836a-0856d014cc9a" target="_blank" title="另開新視窗">政府網站資料開放宣告</a>
+                    <a href="https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&amp;id=897&amp;serno=a68eb266-592b-4a7b-ab4b-cd8543caa687" target="_blank" title="另開新視窗">隱私權及網站安全政策</a>
+                    <a href="https://www.npa.gov.tw/menuDoc/3120" target="_blank" title="PDF檔，另開新視窗">保有及管理個人資料</a>
+                </div>
+                <div class="visitors">
+                    <i class="bi bi-eye-fill"></i>瀏覽人次：52429945
+                </div>
+            </div>
+        </div>
+    </footer>
+    <p id="gotop" style="display: block;"><a href="#">回上方</a></p>
+
+    <script src="/law/js/jquery-3.6.0.min.js"></script>
+    <script src="/law/js/bootstrap.bundle.min.js"></script>
+    <script src="/law/js/jquery-ui.min.js"></script>
+    <script src="/law/js/wow.min.js"></script>
+    <script src="/law/js/jQuery.print.min.js"></script>
+
+    <script src="/law/js/bundlesjs?v=cdVO6iCmf4bp16TnVva8tIwcjqgnOf_lPFh-gQwjSNw1"></script>
+
+    
+    <script>
+        $(function () {
+            $(".datepicker").on("focus", function () {
+                $(this).val("");
+            });
+            $(".datepicker").datepicker({
+                changeYear: true,
+                changeMonth: true,
+                hideIfNoPrevNext: true,
+                dateFormat: "Rmmdd", //R民國格式年
+                yearRange: "1912:c+0"//1912=民國1年，c=現在年份
+            });
+
+            //全選項目切換
+            CheckAllItems($("#cbTypeAll"), $("input[name='cbType']"));
+
+            //Summit前檢查
+            $("#SearchForm").submit(function () {
+                var sdate = $.trim($("#StartDate").val());
+                var edate = $.trim($("#EndDate").val());
+
+                //檢查結束日需大於開始日
+                if (parseInt(sdate) > parseInt(edate)) {
+                    alert('結束日需大於開始日');
+                    return false;
+                }
+
+                //期間日期格式檢查
+                if (sdate.length > 0 && !CheckDateFormat(sdate)) {
+                    alert("期間格式錯誤！請檢查後重新輸入！");
+                    $("#StartDate").focus();
+                    return false;
+                }
+                if (edate.length > 0 && !CheckDateFormat(edate)) {
+                    alert("期間格式錯誤！請檢查後重新輸入！");
+                    $("#EndDate").focus();
+                    return false;
+                }
+
+                //全文檢索字詞格式綜合判斷
+                var keywords = $.trim($("#txtKeywords").val());
+                if (keywords != "" && !validKeys(keywords)) {
+                    alert("檢索字詞不可有特殊符號");
+                    $("#Keywords").focus();
+                    return false;
+                }
+                $("#Keywords").val(transKeyword(keywords));
+
+                //驗證發文文號
+                var number = $.trim($("#ReferenceNumber").val());
+                if (number.length > 0) {
+                    if (ValidateNumber(number)) {
+                        alert("發文文號僅限輸入數字！請檢查後重新輸入！");
+                        $("#ReferenceNumber").focus();
+                        return false;
+                    }
+                }
+
+                //驗證輸入欄位至少要擇一條件
+                if (keywords.length == 0 &&
+                    sdate.length == 0 && edate.length == 0 &&
+                    number.length == 0) {
+                    alert("內容查詢、期間、發文文號請至少填入一個查詢條件");
+                    $("#txtKeywords").focus();
+                    return false;
+                }
+
+                var categoryIDs = $("input[name='cbType']:checked").map(function () {
+                    return $(this).val();
+                }).get().join(",");
+                $("#CategoryID").val(categoryIDs);
+
+                if ($("input[name='cbSearchItems']:checked").length == 0 || $("input[name='cbSearchItems']:checked").length == 2)
+                    $("#SearchItems").val("L,D");
+                else
+                    $("#SearchItems").val($("input[name='cbSearchItems']:checked").val());
+
+                if ($("input[name='cbState']:checked").length == 0 || $("input[name='cbState']:checked").length == 2)
+                    $("#State").val("O,X");
+                else
+                    $("#State").val($("input[name='cbState']:checked").val());
+
+                return true;
+
+            });
+            //reset
+            $("input[type='reset']").on("click", function () {
+                $("input[name='cbType']").prop("checked", true);
+                $("input[name='cbSearchItems']").prop("checked", true);
+                $("#txtKeywords").val("");
+                $("#Keywords").val("");
+                $("#StartDate").val("");
+                $("#EndDate").val("");
+                $("#ReferenceNumber").val("");
+                $("#cbState1").prop("checked", true);
+                $("#cbState2").prop("checked", false);
+                $("#State").val("");
+                return false;
+            });
+        });
+
+        //文號確認
+        function ValidateNumber(pnumber) {
+            if (!/^\d+$/.test(pnumber)) {
+                return true;
+            }
+            else
+                return false;
+        }
+
+        //全選項目切換
+        function CheckAllItems(crlALL, crlItems) {
+            $(crlALL).click(function () {
+                $(crlItems).each(function () {
+                    $(this).prop("checked", $(crlALL).prop("checked"));
+                });
+            });
+            $(crlItems).click(function () {
+                var bAll = true;
+                $(crlItems).each(function () {
+                    if (!$(this).prop("checked")) bAll = false;
+                });
+
+                $(crlALL).prop("checked", bAll);
+            });
+        }
+    </script>
+
+</body>
+</html>

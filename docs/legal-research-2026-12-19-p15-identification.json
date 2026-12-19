@@ -1,0 +1,217 @@
+{
+  "recordedAt": "2026-12-19T15:32:13.534739+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P15-1",
+  "baselineGit": "b06b1d61039b94866f981206a0badf86a8eb3f97",
+  "targets": [
+    "investigation110_28",
+    "investigation115_17"
+  ],
+  "officialAnswersPreserved": true,
+  "singleGap": "完整指認注意事項專條、通知／受拘捕到場者之通知與等候義務及例外、110／115適用；不得以一般詢問或審判例子替代。",
+  "priorCheck": {
+    "requestFields": 33,
+    "oldNpa": "11/20精確全名GET及12/15指認地方類別GET已試，未取得完整原件；不重送這些GET。本次只保存目前實際表單正常POST欄位與四類結果，並不宣稱此前從未查過。",
+    "oldSerp": "12/15Bing精確指認標題RSS回警察泛詞內容，已停止，不重試。",
+    "existingAppState": "站內12/6已採官方司法改革頁109.8.14修正回報，12/16Muse未列，現補正研究斷點，不算新詳解或新法理。"
+  },
+  "retrievals": [
+    {
+      "key": "p15-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-19T15:29:06.899536+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "2c232d7e5736c77010f394fcba2082a48b39d63002f92f372642556d09335c6c",
+      "rawPath": "/workspace/police-legal-research/p15-20261219/p15-fresh-form",
+      "textPath": "/workspace/police-legal-research/p15-20261219/p15-fresh-form.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p15-fresh-form.html"
+    },
+    {
+      "key": "p15-identification-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "警察機關實施指認犯罪嫌疑人注意事項"
+        ],
+        [
+          "Keywords",
+          "警察機關實施指認犯罪嫌疑人注意事項"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-19T15:29:08.742122+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10123,
+      "sha256": "2590e81fde4a6a939c760764001ac9ad2c76808ed3570d51d2b13dbc6d9e13bd",
+      "rawPath": "/workspace/police-legal-research/p15-20261219/p15-identification-search",
+      "textPath": "/workspace/police-legal-research/p15-20261219/p15-identification-search.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p15-identification-search.html"
+    }
+  ],
+  "result": "正常POST精確正式全名HTTP200、四類均0，只代表本次範圍；指定完整原件仍缺。",
+  "reusedOfficialReform": {
+    "key": "identify-reform",
+    "url": "https://judicialreform.gov.tw/Resolutions/Form/?fn=8&oid=5&sn=1",
+    "retrievedAt": "2026-12-06T07:00:02.026758+00:00",
+    "response": "200 200 text/html; charset=utf-8",
+    "exitCode": 0,
+    "sha256": "2a388fa77b09a2240483285e756e423d0b50621face3ccf8b78c5aad35a70a5f",
+    "bytes": 99358,
+    "rawPath": "/tmp/police-finish50-methods-resume-identify-reform",
+    "textPath": "/tmp/police-finish50-methods-resume-identify-reform.txt",
+    "storedCopyRecheckedAt": "2026-12-06T07:08:02.229596+00:00",
+    "timestampNote": "retrievedAt沿用實際原擷取UTC；重算存本hash不代表重新下載。",
+    "group": "investigation-methods",
+    "repositoryFile": "docs/legal-sources/2026-12-19-p15-reused-identification-reform.html"
+  },
+  "reformScope": {
+    "readScope": "只核107.8.10函頒與109.8.14修正回報之日期／兩修正重點，及整頁實際附件連結；頁面沒有PDF／Word／download／upload／file或附件連結，未重取正文。",
+    "confirmed": "109.8.14回報增訂告知犯罪嫌疑人得選任辯護人，並把指認信心紀錄由百分比改單一選擇量表。",
+    "notConfirmed": "回報摘要沒有已選任後應等待到場、四小時例外或各到場類型的完整專條，也不是完整修正函／附件或115現行沿革。",
+    "sourceTimeBoundary": "原HTML於12/6取得，12/19僅重用並核SHA；不把12/19寫成新取得或新修正日期。"
+  },
+  "researchCorrections": [
+    "Muse第5及16題補列109.8.14官方回報，不再只從107函找起；最高院個案所列107日期不當成完整沿革最後一次。",
+    "115警察偵查犯罪手冊主文本來有警專官方完整原件；第89點僅轉介注意事項，非無官方手冊，亦非注意事項全文／附件。",
+    "Muse原交付未推送的文字標明歷史，本輪只是研究校訂；整題統計以STATUS為準。"
+  ],
+  "counts": {
+    "newHttp": 2,
+    "newContentQueries": 1,
+    "reusedOfficialHttp": 0,
+    "researchQuestionsCorrected": 2,
+    "appQuestionChanges": 0,
+    "newlyVerifiedQuestions": 0,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 83,
+    "learningDataWrites": 0
+  },
+  "stopped": [
+    "正常精確全名已保存，不重送NPA GET或POST。",
+    "司法改革頁實際HTML無附件入口，不猜下載URL或把摘要當原件。",
+    "舊最高院／監察院／地檢文章的既採內容不重算新法源，舊RSS及FJUD已停入口不重跑。"
+  ],
+  "next": {
+    "checkpoint": "P15-2",
+    "action": "先核保存請求有無警大libir指認學術索引查詢；若未試，只對已保存正常journals查詢介面用指認定位一次，目標為含完整注意事項附件且有可核版次的官方公開論文／原件；如標題無關／驗證／無全文即停止，不從個案重頭查。",
+    "boundary": "僅學術索引定位未讀官方原件；學術分析或轉引不自動等於完整函附件，110／115版本仍須逐題核。"
+  },
+  "publication": "純研究及研究稿校訂，網站詳解未改，正式v71不重發。"
+}
