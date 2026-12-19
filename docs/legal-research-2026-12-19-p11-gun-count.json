@@ -200,7 +200,7 @@
     "remainingGap": "新增113、114年保訓會原件與111.7.25領繳SOP完整原件：A原先欠完整槍證文字，現有直接條點；B補總數與印記必須分別查核；D補111版本人登記及值班交接的不同流程。C原解析原樣保留，不能將領繳SOP混稱查核清點SOP，亦不將較舊每日上下午頻率移作115年規定。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。"
   },
   "counts": {
-    "newHttp": 2,
+    "newHttp": 15,
     "newContentQueries": 1,
     "newlyVerifiedQuestions": 0,
     "questionChanges": 0,
@@ -215,14 +215,11 @@
     "寒假實習計畫僅學習項目，停止全文擴讀，不能當115程序。"
   ],
   "next": {
-    "checkpoint": "P11-3",
-    "target": "duty113_11",
-    "action": "先取既存官方urlPrefix將PAGE換為2的實際目錄分頁（非猜文章ID）；正常200且有目錄才續同模板、實際總頁數範圍內尚未取用的3–13頁。只抽清點／槍彈相關實際附件線索；取得原件連結先查既有取文紀錄，有存本讀、未試才取。沒有相關原件即停止此目錄，不改同義詞盲搜。",
-    "actualFirstUrl": "https://admin.tpa.edu.tw/p/412-1015-967-2.php?Lang=zh-tw",
-    "observedPaginationTemplate": "https://admin.tpa.edu.tw/p/412-1015-967-PAGE.php?Lang=zh-tw",
-    "observedPageLimit": 13,
-    "stopOnFailure": "若頁次回非目錄／404／防護，記真實回應，不盲取其餘頁或繞過。",
-    "boundary": "111領繳已採不重取；清點SOP112及113／115承接仍未核，不由目錄標題改成verified。"
+    "checkpoint": "P12",
+    "target": "duty111_20",
+    "singleGap": "警察機關設置及巡簽巡邏箱實施要點第2至4點及101／111／115版本；A巡邏區線檢討週期、B箱位隱密性、D治安／交通衝要。C五至十分鐘已核不重算。",
+    "action": "先讀既存Muse及目前題目，核保存紀錄是否已做此正式全名的正常NPA表單；有完整原件存本直讀，未試才正常全名一次。指向原件才沿全文／沿革；無結果保存停止。",
+    "boundary": "113巡邏簽章SOP已完整採用但不列設置精確條點，不重做；91原則與101要點分版，地方FAQ或非官方101PDF不冒充全國原件。"
   },
   "publication": "本批純研究Git，正式v70之82整理不重發，研究仍86／4。",
   "localLocationStep": {
@@ -440,5 +437,536 @@
     "newHttp": 0,
     "cumulativeHttp": 2
   },
-  "updatedAt": "2026-12-19T00:57:20.835994+00:00"
+  "updatedAt": "2026-12-19T01:02:47.414020+00:00",
+  "catalogCompletionStep": {
+    "checkpoint": "P11-3",
+    "retrievals": [
+      {
+        "key": "catalog-page1-current",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T01:00:51.248485+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22322,
+        "sha256": "cad17c9e741063208a33047632933209f98b590cafb93867c0ccad0351e8a09e",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page1-current",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page1-current.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page1-current.html"
+      },
+      {
+        "key": "catalog-page2",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-2.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:57:44.780787+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-2.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22296,
+        "sha256": "e74e92331606567e35471c863b98c772c58a07e4d681fb5f439fcf2a4866fb75",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page2",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page2.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page2.html"
+      },
+      {
+        "key": "catalog-page3",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-3.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:25.117901+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-3.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22378,
+        "sha256": "805192029fa48b45c68dd26b975ed064f25287493da0cb3c115706ac69654a79",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page3",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page3.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page3.html"
+      },
+      {
+        "key": "catalog-page4",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-4.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:25.118298+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-4.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22242,
+        "sha256": "d2457c43d1b15a75748973d39c53943c869cdc85a8ca3060f907c3113a7d2fe0",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page4",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page4.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page4.html"
+      },
+      {
+        "key": "catalog-page5",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-5.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:25.118562+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-5.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22244,
+        "sha256": "41c19d03fab268cc397d2e4c6fb24dde2e473a88fc96618fdce127f18d1dd6a5",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page5",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page5.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page5.html"
+      },
+      {
+        "key": "catalog-page6",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-6.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:29.547158+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-6.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22329,
+        "sha256": "2ce00aba0ade456639fc3adb08b92b6e876cb95ac849c6a3150d45bbe5e79ffa",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page6",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page6.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page6.html"
+      },
+      {
+        "key": "catalog-page7",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-7.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:29.547477+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-7.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22295,
+        "sha256": "e121f411152534fbc8a404ce529cd8696eb26b621e6746f76bfa5b2b67d08b8e",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page7",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page7.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page7.html"
+      },
+      {
+        "key": "catalog-page8",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-8.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:29.549277+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-8.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22678,
+        "sha256": "4f5496c9fcbae5e00ab5d2a6216e354b4dfaa061de3a5db68ec42aedbf44e872",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page8",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page8.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page8.html"
+      },
+      {
+        "key": "catalog-page9",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-9.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:33.777775+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-9.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22542,
+        "sha256": "c3877b592e61d650e0194e19623069ac4f06586ea5c0cc797ece4f5c585bf9b5",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page9",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page9.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page9.html"
+      },
+      {
+        "key": "catalog-page10",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-10.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:33.777933+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-10.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22442,
+        "sha256": "1349576fa97387d17c7c4fd459e4786676bc8ff656583a2da7ed4c7c1ff6c3bb",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page10",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page10.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page10.html"
+      },
+      {
+        "key": "catalog-page11",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-11.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:33.778392+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-11.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22357,
+        "sha256": "0521887bb8bbd295931c544b33e8aa53025df7515c92e91d9735987a391079e1",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page11",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page11.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page11.html"
+      },
+      {
+        "key": "catalog-page12",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-12.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:34.826982+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-12.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 22526,
+        "sha256": "da4e777ef2f47dfe3adcbcd7d35493a2d71241785a811c844954bd794e8deac4",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page12",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page12.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page12.html"
+      },
+      {
+        "key": "catalog-page13",
+        "url": "https://admin.tpa.edu.tw/p/412-1015-967-13.php?Lang=zh-tw",
+        "method": "GET",
+        "formFields": null,
+        "retrievedAt": "2026-12-19T00:58:34.827319+00:00",
+        "response": "200 https://admin.tpa.edu.tw/p/412-1015-967-13.php?Lang=zh-tw text/html; charset=UTF-8",
+        "exitCode": 0,
+        "error": "",
+        "bytes": 21984,
+        "sha256": "d7ccf1265c28f8e32b0829e15872d83111b9bb7a44dc2f564220b1842189f3ff",
+        "rawPath": "/workspace/police-legal-research/p11-20261219/catalog-page13",
+        "textPath": "/workspace/police-legal-research/p11-20261219/catalog-page13.txt",
+        "repositoryFile": "docs/legal-sources/2026-12-19-p11-catalog-page13.html"
+      }
+    ],
+    "indexPosts": [
+      {
+        "page": 1,
+        "title": "1151105執行路檢攔檢追緝車輛作業程序修正總說明",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10353,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 1,
+        "title": "1151105修正「執行路檢攔檢追緝車輛作業程序」警政署來文",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10355,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 1,
+        "title": "1151105執行路檢攔檢追緝車輛作業程序修正規定",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10354,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 1,
+        "title": "1151031取締酒後駕車作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10352,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 1,
+        "title": "1141111增訂並修正刑事訴訟法條文",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-10329,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 2,
+        "title": "1141107特殊任務警力編裝訓用規定",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9794,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 2,
+        "title": "1140722協助民眾舉家外出住居安全維護作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9793,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 2,
+        "title": "1140723取締噪音案件查處作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9346,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 2,
+        "title": "1140613查處涉嫌妨害風化（俗）行為廣告案件作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9351,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 2,
+        "title": "1140610處理涉外治安案件作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9345,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 3,
+        "title": "1140519 取締妨害風化（俗）案件作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9352,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 3,
+        "title": "1140320處理家庭暴力案件作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9350,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 3,
+        "title": "1140320執行保護令案件作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9349,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 3,
+        "title": "1140320處理家庭暴力罪及違反保護令罪拘提逮捕作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9348,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 3,
+        "title": "內政部警政署114年2月26日函頒修正「警察機關勤區查察處理系統作業規定」第12點規定(自2月26日生效)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9062,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 4,
+        "title": "1140122執行訴訟文書寄存送達作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-9347,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 4,
+        "title": "取締違規攤販作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8877,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 4,
+        "title": "1131011內政部重申執行盤查程序SOP案",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8782,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 4,
+        "title": "身分查證相關規定",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8783,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 4,
+        "title": "組合警力執行攔檢、盤查、逮捕、帶離規定",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8786,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 5,
+        "title": "臨檢告知詞運用範例",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8788,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 5,
+        "title": "提升臨檢盤查效能及安全工作指引",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8787,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 5,
+        "title": "執行巡邏勤務中盤查盤檢人車作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8785,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 5,
+        "title": "員警追緝車輛相關規定",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8784,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 5,
+        "title": "1130701修正「警察機關職務協助執行原則」",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8645,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 6,
+        "title": "1130703修正「執行巡邏勤務中盤查盤檢人車作業程序」及「執行路檢攔檢身分查證作業程序」函",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8644,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 6,
+        "title": "1130708函轉修正警察機關配備警械種類函文",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8643,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 6,
+        "title": "執行巡邏簽章作業程序1130426",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8629,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 6,
+        "title": "取締噪音查處作業程序1130509",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8630,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 6,
+        "title": "行政協助回歸行政程序法1130513",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8631,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 7,
+        "title": "警察處理動物保護法案件作業程序1130530",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8632,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 7,
+        "title": "環保犯罪案件查處作業程序1130625",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8633,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 7,
+        "title": "執行路檢攔檢身分查證作業程序修正總說明",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8457,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 7,
+        "title": "執行路檢攔檢身分查證作業程序1130308",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8456,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 7,
+        "title": "執行巡邏勤務中盤查盤檢人車作業程序1130308",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8455,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 8,
+        "title": "檢送「警察機關執行勤務之警力數編配及應勤裝備攜行規 定」1份，並自中華民國一百十三年一月一日生效",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8349,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 8,
+        "title": "警察勤務區訪查作業規定第二十六點修正(112年09月25日)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8220,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 8,
+        "title": "警察勤務區訪查作業規定第二點、第十六點、第二十六點修正(112年04月24日)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8221,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 8,
+        "title": "(行政科)內政部核定「警察機關輪班輪休人員勤休實施要點」，並 配合行政院與所屬中央及地方各機關（構）公務員服勤實 施辦法於112年1月1日生效。",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7805,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 8,
+        "title": "檢送修正「警察機關勤務指揮中心作業規定」第四點、第 二十六點及第十一點附件一份(111年12月20日)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7808,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 9,
+        "title": "警察機關受理訴訟文書寄存應行注意事項第三點、第五點修正(1111214)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-8223,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 9,
+        "title": "檢送修正「取締酒後駕車作業程序」一份(111年12月15日)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7807,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 9,
+        "title": "(行政科)警察勤務區訪查作業規定第9點修正總說明及規定對照表--1111214",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7806,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 9,
+        "title": "茲增訂警械使用條例第十條之一至第十條之三條文；刪除第十二條條文；並修正第一條、第四條及第十一條條文",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7531,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 9,
+        "title": "檢送修正「執行巡邏勤務中盤查盤檢人車作業程序」一份，自即日生效(111.09.07)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7472,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 10,
+        "title": "檢送修正「出退勤領繳械彈作業程序」一份(111年7月25日)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7809,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 10,
+        "title": "(行政)檢送「警察人員使用拋射式電擊器規範」一份(110年11月19日)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7116,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 10,
+        "title": "(行政)檢送修正「警察機關執勤使用微型攝影機及影音資料保存管理要點」一份(110年11月8日)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7115,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 10,
+        "title": "（行政）執行臨檢場所身分查證作業程序-1100915",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7015,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 10,
+        "title": "（行政）執行路檢攔檢身分查證作業程序-1100915",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7014,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 11,
+        "title": "（行政）執行巡邏勤務中盤查盤檢人車作業程序-1100915",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7013,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 11,
+        "title": "（行政）執行路檢攔檢追緝車輛作業程序-1100723",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7011,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 11,
+        "title": "（行政）查察持用自製獵槍作業程序-1100723",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7010,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 11,
+        "title": "（行政）取締妨害風化（俗）案件作業程序-1100720",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7009,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 11,
+        "title": "（行政）警察機關受理報案e化平臺作業程序-1100719",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7008,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 12,
+        "title": "內政部警政署110年7月8日函頒修正「警察機關受理報案e化平臺作業要點」第三點、第四點、第六點規定",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7016,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 12,
+        "title": "（行政）受理遺失物報案作業程序-1100623",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7006,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 12,
+        "title": "（行政）受理臨櫃報案其他案類e化平臺作業程序-1100620",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7007,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 12,
+        "title": "內政部警政署110年2月18日函頒修正「警察機關勤區查察處理系統作業規定」第10點第2項規定(自3月1日生效)",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7017,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 12,
+        "title": "內政部警政署110年1月27日頒布「提升臨檢盤查效能及安全工作指引」",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7004,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 13,
+        "title": "（防治）失蹤人口緊急查尋作業程序-1100319",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7019,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 13,
+        "title": "（防治）處裡家庭暴力罪及違反保護令罪逮補拘提作業程序-1100317",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7018,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 13,
+        "title": "（刑事）執行犯罪關係人通知書證人通知書違反社會秩序維護法案件送達作業程序",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7021,c967.php?Lang=zh-tw"
+      },
+      {
+        "page": 13,
+        "title": "（刑事）詢問犯罪嫌疑人作業程序-1100427",
+        "url": "https://admin.tpa.edu.tw/p/405-1015-7020,c967.php?Lang=zh-tw"
+      }
+    ],
+    "readScope": "實際412頁次2–13各5則（末頁4），後回讀已知首頁核目前首5筆；13頁64則標題／實際文章錨點完整保存，不是64篇程序全文核讀。首頁與12/9存本文章清單相同，新的UTC／SHA另記，不改舊取得紀錄。",
+    "allPagesReturned200": true,
+    "allPagesCurrentRangeVerified": 13,
+    "uniquePostCount": 64,
+    "decision": "13頁64則沒有清點SOP文章；只見111.7.25領繳SOP，該全文已採，不以之代清點程序。這是此目錄範圍，不證清點SOP不存在。",
+    "duplicateCandidateRejected": "113.4.26巡邏簽章SOP雖找到實際文章網址，但現有duty111_20已採完整2頁，故不重新下載或重算，亦不把它當巡邏箱設置要點。",
+    "stopped": "最新法令13頁／64則及清點SOP正常全名都已查，停止此支線；新指定原件到手直接回核，不重掃目錄或以一般槍械法規填C。",
+    "newHttp": 13,
+    "cumulativeHttp": 15
+  }
 }
