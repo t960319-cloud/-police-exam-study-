@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（124 份）
+## 法規查證與證據（125 份）
+
+- [legal-research-2026-12-19-p12-patrol-box.json](legal-research-2026-12-19-p12-patrol-box.json)（設置要點全名0筆與表單正向控制／JS核對；續內建全站入口）
 
 - [legal-research-2026-12-19-p11-gun-count.json](legal-research-2026-12-19-p11-gun-count.json)（清點SOP全名0筆、13頁64則目錄完整保存；缺原件停止，續巡邏箱設置要點）
 

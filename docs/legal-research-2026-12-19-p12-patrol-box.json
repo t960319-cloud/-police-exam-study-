@@ -1,0 +1,356 @@
+{
+  "generatedAt": "2026-12-19T01:08:18.647799+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P12-1",
+  "baselineGit": "bf78a7d8a9bc567ca276c3ff2daa9824faff1fcd",
+  "target": "duty111_20",
+  "officialAnswerPreserved": "D",
+  "singleGap": "警察機關設置及巡簽巡邏箱實施要點2–4點完整官方原件及101／111／115版本；A區線檢討、B隱密性、D治安交通要點。C5–10分鐘已核不重算。",
+  "previousEvidence": [
+    "docs/legal-research-2026-12-16-choice87-duty.md",
+    "docs/legal-research-2026-12-19-p11-gun-count.json"
+  ],
+  "priorCheck": "保存docs與workspace JSON表單／query無巡邏箱完整名稱的可重現正常請求；113巡簽SOP已完整採用，不重下載或冒充設置要點。",
+  "retrievals": [
+    {
+      "key": "p12-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-19T01:03:26.437761+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "c8aac99392a00842bf1411577310671c69c99074fa4cf92cfd97f91c96d5c439",
+      "rawPath": "/workspace/police-legal-research/p12-20261219/p12-fresh-form",
+      "textPath": "/workspace/police-legal-research/p12-20261219/p12-fresh-form.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p12-fresh-form.html"
+    },
+    {
+      "key": "p12-patrol-box-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "警察機關設置及巡簽巡邏箱實施要點"
+        ],
+        [
+          "Keywords",
+          "警察機關設置及巡簽巡邏箱實施要點"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-19T01:03:27.827567+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10114,
+      "sha256": "9e9cc92347e199b6dc4a79b7b6a131184b8aa07cb3397f91c87b423ad43428e3",
+      "rawPath": "/workspace/police-legal-research/p12-20261219/p12-patrol-box-search",
+      "textPath": "/workspace/police-legal-research/p12-20261219/p12-patrol-box-search.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p12-patrol-box-search.html"
+    },
+    {
+      "key": "p12-control-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-19T01:05:40.594917+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "35646029b1f7b64f3d1828b2c720b6a9f105920d8135e9cbda02b2666e8fd62b",
+      "rawPath": "/workspace/police-legal-research/p12-20261219/p12-control-form",
+      "textPath": "/workspace/police-legal-research/p12-20261219/p12-control-form.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p12-control-form.html"
+    },
+    {
+      "key": "p12-known-law-control",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "治安顧慮人口查訪辦法"
+        ],
+        [
+          "Keywords",
+          "治安顧慮人口查訪辦法"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-19T01:05:41.897911+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 12245,
+      "sha256": "63954bac6bb3e7ba603a9235333d6b58ef39945a079d7616319fe8b60964eb3a",
+      "rawPath": "/workspace/police-legal-research/p12-20261219/p12-known-law-control",
+      "textPath": "/workspace/police-legal-research/p12-20261219/p12-known-law-control.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p12-known-law-control.html"
+    }
+  ],
+  "formClientVerification": {
+    "retrieval": {
+      "url": "https://ou3.npa.gov.tw/law/js/bundlesjs?v=cdVO6iCmf4bp16TnVva8tIwcjqgnOf_lPFh-gQwjSNw1",
+      "retrievedAt": "2026-12-19T01:05:06.577993+00:00",
+      "status": 200,
+      "bytes": 5289,
+      "sha256": "644ccf1cfa2f1033bd4e8e9366f04f41152c4349818303864fdbb6a152c31c7e",
+      "rawPath": "/workspace/police-legal-research/p12-20261219/npa-form-bundle.js",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p12-npa-form-bundle.js"
+    },
+    "readScope": "實際表單submit中CategoryID、SearchItems、State及Keywords設定，並沿實際bundle URL讀transKeyword函式。",
+    "finding": "CategoryID正是勾選cbType含all的逗號串；SearchItems L,D、State O,X與選兩項相符。transKeyword只trim／刪空格／將+改|；本次全名無空格或+，所以傳原字串與網站轉換結果相同，未發現此次欄位送出錯誤。"
+  },
+  "knownPositiveControl": {
+    "term": "治安顧慮人口查訪辦法",
+    "reason": "庫內既有F1000073正式法規，僅用同參數確認查詢功能，不重研已核母法或算新法源。",
+    "result": "HTTP200，法規名稱1（112.3.30治安顧慮人口查訪辦法）、條文內容0、行政函令0、地方法規分類1；分類計數不相加為兩個獨立原件。",
+    "conclusion": "同流程可取得已知存在法規，支持本次巡邏箱0並非已觀察到的表單失敗；仍僅此檢索範圍，不推要點不存在。"
+  },
+  "readScope": "巡邏箱正常結果完整區四類0、對照結果全文區與表單腳本；未以技術核對充法律採納。",
+  "decision": "指定要點全文仍缺；91年原則／110地方FAQ與101非官方PDF不能混成全國現行原件。官方D及現有C直接引文保持，未改題。",
+  "currentOriginalD": "治安要點及交通衝要處所是設置巡邏箱地點的選項之一",
+  "counts": {
+    "newHttp": 5,
+    "newLegalContentQueries": 1,
+    "technicalPositiveControlQueries": 1,
+    "newlyVerifiedQuestions": 0,
+    "questionChanges": 0,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 82,
+    "learningDataWrites": 0
+  },
+  "stopped": [
+    "NPA巡邏箱全名正常表單已查，不重送；同流程正向功能對照已完成，不反覆控制查詢。",
+    "113巡簽SOP已採原件、P11最新法令13頁目錄已查，不重讀。"
+  ],
+  "next": {
+    "checkpoint": "P12-2",
+    "target": "duty111_20",
+    "action": "先讀已保存NPA本部首頁實際全站搜尋表單與取得紀錄，核是否已試巡邏箱；只在尚未試且為實際內建公開查詢入口時正常查一次。若入口是已停止Google／驗證頁即停，不起Browser或猜Search URL；結果有實際全文或附件才查存本／讀原件。",
+    "knownHomeCache": "/tmp/police-fast-root-npa-home-current",
+    "knownHomeUrl": "https://www.npa.gov.tw/ch/index",
+    "boundary": "全站查詢與法規庫不同，不以0筆／地方FAQ或非官方PDF冒稱完整原件；101與91分版。"
+  },
+  "publication": "本批研究只Git，正式v70之82整理不重發。"
+}
