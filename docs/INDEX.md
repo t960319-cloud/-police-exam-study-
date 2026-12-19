@@ -30,7 +30,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（125 份）
+## 法規查證與證據（128 份）
+
+- [legal-review-2026-12-19-p12a-apply.md](legal-review-2026-12-19-p12a-apply.md)（巡邏箱1題3選項有限補強；86／4、83整理）
+- [legal-review-2026-12-19-p12a-apply.json](legal-review-2026-12-19-p12a-apply.json)（82歷史／新前快照、來源SHA與實際驗收）
+- [legal-review-2026-12-19-p12a-audit.json](legal-review-2026-12-19-p12a-audit.json)（原1009與全部給分保護、其餘1008項不變）
 
 - [legal-research-2026-12-19-p12-patrol-box.json](legal-research-2026-12-19-p12-patrol-box.json)（設置要點0筆及功能核對、官方FAQ原件與六款／五類補正；待有限採3選項）
 
