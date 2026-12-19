@@ -345,12 +345,28 @@
     "113巡簽SOP已採原件、P11最新法令13頁目錄已查，不重讀。"
   ],
   "next": {
-    "checkpoint": "P12-2",
+    "checkpoint": "P12-3",
     "target": "duty111_20",
-    "action": "先讀已保存NPA本部首頁實際全站搜尋表單與取得紀錄，核是否已試巡邏箱；只在尚未試且為實際內建公開查詢入口時正常查一次。若入口是已停止Google／驗證頁即停，不起Browser或猜Search URL；結果有實際全文或附件才查存本／讀原件。",
-    "knownHomeCache": "/tmp/police-fast-root-npa-home-current",
-    "knownHomeUrl": "https://www.npa.gov.tw/ch/index",
-    "boundary": "全站查詢與法規庫不同，不以0筆／地方FAQ或非官方PDF冒稱完整原件；101與91分版。"
+    "action": "直接核已保存的高雄市政府警察局巡邏箱FAQ（先查原始存本及取得UTC／SHA，有則直讀，遺失才從既有URL復原）；只核隱密性、治安交通選點與其91原則／110更新日期範圍，判定可否有限補B／D行政說明。",
+    "knownUrl": "https://kcpd.kcg.gov.tw/News_Content.aspx?n=5F8EC3AB5EFB207D&sms=DC9F1DF79D7CA1A0&s=966F84B3611C4991&Create=1",
+    "boundary": "不是101全國要點原件；不得因110資料更新日就證明91規則當時仍有效，也不得把巡邏箱位置檢討與巡邏區線週期混為同一法源。只作分級說明，整題不先解除。"
   },
-  "publication": "本批研究只Git，正式v70之82整理不重發。"
+  "publication": "本批研究只Git，正式v70之82整理不重發。",
+  "siteSearchEntryStep": {
+    "checkpoint": "P12-2",
+    "cachedSource": {
+      "key": "npa-home-current",
+      "url": "https://www.npa.gov.tw/ch/index",
+      "retrievedAt": "2026-12-15T23:06:01.084425+00:00",
+      "sha256": "47eb14361eec5b62861591440e3d1e3ce673b6ba7f1b57b0590d8de56d7b8145",
+      "rawPath": "/tmp/police-fast-root-npa-home-current",
+      "repositoryFile": "docs/legal-sources/2026-12-19-p12-cached-npa-home.html"
+    },
+    "readScope": "既存首頁所有form（無內建查詢表單）、全站搜尋腳本及進階搜尋錨點。",
+    "observed": "Google CSE cse.js（public cx），進階搜尋也是google.com.tw/advanced_search；沒有另觀測到內建公開搜尋POST入口。",
+    "decision": "既有Google429停止規則仍適用，沒有新HTTP／搜尋／Browser，沒有改代理或改造Google路徑。",
+    "stopped": "NPA全站入口是已停Google，停止此支線；不猜自建Search URL。",
+    "newHttp": 0
+  },
+  "updatedAt": "2026-12-19T01:10:30.342835+00:00"
 }
