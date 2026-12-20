@@ -1,0 +1,81 @@
+{
+  "recordedAt": "2026-12-20T04:10:02.204578+00:00",
+  "timezone": "Asia/Taipei",
+  "checkpoint": "P16-1",
+  "baselineGit": "a20baf67594494df0711dbd04458945152210b8d",
+  "target": "law113-inner-10",
+  "startup": {
+    "workspaceCheck": "2026-12-20T04:05:18.079Z",
+    "githubMain": "a20baf67594494df0711dbd04458945152210b8d",
+    "ahead": 0,
+    "behind": 0,
+    "anonymousHomeAndSessionHttp": 200,
+    "environmentConfigurationKey": "cecfg_b3f1c03bbf0881a0a1d3187a6c1f04b9",
+    "networkObservation": "unrestricted／enforced／current"
+  },
+  "singleGap": "113瓦斯噴霧器題之81查禁公告、器械種類與許可條件，警械14沒入與社維63／45移送之具體分流界線；非重新查既停備勤／越區／指認。",
+  "priorCheck": {
+    "specificNumberRequestFields": 0,
+    "raw81NumberCacheMatches": 2,
+    "decision": "Muse只說官方研究報告曾提及81公告；既存PDF第52頁其實有圖2公告影印，抽取文本未包含圖中文字，本次直接閱圖，不重新找來源。",
+    "latestQuestionBoundary": "現行站內12/17詳解已補45條第2項及A／B可能併存限定；不把12/16研究稿舊缺口當目前全文，亦不重算既採法條。"
+  },
+  "reusedOfficialReport": {
+    "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=798456356607651840&module=wg032&type=s",
+    "retrievedAt": "2026-12-07T22:46:08.302280+00:00",
+    "response": "200 application/pdf; charset=UTF-8",
+    "exitCode": 0,
+    "sha256": "3636d3093fd1b414141ac4150d1ccd8409ba046e5aa525a7bf75be77ae9189dc",
+    "bytes": 6809742,
+    "rawPath": "/tmp/police-nextlegal-duty-npa-pepper-study",
+    "textPath": "/tmp/police-nextlegal-duty-npa-pepper-study.txt",
+    "key": "npa-pepper-study"
+  },
+  "report": {
+    "title": "研修警械使用條例研究案期末報告",
+    "commissionedBy": "內政部警政署刑事警察局",
+    "researchOrganization": "中華警政研究學會",
+    "reportDate": "106-10-31",
+    "dateBoundary": "歷史研究報告，不是115施行法令；封面明載內容及建議純屬研究小組意見、不代表機關意見。",
+    "readScope": "封面／扉頁之題名、委託機關、日期及免責文字；PDF第52頁（印刷30頁）圖2之81公告影印及前後段。不是新讀完436頁。"
+  },
+  "facsimile": {
+    "sourcePdfPage": 52,
+    "printedPage": 30,
+    "figure": "圖2內政部81年4月29日公告",
+    "authority": "內政部",
+    "date": "81-04-29",
+    "reference": "台(81)內警字第8170682號",
+    "visibleNoticeText": "警察機關配備警械種類規格表之器械，非經本部許可，不得製造、運輸、販賣、攜帶或公然陳列，如有違反，依法處罰。",
+    "textBoundary": "上列只轉錄公告事項第一點可辨正文；法律依據部分受印章遮蔽，未補造被遮字。影印件寫另附種類表，圖中未含附件全表。",
+    "repositoryFile": "docs/legal-sources/2026-12-20-p16-81-announcement-facsimile.png",
+    "sha256": "36a04fd5da0119586e686f470a70db78126133286d3716391be7ab5bfc530ce2",
+    "derivation": "由既有原PDF用pdftoppm取第52頁、scale-to2100輸出PNG；這是頁面呈現，非另向機關取得之獨立原PDF。"
+  },
+  "adoptionDecision": "公告正文影印是直接史料，比只有研究文字提及更確切；許可例外應列入題意涵攝。仍缺113／115種類表版次及A／B分流界線，尚不解除整題。研究建議本身不當機關解釋。",
+  "counts": {
+    "newHttp": 0,
+    "appQuestionChanges": 0,
+    "newlyVerifiedQuestions": 0,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 83,
+    "learningDataWrites": 0
+  },
+  "stopped": [
+    "前輪P13／P14／P15既停全名／索引／舊文不重跑。",
+    "81公告影印已定位PDF52，不再把它列成只有文字引用或從搜尋引擎重找。"
+  ],
+  "next": {
+    "checkpoint": "P16-2",
+    "action": "先核保存的警察機關配備警械種類／舊規格表官方URL與原件；有完整現行原文與沿革即直接讀，無才只用未試正式全名正常NPA表單定位。1T4XW4P目前是修正總說明／對照表，不能先充113／115完整施行資料。",
+    "subsequent": "再核未試正式函釋入口是否可直接查A／B分流；既有原法條不重算，未齊維持待核。"
+  },
+  "validation": {
+    "reportRawSha256": "passed",
+    "renderedPageViewed": true,
+    "newRawContentRequests": 0,
+    "json": "passed",
+    "scope": "純研究，正式v71不重發；尚未改網站詳解。"
+  }
+}

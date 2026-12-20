@@ -2,7 +2,7 @@
 
 > 查找入口：先看 [目前狀態](STATUS.md) 知道現在做到哪，再依下表分類找文件。法規與發布證據不刪、不搬，避免斷連結；新文件建立時請同步加到本索引對應分類。
 
-最後整理：2026-12-19（Asia/Taipei）
+最後整理：2026-12-20（Asia/Taipei）
 
 ## 快速查找
 
@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（131 份）
+## 法規查證與證據（132 份）
+
+- [legal-research-2026-12-20-p16-gas-spray.json](legal-research-2026-12-20-p16-gas-spray.json)（81查禁公告正文影印已閱圖；種類版本與A／B分流仍待核）
 
 - [legal-research-2026-12-19-p15-identification.json](legal-research-2026-12-19-p15-identification.json)（指認全名0、已試學術索引／舊文範圍保存；Muse兩題補正，等候完整原件仍缺）
 
