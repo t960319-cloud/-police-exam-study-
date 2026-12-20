@@ -1,7 +1,7 @@
 {
-  "recordedAt": "2026-12-20T04:13:35.666243+00:00",
+  "recordedAt": "2026-12-20T04:17:02.137865+00:00",
   "timezone": "Asia/Taipei",
-  "checkpoint": "P16-2",
+  "checkpoint": "P16-3",
   "baselineGit": "a20baf67594494df0711dbd04458945152210b8d",
   "target": "law113-inner-10",
   "startup": {
@@ -54,23 +54,24 @@
   },
   "adoptionDecision": "公告正文影印是直接史料，比只有研究文字提及更確切；許可例外應列入題意涵攝。仍缺113／115種類表版次及A／B分流界線，尚不解除整題。研究建議本身不當機關解釋。",
   "counts": {
-    "newHttp": 2,
+    "newHttp": 4,
     "appQuestionChanges": 0,
     "newlyVerifiedQuestions": 0,
     "remainingChoice": 86,
     "remainingEssay": 4,
     "curatedEvents": 83,
     "learningDataWrites": 0,
-    "newContentQueries": 1
+    "newContentQueries": 1,
+    "mojOriginalHttp": 0
   },
   "stopped": [
     "前輪P13／P14／P15既停全名／索引／舊文不重跑。",
     "81公告影印已定位PDF52，不再把它列成只有文字引用或從搜尋引擎重找。"
   ],
   "next": {
-    "checkpoint": "P16-3",
-    "action": "只沿MOJ索引實際FE076546函全文連結取原文（先核有無既存原件，有則直接讀），完整核主旨、法務部意見、復函對象與公告前後脈絡；不以製造販賣題旨直接判道路攜帶。",
-    "after": "再直接核既存F1002295現行完整沿革及TPA1130708轉發公告實際附件，分113考試前95表、113公告後及115；A／B分流有充分依據才採題。"
+    "checkpoint": "P16-4",
+    "action": "按已取得8643頁4個實際附件URL，先核有無相同URL存本，有則讀，無才取；完整讀轉發函／公告／新舊種類及對照之題涉部分，特別施行與更名日期。",
+    "adoption": "圖2公告許可例外及95／113版本可有限補A／B來源和涵攝，但本題若仍缺同案終局沒入／移送界線，不解除review，不把公告前函當新法源。"
   },
   "validation": {
     "reportRawSha256": "passed",
@@ -177,9 +178,86 @@
       "reference": "法務部（81）法律字第03386號",
       "date": "81-03-11",
       "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076546&type=E&kw=%e7%93%a6%e6%96%af%e5%99%b4%e9%9c%a7%e5%99%a8&etype=etype5",
-      "indexTopic": "未經許可製造、販賣電氣警棍（棒）（電擊器）、瓦斯噴霧器（罐），得否援引社維法63條1項8款處罰。"
+      "indexTopic": "未經許可製造、販賣電氣警棍（棒）（電擊器）、瓦斯噴霧器（罐），得否援引社維法63條1項8款處罰。",
+      "alreadyInApp": true
     },
     "readScope": "僅索引1筆要旨／文號／日期及實際連結，未讀函全文，未預認結論。",
     "dateBoundary": "81.3.11函早於81.4.29公告，製造販賣與道路攜帶亦有別，不把舊函未公告脈絡直接當113／115結論。"
-  }
+  },
+  "baselineGitStep3": "4193e4eae6b1dcd8a683a830a2f444429fe5772a",
+  "reusedMojInterpretation": {
+    "key": "gasRule",
+    "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076546&media=print&type=E",
+    "retrievedAt": "2026-11-19T22:48:57.227955+00:00",
+    "response": 200,
+    "exitCode": 0,
+    "sha256": "af4faf1401c58a5fc045ca479c431e59c6e15311bfc8573f76e252fd9a20a608",
+    "bytes": 8008,
+    "rawPath": "/tmp/police-batch100-law-a-gasRule.html",
+    "textPath": "/tmp/police-batch100-law-a-gasRule.txt",
+    "repositoryFile": "docs/legal-sources/2026-12-20-p16-reused-moj8103386.html"
+  },
+  "mojOriginalScope": {
+    "readScope": "既存函全文主旨、說明一、說明二及公報來源全部核讀；0新取函請求。",
+    "alreadyInApp": "本站11/20已引用FE076546，與先前只核是否有同詞查詢不同；本次索引重新定位並非新增法源。先前說定位函不當成新原件或新詳解。",
+    "directText": "75年列為警械仍有是否為公告查禁器械疑義，法務部建議適用社維63條1項8款前另行公告；已移送法院者以法院見解為準。",
+    "timeBoundary": "81.3.11是公告前建議，不等於81.4.29公告後不能依63；題旨製造販賣不直接替道路攜帶作結。",
+    "stillMissing": "本函不直接處理公告後同案警械14終局沒入與社維45移送是否及如何並行。"
+  },
+  "step3Retrievals": [
+    {
+      "key": "types-base-current20",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002295",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:15:20.780400+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002295 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10670,
+      "sha256": "1d1d25378ee5b3c9ab4149e458b3f063404e93da18423a717faef17febe95c97",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/types-base-current20",
+      "textPath": "/workspace/police-legal-research/p16-20261220/types-base-current20.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-types-base-current20.html"
+    },
+    {
+      "key": "tpa-1130708-types-entry",
+      "url": "https://admin.tpa.edu.tw/p/405-1015-8643,c967.php?Lang=zh-tw",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:15:20.780985+00:00",
+      "response": "200 https://admin.tpa.edu.tw/p/405-1015-8643,c967.php?Lang=zh-tw text/html; charset=UTF-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22809,
+      "sha256": "cfc77fa2565c92a3e21d8165d5ecf40703babce01eb6f98fe791f6d25c1ffdb2",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-types-entry",
+      "textPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-types-entry.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-tpa-1130708-types-entry.html"
+    }
+  ],
+  "currentTypesCheck": {
+    "retrievedAt": "2026-12-20T04:15:20.780400+00:00",
+    "result": "12/20直接官方現行完整沿革頁仍標113.7.8、三筆沿革；現行資料來源範圍明確，不用舊12/7頁冒稱本日新取。",
+    "sameSubstantiveContent": "與11/19沿革三筆、文號及名稱相符；原HTML因計數等動態項不同SHA分記。"
+  },
+  "tpaActualAttachments": [
+    {
+      "text": "1130708函轉修正警察機關配備警械種類函文.pdf",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1WFlsQlRvMEpQQmxlMjJ3dzJKcUNQTitZSElKSWtNZDJ5Wmp2dlFnNWdlWXNMYUQ4Y0Nsb0d5UGpVSjRraDlBRlNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEtBNnl6Z2plaU5UU2U3NEVtNHBSS1FVZ0hlWkJ6SkxpdFhtYWZnTG5vZXNpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+    },
+    {
+      "text": "1130708函轉修正警察機關配備警械種類SOP-01 (1).pdf",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1YWxFSnVzK2JteDdWVlVxazFIRloyb1dTMFg3blVDMmhRRFJaWlZPK2dFNEJmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZsWU9Nb3dMdCtkR3ZvN3AvTllyZDlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+    },
+    {
+      "text": "1130708函轉修正警察機關配備警械種類SOP-02.pdf",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1VjZSdlRlVzg1cWFmOXJPa0l3cU93eVNpK2ZjYmZZak9sZ00rbEFUVFQzS0JmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZ1d2p4Ukk3ZzE3VWlpVFlpWU5kemxTbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+    },
+    {
+      "text": "1130708函轉修正警察機關配備警械種類SOP-03.pdf",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1Vm1kQ0RCaDNCaWZ1WlRVZjU4OWh3SzVmVmtDK01URUh3VklZa2cyNk9NZkxVdWJXK2c3ZGNxTlpJUnlnbVovcXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZxSzJpRkh1ay91RzBsWkl0c3V4Wk9TbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+    }
+  ],
+  "tpaReadScope": "只讀已保存目錄實際8643公告頁及4個附件名稱／URL，正文附件尚未取。不是重爬13頁法令目錄。"
 }
