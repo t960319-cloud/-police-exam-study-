@@ -36,7 +36,7 @@
 - [legal-review-2026-12-20-p16a-apply.json](legal-review-2026-12-20-p16a-apply.json)（新83前快照、6證據及Git／Sites預檢）
 - [legal-review-2026-12-20-p16a-audit.json](legal-review-2026-12-20-p16a-audit.json)（原1009給分／83歷史及其餘1008項保持）
 
-- [legal-research-2026-12-20-p16-gas-spray.json](legal-research-2026-12-20-p16-gas-spray.json)（81／113兩公告、廢止及正式考期原件已核；P16-A已採3選項，待同一窗口發布）
+- [legal-research-2026-12-20-p16-gas-spray.json](legal-research-2026-12-20-p16-gas-spray.json)（P16原件與3選項已採，v72正式回讀通過；下一只盤點既存未讀影像）
 
 - [legal-research-2026-12-19-p15-identification.json](legal-research-2026-12-19-p15-identification.json)（指認全名0、已試學術索引／舊文範圍保存；Muse兩題補正，等候完整原件仍缺）
 
@@ -327,7 +327,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（34 份）
+## 發布與正式站證據（35 份）
+
+- [production-legal-p16a-release-2026-12-20.json](production-legal-p16a-release-2026-12-20.json)（v72同源7acad86，84整理／原86歷史及全1009回讀保持）
 
 - [production-legal-p12a-release-2026-12-19.json](production-legal-p12a-release-2026-12-19.json)（v71補充1題3選項；正式86事件／83整理、原85歷史及全1009項，續P13）
 

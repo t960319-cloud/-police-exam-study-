@@ -1,0 +1,244 @@
+{
+  "recordedAt": "2026-12-20T04:40:35.201479+00:00",
+  "timezone": "Asia/Taipei",
+  "publicationAuthority": "延續使用者既有全部發布授權及本對話先前發布v69／v70／v71所建立同一整合窗口；沒有另開平行發布、變更權限或清學習資料。",
+  "sourceCommit": "7acad86613d83aaf513cc67c6ac3be69cd240f43",
+  "githubMainVerifiedAtDataCommit": "7acad86613d83aaf513cc67c6ac3be69cd240f43",
+  "native": {
+    "beforeSite": {
+      "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+      "latest_version_number": 71,
+      "status": "active",
+      "access_mode": "public",
+      "current_live_url": "https://police-exam-study.middlelapwing4.chatgpt.site"
+    },
+    "afterSite": {
+      "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+      "latest_version_number": 72,
+      "status": "active",
+      "access_mode": "public",
+      "current_live_url": "https://police-exam-study.middlelapwing4.chatgpt.site"
+    },
+    "savedVersion": {
+      "id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_5a1b742c2c5c8191aca7b287b19539fb",
+      "version_number": 72,
+      "source": {
+        "commit_sha": "7acad86613d83aaf513cc67c6ac3be69cd240f43"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_000000001b088206844039849a591ecd",
+        "content_hash": "sha256:7dcae1b652330feed5a08ee8fbae9b3df8a8ab587b70648c889c9bd641a41141",
+        "size_bytes": 23603200,
+        "file_count": 188
+      }
+    },
+    "verifiedVersion": {
+      "id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_5a1b742c2c5c8191aca7b287b19539fb",
+      "version_number": 72,
+      "source": {
+        "commit_sha": "7acad86613d83aaf513cc67c6ac3be69cd240f43"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_000000001b088206844039849a591ecd",
+        "content_hash": "sha256:7dcae1b652330feed5a08ee8fbae9b3df8a8ab587b70648c889c9bd641a41141",
+        "size_bytes": 23603200,
+        "file_count": 188
+      },
+      "deployment_id": "appgdep_6b275b6e10888191a36518ac5c05b5a0"
+    },
+    "deployment": {
+      "id": "appgdep_6b275b6e10888191a36518ac5c05b5a0",
+      "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_5a1b742c2c5c8191aca7b287b19539fb",
+      "status": "succeeded",
+      "type": "publish",
+      "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+      "updated_at": "2026-12-20T04:37:15.938990+00:00",
+      "failure_message": null
+    },
+    "sourcePush": {
+      "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+      "before": "ba08146a1858310069b48c6d568d42c22ea3503b",
+      "commit_sha": "7acad86613d83aaf513cc67c6ac3be69cd240f43",
+      "verifiedSourcePush": true
+    },
+    "accessModeUnchanged": true,
+    "authClientUnchanged": true
+  },
+  "archive": {
+    "archive": "/workspace/police-release-20261220-v72/police-release-7acad86.tar",
+    "sha256": "1662c379b613fae9859610cb56ccf1d092f430ba01698c048c70cff53eb30ad0",
+    "fileCount": 188,
+    "bytes": 23787520,
+    "sourceSha": "7acad86613d83aaf513cc67c6ac3be69cd240f43",
+    "databaseBinding": "DB",
+    "eventCompiledIn": [
+      "dist/server/_next/static/route-B24ccYWP.js"
+    ]
+  },
+  "archiveBoundary": "本機tar SHA與平台正規化tar content_hash分記，二者包裝方式不同；188檔及保存source／部署版本相符，不宣稱包裝SHA相同。",
+  "verification": {
+    "passed": true,
+    "changedQuestionIds": [
+      "law113-inner-10"
+    ],
+    "otherItemsUnchanged": 1008,
+    "productionEventCount": 87,
+    "curatedCount": 84,
+    "pages": [
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+        "retrievedAt": "2026-12-20T04:38:07.175938+00:00",
+        "response": "200 200",
+        "eventCount": 50,
+        "sha256": "31382eac595d3c39945061e93cb7fae4b88de9afa0da008998809e42574beafc"
+      },
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates?cursor=eyJ0aW1lIjoxNzk1MTY2Mzk0Njg1LCJpZCI6ImxlZ2FsLXJldmlldy0yMDI2MTEyMC1wbHVzNTAtYiJ9",
+        "retrievedAt": "2026-12-20T04:38:07.747907+00:00",
+        "response": "200 200",
+        "eventCount": 37,
+        "sha256": "adc371749890730827e5502deeb1b855473348001a830f248c4dbe4b4c88b602"
+      }
+    ],
+    "preservedPreviousEvents": 86,
+    "previousEventsUnchanged": true,
+    "all84CuratedEventsMatch": true,
+    "newEventIds": [
+      "legal-review-20261220-p16a"
+    ],
+    "fullReplay": {
+      "all1009ContentsMatchSource": true,
+      "questions": 910,
+      "essays": 66,
+      "laws": 33,
+      "countsBefore": {
+        "questionsVerified": 826,
+        "questionsNotVerified": 84,
+        "choiceReview": 86,
+        "essaysVerified": 62,
+        "essayReview": 4
+      },
+      "countsAfter": {
+        "questionsVerified": 826,
+        "questionsNotVerified": 84,
+        "choiceReview": 86,
+        "essaysVerified": 62,
+        "essayReview": 4
+      },
+      "clearedChoices": [],
+      "clearedEssays": [],
+      "originalsAndOfficialScoringPreserved": true,
+      "sourceRawCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+      "productionReplayCanonicalSha256": "31e74f08c98921f013920f5ac97bf1a5d2cf5106a9e1df55c7d2761a7974884c"
+    },
+    "learningDataWrites": 0
+  },
+  "hostingAndAnonymousHttp": {
+    "hostingAndMigrationsUnchanged": true,
+    "checkedArchiveFiles": 8,
+    "hashes": {
+      ".openai/drizzle/0000_spotty_unicorn.sql": "3bb290f5788071b0bf78c8b547b0ef89b0e1c5e4bbf927d3c72bc9d9d71b981b",
+      ".openai/drizzle/0001_ordinary_rick_jones.sql": "37ae8b4db65ae70ffd2dc64c3a2ebe0c88098c1e383cb796fa376344762efe14",
+      ".openai/hosting.json": "e3dc5c3d288f230607b24ba614ec7686e228c795c43f533592cabc753955c095",
+      ".openai/drizzle/meta/0002_snapshot.json": "280b3008cee2e5d0946b88095c941558d014c8ae3cb0753129b8e63e603f8334",
+      ".openai/drizzle/meta/0001_snapshot.json": "5a5eaddaae341f1e214ab41b0bcb41a65e59f21fd20b5386f1c82e2219bb9912",
+      ".openai/drizzle/meta/_journal.json": "52ff7f276efdec150832ffab315471e2f258a6521281b6b06b5349ba270dc384",
+      ".openai/drizzle/meta/0000_snapshot.json": "500717884e0d2a85943cc4a1111fc899fee7080bf9671182c659ca79367cbf52",
+      ".openai/drizzle/0002_typical_mongu.sql": "08bfc74fdef0bc76ea9fae2b8df136073311113b2563ee98dac0d167551f4b47"
+    },
+    "http": [
+      {
+        "path": "/",
+        "retrievedAt": "2026-12-20T04:38:09.367515+00:00",
+        "response": "200 200",
+        "sha256": "867ede90f83451057aa71bfd8018908c0532288a49d555a4f8ae5f99c5c6298b"
+      },
+      {
+        "path": "/api/session",
+        "retrievedAt": "2026-12-20T04:38:09.651725+00:00",
+        "response": "200 200",
+        "sha256": "2e7fe66d0f26a4cc5aaad5f34dba496c7988c175f79b24dcfa414a1dba289c0a"
+      }
+    ],
+    "databaseBinding": "DB",
+    "learningDataWrites": 0,
+    "authenticatedWriteTest": "not performed"
+  },
+  "beforeFormalApi": {
+    "checkedAt": "2026-12-20T04:35:44.498506+00:00",
+    "phase": "before",
+    "method": "GET",
+    "pages": [
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+        "retrievedAt": "2026-12-20T04:35:42.647137+00:00",
+        "response": "200 200",
+        "eventCount": 50,
+        "sha256": "f2fc1b1056d1d4d71871a9b055c0bca92a636cf6f736208012d5924d3194b95d"
+      },
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates?cursor=eyJ0aW1lIjoxNzk1MTY2Mzk0Njg1LCJpZCI6ImxlZ2FsLXJldmlldy0yMDI2MTEyMC1wbHVzNTAtYiJ9",
+        "retrievedAt": "2026-12-20T04:35:43.887866+00:00",
+        "response": "200 200",
+        "eventCount": 36,
+        "sha256": "79052b168530d60a3a580f0a1f1799a907a09f78b299baa5a7fad7bbeb43a0e7"
+      }
+    ],
+    "eventCount": 86,
+    "learningDataWrites": 0
+  },
+  "afterFormalApi": {
+    "checkedAt": "2026-12-20T04:38:08.359095+00:00",
+    "phase": "after",
+    "method": "GET",
+    "pages": [
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates",
+        "retrievedAt": "2026-12-20T04:38:07.175938+00:00",
+        "response": "200 200",
+        "eventCount": 50,
+        "sha256": "31382eac595d3c39945061e93cb7fae4b88de9afa0da008998809e42574beafc"
+      },
+      {
+        "url": "https://police-exam-study.middlelapwing4.chatgpt.site/api/legal-updates?cursor=eyJ0aW1lIjoxNzk1MTY2Mzk0Njg1LCJpZCI6ImxlZ2FsLXJldmlldy0yMDI2MTEyMC1wbHVzNTAtYiJ9",
+        "retrievedAt": "2026-12-20T04:38:07.747907+00:00",
+        "response": "200 200",
+        "eventCount": 37,
+        "sha256": "adc371749890730827e5502deeb1b855473348001a830f248c4dbe4b4c88b602"
+      }
+    ],
+    "eventCount": 87,
+    "learningDataWrites": 0
+  },
+  "localArtifacts": {
+    "releaseDirectory": "/workspace/police-release-20261220-v72",
+    "research": "docs/legal-research-2026-12-20-p16-gas-spray.json",
+    "application": "docs/legal-review-2026-12-20-p16a-apply.json",
+    "audit": "docs/legal-review-2026-12-20-p16a-audit.json"
+  },
+  "result": {
+    "version": 72,
+    "newlyVerifiedWholeQuestions": 0,
+    "supplementedQuestions": 1,
+    "changedOptions": 3,
+    "remainingChoice": 86,
+    "remainingEssay": 4,
+    "curatedEvents": 84,
+    "productionEvents": 87,
+    "originalsAndScoringPreserved": true,
+    "previousProductionEventsUnchanged": 86,
+    "otherItemsUnchanged": 1008,
+    "databaseBinding": "DB",
+    "access": "public",
+    "learningDataWrites": 0,
+    "authenticatedWriteTest": "not performed"
+  },
+  "next": {
+    "checkpoint": "P17-1",
+    "action": "先讀已存143取得紀錄與其原PDF／抽文讀頁，限盤點成功取得200的官方原件中抽文字不足或未讀影像頁；優先勤務／鑑識規定及轉發附件。先存候選的原URL／原UTC／SHA／頁次與已讀狀態，再讀第一個未讀頁；不新搜、不中斷重跑已停入口。",
+    "excluded": "本批已看113兩公告、MOEX原卷、搜尋表單、書目及已讀法院個案不當未讀法規原件。",
+    "gap": "P16題意A／B終局處分／移送限定仍待直接說明，沒有因發布而解除。"
+  }
+}

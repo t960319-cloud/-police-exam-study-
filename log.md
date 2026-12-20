@@ -1645,3 +1645,10 @@
 - P16-5已推送bf6b327。修改前再fetchGit／Sites源，main同bf6b327、Site源ba08146為祖先11／0，原生Site仍v71公開；新83事件baseline先存，不覆蓋前批。
 - [1題3選項](docs/legal-review-2026-12-20-p16a-apply.md)補81／95與113兩公告／正式考期、81廢止與許可句文字界線；A不概括無沒入權或兩終局必然並行，D個案引舊公告非現行依據。C與原題／官方B／真假／全部給分保持，A／B限定仍review，0整題核清。
 - 84事件／6份來源證據SHA、83歷史、原1009及其餘1008、現行review86／4與pnpm build均過；[實際驗收](docs/legal-review-2026-12-20-p16a-audit.json)。既有給分單元測試本批未重跑，未宣稱重跑；全量內容／給分保護已核。JSON／連結／diff通過。學習資料寫入0；同一窗口接發布，研究P17只核舊存本未讀影像頁。
+
+
+### 2026-12-20｜v72正式發布與全量回讀
+
+- P16-A已推送7acad86。沿同一整合窗口、既有全部發布授權，正常推送Site源並讀回同SHA，未force或另開Site。188檔dist archive含84事件、原DB綁定與hosting，save v72後原生deploy succeeded（04:37:15Z）。平台正規化包裝hash與本機tar分記，不誤比。
+- 正式API50＋37＝87，84整理逐筆匹配，原86事件完全不變；910選擇／66申論／33卡共1009項重播與來源一致，原題／全部給分與其餘1008項保持。native get_site與version確認v72／public／active／同7acad86，首頁／session匿名200。8份hosting／migration與v71逐檔相同，學習資料寫入0，未重新帳號登入／寫入驗收。
+- [發布證據](docs/production-legal-p16a-release-2026-12-20.json)JSON／archive SHA／數量與新增連結／diff通過；0新增整題核清，86／4、84整理。發布待辦完成，下一P17-1只讀既存143取得紀錄裡成功原件的未讀影像／不足抽文，先存候選，不重跑前輪入口。
