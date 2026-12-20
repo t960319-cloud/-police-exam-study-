@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+        <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>中央警察大學警學知識庫</title>
+    <meta name="title" content="Digital Archives" />
+    <meta name="description" content="典藏與檢索平台" />
+            <meta name="keywords" content="典藏,期刊,文章" />
+        <meta name="robots" content="index,follow" />
+            <link rel="icon" href="http://libir.cpu.edu.tw/storage/settings/general/b4K2xspjAeSBxftM9fRl8sLmoYCcse9p8JogufBo.png" />
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://libir.cpu.edu.tw/css/frontend-tailwind.css">
+        <link rel="stylesheet" href="https://libir.cpu.edu.tw/css/journals-articles-show.css">
+    </head>
+
+<body data-member-logged-in="0" data-member-login-url="https://libir.cpu.edu.tw/member/login" class="flex min-h-screen flex-col bg-gray-50 text-gray-900 antialiased">
+    <header class="sticky top-0 z-40 w-full border-b border-line bg-white">
+    <div class="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-4 min-[970px]:h-[70px] min-[970px]:px-24">
+        <a href="https://libir.cpu.edu.tw" class="flex items-center gap-3" aria-label="中央警察大學 警學知識庫">
+            <img src="http://libir.cpu.edu.tw/storage/settings/general/HqVVk1xyHkNCoyQd43JEsqmkJpHvlU10CYihqOb3.png" alt="中央警察大學" class="h-9 w-auto min-[970px]:h-12" />
+            <span class="hidden h-8 w-px bg-gray-300 min-[970px]:block"></span>
+            <span class="hidden text-lg font-semibold tracking-wide text-brand-700 min-[970px]:inline">警學知識庫</span>
+        </a>
+
+        <nav aria-label="主選單" data-clear-journal-selection class="hidden items-center gap-8 min-[970px]:flex">
+            <ul class="flex items-center gap-7 text-base font-medium text-gray-700">
+                <li>
+                    <a href="https://libir.cpu.edu.tw/about-us" class="transition-colors hover:text-brand-600">
+                        系統簡介
+                    </a>
+                </li>
+                <li>
+                    <a href="https://libir.cpu.edu.tw/journals" class="transition-colors hover:text-brand-600">
+                        期刊瀏覽
+                    </a>
+                </li>
+                <li>
+                    <a href="https://libir.cpu.edu.tw/journals?sort=popular&amp;max_results=100" class="transition-colors hover:text-brand-600">
+                        熱門點閱
+                    </a>
+                </li>
+                <li>
+                    <a href="https://libir.cpu.edu.tw/journals?sort=download&amp;max_results=100" class="transition-colors hover:text-brand-600">
+                        熱門下載
+                    </a>
+                </li>
+                <li>
+                    <a href="https://libir.cpu.edu.tw/advanced-search" class="transition-colors hover:text-brand-600">
+                        進階查詢
+                    </a>
+                </li>
+                <li>
+                    <a href="https://libir.cpu.edu.tw/member/favorites" data-requires-member-auth="1" data-auth-login-url="https://libir.cpu.edu.tw/member/login" class="transition-colors hover:text-brand-600">
+                        個人化服務
+                    </a>
+                </li>
+                <li>
+                    <a href="https://libir.cpu.edu.tw/topics" class="transition-colors hover:text-brand-600">
+                        專題典藏
+                    </a>
+                </li>
+            </ul>
+                            <a href="https://libir.cpu.edu.tw/member/login" class="flex items-center gap-1.5 text-base font-medium text-gray-700 transition-colors hover:text-brand-600">
+                    <img src="https://libir.cpu.edu.tw/images/user-alt-3.png" alt="" class="h-5 w-5" />
+                    登入
+                </a>
+                    </nav>
+
+        <button id="mobile-menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="mobile-menu"
+            class="inline-flex h-11 w-11 items-center justify-center rounded-md text-gray-700 transition-colors hover:bg-gray-100 hover:text-brand-600 min-[970px]:hidden">
+            <svg viewBox="0 0 24 24" fill="none" class="h-6 w-6" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path class="menu-line-bars" d="M4 6h16M4 12h16M4 18h16" />
+                <path class="menu-line-close hidden" d="M6 6l12 12M6 18L18 6" />
+            </svg>
+        </button>
+    </div>
+
+</header>
+
+<!-- Mobile full-screen menu (< 970px) -->
+<nav id="mobile-menu" aria-label="行動主選單" class="mobile-menu fixed inset-0 z-50 flex flex-col bg-white min-[970px]:hidden">
+    <!-- Internal header — mirrors main header so visually it feels like just the icon changed -->
+    <div class="flex h-16 shrink-0 items-center justify-between border-b border-line px-4">
+        <img src="http://libir.cpu.edu.tw/storage/settings/general/HqVVk1xyHkNCoyQd43JEsqmkJpHvlU10CYihqOb3.png" alt="中央警察大學" class="h-9 w-auto" />
+        <button id="mobile-menu-close" type="button" aria-label="關閉選單" class="inline-flex h-11 w-11 items-center justify-center rounded-md text-gray-700 transition-colors hover:bg-gray-100 hover:text-brand-600">
+            <svg viewBox="0 0 24 24" fill="none" class="h-6 w-6" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M6 6l12 12M6 18L18 6" />
+            </svg>
+        </button>
+    </div>
+
+    <!-- Menu items, scrollable if needed -->
+    <ul data-clear-journal-selection class="flex-1 divide-y divide-line overflow-y-auto">
+        <li>
+            <a href="https://libir.cpu.edu.tw/about-us" class="block px-4 py-5 text-lg font-medium text-gray-700 transition-colors hover:bg-brand-50 hover:text-brand-600">系統簡介</a>
+        </li>
+        <li>
+            <a href="https://libir.cpu.edu.tw/journals" class="block px-4 py-5 text-lg font-medium text-gray-700 transition-colors hover:bg-brand-50 hover:text-brand-600">期刊瀏覽</a>
+        </li>
+        <li>
+            <a href="https://libir.cpu.edu.tw/journals?sort=popular&amp;max_results=100" class="block px-4 py-5 text-lg font-medium text-gray-700 transition-colors hover:bg-brand-50 hover:text-brand-600">熱門點閱</a>
+        </li>
+        <li>
+            <a href="https://libir.cpu.edu.tw/journals?sort=download&amp;max_results=100" class="block px-4 py-5 text-lg font-medium text-gray-700 transition-colors hover:bg-brand-50 hover:text-brand-600">熱門下載</a>
+        </li>
+        <li>
+            <a href="https://libir.cpu.edu.tw/advanced-search" class="block px-4 py-5 text-lg font-medium text-gray-700 transition-colors hover:bg-brand-50 hover:text-brand-600">進階查詢</a>
+        </li>
+        <li>
+            <a href="https://libir.cpu.edu.tw/member/favorites" data-requires-member-auth="1" data-auth-login-url="https://libir.cpu.edu.tw/member/login" class="block px-4 py-5 text-lg font-medium text-gray-700 transition-colors hover:bg-brand-50 hover:text-brand-600">個人化服務</a>
+        </li>
+        <li>
+            <a href="https://libir.cpu.edu.tw/topics" class="block px-4 py-5 text-lg font-medium text-gray-700 transition-colors hover:bg-brand-50 hover:text-brand-600">專題典藏</a>
+        </li>
+                    <li>
+                <a href="https://libir.cpu.edu.tw/member/login" class="flex items-center gap-2 px-4 py-5 text-lg font-medium text-gray-700 transition-colors hover:bg-brand-50 hover:text-brand-600">
+                    <img src="https://libir.cpu.edu.tw/images/user-alt-3.png" alt="" class="h-5 w-5" />
+                    登入
+                </a>
+            </li>
+            </ul>
+</nav>
+            <main data-bookmark-csrf="jxpCiSozAAmZFad9bGRtazaQoDd29UzNQdg5Ewma" data-search-highlight-terms="[]">
+        <div class="mx-auto max-w-[1440px]">
+            <div class="grid grid-cols-1 md:grid-cols-2 md:divide-x md:divide-line">
+
+                <!-- ====== LEFT COLUMN — Article info & metadata ====== -->
+                <article class="order-2 px-4 py-16 md:order-none md:px-12">
+                    <!-- Action row: bookmark + share icons -->
+                    <div class="flex items-center justify-between">
+                        <button type="button" aria-label="加入收藏" data-bookmark data-article-id="1207" data-bookmark-url="https://libir.cpu.edu.tw/member/favorites/journal-articles/1207/toggle" data-favorited="0" class="inline-flex h-9 w-9 items-center justify-center rounded-md transition-colors text-gray-400 hover:text-red-600">
+                                                            <svg viewBox="0 0 24 24" fill="none" class="h-[18px] w-[18px]" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                                                    </button>
+                        <div class="flex items-center gap-2">
+                            <button type="button" data-share="line" aria-label="分享到 LINE" class="inline-flex h-9 w-9 items-center justify-center rounded-md text-[#00C300] hover:bg-gray-100 hover:text-[#007A00]">
+                                <svg viewBox="0 0 24 24" fill="currentColor" class="h-[18px] w-[18px]">
+                                    <path d="M19.365 9.863c.349 0 .63.285.631.638 0 .353-.281.637-.63.637h-1.751v1.125h1.75c.348 0 .631.285.631.638 0 .353-.282.638-.63.638h-2.386c-.345 0-.626-.286-.626-.638v-4.788c0-.351.282-.637.626-.637h2.386c.348 0 .629.285.629.638 0 .351-.281.636-.63.636h-1.75v1.125h1.75zm-3.855 3.875c0 .272-.176.515-.435.605-.082.027-.166.04-.249.04-.198 0-.387-.092-.501-.246l-2.213-2.967v2.609c0 .353-.279.638-.626.638-.349 0-.626-.285-.626-.638V8.992c0-.272.174-.514.435-.604.082-.029.166-.043.249-.043.198 0 .388.094.501.245l2.213 2.969V8.992c0-.351.282-.637.63-.637.346 0 .627.286.627.637v4.749zm-5.741 0c0 .353-.281.638-.631.638-.348 0-.629-.285-.629-.638V8.992c0-.351.281-.637.629-.637.35 0 .631.286.631.637v4.746zm-2.466.638H4.917c-.345 0-.63-.285-.63-.638V8.992c0-.351.285-.637.63-.637.348 0 .63.286.63.637v4.108h1.756c.348 0 .629.283.629.638 0 .353-.282.638-.629.638M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314" />
+                                </svg>
+                            </button>
+                            <button type="button" data-share="facebook" aria-label="分享到 Facebook" class="inline-flex h-9 w-9 items-center justify-center rounded-md text-[#1877F2] hover:bg-gray-100 hover:text-brand-600">
+                                <svg viewBox="0 0 24 24" fill="currentColor" class="h-[18px] w-[18px]">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073" />
+                                </svg>
+                            </button>
+                            <button type="button" data-share="copy" aria-label="複製連結" class="inline-flex h-9 w-9 items-center justify-center rounded-md text-ink hover:bg-gray-100 hover:text-brand-600">
+                                <svg viewBox="0 0 24 24" fill="none" class="h-[18px] w-[18px]" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Title -->
+                    <h1 data-search-highlight class="mt-6 text-2xl font-semibold leading-snug text-gray-900 md:text-3xl">
+                        論攜帶經公告查禁器械行為之處罰
+                        <span class="mt-2 block text-lg font-normal leading-snug text-ink md:text-xl">
+                            
+                        </span>
+                    </h1>
+
+                    <!-- Author + view/download stats -->
+                    <div class="mt-6 flex flex-wrap items-center justify-between gap-3 article-meta">
+                        <div class="flex items-center gap-2 text-base author">
+                            <svg viewBox="0 0 24 24" fill="none" class="h-[20px] w-[20px]" stroke="currentColor" stroke-width="1.75">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21c0-4 4-7 8-7s8 3 8 7" stroke-linecap="round" />
+                            </svg>
+                            <span data-search-highlight>
+                                陳景發
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-4 text-sm stats">
+                            <span class="inline-flex items-center gap-1.5">
+                                <img src="https://libir.cpu.edu.tw/images/eye.png" alt="" class="h-5 w-5" />
+                                <span>37</span>
+                            </span>
+                            <span class="inline-flex items-center gap-1.5">
+                                <img src="https://libir.cpu.edu.tw/images/exit-down.png" alt="" class="h-5 w-5" />
+                                <span>3</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- 目錄 (Table of Contents / Article Metadata) -->
+                    <details class="mt-12" open>
+                        <summary class="flex items-center justify-between pb-3">
+                            <h2 class="text-xl font-semibold text-brand-600 md:text-2xl">書目資料</h2>
+                            <svg viewBox="0 0 24 24" fill="none" class="chevron h-6 w-6 text-brand-600" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9l6 6 6-6" />
+                            </svg>
+                        </summary>
+
+                        <div class="divide-y divide-line">
+                            <!-- 摘要 -->
+                            
+                            <!-- 關鍵字 -->
+                                                            <div class="py-2">
+                                    <h3 class="mb-3 text-base font-medium text-brand-600">關鍵字</h3>
+                                    <p data-search-highlight class="text-base leading-relaxed text-gray-900">
+                                                                                                                            <a href="https://libir.cpu.edu.tw/journals?main_scope=keywords&amp;main_keyword=%E5%85%AC%E5%91%8A" class="underline underline-offset-2 hover:text-brand-600">公告</a>
+                                             、                                                                                     <a href="https://libir.cpu.edu.tw/journals?main_scope=keywords&amp;main_keyword=%E5%85%AC%E5%91%8A%E6%9F%A5%E7%A6%81%E4%B9%8B%E5%99%A8%E6%A2%B0" class="underline underline-offset-2 hover:text-brand-600">公告查禁之器械</a>
+                                             、                                                                                     <a href="https://libir.cpu.edu.tw/journals?main_scope=keywords&amp;main_keyword=%E5%99%A8%E6%A2%B0%E6%9F%A5%E7%A6%81%E5%85%AC%E5%91%8A" class="underline underline-offset-2 hover:text-brand-600">器械查禁公告</a>
+                                             、                                                                                     <a href="https://libir.cpu.edu.tw/journals?main_scope=keywords&amp;main_keyword=%E6%B3%95%E5%BE%8B%E4%BF%9D%E7%95%99%E5%8E%9F%E5%89%87" class="underline underline-offset-2 hover:text-brand-600">法律保留原則</a>
+                                                                                                                        </p>
+                                </div>
+                            
+                            <!-- Simple meta rows -->
+                            <div class="py-2">
+                                <h3 class="mb-3 text-base font-medium text-brand-600">刊名</h3>
+                                <p data-search-highlight class="text-base leading-relaxed text-gray-900">
+                                    <a href="https://libir.cpu.edu.tw/journals/9" class="underline underline-offset-2 hover:text-brand-600">法學論集</a>
+                                </p>
+                            </div>
+                                                                                        <div class="py-2">
+                                    <h3 class="mb-3 text-base font-medium text-brand-600">期別</h3>
+                                    <p data-search-highlight class="text-base text-gray-900">
+                                        第二十四期, N.24
+                                    </p>
+                                </div>
+                                                                                        <div class="py-2">
+                                    <h3 class="mb-3 text-base font-medium text-brand-600">年代</h3>
+                                    <p class="text-base text-gray-900">2013/07</p>
+                                </div>
+                                                                                                                                                                                                        <div data-search-highlight class="py-2">
+                                    <h3 class="mb-3 text-base font-medium text-brand-600">語言</h3>
+                                    <p class="text-base text-gray-900">中文</p>
+                                </div>
+                                                                                        <div data-search-highlight class="py-2">
+                                    <h3 class="mb-3 text-base font-medium text-brand-600">學校</h3>
+                                    <p class="text-base text-gray-900">中央警察大學</p>
+                                </div>
+                                                                                                                    <div class="py-2">
+                                    <h3 class="mb-3 text-base font-medium text-brand-600">全文連結</h3>
+                                    <p class="text-base text-gray-900">
+                                                                                    <div class="flex items-center gap-3">
+                                                                                                
+                                                <a
+                                                    href="https://libir.cpu.edu.tw/articles/1207/attachments/14355/download"
+                                                                                                        class="inline-flex items-center rounded-md border border-line px-2 py-1 text-xs text-ink hover:border-brand-600 hover:text-brand-600"
+                                                >下載PDF全文</a>
+                                            </div>
+                                                                            </p>
+                                </div>
+                                                    </div>
+                    </details>
+
+                    <!-- 相關連結 -->
+                                            <details class="mt-12 border-t border-line pt-8" open>
+                            <summary class="flex items-center justify-between pb-3">
+                                <h2 class="text-xl font-semibold text-brand-600 md:text-2xl">相關連結</h2>
+                                <svg viewBox="0 0 24 24" fill="none" class="chevron h-6 w-6 text-brand-600" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M6 9l6 6 6-6" />
+                                </svg>
+                            </summary>
+
+                            <ul data-search-highlight class="mt-4 space-y-4 pl-6 text-base">
+                                                                <li class="list-disc text-ink">
+                                    <a href="https://libir.cpu.edu.tw/articles/6704" class="text-gray-900 underline underline-offset-2 hover:text-brand-600">
+                                    從憲法法庭111年憲判字第1號判決論取締酒駕強制抽血之正當法律程序
+                                    </a>
+                                </li>
+                                                                <li class="list-disc text-ink">
+                                    <a href="https://libir.cpu.edu.tw/articles/4385" class="text-gray-900 underline underline-offset-2 hover:text-brand-600">
+                                    淺談取締類似真槍之玩具槍的幾個問題（AlN2LW204）
+                                    </a>
+                                </li>
+                                                                <li class="list-disc text-ink">
+                                    <a href="https://libir.cpu.edu.tw/articles/3927" class="text-gray-900 underline underline-offset-2 hover:text-brand-600">
+                                    機關間權限分配與職權行使之研究--以入出國及移民法為例
+                                    </a>
+                                </li>
+                                                                <li class="list-disc text-ink">
+                                    <a href="https://libir.cpu.edu.tw/articles/2374" class="text-gray-900 underline underline-offset-2 hover:text-brand-600">
+                                    性侵犯類型學及其處遇措施之研究
+                                    </a>
+                                </li>
+                                                            </ul>
+                        </details>
+                    
+                </article>
+
+                <!-- ====== RIGHT COLUMN — PDF viewer slot ====== -->
+                <aside class="order-1 px-4 py-16 md:order-none md:px-12">
+                    <div class="sticky top-24">
+                                                                                <div
+                                id="pdfjs-viewer"
+                                data-pdf-url="https://libir.cpu.edu.tw/articles/1207/attachments/14355/preview"
+                                data-pdf-title="02"
+                                data-pdfjs-url="https://libir.cpu.edu.tw/vendor/pdfjs/pdf.min.js"
+                                data-pdfjs-worker-url="https://libir.cpu.edu.tw/vendor/pdfjs/pdf.worker.min.js"
+                                data-pdfjs-wasm-url="https://libir.cpu.edu.tw/vendor/pdfjs/wasm/"
+                                class="relative mx-auto w-full max-w-[480px] overflow-hidden rounded-md border border-line bg-gray-100 shadow-card"
+                                aria-label="PDF 預覽"
+                            >
+                                <div class="flex h-12 items-center justify-between gap-2 border-b border-line bg-white px-2 sm:px-3">
+                                    <div class="flex items-center gap-1">
+                                        <button id="pdfjs-previous" type="button" aria-label="上一頁" class="inline-flex h-8 w-8 items-center justify-center rounded-md text-gray-700 hover:bg-brand-50 hover:text-brand-600 disabled:cursor-not-allowed disabled:opacity-35">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M15 18l-6-6 6-6" /></svg>
+                                        </button>
+                                        <span class="min-w-[68px] text-center text-sm text-gray-700"><span id="pdfjs-page-current">1</span> / <span id="pdfjs-page-total">0</span></span>
+                                        <button id="pdfjs-next" type="button" aria-label="下一頁" class="inline-flex h-8 w-8 items-center justify-center rounded-md text-gray-700 hover:bg-brand-50 hover:text-brand-600 disabled:cursor-not-allowed disabled:opacity-35">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M9 6l6 6-6 6" /></svg>
+                                        </button>
+                                    </div>
+                                    <div class="flex items-center gap-1">
+                                        <button id="pdfjs-zoom-out" type="button" aria-label="縮小" class="inline-flex h-8 w-8 items-center justify-center rounded-md text-gray-700 hover:bg-brand-50 hover:text-brand-600 disabled:cursor-not-allowed disabled:opacity-35">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-4 w-4"><path d="M5 12h14" /></svg>
+                                        </button>
+                                        <span id="pdfjs-zoom-label" class="hidden min-w-[46px] text-center text-xs text-gray-600 sm:inline">100%</span>
+                                        <button id="pdfjs-zoom-in" type="button" aria-label="放大" class="inline-flex h-8 w-8 items-center justify-center rounded-md text-gray-700 hover:bg-brand-50 hover:text-brand-600 disabled:cursor-not-allowed disabled:opacity-35">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-4 w-4"><path d="M12 5v14M5 12h14" /></svg>
+                                        </button>
+                                        <a id="pdfjs-open-link" href="https://libir.cpu.edu.tw/articles/1207/attachments/14355/preview" target="_blank" rel="noopener" aria-label="另開文章全文" class="inline-flex h-8 w-8 items-center justify-center rounded-md text-gray-700 hover:bg-brand-50 hover:text-brand-600">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M14 3h7v7M10 14L21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5" /></svg>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div id="pdfjs-viewport" class="pdfjs-viewport w-full p-3">
+                                    <canvas id="pdfjs-canvas" class="block bg-white shadow"></canvas>
+                                    <div id="pdfjs-error" class="hidden h-full min-h-64 items-center justify-center p-6 text-center">
+                                        <div>
+                                            <p id="pdfjs-error-message" class="text-sm leading-6 text-gray-600"></p>
+                                            <a id="pdfjs-error-download" href="https://libir.cpu.edu.tw/articles/1207/attachments/14355/download" class="mt-4 inline-flex h-10 items-center rounded-full bg-brand-600 px-4 text-sm font-medium text-white hover:bg-brand-700">下載 PDF</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div id="pdf-preview-loading" class="absolute inset-0 hidden items-center justify-center rounded-md bg-white/80">
+                                    <div class="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm text-gray-600 shadow">
+                                        <span class="h-4 w-4 animate-spin rounded-full border-2 border-gray-300 border-t-brand-600"></span>
+                                        載入中...
+                                    </div>
+                                </div>
+                            </div>
+                                                                        </div>
+                </aside>
+
+            </div>
+        </div>
+    </main>
+
+    <div id="member-login-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="member-login-modal-title">
+        <div id="member-login-modal-backdrop" class="absolute inset-0 bg-gray-900/50"></div>
+        <div class="relative w-full max-w-md rounded-2xl bg-white p-6 shadow-cardHover ring-1 ring-line">
+            <h2 id="member-login-modal-title" class="text-lg font-semibold text-gray-900">請先登入會員</h2>
+            <p class="mt-2 text-sm leading-6 text-ink">此功能需要先登入會員。要立即前往登入嗎？</p>
+            <div class="mt-6 flex justify-end gap-3">
+                <button type="button" id="member-login-modal-cancel" class="inline-flex h-10 items-center rounded-full border border-line bg-white px-4 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50">先不要</button>
+                <a id="member-login-modal-confirm" href="https://libir.cpu.edu.tw/member/login" class="inline-flex h-10 items-center rounded-full bg-brand-600 px-4 text-sm font-medium text-white transition-colors hover:bg-brand-700">前往登入</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="relative mt-10 overflow-hidden bg-brand-900 text-white">
+    <!-- Decorative golden doves on the right -->
+    <img src="https://libir.cpu.edu.tw/images/警學知識庫footer金色系列鴿子去背.png" alt="" aria-hidden class="pointer-events-none absolute inset-y-0 right-0 hidden h-full w-auto object-contain object-right md:block" />
+
+    <div
+        class="relative mx-auto flex max-w-[1440px] flex-col items-start gap-5 px-4 py-7 md:flex-row md:items-center md:px-24">
+        <img src="https://libir.cpu.edu.tw/images/Footer-警大90周年logo(無字版).png" alt="中央警察大學 90 周年校徽" class="h-16 w-auto md:h-[88px]" />
+        <div class="space-y-2 text-base text-gray-200">
+            <div class="flex flex-col gap-2 md:flex-row md:items-center md:gap-6">
+                                    <p class="inline-flex items-center gap-2">
+                        <img src="https://libir.cpu.edu.tw/images/geo-alt.png" alt="" class="h-[18px] w-[18px]" />
+                        333322 桃園市龜山區大崗里樹人路56號
+                    </p>
+                                                    <p class="inline-flex items-center gap-2">
+                        <img src="https://libir.cpu.edu.tw/images/phone.png" alt="" class="h-[18px] w-[18px]" />
+                        (03)3282321 #4812
+                    </p>
+                                            </div>
+            <p class="text-sm text-gold-500">
+                © 2026 中央警察大學圖書館 <a href="https://libir.cpu.edu.tw/pages/Copyright" class="underline-offset-2 hover:underline">版權說明</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://libir.cpu.edu.tw/js/member-auth-gate.js"></script>
+    <script src="https://libir.cpu.edu.tw/js/search-suggestions.js"></script>
+        <script src="https://libir.cpu.edu.tw/js/frontend-journal-article-show.js"></script>
+    <script type="module" src="https://libir.cpu.edu.tw/js/pdf-viewer.js?v=1787622335"></script>
+</body>
+
+</html>
