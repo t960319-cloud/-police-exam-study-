@@ -36,7 +36,7 @@
 - [legal-review-2026-12-20-p17a-apply.json](legal-review-2026-12-20-p17a-apply.json)（新84前快照、原著／法條分層與實際驗收）
 - [legal-review-2026-12-20-p17a-audit.json](legal-review-2026-12-20-p17a-audit.json)（原1009給分／84歷史／其餘1008保持，僅本題解除待核）
 
-- [legal-research-2026-12-20-p17-saved-images.json](legal-research-2026-12-20-p17-saved-images.json)（原著／兩法及四選項矩陣已採核清，P17-A驗收通過，待發布）
+- [legal-research-2026-12-20-p17-saved-images.json](legal-research-2026-12-20-p17-saved-images.json)（原著／兩法及四選項矩陣已採核清，v73正式回讀85／4）
 
 - [legal-review-2026-12-20-p16a-apply.md](legal-review-2026-12-20-p16a-apply.md)（1題3選項新舊公告版本補充，86／4、84整理）
 - [legal-review-2026-12-20-p16a-apply.json](legal-review-2026-12-20-p16a-apply.json)（新83前快照、6證據及Git／Sites預檢）
@@ -333,7 +333,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（35 份）
+## 發布與正式站證據（36 份）
+
+- [production-legal-p17a-release-2026-12-20.json](production-legal-p17a-release-2026-12-20.json)（v73同源880b61d，85／4、核清1題，全1009與原87歷史保持）
 
 - [production-legal-p16a-release-2026-12-20.json](production-legal-p16a-release-2026-12-20.json)（v72同源7acad86，84整理／原86歷史及全1009回讀保持）
 
