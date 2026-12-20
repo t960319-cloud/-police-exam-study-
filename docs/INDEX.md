@@ -32,7 +32,7 @@
 
 ## 法規查證與證據（136 份）
 
-- [legal-research-2026-12-20-p17-saved-images.json](legal-research-2026-12-20-p17-saved-images.json)（舊PDF盤點／1207原著已得，直接法條行為與分流段落已讀，續兩法版本對照）
+- [legal-research-2026-12-20-p17-saved-images.json](legal-research-2026-12-20-p17-saved-images.json)（原著／兩法沿革及四選項矩陣完成；待P17-A全量驗收後減1題）
 
 - [legal-review-2026-12-20-p16a-apply.md](legal-review-2026-12-20-p16a-apply.md)（1題3選項新舊公告版本補充，86／4、84整理）
 - [legal-review-2026-12-20-p16a-apply.json](legal-review-2026-12-20-p16a-apply.json)（新83前快照、6證據及Git／Sites預檢）

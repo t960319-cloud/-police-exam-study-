@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-20T04:53:20.395804+00:00",
+  "recordedAt": "2026-12-20T04:58:49.622572+00:00",
   "source": "docs/legal-recovery-2026-12-17-source-checkpoint.json",
   "stats": {
     "records": 143,
@@ -2460,7 +2460,7 @@
     }
   ],
   "boundary": "Only successful saved official PDFs from the existing 143-record index; sparse image pages are candidates, not confirmed missing originals or new legal sources. No network requests and no OCR/decryption performed.",
-  "checkpoint": "P17-2",
+  "checkpoint": "P17-3",
   "baselineGit": "aef9c5e8e8f4e0c653d669ab28fdf918a1eca152",
   "counts": {
     "remainingChoice": 86,
@@ -2468,7 +2468,7 @@
     "curatedEvents": 84,
     "newWholeItemsVerified": 0,
     "questionChanges": 0,
-    "newHttp": 2,
+    "newHttp": 5,
     "learningDataWrites": 0
   },
   "candidateDecisions": [
@@ -2502,9 +2502,9 @@
     "evidenceBoundary": "即使取得全文，也須標學術原典，不當法規原件或主管機關函釋；需原函則沿確切引用再核。"
   },
   "next": {
-    "checkpoint": "P17-3",
-    "action": "直接核既有官方兩法原文與沿革：警械使用條例14，以及社維43／45／58／63之113與目前版本；不新搜個案。新原著是解題論證而非法令替代，分法律正文、公告與學理角色。",
-    "closureCriteria": "僅在原件／版本已核且各選項的程序方向與適用界線均能說清時，才解除法源待核。保留原題省略前提提醒，不捏造未經許可等個案事實、不聲稱所有瓦斯罐均同一處理。"
+    "checkpoint": "P17-A",
+    "action": "以新84事件baseline、Git／Sites最新來源預檢，採入本題四選項的法源核清與明示適用提醒；原官方B及全部原文／配分／真假保持。只在全1009、84歷史、其餘1008與新review計數、來源及建置通過後，減1題並commit＋push；正式再同一窗口發布回讀。",
+    "expectedAfterSuccessfulAudit": "85選擇／4申論、85整理事件；目前仍86／4、84。"
   },
   "publication": "正式v72已回讀通過；本步僅研究保存，不再次發布。",
   "baselineGitStep2": "3d27f513c1da4e2af1615ee84ca15fcbdbc2c475",
@@ -2567,5 +2567,129 @@
     "quotationCharacters": 56,
     "preservation": "原PDF保留工作區快取，repo保存官方URL／原UTC／SHA／讀頁與辨識性短引，全文仍依精確原URL回讀。"
   },
-  "decisionStep2": "這是直接討論攜帶、14條但書與法院分流的原著，可補目前A／B只依一般對物／對人權限區分的不足；尚未先改旗標。下一對照法律原文及考年／現行版本，確認四選項在限定範圍內是否可結案；許可及器械事實不可補造成已發生。"
+  "decisionStep2": "這是直接討論攜帶、14條但書與法院分流的原著，可補目前A／B只依一般對物／對人權限區分的不足；尚未先改旗標。下一對照法律原文及考年／現行版本，確認四選項在限定範圍內是否可結案；許可及器械事實不可補造成已發生。",
+  "baselineGitStep3": "d7ac5c8ddbe3ef4d519bf0e792febd4b06850a9a",
+  "step3LawRetrievals": [
+    {
+      "key": "p17-weapons-act-current",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000005",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:54:26.488189+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000005 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22357,
+      "sha256": "7b2470729e5fbe23286383ee56562c19d30ed7018018e6e1bb8a81e84c6af984",
+      "rawPath": "/workspace/police-legal-research/p17-20261220/p17-weapons-act-current",
+      "textPath": "/workspace/police-legal-research/p17-20261220/p17-weapons-act-current.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p17-weapons-act-current.html"
+    },
+    {
+      "key": "p17-social-act-history",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000057",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:54:26.488648+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000057 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10931,
+      "sha256": "2dca0a7c4518228e36e9e621ba87caca29f68e31b182bd456fb1db2b1c54fe03",
+      "rawPath": "/workspace/police-legal-research/p17-20261220/p17-social-act-history",
+      "textPath": "/workspace/police-legal-research/p17-20261220/p17-social-act-history.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p17-social-act-history.html"
+    },
+    {
+      "key": "p17-social-act-current",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000057",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:54:26.489152+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000057 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 80488,
+      "sha256": "c68667b6c073917cb12d2343c990e217531d66992c604a9093bdcc7e1548ff52",
+      "rawPath": "/workspace/police-legal-research/p17-20261220/p17-social-act-current",
+      "textPath": "/workspace/police-legal-research/p17-20261220/p17-social-act-current.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p17-social-act-current.html"
+    }
+  ],
+  "step3ExactArticles": [
+    {
+      "key": "p17-weapons-act-current",
+      "articleLabel": "第十四條",
+      "normalizedFullArticle": "第十四條警械非經內政部或其授權之警察機關許可，不得定製、售賣或持有，違者由警察機關沒入。但法律另有規定者，從其規定。前項許可定製、售賣或持有之警械種類規格、許可條件、許可之申請、審查、註銷、撤銷或廢止及其他應遵行事項之辦法，由內政部定之。",
+      "sourceHeading": "col-no exact match and sibling col-data",
+      "articleBody": "警械非經內政部或其授權之警察機關許可，不得定製、售賣或持有，違者由警察機關沒入。但法律另有規定者，從其規定。前項許可定製、售賣或持有之警械種類規格、許可條件、許可之申請、審查、註銷、撤銷或廢止及其他應遵行事項之辦法，由內政部定之。"
+    },
+    {
+      "key": "p17-social-act-current",
+      "articleLabel": "第四十三條",
+      "normalizedFullArticle": "第四十三條左列各款案件，警察機關於訊問後，除有繼續調查必要者外，應即作成處分書：一、違反本法行為專處罰鍰或申誡之案件。二、違反本法行為選擇處罰鍰或申誡之案件。三、依第一款、第二款之處分，併宣告沒入者。四、單獨宣告沒入者。五、認為對第一款、第二款之案件應免除處罰者。前項處分書應載明左列事項：一、行為人之姓名、性別、出生年月日、國民身分證統一號碼、職業、住所或居所。二、主文。三、事實及理由，得僅記載其要領。四、適用之法條。五、處分機關及年、月、日。六、不服處分者，得於處分書送達之翌日起五日內，以書狀敘述理由，經原處分之警察機關，向該管簡易庭聲明異議。",
+      "sourceHeading": "col-no exact match and sibling col-data",
+      "articleBody": "左列各款案件，警察機關於訊問後，除有繼續調查必要者外，應即作成處分書：一、違反本法行為專處罰鍰或申誡之案件。二、違反本法行為選擇處罰鍰或申誡之案件。三、依第一款、第二款之處分，併宣告沒入者。四、單獨宣告沒入者。五、認為對第一款、第二款之案件應免除處罰者。前項處分書應載明左列事項：一、行為人之姓名、性別、出生年月日、國民身分證統一號碼、職業、住所或居所。二、主文。三、事實及理由，得僅記載其要領。四、適用之法條。五、處分機關及年、月、日。六、不服處分者，得於處分書送達之翌日起五日內，以書狀敘述理由，經原處分之警察機關，向該管簡易庭聲明異議。"
+    },
+    {
+      "key": "p17-social-act-current",
+      "articleLabel": "第四十五條",
+      "normalizedFullArticle": "第四十五條第四十三條第一項所列各款以外之案件，警察機關於訊問後，應即移送該管簡易庭裁定。前項警察機關移請裁定之案件，該管簡易庭認為不應處罰或以不處拘留、勒令歇業、停止營業為適當者，得逕為不罰或其他處罰之裁定。",
+      "sourceHeading": "col-no exact match and sibling col-data",
+      "articleBody": "第四十三條第一項所列各款以外之案件，警察機關於訊問後，應即移送該管簡易庭裁定。前項警察機關移請裁定之案件，該管簡易庭認為不應處罰或以不處拘留、勒令歇業、停止營業為適當者，得逕為不罰或其他處罰之裁定。"
+    },
+    {
+      "key": "p17-social-act-current",
+      "articleLabel": "第五十八條",
+      "normalizedFullArticle": "第五十八條受裁定人或原移送之警察機關對於簡易庭就第四十五條移送之案件所為之裁定，有不服者，得向同法院普通庭提起抗告；對於普通庭之裁定，不得再行抗告。",
+      "sourceHeading": "col-no exact match and sibling col-data",
+      "articleBody": "受裁定人或原移送之警察機關對於簡易庭就第四十五條移送之案件所為之裁定，有不服者，得向同法院普通庭提起抗告；對於普通庭之裁定，不得再行抗告。"
+    },
+    {
+      "key": "p17-social-act-current",
+      "articleLabel": "第六十三條",
+      "normalizedFullArticle": "第六十三條有左列各款行為之一者，處三日以下拘留或新臺幣三萬元以下罰鍰：一、無正當理由攜帶具有殺傷力之器械、化學製劑或其他危險物品者。二、無正當理由鳴槍者。三、無正當理由，攜帶用於開啟或破壞門、窗、鎖或其他安全設備之工具者。四、放置、投擲或發射有殺傷力之物品而有危害他人身體或財物之虞者。五、散佈謠言，足以影響公共之安寧者。六、蒙面偽裝或以其他方法驚嚇他人有危害安全之虞者。七、關於製造、運輸、販賣、貯存易燃、易爆或其他危險物品之營業，未經主管機關許可；或其營業設備及方法，違反法令規定者。八、製造、運輸、販賣、攜帶或公然陳列經主管機關公告查禁之器械者。前項第七款、第八款，其情節重大或再次違反者，處或併處停止營業或勒令歇業。",
+      "sourceHeading": "col-no exact match and sibling col-data",
+      "articleBody": "有左列各款行為之一者，處三日以下拘留或新臺幣三萬元以下罰鍰：一、無正當理由攜帶具有殺傷力之器械、化學製劑或其他危險物品者。二、無正當理由鳴槍者。三、無正當理由，攜帶用於開啟或破壞門、窗、鎖或其他安全設備之工具者。四、放置、投擲或發射有殺傷力之物品而有危害他人身體或財物之虞者。五、散佈謠言，足以影響公共之安寧者。六、蒙面偽裝或以其他方法驚嚇他人有危害安全之虞者。七、關於製造、運輸、販賣、貯存易燃、易爆或其他危險物品之營業，未經主管機關許可；或其營業設備及方法，違反法令規定者。八、製造、運輸、販賣、攜帶或公然陳列經主管機關公告查禁之器械者。前項第七款、第八款，其情節重大或再次違反者，處或併處停止營業或勒令歇業。"
+    }
+  ],
+  "versionBridge": {
+    "weaponsAct": "12/20直接現行全文標111.10.19；第14條列定製／售賣／持有、警察沒入及另有法律從其規定。所核文字與原著所引第1項相同。",
+    "socialAct": "完整9筆沿革，113當年最新110.5.26修32／50；114.6.11僅修9／64／72／89。本題43／45／58／63自80制定至現在未在修正清單變更，與原題當年文字相同。",
+    "parseMethod": "按col-no法條標題精確匹配，再讀同列col-data；不把第45條正文引用第43條誤抓成第43條。",
+    "noticeVersions": "本題1136/15–16考期用81公告／95表；1137/8後25692種類、25694查禁及明廢81，原件已P16核。"
+  },
+  "optionClosureMatrix": [
+    {
+      "option": "A",
+      "rule": "警械14仍有未許可持有的對物沒入權，社維43亦有單獨沒入；不得概括否認。",
+      "explanation": "原題問攜帶查禁器械案件如何處理，不能只因這些權限存在，便用沒入物品代替涉及社維63本罰案件的45條分流。學術原著第2頁直接比較行為類型，第3註6另說明其他法律規定的適用關係；不是主張所有攜帶均不可能另涉持有。",
+      "closedScope": "依官方B的程序解題方向分析A，不宣稱另有持有事實時警察一概無權。"
+    },
+    {
+      "option": "B",
+      "rule": "社維63(1)8含拘留；43列舉之外案件依45訊問後送簡易庭，45(2)得為不罰或其他處罰。",
+      "explanation": "按本題官方B，以涉嫌社維案件分流理解；原著14頁有直接移送簡易庭解釋，與法條本文相互對照。器械、公告、許可與嫌疑仍先查明，不能由商品名稱或答案B倒造終局有責。",
+      "closedScope": "確定案件的法定程序方向，沒有把題幹未載事實補成查獲結論。"
+    },
+    {
+      "option": "C",
+      "rule": "45是初次移送簡易庭，58才是向同法院普通庭抗告。",
+      "explanation": "C混淆初次處理與救濟法院，原文／版本直接可核。"
+    },
+    {
+      "option": "D",
+      "rule": "45(2)把移送與最終不罰分開；不因仍須判斷責任就一概不罰。",
+      "explanation": "學者對授權明確性批判或修法建議也不等於公告已被宣告無效。後來個案引舊公告不能推舊公告仍現行，已以113新公告原文校正。"
+    }
+  ],
+  "closureDecision": {
+    "eligibleAfterApplicationAndAudit": true,
+    "target": "law113-inner-10",
+    "scope": "官方B所對應的案件初次分流，以及相關法源／考年與後續版本，四選項解釋已有直接正文、公告及明示學理支持。",
+    "whyDifferentFromP16": "P16僅補版本、仍留A／B抽象並存疑問；P17取得直接比較攜帶與14列舉、第14但書、63案件法院分流的原著，並以精確條文及完整沿革核對，已能在明示解題前提內說明A非完整處理、B分流、C救濟混淆及D不當概括。",
+    "limitationsRemainVisible": "核清不是認定任何實際攜帶者必有責，亦不是宣告所有民用防狼罐為警械；題幹未交代的許可／成分／嫌疑仍須調查，這些提醒保留，不假造官方命題理由。",
+    "academicBoundary": "學術原著為解題論證，未冒充機關函釋；授權批判與修法建議獨立標示，未當公告或法律已失效。",
+    "countsNotReducedYet": "尚未套用與驗收前，實際仍86選擇／4申論、84事件。"
+  }
 }
