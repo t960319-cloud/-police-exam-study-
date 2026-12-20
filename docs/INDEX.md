@@ -30,9 +30,13 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（136 份）
+## 法規查證與證據（139 份）
 
-- [legal-research-2026-12-20-p17-saved-images.json](legal-research-2026-12-20-p17-saved-images.json)（原著／兩法沿革及四選項矩陣完成；待P17-A全量驗收後減1題）
+- [legal-review-2026-12-20-p17a-apply.md](legal-review-2026-12-20-p17a-apply.md)（法規10法源核清1題，Git85／4、85整理）
+- [legal-review-2026-12-20-p17a-apply.json](legal-review-2026-12-20-p17a-apply.json)（新84前快照、原著／法條分層與實際驗收）
+- [legal-review-2026-12-20-p17a-audit.json](legal-review-2026-12-20-p17a-audit.json)（原1009給分／84歷史／其餘1008保持，僅本題解除待核）
+
+- [legal-research-2026-12-20-p17-saved-images.json](legal-research-2026-12-20-p17-saved-images.json)（原著／兩法及四選項矩陣已採核清，P17-A驗收通過，待發布）
 
 - [legal-review-2026-12-20-p16a-apply.md](legal-review-2026-12-20-p16a-apply.md)（1題3選項新舊公告版本補充，86／4、84整理）
 - [legal-review-2026-12-20-p16a-apply.json](legal-review-2026-12-20-p16a-apply.json)（新83前快照、6證據及Git／Sites預檢）

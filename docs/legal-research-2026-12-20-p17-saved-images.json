@@ -2460,14 +2460,14 @@
     }
   ],
   "boundary": "Only successful saved official PDFs from the existing 143-record index; sparse image pages are candidates, not confirmed missing originals or new legal sources. No network requests and no OCR/decryption performed.",
-  "checkpoint": "P17-3",
+  "checkpoint": "P17-A applied and audited",
   "baselineGit": "aef9c5e8e8f4e0c653d669ab28fdf918a1eca152",
   "counts": {
-    "remainingChoice": 86,
+    "remainingChoice": 85,
     "remainingEssay": 4,
-    "curatedEvents": 84,
-    "newWholeItemsVerified": 0,
-    "questionChanges": 0,
+    "curatedEvents": 85,
+    "newWholeItemsVerified": 1,
+    "questionChanges": 1,
     "newHttp": 5,
     "learningDataWrites": 0
   },
@@ -2502,9 +2502,8 @@
     "evidenceBoundary": "即使取得全文，也須標學術原典，不當法規原件或主管機關函釋；需原函則沿確切引用再核。"
   },
   "next": {
-    "checkpoint": "P17-A",
-    "action": "以新84事件baseline、Git／Sites最新來源預檢，採入本題四選項的法源核清與明示適用提醒；原官方B及全部原文／配分／真假保持。只在全1009、84歷史、其餘1008與新review計數、來源及建置通過後，減1題並commit＋push；正式再同一窗口發布回讀。",
-    "expectedAfterSuccessfulAudit": "85選擇／4申論、85整理事件；目前仍86／4、84。"
+    "checkpoint": "發布P17-A後P18-1",
+    "action": "同一窗口先發布及回讀，再接law113-outer-22 C／D直接函／表件，先核已試MOJ命令解散查詢，未試才一次，不以個案代全國格式。"
   },
   "publication": "正式v72已回讀通過；本步僅研究保存，不再次發布。",
   "baselineGitStep2": "3d27f513c1da4e2af1615ee84ca15fcbdbc2c475",
@@ -2690,6 +2689,7 @@
     "whyDifferentFromP16": "P16僅補版本、仍留A／B抽象並存疑問；P17取得直接比較攜帶與14列舉、第14但書、63案件法院分流的原著，並以精確條文及完整沿革核對，已能在明示解題前提內說明A非完整處理、B分流、C救濟混淆及D不當概括。",
     "limitationsRemainVisible": "核清不是認定任何實際攜帶者必有責，亦不是宣告所有民用防狼罐為警械；題幹未交代的許可／成分／嫌疑仍須調查，這些提醒保留，不假造官方命題理由。",
     "academicBoundary": "學術原著為解題論證，未冒充機關函釋；授權批判與修法建議獨立標示，未當公告或法律已失效。",
-    "countsNotReducedYet": "尚未套用與驗收前，實際仍86選擇／4申論、84事件。"
+    "researchCountBeforeApplication": "尚未套用與驗收前，實際仍86選擇／4申論、84事件。",
+    "applicationResult": "P17-A已採納並全量驗收，85／4、85整理，法源／版本核清；原題省略提醒與官方B保持。"
   }
 }

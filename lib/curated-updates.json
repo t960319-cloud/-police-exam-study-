@@ -53863,5 +53863,155 @@
         ]
       }
     ]
+  },
+  {
+    "eventId": "legal-review-20261220-p17a",
+    "kind": "update",
+    "checkedAt": "2026-12-20",
+    "createdAt": 1797742992813,
+    "summary": "核清113法規10題的法源／版本與案件分流：補直接原著及兩法同文沿革，依官方B解題；器械、許可及嫌疑須查明的提醒與所有原給分保留。",
+    "sources": [
+      {
+        "title": "陳景發2013〈論攜帶經公告查禁器械行為之處罰〉原著・頁2／註6／14（學理解釋，非主管函釋或無效裁判）",
+        "url": "https://libir.cpu.edu.tw/articles/1207/attachments/14355/download"
+      },
+      {
+        "title": "全國警察法規庫・警械使用條例第14條現行原文（12/20）",
+        "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000005"
+      },
+      {
+        "title": "全國警察法規庫・社維法完整沿革：43／45／58／63當年與目前同文",
+        "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000057"
+      },
+      {
+        "title": "全國警察法規庫・社維法43／45／58／63原文（12/20）",
+        "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000057"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "law113-inner-10",
+        "verified": true,
+        "amendment": {
+          "status": "changed",
+          "law": "警械使用條例14；社維43／45／58／63；81查禁公告與95表、11308725692／25694兩公告；考試院113考期；陳景發2013原著（學理）",
+          "checkedAt": "2026-12-20",
+          "effectiveStatus": "mixed",
+          "note": "已完成本題法源／版本及四選項程序方向核對，依官方B，以涉嫌社維63條1項8款案件的初次分流解題。原題描述攜帶，14條列定製／售賣／持有，不能只因警察另有沒入權，便以對物沒入代替45條的案件移送；也不主張攜帶物必不可能另涉未許可持有。陳景發2013原著第2頁直接比較行為類型、第3頁註6討論另有法律規定、第14頁談送簡易庭，與43／45／58／63原文相互對照；法律正文及公告為法源，學術原著為解題論證，不冒充機關函釋。完整沿革證本題社維四條當年與目前同文，14所核文字亦與原著所引相同。考試院公告原筆試6/15–16，用81公告／95表；113.7.8兩新公告及81廢止已核，111母法修法非表更名日。保留題幹未交代器械成分、許可與嫌疑的提醒，不從答案B補造終局有責，也不概括所有民用防狼商品。作者授權批判／修法建議不是公告已被宣告無效；後來裁定引81不使已廢公告復活。此前A／B抽象可能並存疑問，已改為明示程序解題範圍及其他權限另審，不再列缺原件。原題、四選項文字／真假、官方B及所有給分不變；查核日非修法日。",
+          "oldRule": "前稿已補新舊公告及考期，但停在A沒入與B移送可能並存；未以原著的行為類型及完整法條，明確區分本題案件初次分流與另行對物權限。",
+          "newRule": "依官方B及43／45／63作本題的社維案件程序解釋；14未許可持有與43單獨沒入仍各有要件，不能以其存在就只沒入結案。C普通庭屬58抗告，D不能以尚待責任認定或學理批判就一概不罰。原題前提限制與新舊版本均明示，完成法源核清。",
+          "sources": [
+            {
+              "title": "考選部113年四等內軌警察法規原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+            },
+            {
+              "title": "考選部當年度初始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+            },
+            {
+              "title": "社會秩序維護法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080067"
+            },
+            {
+              "title": "違反社會秩序維護法案件處理辦法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080070"
+            },
+            {
+              "title": "社會秩序維護法第22、23、45、63條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067"
+            },
+            {
+              "title": "警械使用條例第14條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+            },
+            {
+              "title": "法務部81年3月11日（81）法律字第03386號函全文",
+              "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076546&media=print&type=E"
+            },
+            {
+              "title": "警察機關配備警械種類・瓦斯器械項原附件",
+              "url": "https://ou3.npa.gov.tw/law/Law/GetFile/KIL08H"
+            },
+            {
+              "title": "警察職權行使法第21、22條・危險物扣留及清單",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "臺灣基隆地方法院 115 年度 基秩 字第 26 號刑事裁定（CS/CN成分、公告、對人不罰與物沒入）",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KLDM%2c115%2c%e5%9f%ba%e7%a7%a9%2c26%2c20260330%2c1&ot=in"
+            },
+            {
+              "title": "臺灣基隆地方法院 115 年度 基秩 字第 13 號刑事裁定（CS/CN成分、公告、對人不罰與物沒入）",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KLDM%2c115%2c%e5%9f%ba%e7%a7%a9%2c13%2c20260113%2c1&ot=in"
+            },
+            {
+              "title": "全國法規資料庫・警械使用條例第14條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+            },
+            {
+              "title": "警政署106年研修警械研究報告PDF52／印30圖2・81.4.29查禁公告影印（歷史正文，113.7.8已廢止；研究建議非機關意見）",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=798456356607651840&module=wg032&type=s#page=52"
+            },
+            {
+              "title": "內政部113.7.8台內警11308725692號公告・種類更名及即日生效原件",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1YWxFSnVzK2JteDdWVlVxazFIRloyb1dTMFg3blVDMmhRRFJaWlZPK2dFNEJmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZsWU9Nb3dMdCtkR3ZvN3AvTllyZDlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "內政部113.7.8台內警11308725694號查禁公告原件・事項二廢止81公告",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1VjZSdlRlVzg1cWFmOXJPa0l3cU93eVNpK2ZjYmZZak9sZ00rbEFUVFQzS0JmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZ1d2p4Ukk3ZzE3VWlpVFlpWU5kemxTbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "警政署・95舊規格表與113新種類完整前後表及總說明",
+              "url": "https://ou3.npa.gov.tw/law/Law/GetFile/1T4XW4P"
+            },
+            {
+              "title": "全國警察法規庫・警察機關配備警械種類完整沿革（12/20直接核仍113.7.8）",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002295"
+            },
+            {
+              "title": "考試院113.1.11正式考期公告・筆試6/15–16、6/17限外事外語口試",
+              "url": "https://www.exam.gov.tw/News_Content.aspx?n=3438&s=48299"
+            },
+            {
+              "title": "陳景發2013〈論攜帶經公告查禁器械行為之處罰〉原著・頁2／註6／14（學理解釋，非主管函釋或無效裁判）",
+              "url": "https://libir.cpu.edu.tw/articles/1207/attachments/14355/download"
+            },
+            {
+              "title": "全國警察法規庫・警械使用條例第14條現行原文（12/20）",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000005"
+            },
+            {
+              "title": "全國警察法規庫・社維法完整沿革：43／45／58／63當年與目前同文",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000057"
+            },
+            {
+              "title": "全國警察法規庫・社維法43／45／58／63原文（12/20）",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000057"
+            }
+          ],
+          "date": "113.07.08新版公告；原題筆試113.06.15–16，當年版另列"
+        },
+        "takeaway": "本題B問社維案件的初次分流：查明嫌疑、訊問後送簡易庭。另有沒入權不等只沒入就能代替案件移送；原題舊版與113.7.8後新版分開，移送也不等終局有責。",
+        "currentAnswer": "保留當年官方B，完成法源及版本核對。本站以查明涉嫌社維63條案件的初次分流解釋本題，依45條訊問後送簡易庭；58條普通庭是抗告，45條2項仍容許法院不罰。警械14未許可持有、社維43單獨沒入各有要件，不能僅因另有對物權限就以A替代本題案件程序。器械身分、許可與嫌疑須先查明，不從商品名稱或答案B倒認有責；題幹省略提醒保留，不宣稱所有攜帶情況均相同。",
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "警械14對未許可定製、售賣或持有仍有警察沒入權，並有另有法律從其規定的但書；社維43也有單獨沒入案件。但本題依官方B問攜帶公告查禁器械案件的分流，攜帶本身並非14列舉的行為類型。陳景發2013原著第2頁直接作此比較、第3頁註6討論另法適用。查明涉社維63時，不能只沒入物品就代替45條的案件移送；若另涉未許可持有，仍須依法分審，不主張攜帶必不可能同時有持有。",
+            "correction": "保留官方A錯項：A只答對物處理，沒有完成本題社維案件的程序方向；不是警察永無沒入權，也不是所有情況都能同時作兩個終局處分。法條正文是權限依據，原著是解題論證。"
+          },
+          {
+            "index": 1,
+            "explanation": "本題依官方B，以查明涉嫌攜帶公告查禁器械之社維案件分流解題。63條1項8款本罰含拘留，不屬43條1項列舉警察可直接裁處的本罰案件，依法調查並訊問後依45條移送簡易庭；45條2項仍可裁定不罰，移送不等已證滿終局有責。原著第14頁直接討論此送簡易庭的程序。原題筆試113.6.15–16用81公告／95表；113.7.8之11308725694新查禁公告廢止81，另件25692才是種類更名。",
+            "correction": "B是本題案件程序方向，並非看到任何商品防狼罐就移送。器械身分、公告、許可與嫌疑先查明；不把第1款的無正當理由任意移植第8款，也不把新公告未寫舊許可句逕解為所有許可無效。"
+          },
+          {
+            "index": 3,
+            "explanation": "45條2項明文容許簡易庭認不應處罰時不罰，但不能只因責任仍須判斷，就把D當成本題的一概處置。原著對授權明確性的批判及修法建議屬學者意見，不等本題公告已被法院宣告失效。既有115裁定可提示人責任、物處理與移送分審；如仍引81公告，也不能證其115仍現行，因113.7.8新公告已明廢。",
+            "correction": "保留官方D錯項；須依法調查及分流，最終不罰與否另審。已核的是法源、版本及程序方向，不是把題幹未載的許可、成分或主觀責任補成既定事實。"
+          }
+        ]
+      }
+    ]
   }
 ]
