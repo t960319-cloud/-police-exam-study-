@@ -32,7 +32,7 @@
 
 ## 法規查證與證據（132 份）
 
-- [legal-research-2026-12-20-p16-gas-spray.json](legal-research-2026-12-20-p16-gas-spray.json)（81公告影印／95及113前後表／最新沿革／既有81函已核，續113轉發4實際附件）
+- [legal-research-2026-12-20-p16-gas-spray.json](legal-research-2026-12-20-p16-gas-spray.json)（已得113種類／查禁兩公告全文，81舊公告明文廢止；續正式考期來源及有限採納）
 
 - [legal-research-2026-12-19-p15-identification.json](legal-research-2026-12-19-p15-identification.json)（指認全名0、已試學術索引／舊文範圍保存；Muse兩題補正，等候完整原件仍缺）
 

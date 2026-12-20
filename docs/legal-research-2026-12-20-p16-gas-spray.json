@@ -1,7 +1,7 @@
 {
-  "recordedAt": "2026-12-20T04:17:02.137865+00:00",
+  "recordedAt": "2026-12-20T04:22:03.515483+00:00",
   "timezone": "Asia/Taipei",
-  "checkpoint": "P16-3",
+  "checkpoint": "P16-4",
   "baselineGit": "a20baf67594494df0711dbd04458945152210b8d",
   "target": "law113-inner-10",
   "startup": {
@@ -54,7 +54,7 @@
   },
   "adoptionDecision": "公告正文影印是直接史料，比只有研究文字提及更確切；許可例外應列入題意涵攝。仍缺113／115種類表版次及A／B分流界線，尚不解除整題。研究建議本身不當機關解釋。",
   "counts": {
-    "newHttp": 4,
+    "newHttp": 8,
     "appQuestionChanges": 0,
     "newlyVerifiedQuestions": 0,
     "remainingChoice": 86,
@@ -62,16 +62,17 @@
     "curatedEvents": 83,
     "learningDataWrites": 0,
     "newContentQueries": 1,
-    "mojOriginalHttp": 0
+    "mojOriginalHttp": 0,
+    "newAttachments": 4
   },
   "stopped": [
     "前輪P13／P14／P15既停全名／索引／舊文不重跑。",
     "81公告影印已定位PDF52，不再把它列成只有文字引用或從搜尋引擎重找。"
   ],
   "next": {
-    "checkpoint": "P16-4",
-    "action": "按已取得8643頁4個實際附件URL，先核有無相同URL存本，有則讀，無才取；完整讀轉發函／公告／新舊種類及對照之題涉部分，特別施行與更名日期。",
-    "adoption": "圖2公告許可例外及95／113版本可有限補A／B來源和涵攝，但本題若仍缺同案終局沒入／移送界線，不解除review，不把公告前函當新法源。"
+    "checkpoint": "P16-5→P16-A",
+    "action": "先核官方113考期來源存本，無則從既有考選部正式入口取期日／考試公告，補明113原題早晚於7/8；不憑PDF製作日期當考試日期。",
+    "adoption": "其後僅補law113-inner-10 A／B／D之舊公告／新公告、95／113種類與案例引用範圍，保留原官方B及原文給分；A／B題意仍無新直接解答則保持review。先核Git／Sites新baseline及原1009保護，再採納／建置。"
   },
   "validation": {
     "reportRawSha256": "passed",
@@ -259,5 +260,100 @@
       "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1Vm1kQ0RCaDNCaWZ1WlRVZjU4OWh3SzVmVmtDK01URUh3VklZa2cyNk9NZkxVdWJXK2c3ZGNxTlpJUnlnbVovcXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZxSzJpRkh1ay91RzBsWkl0c3V4Wk9TbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
     }
   ],
-  "tpaReadScope": "只讀已保存目錄實際8643公告頁及4個附件名稱／URL，正文附件尚未取。不是重爬13頁法令目錄。"
+  "tpaReadScope": "只讀已保存目錄實際8643公告頁及4個附件名稱／URL，正文附件尚未取。不是重爬13頁法令目錄。",
+  "baselineGitStep4": "3b8a3fefa658b76e6c4bbbbaaf362a9e3106ea84",
+  "step4ActualAttachments": [
+    {
+      "key": "tpa-1130708-attachment1",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1WFlsQlRvMEpQQmxlMjJ3dzJKcUNQTitZSElKSWtNZDJ5Wmp2dlFnNWdlWXNMYUQ4Y0Nsb0d5UGpVSjRraDlBRlNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEtBNnl6Z2plaU5UU2U3NEVtNHBSS1FVZ0hlWkJ6SkxpdFhtYWZnTG5vZXNpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:17:27.819234+00:00",
+      "response": "200 https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1WFlsQlRvMEpQQmxlMjJ3dzJKcUNQTitZSElKSWtNZDJ5Wmp2dlFnNWdlWXNMYUQ4Y0Nsb0d5UGpVSjRraDlBRlNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEtBNnl6Z2plaU5UU2U3NEVtNHBSS1FVZ0hlWkJ6SkxpdFhtYWZnTG5vZXNpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967 application/octet-stream",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 223956,
+      "sha256": "db17fdb2de5edad987d81edbb171caa365cfffbb277993f35c31b894ab9d6243",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-attachment1",
+      "textPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-attachment1.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-tpa-types-attachment1.pdf"
+    },
+    {
+      "key": "tpa-1130708-attachment2",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1YWxFSnVzK2JteDdWVlVxazFIRloyb1dTMFg3blVDMmhRRFJaWlZPK2dFNEJmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZsWU9Nb3dMdCtkR3ZvN3AvTllyZDlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:17:27.819942+00:00",
+      "response": "200 https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1YWxFSnVzK2JteDdWVlVxazFIRloyb1dTMFg3blVDMmhRRFJaWlZPK2dFNEJmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZsWU9Nb3dMdCtkR3ZvN3AvTllyZDlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967 application/octet-stream",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 54648,
+      "sha256": "b10e4fe0362db8ff618eed77b0f514a3ed09bd48eb80c90c0fc7a1766219af47",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-attachment2",
+      "textPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-attachment2.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-tpa-types-attachment2.pdf"
+    },
+    {
+      "key": "tpa-1130708-attachment3",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1VjZSdlRlVzg1cWFmOXJPa0l3cU93eVNpK2ZjYmZZak9sZ00rbEFUVFQzS0JmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZ1d2p4Ukk3ZzE3VWlpVFlpWU5kemxTbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:17:27.822028+00:00",
+      "response": "200 https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1VjZSdlRlVzg1cWFmOXJPa0l3cU93eVNpK2ZjYmZZak9sZ00rbEFUVFQzS0JmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZ1d2p4Ukk3ZzE3VWlpVFlpWU5kemxTbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967 application/octet-stream",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 62216,
+      "sha256": "1fcb2b8ec6f5e2319731dc1319dfac7d447b96819aa83eebceb2898f82e610f6",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-attachment3",
+      "textPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-attachment3.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-tpa-types-attachment3.pdf"
+    },
+    {
+      "key": "tpa-1130708-attachment4",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1Vm1kQ0RCaDNCaWZ1WlRVZjU4OWh3SzVmVmtDK01URUh3VklZa2cyNk9NZkxVdWJXK2c3ZGNxTlpJUnlnbVovcXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZxSzJpRkh1ay91RzBsWkl0c3V4Wk9TbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:17:27.825884+00:00",
+      "response": "200 https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1Vm1kQ0RCaDNCaWZ1WlRVZjU4OWh3SzVmVmtDK01URUh3VklZa2cyNk9NZkxVdWJXK2c3ZGNxTlpJUnlnbVovcXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZxSzJpRkh1ay91RzBsWkl0c3V4Wk9TbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967 application/octet-stream",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 62677,
+      "sha256": "3b4c12c2df05cd7b30ff55276381f07670bb5e0ca4e664793db5b841c6f3a3e3",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-attachment4",
+      "textPath": "/workspace/police-legal-research/p16-20261220/tpa-1130708-attachment4.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-types-113.pdf",
+      "sameContentAsExistingNpaTable": true
+    }
+  ],
+  "step4ReadScope": {
+    "pages": 5,
+    "method": "附件1文字讀兩頁；附件2／3是掃描PDF（pdftotext空白），各轉第1頁PNG並目視全部公告；附件4完整1頁表。",
+    "forwardingLetter": "113.7.8警署行字第1130126038號，函轉11308725692種類公告及同日11308725694查禁公告；第2頁校內會核單不是法源。",
+    "typesNotice": {
+      "reference": "台內警字第11308725692號",
+      "date": "113-07-08",
+      "authority": "內政部",
+      "readDirectly": "修正警察機關配備警械種類及規格表、名稱改警察機關配備警械種類，自即日生效；依警械使用條例1條2項；附修正種類。",
+      "sourceAttachment": 2
+    },
+    "prohibitionNotice": {
+      "reference": "台內警字第11308725694號",
+      "date": "113-07-08",
+      "authority": "內政部",
+      "sourceAttachment": 3,
+      "subject": "公告禁止製造、運輸、販賣、攜帶或公然陳列「警察機關配備警械種類」所列器械。",
+      "basis": "社會秩序維護法第六十三條第一項第八款。",
+      "notice1": "「警察機關配備警械種類」所列器械，不得製造、運輸、販賣、攜帶或公然陳列，如有違反，依法處罰。",
+      "notice2": "本部中華民國八十一年四月二十九日台（八一）內警字第八一七○六八二號公告自即日廢止。",
+      "wordingBoundary": "新公告事項1沒有舊81公告的「非經本部許可」字句；這僅為兩原文差異，不自行推導所有許可均無效、職務行為均違法，或一切商品防狼罐均屬表列警械。",
+      "transcription": "由原掃描PDF目視轉錄；原PDF為準，沒有把抽文空白當取得失敗。"
+    },
+    "tableDuplicate": "附件4SHA與已採NPA KIL08H完全相同，僅異址回核，不算另一獨立規範。"
+  },
+  "materialResult": {
+    "newOfficialOriginal": "新11308725694原公告完整可讀，直接明文81公告自113.7.8廢止，不再只用115法院引用舊公告推最新效力。",
+    "examTimeBoundary": "95／81舊版與113.7.8新版本分時段記錄；下一補考選部正式113考試日期之來源，避免以年份直接決定用哪版。",
+    "currentTimeBoundary": "新公告證81已廢止，這點不會因法院後來仍引用81而復活；115若另有後續查禁修訂需另核，不以找不到再修就當明確續用函。",
+    "wholeQuestionRemaining": "原題A警械14對物沒入與B社維45分流之題意限定仍需保持，未因版本原件到手就自動解除。"
+  }
 }
