@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（139 份）
+## 法規查證與證據（141 份）
+
+- [集遊第 22 題表件補證](legal-review-2026-12-20-p18-assembly-forms.md)、[官方索引紀錄](legal-research-2026-12-20-p18-assembly-index.json)
 
 - [legal-review-2026-12-20-p17a-apply.md](legal-review-2026-12-20-p17a-apply.md)（法規10法源核清1題，Git85／4、85整理）
 - [legal-review-2026-12-20-p17a-apply.json](legal-review-2026-12-20-p17a-apply.json)（新84前快照、原著／法條分層與實際驗收）
