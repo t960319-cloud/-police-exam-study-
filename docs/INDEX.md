@@ -30,9 +30,13 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（132 份）
+## 法規查證與證據（135 份）
 
-- [legal-research-2026-12-20-p16-gas-spray.json](legal-research-2026-12-20-p16-gas-spray.json)（81／113兩查禁公告與廢止、正式113考期已核；續A／B／D有限採納）
+- [legal-review-2026-12-20-p16a-apply.md](legal-review-2026-12-20-p16a-apply.md)（1題3選項新舊公告版本補充，86／4、84整理）
+- [legal-review-2026-12-20-p16a-apply.json](legal-review-2026-12-20-p16a-apply.json)（新83前快照、6證據及Git／Sites預檢）
+- [legal-review-2026-12-20-p16a-audit.json](legal-review-2026-12-20-p16a-audit.json)（原1009給分／83歷史及其餘1008項保持）
+
+- [legal-research-2026-12-20-p16-gas-spray.json](legal-research-2026-12-20-p16-gas-spray.json)（81／113兩公告、廢止及正式考期原件已核；P16-A已採3選項，待同一窗口發布）
 
 - [legal-research-2026-12-19-p15-identification.json](legal-research-2026-12-19-p15-identification.json)（指認全名0、已試學術索引／舊文範圍保存；Muse兩題補正，等候完整原件仍缺）
 

@@ -1,0 +1,290 @@
+{
+  "generatedAt": "2026-12-20T04:32:53.099Z",
+  "eventId": "legal-review-20261220-p16a",
+  "baselineGit": "bf6b327a0852b7ac4c77be53bc43c6043c6aea8c",
+  "targets": [
+    "law113-inner-10"
+  ],
+  "changedOptions": {
+    "law113-inner-10": [
+      0,
+      1,
+      3
+    ]
+  },
+  "allowedQuestionMetadata": [
+    "amendment",
+    "takeaway"
+  ],
+  "supplementedQuestions": 1,
+  "changedOptionCount": 3,
+  "newWholeItemsVerified": 0,
+  "countsBefore": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 62,
+    "essaysNotVerified": 4
+  },
+  "countsAfter": {
+    "questionsVerified": 826,
+    "questionsNotVerified": 84,
+    "reviewFilter": 86,
+    "essaysVerified": 62,
+    "essaysNotVerified": 4
+  },
+  "curatedEventsBefore": 83,
+  "curatedEventsAfter": 84,
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "historyCanonicalSha256": "f5b466cc67324d6d0be43039ee9d5afd060f37b130d00f03f19fcc2e8fc8c052",
+  "beforeMergedSnapshots": [
+    {
+      "id": "law113-inner-10",
+      "subject": "警察法規",
+      "paperSubject": "警察法規",
+      "topic": "law_order",
+      "title": "瓦斯噴霧器的違序處置",
+      "stem": "警察於道路上臨檢，發現行為人有攜帶瓦斯噴霧器時，應如何處置？",
+      "options": [
+        {
+          "text": "由警察機關處分沒入",
+          "explanation": "警械使用條例第14條第1項明文：未經許可持有警械，違者由警察機關沒入。社維法第43條第1項第4款亦另有警察單獨沒入案件。因此A不能教成警察一概沒有沒入權；但這種對物處理，並不代替涉嫌第63條案件依第45條移送簡易庭的程序。",
+          "correction": "原官方A錯項保留；須分清14條警械沒入、社維案件裁處與警職法暫時扣留。原題未明示只問社維程序，A與B可能併存的題意限定仍待核。",
+          "trueStatement": false,
+          "index": 0
+        },
+        {
+          "text": "由警察機關移送該管簡易庭裁定",
+          "explanation": "若題示為公告查禁的瓦斯噴霧器，調查後有社維法第63條第1項第8款嫌疑，其本罰含拘留，不屬第43條警察直接處分列舉，依第45條第1項移送簡易庭。第2項並明文簡易庭可為不罰，故初次移送不以最後必定有責為前提。",
+          "correction": "保留官方B的條件式方向。器械身分與公告、許可、嫌疑須依法查明，但不應要求移送前即證完終局責任；原題用瓦斯噴霧器之名，也不能改成任意標防狼商品一概處理。",
+          "trueStatement": true,
+          "index": 1
+        },
+        {
+          "text": "由警察機關移送該管普通庭裁定",
+          "explanation": "社維法第45條規定初次移送該管簡易庭；第58條才規定對簡易庭就移送案件所為裁定不服，向同法院普通庭抗告。C把第一階段處理與救濟程序混在一起。",
+          "correction": "改為先依第45條移送簡易庭；普通庭是第58條抗告程序，不能當警察初次移送法院。",
+          "trueStatement": false,
+          "index": 2
+        },
+        {
+          "text": "不罰",
+          "explanation": "社維法第63條沒有將攜帶公告查禁器械一概列為不罰。第45條第2項明文容許簡易庭認不應處罰時裁定不罰；115基秩26、13因主觀責任證據不足而不罰、仍對查禁物沒入，正好說明移送、責任及物處理分開。",
+          "correction": "原官方D錯項保留；不能只因尚待判斷責任就由警察一律當場不罰，也不能反向省略成分／器械分類、公告、許可、責任與證據。法院個案不代證原題道路上的具體事實。",
+          "trueStatement": false,
+          "index": 3
+        }
+      ],
+      "answer": 1,
+      "lawIds": [],
+      "difficulty": "進階",
+      "target": "正確",
+      "verified": false,
+      "origin": "113年內軌四等｜警察法規概要｜第10題",
+      "paperYear": 113,
+      "paperTrack": "內軌",
+      "paperNumber": 10,
+      "answerStatus": "官方Q原卷、S初始答案已核；另核M更正。",
+      "amendment": {
+        "status": "review",
+        "law": "警械使用條例第14條；社會秩序維護法第22、23、43、45、58、63條；法務部81年法律字第03386號函；基隆地院115年度基秩字第26、13號裁定",
+        "checkedAt": "2026-12-17",
+        "effectiveStatus": "mixed",
+        "note": "接續12/16保存的獨立適用複查稿，12/17重新直接核對社維法第43、45、58條及警械使用條例第14條全文。本輪獨立範圍複查，重讀既存原件而非新增外部下載。警械使用條例14條承認未經許可持有警械時的警察沒入權，社維43條另有警察單獨沒入案件；故不能以「移送簡易庭」抹除另一法律的對物權限。社維45條第2項明文簡易庭可為不罰，補上「移送並不以終局有責已證完為前提」之直接法理。原題使用瓦斯噴霧器的器械名稱，不得擅改成只標防狼商品。惟原題未明示只問社維案件分流，A的警察沒入權與B的違序嫌疑移送可能併存；這一適用限定仍保留review。原題、選項文字、真假標記及官方初始／最終全部給分不變；查核日不是修法日。",
+        "oldRule": "既有詳解區分器械成分、許可、責任與沒入，但未把警械使用條例14條警察沒入權及社維45條第2項移送後可不罰的直接關係說透。",
+        "newRule": "警械14條對物沒入與社維63嫌疑案件的45條移送分流並可並存；終局不罰由簡易庭依法判斷，不是初次移送管轄的反證。",
+        "sources": [
+          {
+            "title": "考選部113年四等內軌警察法規原卷",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "考選部當年度初始標準答案",
+            "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+          },
+          {
+            "title": "社會秩序維護法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080067"
+          },
+          {
+            "title": "違反社會秩序維護法案件處理辦法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080070"
+          },
+          {
+            "title": "社會秩序維護法第22、23、45、63條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067"
+          },
+          {
+            "title": "警械使用條例第14條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+          },
+          {
+            "title": "法務部81年3月11日（81）法律字第03386號函全文",
+            "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076546&media=print&type=E"
+          },
+          {
+            "title": "警察機關配備警械種類・瓦斯器械項原附件",
+            "url": "https://ou3.npa.gov.tw/law/Law/GetFile/KIL08H"
+          },
+          {
+            "title": "警察職權行使法第21、22條・危險物扣留及清單",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+          },
+          {
+            "title": "臺灣基隆地方法院 115 年度 基秩 字第 26 號刑事裁定（CS/CN成分、公告、對人不罰與物沒入）",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KLDM%2c115%2c%e5%9f%ba%e7%a7%a9%2c26%2c20260330%2c1&ot=in"
+          },
+          {
+            "title": "臺灣基隆地方法院 115 年度 基秩 字第 13 號刑事裁定（CS/CN成分、公告、對人不罰與物沒入）",
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KLDM%2c115%2c%e5%9f%ba%e7%a7%a9%2c13%2c20260113%2c1&ot=in"
+          },
+          {
+            "title": "全國法規資料庫・警械使用條例第14條",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+          }
+        ]
+      },
+      "takeaway": "警察依警械法沒入與社維案件移送可並存；45條明定移送後仍可不罰，先分處理權限再判責任。",
+      "checkedAt": "2026-11-10",
+      "sources": [
+        {
+          "title": "考選部113年四等內軌警察法規原卷",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "考選部當年度初始標準答案",
+          "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0902&q=1"
+        },
+        {
+          "title": "社會秩序維護法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080067"
+        },
+        {
+          "title": "違反社會秩序維護法案件處理辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080070"
+        },
+        {
+          "title": "社會秩序維護法第43、45、58、63條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067"
+        },
+        {
+          "title": "警械使用條例第14條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080042"
+        },
+        {
+          "title": "法務部81年3月11日（81）法律字第03386號函全文",
+          "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076546&media=print&type=E"
+        },
+        {
+          "title": "警察機關配備警械種類・瓦斯器械項原附件",
+          "url": "https://ou3.npa.gov.tw/law/Law/GetFile/KIL08H"
+        },
+        {
+          "title": "警察職權行使法第21、22條・危險物扣留及清單",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+        }
+      ],
+      "currentAnswer": "保留官方B，但限定為涉嫌社維63條案件依45條移送簡易庭的方向。45條第2項明文容許該庭為不罰，故不能將尚待認定主觀責任當作改送普通庭或警察逕作不罰的理由。警械使用條例14條另規定未經許可持有警械可由警察沒入，A不能教成警察完全沒有沒入權；原題未明示只問社維案件，A/B程序可能並存，仍保留題意與適用限定review。原題器械名稱不等同任意民用防狼商品，亦不概括免除許可與責任審查。"
+    }
+  ],
+  "beforeMergedSnapshotsSha256": "3022403f03bd2d9cca552984b79e766f894f9b52e86bfc5bf062a3ef33716c1c",
+  "sourceEvidence": [
+    {
+      "title": "81公告影印呈現頁",
+      "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=798456356607651840&module=wg032&type=s",
+      "retrievedAt": "2026-12-07T22:46:08.302280+00:00",
+      "sha256": "36a04fd5da0119586e686f470a70db78126133286d3716391be7ab5bfc530ce2",
+      "repoOriginalPath": "docs/legal-sources/2026-12-20-p16-81-announcement-facsimile.png",
+      "kind": "derived PDF page PNG; underlying original PDF hash separately recorded",
+      "sourcePdfSha256": "3636d3093fd1b414141ac4150d1ccd8409ba046e5aa525a7bf75be77ae9189dc"
+    },
+    {
+      "title": "tpa-1130708-attachment2",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1YWxFSnVzK2JteDdWVlVxazFIRloyb1dTMFg3blVDMmhRRFJaWlZPK2dFNEJmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZsWU9Nb3dMdCtkR3ZvN3AvTllyZDlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967",
+      "retrievedAt": "2026-12-20T04:17:27.819942+00:00",
+      "sha256": "b10e4fe0362db8ff618eed77b0f514a3ed09bd48eb80c90c0fc7a1766219af47",
+      "repoOriginalPath": "docs/legal-sources/2026-12-20-p16-tpa-types-attachment2.pdf",
+      "kind": "original downloaded bytes"
+    },
+    {
+      "title": "tpa-1130708-attachment3",
+      "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TmZoSUpFeGFjTmc2VmJWckFJenR1VjZSdlRlVzg1cWFmOXJPa0l3cU93eVNpK2ZjYmZZak9sZ00rbEFUVFQzS0JmOUo1Z3RKMytJaGROZHNlUFVIYmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QVFpUWUxREZ5UFV4VHBQTGJFVTRHUkZDVFcxY09vM1BNUlJJSGV0L2JiMW9OZUJUYWJwc0J3dEk1dk5ZRGhaMkpJVnZHNEdyTUZJT0FtVS9JVVplRDZrOGhwS21HQ254QkZDWXVVNVI4eEk3NkpXdHl4VEhBaVF6TVZBUmNqalZ1d2p4Ukk3ZzE3VWlpVFlpWU5kemxTbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967",
+      "retrievedAt": "2026-12-20T04:17:27.822028+00:00",
+      "sha256": "1fcb2b8ec6f5e2319731dc1319dfac7d447b96819aa83eebceb2898f82e610f6",
+      "repoOriginalPath": "docs/legal-sources/2026-12-20-p16-tpa-types-attachment3.pdf",
+      "kind": "original downloaded bytes"
+    },
+    {
+      "title": "weapons-types-summary",
+      "url": "https://ou3.npa.gov.tw/law/Law/GetFile/1T4XW4P",
+      "retrievedAt": "2026-11-19T22:53:14.730279+00:00",
+      "sha256": "59bfdd175a4ec1ac5c4aab8e9f3cc6e188f6635ba971a7c0fb0574d81c62b6d7",
+      "repoOriginalPath": "docs/legal-sources/2026-12-20-p16-types-comparison.pdf",
+      "kind": "original downloaded bytes"
+    },
+    {
+      "title": "types-base-current20",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002295",
+      "retrievedAt": "2026-12-20T04:15:20.780400+00:00",
+      "sha256": "1d1d25378ee5b3c9ab4149e458b3f063404e93da18423a717faef17febe95c97",
+      "repoOriginalPath": "docs/legal-sources/2026-12-20-p16-types-base-current20.html",
+      "kind": "original downloaded bytes"
+    },
+    {
+      "title": "exam113-official-date",
+      "url": "https://www.exam.gov.tw/News_Content.aspx?n=3438&s=48299",
+      "retrievedAt": "2026-12-20T04:27:56.366275+00:00",
+      "sha256": "45de1d8ed9f6aba1a28c6a03ade2129975045375638b92a97da058536b24dd51",
+      "repoOriginalPath": "docs/legal-sources/2026-12-20-p16-exam113-official-date.html",
+      "kind": "original downloaded bytes"
+    }
+  ],
+  "researchEvidence": [
+    "docs/legal-research-2026-12-20-p16-gas-spray.json"
+  ],
+  "preflight": {
+    "recordedAt": "2026-12-20T04:31:44.858110+00:00",
+    "gitHead": "bf6b327a0852b7ac4c77be53bc43c6043c6aea8c",
+    "siteHead": "ba08146a1858310069b48c6d568d42c22ea3503b",
+    "relation": [
+      11,
+      0
+    ],
+    "version": 71,
+    "access": "public",
+    "method": "native get_site; fresh hidden-stdin source fetch; Git main up-to-date"
+  },
+  "remainingGap": "原題A警械14對物終局處分與B社維45分流之題意限定；未取得直接命題／適用說明，不因新舊公告原件到手就解除review。",
+  "learningDataWrites": 0,
+  "publication": "檢查通過後沿同一整合窗口發布，保留原Site／DB／權限／學習資料。",
+  "appliedEventCanonicalSha256": "785f93769c6bc570f983c2bbfe18b3d827c2fbef71cd3a3b7d050f07b9320a93",
+  "validation": {
+    "checkedAt": "2026-12-20T04:35:00.045Z",
+    "curated": {
+      "command": "node --experimental-strip-types scripts/check-curated-updates.mjs",
+      "exitCode": 0,
+      "logSha256": "56123148d175e7ed69932cf48b7befc2df3ffa224d82e99556f1b8b0e9c5e70d"
+    },
+    "integrity": {
+      "command": "node --experimental-strip-types /workspace/police-legal-research/audit-p16a.mjs",
+      "exitCode": 0,
+      "evidence": "docs/legal-review-2026-12-20-p16a-audit.json",
+      "historicalEventsUnchanged": 83,
+      "rawItems": 1009,
+      "otherItemsUnchanged": 1008,
+      "changedOptions": 3,
+      "officialScoringPreserved": true
+    },
+    "build": {
+      "command": "pnpm build",
+      "exitCode": 0,
+      "logSha256": "d96159fefac423a55134502cd5e177f9ee32a7ada5b700c2e22aa842dadd30df",
+      "note": "Build complete；既有vinext路由靜態分類提示非新錯誤；未重新帳號寫入驗收。"
+    }
+  },
+  "nextCheckpoint": {
+    "id": "P17",
+    "action": "本批先由同一窗口發布回讀；其後只盤點已保存200原件中的文字不足／掃描PDF與未讀影像頁，優先勤務／鑑識原件，不重送已停搜尋或僅因抽文空白當無資料。先存候選URL／原UTC／SHA及讀頁，再看未讀頁。",
+    "boundary": "P16本題A／B終局裁處與移送之題意仍review；不得為減題人工改旗標。"
+  }
+}
