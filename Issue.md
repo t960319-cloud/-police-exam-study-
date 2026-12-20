@@ -1511,3 +1511,8 @@
 ### 2026-12-20｜v72正式發布與全量回讀
 
 - 原生v72 succeeded、源同7acad86，正式87事件／84整理及全部1009項重播通過，原86事件／給分／其餘1008保持。8份hosting／migration／DB及public保持，首頁／session匿名200，未重新帳號寫入驗收。[證據](docs/production-legal-p16a-release-2026-12-20.json)JSON／archive SHA／連結／diff通過。發布完成，待核86／4未減；續P17-1已存未讀影像。
+
+
+### 2026-12-20｜P17-1掃描候選與已讀辨識
+
+- 25成功官方PDF SHA符合，3稀疏影像候選已分類；不把已目視4089誤列未讀，亦不以未定位宜蘭費項宣稱不存在。[證據](docs/legal-research-2026-12-20-p17-saved-images.json)JSON／SHA／連結及diff通過。精確1207原典只定位尚未取讀，不先當A／B法規答案。
