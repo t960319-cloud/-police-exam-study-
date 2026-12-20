@@ -1,7 +1,7 @@
 {
-  "recordedAt": "2026-12-20T04:22:03.515483+00:00",
+  "recordedAt": "2026-12-20T04:30:34.355291+00:00",
   "timezone": "Asia/Taipei",
-  "checkpoint": "P16-4",
+  "checkpoint": "P16-5",
   "baselineGit": "a20baf67594494df0711dbd04458945152210b8d",
   "target": "law113-inner-10",
   "startup": {
@@ -54,25 +54,28 @@
   },
   "adoptionDecision": "公告正文影印是直接史料，比只有研究文字提及更確切；許可例外應列入題意涵攝。仍缺113／115種類表版次及A／B分流界線，尚不解除整題。研究建議本身不當機關解釋。",
   "counts": {
-    "newHttp": 8,
+    "newHttp": 14,
     "appQuestionChanges": 0,
     "newlyVerifiedQuestions": 0,
     "remainingChoice": 86,
     "remainingEssay": 4,
     "curatedEvents": 83,
     "learningDataWrites": 0,
-    "newContentQueries": 1,
+    "newContentQueries": 2,
     "mojOriginalHttp": 0,
-    "newAttachments": 4
+    "newAttachments": 4,
+    "newHttpSucceeded": 13,
+    "newHttpFailed": 1
   },
   "stopped": [
     "前輪P13／P14／P15既停全名／索引／舊文不重跑。",
     "81公告影印已定位PDF52，不再把它列成只有文字引用或從搜尋引擎重找。"
   ],
   "next": {
-    "checkpoint": "P16-5→P16-A",
-    "action": "先核官方113考期來源存本，無則從既有考選部正式入口取期日／考試公告，補明113原題早晚於7/8；不憑PDF製作日期當考試日期。",
-    "adoption": "其後僅補law113-inner-10 A／B／D之舊公告／新公告、95／113種類與案例引用範圍，保留原官方B及原文給分；A／B題意仍無新直接解答則保持review。先核Git／Sites新baseline及原1009保護，再採納／建置。"
+    "checkpoint": "P16-A",
+    "action": "Git／Sites預檢及新83事件baseline之後，只補law113-inner-10 A／B／D三選項的81／113公告版本、舊許可句與新文差異、法院引舊公告非現行依據及原題考期；主旨改為先分版本再分裁處程序。",
+    "remaining": "原題A警械14對物權限與B社維45案件分流仍留題意限定review；本批不把現行公告或原件部分核清誤當整題解除。",
+    "validation": "保留83歷史事件、原1009與所有給分／真假及其餘1008項；來源SHA／既有curated檢查及build通過後commit＋push，再同一窗口發布回讀。"
   },
   "validation": {
     "reportRawSha256": "passed",
@@ -355,5 +358,121 @@
     "examTimeBoundary": "95／81舊版與113.7.8新版本分時段記錄；下一補考選部正式113考試日期之來源，避免以年份直接決定用哪版。",
     "currentTimeBoundary": "新公告證81已廢止，這點不會因法院後來仍引用81而復活；115若另有後續查禁修訂需另核，不以找不到再修就當明確續用函。",
     "wholeQuestionRemaining": "原題A警械14對物沒入與B社維45分流之題意限定仍需保持，未因版本原件到手就自動解除。"
+  },
+  "baselineGitStep5": "0ea00c4104f6cd7cd176908fd05c87fcf430c299",
+  "examDateRetrievals": [
+    {
+      "key": "moex-official-home",
+      "url": "https://www.moex.gov.tw/",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:22:35.085327+00:00",
+      "response": "503 https://wwwc.moex.gov.tw/main/home/wfrmHome.aspx text/plain",
+      "exitCode": 22,
+      "error": "curl: (22) The requested URL returned error: 503",
+      "bytes": 0,
+      "sha256": null,
+      "rawPath": null
+    },
+    {
+      "key": "examination-yuan-home",
+      "url": "https://www.exam.gov.tw/",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:24:39.373536+00:00",
+      "response": "200 https://www.exam.gov.tw/ text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 110459,
+      "sha256": "6176b2941d014d146c995b150ac7565dda91df8e34cf3cbd350ad545461c348c",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/examination-yuan-home",
+      "textPath": "/workspace/police-legal-research/p16-20261220/examination-yuan-home.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-examination-yuan-home.html"
+    },
+    {
+      "key": "examination-yuan-news",
+      "url": "https://www.exam.gov.tw/News.aspx?n=3438&sms=8956",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:25:51.010856+00:00",
+      "response": "200 https://www.exam.gov.tw/News.aspx?n=3438&sms=8956 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 88816,
+      "sha256": "1dbb6e0004d027967ef0cdf7981bddab6280df5d1a833c4221acc159c11a6146",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/examination-yuan-news",
+      "textPath": "/workspace/police-legal-research/p16-20261220/examination-yuan-news.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-examination-yuan-news.html"
+    },
+    {
+      "key": "exam113-official-date",
+      "url": "https://www.exam.gov.tw/News_Content.aspx?n=3438&s=48299",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-20T04:27:56.366275+00:00",
+      "response": "200 https://www.exam.gov.tw/News_Content.aspx?n=3438&s=48299 text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 72764,
+      "sha256": "45de1d8ed9f6aba1a28c6a03ade2129975045375638b92a97da058536b24dd51",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/exam113-official-date",
+      "textPath": "/workspace/police-legal-research/p16-20261220/exam113-official-date.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-exam113-official-date.html"
+    },
+    {
+      "key": "exam-news-fresh",
+      "url": "https://www.exam.gov.tw/News.aspx?n=3438&sms=8956",
+      "method": "GET",
+      "retrievedAt": "2026-12-20T04:26:52.999559+00:00",
+      "status": 200,
+      "finalUrl": "https://www.exam.gov.tw/News.aspx?n=3438&sms=8956",
+      "bytes": 88816,
+      "sha256": "1dbb6e0004d027967ef0cdf7981bddab6280df5d1a833c4221acc159c11a6146",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/exam-news-fresh",
+      "formFields": null,
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-exam-news-fresh.html"
+    },
+    {
+      "key": "exam-news-police-result",
+      "url": "https://www.exam.gov.tw/News.aspx?n=3438&sms=8956&Create=1",
+      "method": "POST",
+      "retrievedAt": "2026-12-20T04:26:54.618499+00:00",
+      "status": 200,
+      "finalUrl": "https://www.exam.gov.tw/News.aspx?n=3438&sms=8956&_Query=b0bd94f9-e96e-40eb-84ce-4108dc47a9ff",
+      "bytes": 88318,
+      "sha256": "62e526475ebc68dfb5ee95aeced1662d62b22f364b1a9cb4121fc74a6afdbf71",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/exam-news-police-result",
+      "formFields": {
+        "__VIEWSTATE": "[public token omitted]",
+        "ctl00$csrfToken": "[public token omitted]",
+        "jNewsModule_field_2": "警察",
+        "jNewsModule_BtnSend": "送出查詢",
+        "__VIEWSTATEGENERATOR": "[public token omitted]",
+        "__EVENTVALIDATION": "[public token omitted]"
+      },
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-exam-news-police-result.html"
+    }
+  ],
+  "examDateProof": {
+    "authority": "考試院",
+    "publisher": "秘書處公關科",
+    "published": "113-01-11",
+    "url": "https://www.exam.gov.tw/News_Content.aspx?n=3438&s=48299",
+    "article": "113年警察特考、一般警察特考、國安特考及移民特考將於6月15日起舉行",
+    "readScope": "文章標題、全部正文、上版日期與發布單位；不是只讀搜尋摘要。",
+    "writtenExamDates": [
+      "113-06-15",
+      "113-06-16"
+    ],
+    "oralForeignAffairsOnly": "113-06-17",
+    "directText": "警察人員、一般警察人員、國安情報及移民行政考試定於113年6月15日至6月16日舉行，17日為外事警察外語口試。",
+    "versionDecision": "原題113四等筆試公告考期早於7/8新公告，故當年對照81查禁公告與95舊表；7/8後換新種類及新查禁公告，不能用新名稱倒填原題。",
+    "boundary": "這是考試院正式通過並公告考期的直接來源；未用PDF製作日期、民間補習排程或一般年度推測。"
+  },
+  "examDateFailure": {
+    "url": "https://www.moex.gov.tw/",
+    "finalUrl": "https://wwwc.moex.gov.tw/main/home/wfrmHome.aspx",
+    "result": "503，curl22，沒有取得正文，不是內容搜尋0筆；未重試或換代理。",
+    "fallback": "考試院自有網站普通新聞單元原生查詢，非外接Google，沒有進入已停Google或同來源拒絕頁繞過；警察單詞正常表單定位113原文。"
   }
 }
