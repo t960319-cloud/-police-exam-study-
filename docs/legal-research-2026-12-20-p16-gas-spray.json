@@ -1,7 +1,7 @@
 {
-  "recordedAt": "2026-12-20T04:10:02.204578+00:00",
+  "recordedAt": "2026-12-20T04:13:35.666243+00:00",
   "timezone": "Asia/Taipei",
-  "checkpoint": "P16-1",
+  "checkpoint": "P16-2",
   "baselineGit": "a20baf67594494df0711dbd04458945152210b8d",
   "target": "law113-inner-10",
   "startup": {
@@ -54,22 +54,23 @@
   },
   "adoptionDecision": "公告正文影印是直接史料，比只有研究文字提及更確切；許可例外應列入題意涵攝。仍缺113／115種類表版次及A／B分流界線，尚不解除整題。研究建議本身不當機關解釋。",
   "counts": {
-    "newHttp": 0,
+    "newHttp": 2,
     "appQuestionChanges": 0,
     "newlyVerifiedQuestions": 0,
     "remainingChoice": 86,
     "remainingEssay": 4,
     "curatedEvents": 83,
-    "learningDataWrites": 0
+    "learningDataWrites": 0,
+    "newContentQueries": 1
   },
   "stopped": [
     "前輪P13／P14／P15既停全名／索引／舊文不重跑。",
     "81公告影印已定位PDF52，不再把它列成只有文字引用或從搜尋引擎重找。"
   ],
   "next": {
-    "checkpoint": "P16-2",
-    "action": "先核保存的警察機關配備警械種類／舊規格表官方URL與原件；有完整現行原文與沿革即直接讀，無才只用未試正式全名正常NPA表單定位。1T4XW4P目前是修正總說明／對照表，不能先充113／115完整施行資料。",
-    "subsequent": "再核未試正式函釋入口是否可直接查A／B分流；既有原法條不重算，未齊維持待核。"
+    "checkpoint": "P16-3",
+    "action": "只沿MOJ索引實際FE076546函全文連結取原文（先核有無既存原件，有則直接讀），完整核主旨、法務部意見、復函對象與公告前後脈絡；不以製造販賣題旨直接判道路攜帶。",
+    "after": "再直接核既存F1002295現行完整沿革及TPA1130708轉發公告實際附件，分113考試前95表、113公告後及115；A／B分流有充分依據才採題。"
   },
   "validation": {
     "reportRawSha256": "passed",
@@ -77,5 +78,108 @@
     "newRawContentRequests": 0,
     "json": "passed",
     "scope": "純研究，正式v71不重發；尚未改網站詳解。"
+  },
+  "baselineGitStep2": "750d92204fb85120ca6214e897af712d0cbe6ba6",
+  "reusedTypeRecords": [
+    {
+      "key": "npa-types-fullbase",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1002295",
+      "retrievedAt": "2026-11-19T22:51:10.925731+00:00",
+      "response": "200",
+      "sha256": "03c8f8c2213171c762350eceeccd3c5f2fc461797957c48312002947343ad5e9",
+      "bytes": 10670,
+      "rawPath": "/tmp/police-batch100-law-b-npa-types-fullbase.html",
+      "textPath": "/tmp/police-batch100-law-b-npa-types-fullbase.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-types-base.html"
+    },
+    {
+      "key": "weapons-types-attachment",
+      "url": "https://ou3.npa.gov.tw/law/Law/GetFile/KIL08H",
+      "retrievedAt": "2026-11-19T22:53:30.631845+00:00",
+      "response": "200",
+      "sha256": "3b4c12c2df05cd7b30ff55276381f07670bb5e0ca4e664793db5b841c6f3a3e3",
+      "bytes": 62677,
+      "rawPath": "/tmp/police-batch100-law-b-weapons-types-attachment.html",
+      "textPath": "/tmp/police-batch100-law-b-weapons-types-attachment.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-types-113.pdf"
+    },
+    {
+      "key": "weapons-types-summary",
+      "url": "https://ou3.npa.gov.tw/law/Law/GetFile/1T4XW4P",
+      "retrievedAt": "2026-11-19T22:53:14.730279+00:00",
+      "response": "200",
+      "sha256": "59bfdd175a4ec1ac5c4aab8e9f3cc6e188f6635ba971a7c0fb0574d81c62b6d7",
+      "bytes": 94291,
+      "rawPath": "/tmp/police-batch100-law-b-weapons-types-summary.html",
+      "textPath": "/tmp/police-batch100-law-b-weapons-types-summary.txt",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-types-comparison.pdf"
+    }
+  ],
+  "typeReadScope": {
+    "base": "名稱、三筆完整沿革：75.6.27／95.5.30／113.7.8；11308725692公告才更名警察機關配備警械種類，非111修法日即更名。",
+    "fullTypes": "KIL08H完整一頁；1T4XW4P完整四頁（總說明、修正後種類、說明、修正前規格表），兩版瓦斯器械皆列瓦斯噴霧器（罐）。",
+    "examBoundary": "113考試在113.7.8前，須用95舊名稱／舊表，不能以113.7.8新表名稱倒填考試年；同一項列示可由完整前後表逐字對照。",
+    "currentBoundary": "現行頁既存12/7資料標113.7.8，本步未重新取現行頁，不先說12/20最新仍未動；後續需要可直接取既存URL確認。",
+    "researchCorrection": "Muse將111.10.19修法與種類表更名時點混寫；現已按官方完整沿革補正。"
+  },
+  "mojIndexRetrievals": [
+    {
+      "key": "moj-gas-form2",
+      "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "method": "GET",
+      "query": null,
+      "retrievedAt": "2026-12-20T04:11:25.499503+00:00",
+      "status": 200,
+      "finalUrl": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 76489,
+      "sha256": "ec1b8ed6fad398360b3849b366981d8f09bff6933b40a0abf834e5ad3fee52cd",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/moj-gas-form2.html",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-moj-gas-form2.html"
+    },
+    {
+      "key": "moj-gas-result2",
+      "url": "https://mojlaw.moj.gov.tw/LawQuery.aspx",
+      "method": "POST",
+      "query": {
+        "etype5": "etype5",
+        "etype3": "etype3",
+        "ctl00$cp_content$txtKW": "瓦斯噴霧器",
+        "lawname": "1",
+        "lawcontant": "2",
+        "ctl00$cp_content$txtStartDate": "",
+        "ctl00$cp_content$txtEndDate": "",
+        "ctl00$cp_content$tbLNumber": "",
+        "lawnow": "on",
+        "lawfei": "on",
+        "ctl00$cp_content$btn_search": "送出查詢",
+        "ctl00$cp_content$Hivalue": "",
+        "ctl00$cp_content$nowTime": "",
+        "ctl00$cp_content$HiWidth": "1280",
+        "ctl00$cp_content$checkboxValue": ""
+      },
+      "retrievedAt": "2026-12-20T04:11:27.942233+00:00",
+      "status": 200,
+      "finalUrl": "https://mojlaw.moj.gov.tw/LawResult.aspx?id=&check=etype5%2cetype3&search=3&valid=3&star=&end=&number=&type=&kw=%e7%93%a6%e6%96%af%e5%99%b4%e9%9c%a7%e5%99%a8",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 18900,
+      "sha256": "d15bfe303566500ab5f0a8c3b79ae49008edd6bb4a3bf0aaec56d7f50e1ee991",
+      "rawPath": "/workspace/police-legal-research/p16-20261220/moj-gas-result2.html",
+      "repositoryFile": "docs/legal-sources/2026-12-20-p16-moj-gas-result2.html"
+    }
+  ],
+  "mojIndexResult": {
+    "priorRequestCheck": "已保存docs內未見本精確詞的MOJ正常函釋／諮詢請求；此非聲稱此前從未廣搜瓦斯。",
+    "query": "瓦斯噴霧器",
+    "selected": "行政函釋／法規諮詢，名稱及內容，現行及廢止，正常GET新表單後POST",
+    "result": "行政函釋1、諮詢0",
+    "locatedOriginal": {
+      "reference": "法務部（81）法律字第03386號",
+      "date": "81-03-11",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE076546&type=E&kw=%e7%93%a6%e6%96%af%e5%99%b4%e9%9c%a7%e5%99%a8&etype=etype5",
+      "indexTopic": "未經許可製造、販賣電氣警棍（棒）（電擊器）、瓦斯噴霧器（罐），得否援引社維法63條1項8款處罰。"
+    },
+    "readScope": "僅索引1筆要旨／文號／日期及實際連結，未讀函全文，未預認結論。",
+    "dateBoundary": "81.3.11函早於81.4.29公告，製造販賣與道路攜帶亦有別，不把舊函未公告脈絡直接當113／115結論。"
   }
 }
