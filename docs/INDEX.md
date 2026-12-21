@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（171 份）
+## 法規查證與證據（172 份）
+
+- [P42 核對113勤務7的官方答案與減化政策時間線](legal-review-2026-12-22-p42.md)
 
 - [P41 115偵查18地方權責原件](legal-review-2026-12-22-p41.md)
 
