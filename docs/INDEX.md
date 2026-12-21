@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（167 份）
+## 法規查證與證據（168 份）
+
+- [P38 112勤務申論二督導地方原件](legal-review-2026-12-21-p38.md)
 
 - [P37 110勤務13立法院研析](legal-review-2026-12-21-p37.md)
 
