@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（172 份）
+## 法規查證與證據（173 份）
+
+- [P43 補113勤務25的地方條文並區分免辦條件](legal-review-2026-12-22-p43.md)
 
 - [P42 核對113勤務7的官方答案與減化政策時間線](legal-review-2026-12-22-p42.md)
 
