@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（158 份）
+## 法規查證與證據（161 份）
+
+- [P31-A管束原典採納](legal-review-2026-12-21-p31.md)、[採納證據](legal-review-2026-12-21-p31-apply.json)、[全量稽核](legal-review-2026-12-21-p31-audit.json)（1題3項，83／4、91整理；未解除）
 
 - [P31管束分類原典讀頁及採否](legal-research-2026-12-21-p31-custody-original.json)（康順興1999，PDF11／原印265，下一有限採納）
 

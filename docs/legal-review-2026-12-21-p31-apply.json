@@ -1,0 +1,76 @@
+{
+  "recordedAtUTC": "2026-12-21T13:07:52.319834+00:00",
+  "baselineGit": "c66c96078e6679859af124b6db79ae4b720dc399",
+  "eventId": "legal-review-20261221-p31a",
+  "targets": [
+    "law114-inner-13"
+  ],
+  "changedOptions": [
+    0,
+    1,
+    2
+  ],
+  "DUnchanged": true,
+  "sourcePreflight": {
+    "siteHead": "880b61d1e71be4cd96dc04e71340a8f0adfb815e",
+    "localAndSiteUniqueCommits": "16\t0",
+    "siteVersion": 73,
+    "access": "public",
+    "sourceIsAncestor": true
+  },
+  "sourceEvidence": "docs/legal-research-2026-12-21-p31-custody-original.json",
+  "originals": [
+    {
+      "key": "cpu-custody-pdf",
+      "url": "https://libir.cpu.edu.tw/articles/4089/attachments/24058/download",
+      "retrievedAt": "2026-12-16T23:59:13.229821+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/4089/attachments/24058/download application/pdf",
+      "exitCode": 0,
+      "bytes": 2144149,
+      "sha256": "a45094d06c8a4bc33d50a175d5d2284cdfff2cf69640a50d3054fcbf29f67aff",
+      "rawPath": "/tmp/police-close-root-cpu-custody-pdf",
+      "textPath": "/tmp/police-close-root-cpu-custody-pdf.txt"
+    },
+    {
+      "key": "cpu-custody-article",
+      "url": "https://libir.cpu.edu.tw/articles/4089",
+      "retrievedAt": "2026-12-16T23:58:52.545387+00:00",
+      "response": "200 https://libir.cpu.edu.tw/articles/4089 text/html; charset=utf-8",
+      "exitCode": 0,
+      "bytes": 41714,
+      "sha256": "384d2a362a17d663ea4f08ca8bb9c323c39b880f10b6dfae258208fb338f1902",
+      "rawPath": "/tmp/police-close-root-cpu-custody-article",
+      "textPath": "/tmp/police-close-root-cpu-custody-article.txt"
+    }
+  ],
+  "newHTTPResearchRequests": 0,
+  "newWholeItemsVerified": 0,
+  "countsBefore": [
+    83,
+    4
+  ],
+  "expectedCountsAfter": [
+    83,
+    4
+  ],
+  "curatedEventsBefore": 90,
+  "curatedEventsAfter": 91,
+  "publication": "Git only; not deployed",
+  "learningDataWrites": 0,
+  "unchangedScope": "原題／選項文字／真假與全部初始、最終及特殊給分保持；既有3選項correction及D完整內容保持，其他1008項不改。",
+  "validation": {
+    "checkedAtUTC": "2026-12-21T13:11:33.125915+00:00",
+    "passed": [
+      "1009項原始資料及90歷史事件保護",
+      "其他1008項、D及三項correction未改",
+      "910題14560組給分",
+      "原PDF／書目SHA",
+      "check-curated-updates.mjs",
+      "check-legal-updates.mjs",
+      "pnpm build",
+      "JSON／文件連結／diff"
+    ],
+    "learningDataWrites": 0,
+    "publishedThisBatch": false
+  }
+}
