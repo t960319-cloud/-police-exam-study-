@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（165 份）
+## 法規查證與證據（166 份）
+
+- [P36 115偵查9官方歷史表件](legal-review-2026-12-21-p36.md)
 
 - [P35 管束精確搜尋結果與本輪停止點](legal-research-2026-12-21-p35-custody-exact-result.json)
 
