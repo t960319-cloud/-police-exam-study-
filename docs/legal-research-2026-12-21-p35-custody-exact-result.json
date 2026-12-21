@@ -1,0 +1,36 @@
+{
+  "recordedAtUTC": "2026-12-21T13:30:35.159364+00:00",
+  "baselineGit": "a4bf7c451288e8fbd2bc644eabde2935a8350b13",
+  "target": "law114-inner-13",
+  "sourceAttempt": {
+    "url": "https://www.bing.com/search?q=%22%E5%8D%B1%E5%AE%B3%E7%8B%80%E6%B3%81%22+%22%E5%AE%89%E5%85%A8%E8%99%95%E6%89%80%22+%E7%AE%A1%E6%9D%9F",
+    "retrievedAt": "2026-12-21T13:29:27.837254+00:00",
+    "purpose": "Google未得搜尋結果後使用獨立公開搜尋服務定位同一精確缺口；不重送Google、不改UA或處理驗證。",
+    "keyword": "\"危害狀況\" \"安全處所\" 管束",
+    "status": 200,
+    "finalUrl": "https://www.bing.com/search?q=%22%E5%8D%B1%E5%AE%B3%E7%8B%80%E6%B3%81%22+%22%E5%AE%89%E5%85%A8%E8%99%95%E6%89%80%22+%E7%AE%A1%E6%9D%9F",
+    "contentType": "text/html; charset=utf-8",
+    "rawPath": "/workspace/police-legal-research/p35-20261221/exact-query.html",
+    "bytes": 94131,
+    "sha256": "cb2c438a64632ad74a19e8268dc94fb1b7ab23a2b3d7a1e42a111e5b3927ff74"
+  },
+  "outcome": "獨立公開搜尋服務HTTP200，頁面明示沒有符合的結果；不是Google429的重試，也未繞驗證。僅指此精確查詢未取得定位線索，不證原典不存在。",
+  "visibleTextUTF8": "\"危害狀況\" \"安全處所\" 管束 - 搜尋跳至內容協助工具意見反應 EnglishAI 模式全部Web圖片影片地圖新聞更多購物工具沒有符合的結果 \"危害狀況\" \"安全處所\" 管束請檢查您的拼字，或試試不同的關鍵字全部過去 24 小時過去 1 週過去 1 個月過去 1 年隱私權條款",
+  "resultItems": 0,
+  "stopped": "精確情境雙詞查詢在Google受阻、Bing無結果；同一情境與縮詞不重查。教材403與既有書目停止保持。",
+  "countsAfter": {
+    "choiceReview": 83,
+    "essayReview": 4,
+    "curatedEvents": 91
+  },
+  "questionChanges": 0,
+  "clearedItems": [],
+  "learningDataWrites": 0,
+  "published": false,
+  "currentResume": {
+    "custody": "只在取得合法完整原頁／未讀實際原典URL後核A未14社維移送、B安全安置類型、C處遇回送，不能以1999一般分類判B。",
+    "duty": "只在取得110及現行第2／4／6點版本原件後核duty110_06，四份已採裁決不重查。",
+    "otherPending": "依逐題總表，只讀到件原件或已保存尚未讀的相關具體原頁；既有17+1組NPA查詢及各Muse停止路徑不重送。",
+    "documentIntake": "docs/legal-originals-needed-2026-12-18.md含精確待件及尚未寄送之索件稿。沒有寄送、申請或學習資料寫入。"
+  }
+}
