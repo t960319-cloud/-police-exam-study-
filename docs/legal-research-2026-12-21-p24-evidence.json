@@ -1,0 +1,601 @@
+{
+  "recordedAtUTC": "2026-12-21T07:24:21.649947+00:00",
+  "baselineGit": "a3e79a74492100e2a8a83054bfafff36972a355e",
+  "sourcePreflight": {
+    "siteProjectId": "appgprj_6af12822277881919dd2fcce0d109104",
+    "siteHead": "880b61d1e71be4cd96dc04e71340a8f0adfb815e",
+    "localAndSiteUniqueCommits": "10\t0",
+    "siteVersion": 73,
+    "siteAccess": "public",
+    "siteStatus": "active",
+    "publishedThisBatch": false
+  },
+  "eventId": "legal-review-20261221-p24",
+  "changedTargets": [
+    "investigation110_26",
+    "law113-inner-19"
+  ],
+  "changedChoiceOptions": {
+    "investigation110_26": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "statusTextCorrection": {
+    "target": "law113-inner-19",
+    "priorEvidence": "docs/legal-review-2026-12-21-p23.md",
+    "reason": "P23已核原函與完整表，但currentAnswer仍沿用A13整表未取敘述；本批同步此缺件狀態，不重計P23研究成果。"
+  },
+  "reusedPrimarySources": [
+    {
+      "key": "handbook115",
+      "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968#page=13",
+      "retrievedAtUTC": "2026-11-23T13:04:48.350653+00:00",
+      "rawPath": "/tmp/police-key50-forensics-handbook115",
+      "sha256": "d94a126e781162ca142a9fc462f80a101f2c3a8d7ed3e718cbed132b581af658",
+      "readPages": "PDF13／原印11，第75、80、81點",
+      "shortQuotes": [
+        "被害人受傷案件，應儘速協助及護送就醫",
+        "前點以外之其他暴力犯罪(強制性交案類除外)"
+      ],
+      "scope": "受傷救護及兩種關懷／慰問分流；不證110十日或115專項期限，既有原件重核非新增來源。"
+    },
+    {
+      "key": "victim-reform",
+      "url": "https://judicialreform.gov.tw/Resolutions/Form/?fn=2&oid=5&sn=2-1",
+      "retrievedAtUTC": "2026-12-06T07:00:02.016985+00:00",
+      "rawPath": "/tmp/police-finish50-methods-resume-victim-reform",
+      "sha256": "f4ddfd1776ba73ab09595b773eacbe69024ab3388d9d7abe4658a92bf33b8da4",
+      "readSections": "服務現況兩類對象／第一二階段及107方案108研究背景；頁首112-05-11",
+      "scope": "特定被害保護官及轉介服務的範圍，不是全部主官慰問門檻；不把網頁日期當整個制度施行日。"
+    }
+  ],
+  "retrievals": [
+    {
+      "key": "p24-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-21T07:14:36.024140+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "c66397b2831a0ead998f252d9ce70c823759c643a4adb6da949901cf71b89053",
+      "rawPath": "/workspace/police-legal-research/p24-20261221/p24-fresh-form",
+      "textPath": "/workspace/police-legal-research/p24-20261221/p24-fresh-form.txt",
+      "savedResponse": {
+        "encoding": "gzip+base64",
+        "body": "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",
+        "sha256": "9c72aa4b04171efb631b87569dfd0df7a29244896fb2dd12d800234925c39979",
+        "redaction": "公開表單的暫時CSRF欄位值已遮蔽；原始回應sha256仍按rawPath位元組記錄，保存本文sha256另列。"
+      }
+    },
+    {
+      "key": "p24-victim-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "未破案件"
+        ],
+        [
+          "Keywords",
+          "未破案件"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-21T07:14:37.987156+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10006,
+      "sha256": "a072675a186de6ed77e228091be836f301fa320864f97f5bc4b2669acf069cee",
+      "rawPath": "/workspace/police-legal-research/p24-20261221/p24-victim-search",
+      "textPath": "/workspace/police-legal-research/p24-20261221/p24-victim-search.txt",
+      "savedResponse": {
+        "encoding": "gzip+base64",
+        "body": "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",
+        "sha256": "a072675a186de6ed77e228091be836f301fa320864f97f5bc4b2669acf069cee",
+        "redaction": "公開表單的暫時CSRF欄位值已遮蔽；原始回應sha256仍按rawPath位元組記錄，保存本文sha256另列。"
+      }
+    },
+    {
+      "key": "p25-vest-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-21T07:16:37.596094+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "d10a59595533b23ee339dc44278e73554fc173bf0e90f41a96248f7f9f23a51b",
+      "rawPath": "/workspace/police-legal-research/p25-vest-20261221/p25-vest-fresh-form",
+      "textPath": "/workspace/police-legal-research/p25-vest-20261221/p25-vest-fresh-form.txt",
+      "savedResponse": {
+        "encoding": "gzip+base64",
+        "body": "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",
+        "sha256": "6ac71ce48fbeb40364167bf6fb54ccda746637f144fef0b72caa45e1c6ac644d",
+        "redaction": "公開表單的暫時CSRF欄位值已遮蔽；原始回應sha256仍按rawPath位元組記錄，保存本文sha256另列。"
+      }
+    },
+    {
+      "key": "p25-vest-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "刑警背心"
+        ],
+        [
+          "Keywords",
+          "刑警背心"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-21T07:16:40.522382+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10006,
+      "sha256": "289bd6dd048a3892d729ee3cb0614ce729a0f9cdc0a98d01e88a585722ec2303",
+      "rawPath": "/workspace/police-legal-research/p25-vest-20261221/p25-vest-search",
+      "textPath": "/workspace/police-legal-research/p25-vest-20261221/p25-vest-search.txt",
+      "savedResponse": {
+        "encoding": "gzip+base64",
+        "body": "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",
+        "sha256": "289bd6dd048a3892d729ee3cb0614ce729a0f9cdc0a98d01e88a585722ec2303",
+        "redaction": "公開表單的暫時CSRF欄位值已遮蔽；原始回應sha256仍按rawPath位元組記錄，保存本文sha256另列。"
+      }
+    },
+    {
+      "key": "p26-stolen-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-21T07:16:42.327231+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "48301ff65fca753e6823102ec371f6425d6e7d30b68fc1ee67d971ab63cef0dd",
+      "rawPath": "/workspace/police-legal-research/p26-stolen-20261221/p26-stolen-fresh-form",
+      "textPath": "/workspace/police-legal-research/p26-stolen-20261221/p26-stolen-fresh-form.txt",
+      "savedResponse": {
+        "encoding": "gzip+base64",
+        "body": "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",
+        "sha256": "b31a0a8f8fe1d671502bf9f6deef3eee7e9bbea77dfa7bb119dd3ec96b8fc604",
+        "redaction": "公開表單的暫時CSRF欄位值已遮蔽；原始回應sha256仍按rawPath位元組記錄，保存本文sha256另列。"
+      }
+    },
+    {
+      "key": "p26-stolen-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "查贓"
+        ],
+        [
+          "Keywords",
+          "查贓"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-21T07:16:44.845080+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 13397,
+      "sha256": "f6634472814ed7d56defdce1f7f8c7223a45119d45f29adb748ff3ed0ec2fbed",
+      "rawPath": "/workspace/police-legal-research/p26-stolen-20261221/p26-stolen-search",
+      "textPath": "/workspace/police-legal-research/p26-stolen-20261221/p26-stolen-search.txt",
+      "savedResponse": {
+        "encoding": "gzip+base64",
+        "body": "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",
+        "sha256": "f6634472814ed7d56defdce1f7f8c7223a45119d45f29adb748ff3ed0ec2fbed",
+        "redaction": "公開表單的暫時CSRF欄位值已遮蔽；原始回應sha256仍按rawPath位元組記錄，保存本文sha256另列。"
+      }
+    },
+    {
+      "key": "p26-stolen-local-results",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result?Keywords=%E6%9F%A5%E8%B4%93&SearchItems=L%2CD&CurrentType=LOCALREGULATIONS&OrderBy=DATE_DESC",
+      "retrievedAtUTC": "2026-12-21T07:17:23.327438+00:00",
+      "status": 200,
+      "finalURL": "https://ou3.npa.gov.tw/law/Search/Result?Keywords=%E6%9F%A5%E8%B4%93&SearchItems=L%2CD&CurrentType=LOCALREGULATIONS&OrderBy=DATE_DESC",
+      "rawPath": "/workspace/police-legal-research/p26-stolen-20261221/p26-stolen-local-results",
+      "sha256": "68b126c2d2c147d858665858c142f25a0e07100f8f4f8cf7dd810a91b4a8d923",
+      "bytes": 15387,
+      "savedResponse": {
+        "encoding": "gzip+base64",
+        "body": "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",
+        "sha256": "68b126c2d2c147d858665858c142f25a0e07100f8f4f8cf7dd810a91b4a8d923",
+        "redaction": "公開表單的暫時CSRF欄位值已遮蔽；原始回應sha256仍按rawPath位元組記錄，保存本文sha256另列。"
+      }
+    }
+  ],
+  "failedOfficialPDF": {
+    "key": "ly105-victim-answer",
+    "url": "https://ppg.ly.gov.tw/ppg/download/agenda1/02/pdf/09/01/17/LCEWA01_090117_00172.pdf",
+    "retrievedAtUTC": "2026-12-21T07:06:27.329611+00:00",
+    "purpose": "讀取Muse既存官方URL之原始答覆，核110_26強盜逾十日與110_40三日不能概括之界線；非重新搜尋",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "bytes": 172,
+    "sha256": "e2b1572fbd302fb079f8a6987e7e2217f996ed5a8a40e1f3888ba7d2959141b4",
+    "classification": "未取得PDF；HTML Host Forbidden，原因未核，不宣稱原件不存在或網站全面失效",
+    "savedErrorBody": "<HTML><HEAD>\n<TITLE>403 Forbidden</TITLE>\n</HEAD><BODY>\n<H1>Host Forbidden</H1>\nRequest to this resource is denied.\nTransaction ID: cNa4iIOyWSFZExc\n<P>\n<HR>\n</BODY></HTML>\n"
+  },
+  "driveMetadataLookup": {
+    "recordedAtUTC": "2026-12-21T07:24:21.655377+00:00",
+    "scope": "PDF／Word名稱含警察偵查犯罪手冊、刑警背心或查贓作業，metadata only",
+    "resultCount": 0,
+    "nextPageToken": null,
+    "contentReads": 0
+  },
+  "findings": {
+    "victimSearch": "法規名稱／條文／函令／地方四類均0；不表示慰問規定不存在。",
+    "vestSearch": "四類均0；110背心原件仍缺。",
+    "stolenSearch": "名稱0／條文3／函令0／地方6；3為組織細則及檢警聯繫辦法，6為5個地方組織／獎金及1交通自治條例，均非查贓作業規定，不取無關全文。"
+  },
+  "stopped": [
+    "105立院PDF本路徑403，不重試或由摘要冒充原件",
+    "未破案件及刑警背心正常表單查詢已存，不換詞重送",
+    "查贓四類及6地方目錄已核，不把組織分工當專項規定",
+    "Drive本次指定檔名未得結果，不廣搜個人內容"
+  ],
+  "remaining": [
+    83,
+    4
+  ],
+  "wholeItemsCleared": [],
+  "learningDataWrites": 0,
+  "next": "P27：只核既存司法改革平台HTML是否有刑案處理作業程序／慰問附件的實際連結；有未讀官方附件才取，無則停止本輪慰問支線。其他題依逐題總表未試的直接缺件獨立續核；勿重跑本檔已停查詢。",
+  "validation": {
+    "checkedAtUTC": "2026-12-21T07:30:16.049859+00:00",
+    "passed": [
+      "1009項全量保護／89歷史事件／910題14560組給分",
+      "check-curated-updates.mjs",
+      "check-legal-updates.mjs",
+      "pnpm build最終含createdAt來源",
+      "JSON／文件連結／diff"
+    ],
+    "initialFailuresCorrected": [
+      "稽核JSON基準省略undefined鍵；改由同一函式重播前後來源，另核保存JSON內容一致，未改應用資料配合測試",
+      "新增事件漏createdAt被整理檢查阻擋；補時間欄位並重驗重建，未修改既有檢查規則"
+    ],
+    "unrun": [
+      "本批正式登入／學習寫入",
+      "無關功能回歸"
+    ],
+    "learningDataWrites": 0,
+    "publishedThisBatch": false
+  }
+}

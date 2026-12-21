@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "eventId": "legal-review-20261221-p24",
+  "corpus": 1009,
+  "curatedEvents": 90,
+  "precedingEventsPreserved": 89,
+  "changedTargets": [
+    "investigation110_26",
+    "law113-inner-19"
+  ],
+  "changedOptions": {
+    "investigation110_26": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "unchangedOtherItems": 1007,
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "historyCanonicalSha256": "c093bd4793d901a8b382e358491ef48c79af77df2fe83a29102800dc48d391fe",
+  "allOriginalQuestionTextsOptionTextsTruthValuesAndScoringPreserved": true,
+  "gradingCombinationsCompared": 14560,
+  "essaysAndLawCardsUnchanged": true,
+  "wholeItemsCleared": [],
+  "countsBefore": {
+    "choiceReview": 83,
+    "essayReview": 4
+  },
+  "countsAfter": {
+    "choiceReview": 83,
+    "essayReview": 4
+  },
+  "reusedOriginalsAndSavedHTTPResponsesHashesMatched": true,
+  "learningDataWrites": 0,
+  "publishedThisBatch": false
+}
