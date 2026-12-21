@@ -1,0 +1,175 @@
+{
+  "recordedAtUTC": "2026-12-21T13:29:02.016305+00:00",
+  "baselineGit": "055b4039633f8b4f63b86ccc9032dea2050b6fd7",
+  "target": "duty110_06",
+  "gap": "只核110當期及現行第2／4／6點版本承接，已採四項引文與涵攝不重查。",
+  "priorCheck": "P33已查373份metadata及17組索引；未見此正常表單欄位，Muse一般關鍵字檢索已做。",
+  "retrievals": [
+    {
+      "key": "p34-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-21T13:26:48.908658+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "d22c1909f11e268416c07f14843cab8959a69b5f40c540e7a9ec4fac93dc30b4",
+      "rawPath": "/workspace/police-legal-research/p34-20261221/p34-fresh-form",
+      "textPath": "/workspace/police-legal-research/p34-20261221/p34-fresh-form.txt",
+      "redactedHTMLGzipBase64": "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",
+      "redactedHTMLSha256": "89e43c2821d90f87a950eea9cd4b57ad6862570dd22e3e2d903b024824f4f7ec",
+      "originalHashScope": "sha256為取得的原HTTP body；redactedHTMLSha256為移除公共表單token之保存本，兩者分開。"
+    },
+    {
+      "key": "p34-discipline-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "警察機關強化勤務業務紀律實施要點"
+        ],
+        [
+          "Keywords",
+          "警察機關強化勤務業務紀律實施要點"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-21T13:26:50.285334+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10114,
+      "sha256": "5accbfd0b4d3224cc432d9172bdbf9547b1662a76d4c20a2477e30e363636480",
+      "rawPath": "/workspace/police-legal-research/p34-20261221/p34-discipline-search",
+      "textPath": "/workspace/police-legal-research/p34-20261221/p34-discipline-search.txt",
+      "redactedHTMLGzipBase64": "H4sIAAAAAAACA91afXPTRhr/+zrT76CKuhPmqsh2HMcB24zjhDYUCBRo77i5YdbW2lEiS0KS46Q3N5MAKSEhTbiDMAHTEEpDKCS8tRASAh+mlmT/xVe4ZyXZkRM7cXLt3UzTKV6tdp/nt88+r7v68IPwR5098dN/PdFF9WoZIfrhBx9+ECYtSkBiOkJ/08t8jkSNOf01HSVvMOLgl4K/cAZrCCZpMoPPZ/mBCB2XRA2TsUMypqmk/RShNTyosYTkQSrZixQVa5GslmJCNMXWJfUX5kyMiUsZGWl8QnBT6+6KYC6NN08WUQZH6AEe52RJ0Vzjczyn9UY4PMAnMWM9fErxIq/xSGDUJBJwxPcppfYqvNjPaBKT4rWIKNFl2hqvCThqvszr02PG3I/Fh/fMX6aN7/OMPrqo5yeKSwv6kznjxY3iwlTxxWVjZlZffRRm7VkOCQEoU70KTkVoVkA5NoUAiiQ2y2KaphQsRGjySFMaSA3aGZTGrPWOrUchqapsQpI0VVOQ3JzhxWbocWip2pCA1V6MtR0I9J3PYmWIyfJ7JYBEwKrhvU5PZEUORkLz0EBEkI7EsnLP0LHuFt+x9AB//EifPy4ngvGj6cBg/ylf1ptu/dx/rqfj1BnfVkaspbV1OWWkBC/gOhgzmOMRdCUVjGETGsUsg75oAPyr89/0KDlNPZo+2S30fBESjoWyXl46/PWZgPZZ4Pxn546c7o77e7K+brUGcGfPLQOx4DloLOq2/Gw0YHmsY3rQTEjcUBmmKAF0XtaiYY4foJICUtUIXe6ko/rbMWP8mbF05f2bq+bL5+ajWfPWJWNuurB6Wx+fK15c1/OLR9AAOmWNN57/y8hf0W/MmdcXYZw5MWyMThRWJsxL86DjxtIP+spKYf0dvP11+EKYBY7RMFtB4CAiOLHiPFk9yJHjPscoaYrnInRa0qQkPGEF5EAMJkIXX73Qx54WVtaKCyP66AN9+TVdXpKqMJIoDFHOL5OSklkVEdcQ3TorzCI3f5dkCALEi8DTNcAWJNoQHxpIIIWyfxg8KCORYzJcuYNDSv/m6fbKfWUKgpSWag2pEoelVpW1b+NQ3r+5pd/+vrQwU7o7QkfDfCYNYkg6BCyHobKE4zlRRrZbQYK2LUWgUiWiCja211erO5HVNEmslg94y3RasHbP0mJ7DE1xSEPOOyJvQUCyisvdSEmD+6f32STilbdI4RFDNkeRhAqHTa/tjcCgOikkVHoFlCBWVRpZ0WeW68pcham14TOW9wV5kCE1RWIvrNarKsWysZaVpPLcl1U1PjXEOLrPYJGjNElmMljM2oawabE7qc2+M/a0GPzaUe/MhhJZNu3IgkLJJFbVfjxEhkQPHDhQe9Mt6llhk3jgp1rC+tSLwsq4MfO6ikkdeo4LddFkeA1nQM7I3UecLF1lDtGKphOwYVbgf2MOp8goJLPdoEqDdNR2ivrT74oL6ztwDLNZoaaCED+4yZuwwNvtgjaNcWuOpQib5zfisn4jt7VnTbadN0Xw29rSuDI3qHKOT29Q3/auc0Z+2Jh5WlwcN0aeNKB2e2V01P7/KK86IRAe4pBCpSVlCEBYLtocntpZE7cBAUav8QN4ZzPASEn2ssdAs+wmXZXl/o5ScDh3KiilWaIgKzfmx0p3p/Vr4/rUuD5xA9KORsy/tkHWM8pahlnTOF3PdtplpTNOx0cMQ7lzDYphymOJEZFtraQ5jhhkxnLP9K5zkorLjzsuP152+XFX3kBQ6JPD+vx4lcuP13H54V5/jYIGFuqvKwNXOwNItwVOBAU5qlQx7oQCEkwq2UyiPMycegtpZ2F90lxfhtymknBvnbGhUXtW3fp0y6biJB9ZRbEKRhnyKbqmhCyaYVZyqmTXFpIMnvhFKiflqBQoTLfYKeVEyqmROApYBmi3njgTFSlXpRagXfqrBX3kZ9vdGYuvIQmvaFgNV80MCoyfIo0Mx7RQAk5p2wYTpHBUIg1Wme7VoOxFnJRj1AzB10LvlOLAXIbUHvTOSYQAhs2kFSkrUxtNJiVk1d5duHDXVGvDOKCAB7cEogTWclC9QdbLp0VrpFoOTjsxq0oQHResT0+ai8+qUsYEIkcOUa+TJdZNFqvdym7c5/98qffuGDOXnXLpj73U4vxV4/o7/fJ6Ye3+H3ypev4pJOi2Gv+eS91VKlw7um5yelMvwOnZ9Wlp/ol5f3Unp+fzlr1eOwVRgSGBia6iW2sygopPYzJqGjz8pXnz8QI4+cLrCbeff//mavHRROnyJKSE5YiyXYJgtzeWtfGf/Z4Ai9ZJHgjHO3N2CuEMSUmSVn184oJvv2SsinWvFUMlqTjrJBVny0nF2UpSYVdFsB2QE9dILc5uU03WgFvemp0qD3KGAQFmcNuqYdvTj3MJ+/zDPvSl/f5WSD0xiXURus1bORd5AP6gdHGxuLQADXP9eYNlynklKXG4gfhV54zGnl85pHFABkMbGEnbwliBdvJLKm4xdXxZub9iyI24o23x8JLaKB4jP6lPzMZOnGjie05RDrT9ZWxAyLwyZuQf/5+xxUROkXhuCz6nfzcY91Bh1LEBXkxJ26qZDFXoY9vuCu8uGFPThbe3bUdO/JNVoNqFkWOVU+O2tzR+umf+fA+cVmFlobAy6Z4IY6Chv50oPloGN2bRIUKyDm/l7cEUJ3408lcKa2uF9Rs2kcLKODkTnrlmvn0I7PS11eLSU33qSWn4hj59zZx9o69crAAGJ2cuzxsP50o388bYDKSykO4bP68DjEa4V0ThPrcESMWxy/r0JYdLLRbAWh99TJBAcrN0E5ZgXBkGsejTV4mI1iYLaz82SMFmal5YNVZndoXZvP6MtNefE7mNvdSX75svl0ojE8DLnP4WYLgXRXZt7UdnPGAYfVlYmzFvrwAk5+TWgmdDJTtonxJcWDWfXNLzk40A2+rviAk8HgfJgHx2nG6urAMGqNMqkUPDwgGv39/i97V7fT7IKvwMeWDIEwkK1N9gPaXba8WHz/SLo/roK33qJmlb5zjkIsK6TrDDfOHtt2Tk7Jx5740defWJdzC+tDj7951Xln+q3xkGaD4v/LVTxcur+tWb+sqFwsoSua2AyPXurr50x7jzrPjqic9Y/qUNOG2EQHLjqB5g2bQkNacFiNSyyn6Nff1d8cOfn1XazwRODPYFISg6p9bnEgIihxlOkPxMktICpo4h+f2bMX1qoTQzQU6RFmbMn26+f3OFjv46PE0Q5meaYMz+X4ev2aVpA3q0/hyU1DEay2SN2QulmX/DSr2hAy1extcG/zaukbat2jc3Dup4ryJlsH3apM8uEq3MDxfWX9g9xQc/GN9P66sLlmz9gcG2YKg+u/qHLXX6Xe4xZmUVfIIXeK1uYfmnLTuG3NOaMxKHmtPSQLOWY2OyLPBJpPGSqLKdGBIh4VDSOWSL+L3+oLfF3+prafW2tmzdWeuCTpQkGYuuaynQ19KtvHl/1pZmnd22of8J/mpHtFisKpSFXKGsxeeEstLwrdLId7GYm2Pp7gj4eGPlMWFBqNe5uWk89a6dM8pDCkGj7j2zdKdyvNiv7niVUd7NXC7XTNIiZwuTvSySZRYpUBUlVCiHWHKvfwh2OQvbsdH9CcrIByGFDbW3Wk0VK6IU8Xlb21DKF2C8XBvHBIKBJBNqCSLGG2oNcl5fIJlsR3VtetPG0lFSOa7mK/kwKU/g/fW3+vIP+rXxbS5UfvM1trnWiIIhnPAHg0xruz/BBFBbgkGJQIJJcqHWQEsSwfu2xtdYuvXMfDACEQESBsdhLF/RRxdJsFia2fsayc1Ap5RkW3x+b100JzoPGz9dJwnFZliFd3fIbTRgsgKnPjxRWF2196BxG9ismAM8SFVS6uvmxmkhTyV4Bg9hJsULArkh5KO2dwQYxuN5cI2t4Em8vpbAf2+OYbaq7gvLlStymaasLwYiNMersoCGDlAJQUr2H3Qdi+6zrs3s27mNGOOQsm/nXf6or/LxR0tzsNlrfcDRp1pXoFUX+bUmbnx2Yn8LsavJ1Z+cNDorJ+V2x+Uk4dJsfUNRa+J2q7O/7+gjn6Qkua96gnw8kwokZF/wtPjVAApp3blk3/m02JM6J5w43MukT+b6Th3P+WrQr+Li2vSPm1JZMUmiE9W0n/pHtYZ83EQ3JzSRUcknTPubJbGJTkIw66c/pTZm4QEsalumkj/rDSzc+u3EKZQVtKb9B2udiQwghcoqAhWhqs7Uv8QqzDn0BR7KSQqnRjxdIU+s0xMLerpaPbHDnvbDnq6gJ9ZuNeDfNk97nLzqiHs62kgjFPe0W4NDHZ5YwGm0t1uzWgmpjZ42T0fAE/Ja07tIp82C8AoSIh2dFvegJ+QjvDpgVpflAm2s3eSULHLU4493Wr1x+/yefHsWOd5zvOuTHoXDSsdQhKb+TAS7z3kGuQ4gwRLLZqHkeJEDZQPrstKHZmJcICGQU7OCwfSSOCYITbTFDraE/oTeTOWf7o7KQ5VyhFnn852w9U1c9D/7bf4qgicAAA==",
+      "redactedHTMLSha256": "5accbfd0b4d3224cc432d9172bdbf9547b1662a76d4c20a2477e30e363636480",
+      "originalHashScope": "sha256為取得的原HTTP body；redactedHTMLSha256為移除公共表單token之保存本，兩者分開。"
+    }
+  ],
+  "newHTTPRequests": 2,
+  "querySubmissions": 1,
+  "resultText": "法規名稱0 條文內容0 行政函令0 地方法規0 無符合之查詢結果",
+  "boundary": "正常完整名稱POST四類0，只證此次官網索引未命中，不能說規定不存在、未公開或已失效。",
+  "stopped": "完整名稱與縮詞／同義詞均不重送；只在有新的實際原件URL或官方新版本時續核。",
+  "countsAfter": {
+    "choiceReview": 83,
+    "essayReview": 4,
+    "curatedEvents": 91
+  },
+  "questionChanges": 0,
+  "clearedItems": [],
+  "learningDataWrites": 0,
+  "published": false,
+  "next": "勤務紀律轉待版本原件；管束的直接分類只在有合法完整原頁時核，不能從既有書目補造。其他待核題遇未讀直接原件先核該題，不將已停名稱／索引再排下一步。"
+}

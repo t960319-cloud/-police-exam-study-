@@ -1,10 +1,10 @@
 {
-  "recordedAtUTC": "2026-12-21T07:46:59.291571+00:00",
-  "baselineGit": "dc8d8c112555ebccff03ad8c95fe2d5307dd029d",
+  "recordedAtUTC": "2026-12-21T13:29:02.016305+00:00",
+  "baselineGit": "055b4039633f8b4f63b86ccc9032dea2050b6fd7",
   "scope": "僅收錄repo法源JSON內可還原formFields的正常NPA POST查詢；不是所有網站、搜尋引擎或所有歷史請求的全量索引。",
   "sourcePolicy": "沿用各證據原取得時間，不把索引建立日當下載日。只保存非秘密查詢欄位，來源檔／JSON位置及SHA供接續；結果仍須讀來源，不由HTTP200推定有原件。",
-  "requestRecordReferences": 17,
-  "distinctQueryConditions": 17,
+  "requestRecordReferences": 18,
+  "distinctQueryConditions": 18,
   "repetitionRule": "任一題被排成下一步前，先比對正式名稱、文號及同義縮詞；有舊紀錄即讀其結果與停止條件，不換詞重送。新原件URL或版本變更才另記新依據。",
   "knownSameTopicAliases": [
     {
@@ -277,6 +277,24 @@
           "sourceFileSha256": "231e806fec29866e885c372ec6d90feca3e4046b1b659257f5025dffd9cf4fc4",
           "originalRetrievedAtUTC": "2026-12-19T15:29:08.742122+00:00",
           "requestKey": "p15-identification-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "警察機關強化勤務業務紀律實施要點",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-21-p34-discipline-query.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "e86986ff248d481d1d06d9162aff56a3fc51af1efd5404f69b077bf0be2bc165",
+          "originalRetrievedAtUTC": "2026-12-21T13:26:50.285334+00:00",
+          "requestKey": "p34-discipline-search",
           "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
         }
       ]
