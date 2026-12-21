@@ -1,0 +1,41 @@
+{
+  "stage": "stopped-search-provider-blocked",
+  "target": "law114-inner-13",
+  "gap": "B兒童由危害移至安全處所之分類直接原典；不以官方答案反推理由。",
+  "baselineCommit": "fd6ce58d9119490c28978217e18eec474caa2be7",
+  "priorStopped": [
+    "康順興1999全文已得；印265只證分類分列，不能代B的直接歸類。",
+    "李震山1998書目／引用不等於原頁，既有書目搜尋不重跑。",
+    "對質附件、逐級報告、鑑識手冊三支線均停止，無新實際原件不重送。"
+  ],
+  "newRouteReason": "既存metadata未見此精確情境雙詞查詢；Muse只記一般管束分類查詢。限一次公開搜尋定位直接原件，無原件不改題。",
+  "query": "\"危害狀況\" \"安全處所\" 管束",
+  "searches": [
+    {
+      "url": "https://www.google.com/search?q=%22%E5%8D%B1%E5%AE%B3%E7%8B%80%E6%B3%81%22+%22%E5%AE%89%E5%85%A8%E8%99%95%E6%89%80%22+%E7%AE%A1%E6%9D%9F",
+      "retrievedAt": "2026-12-21T13:22:42.540815+00:00",
+      "error": "HTTP Error 429: Too Many Requests",
+      "rawPath": "/workspace/police-legal-research/p32-20261221/google-exact.html",
+      "sha256": "e9979669450ec3541a2a2fb156985f74470be78b71413f849cdf88dff690b181",
+      "bytes": 3511
+    }
+  ],
+  "questionChanges": 0,
+  "clearedItems": [],
+  "learningDataWrites": 0,
+  "published": false,
+  "outcome": "HTTP429反自動化驗證；未讀到搜尋結果，不等於查無原典。沒有重試、換UA或處理驗證。",
+  "nextSingleAction": "檢查P20曾直接引用之公開署名教材 https://fliphtml5.com/bkows/dqqe/ 的目錄及公開預覽；只在有具體相關頁時讀，不把後出教學文冒稱114命題原件。",
+  "countsAfter": {
+    "choiceReview": 83,
+    "essayReview": 4,
+    "curatedEvents": 91
+  },
+  "responseEvidence": {
+    "storedLocally": true,
+    "rawSha256": "e9979669450ec3541a2a2fb156985f74470be78b71413f849cdf88dff690b181",
+    "safeExcerpt": "Our systems have detected unusual traffic from your computer network.",
+    "resultsInspected": 0,
+    "reasonRawNotEmbedded": "驗證頁不是法源，不嵌入驗證參數或IP；保留本次UTC、URL、錯誤及原回應hash。"
+  }
+}
