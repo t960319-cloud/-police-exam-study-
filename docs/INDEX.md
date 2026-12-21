@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（162 份）
+## 法規查證與證據（163 份）
+
+- [P33 管束待件與勤務版本缺口校正](legal-research-2026-12-21-p33-preview-and-gap.json)
 
 - [P32 管束精確引文查詢及停止紀錄](legal-research-2026-12-21-p32-custody-exact.json)
 

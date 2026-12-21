@@ -1,0 +1,38 @@
+{
+  "baselineCommit": "5ca63f4f29500382f6d1421fcbfe9623e1c1b358",
+  "custodyTarget": "law114-inner-13",
+  "sourceAttempt": {
+    "url": "https://fliphtml5.com/bkows/dqqe/",
+    "retrievedAt": "2026-12-21T13:25:02.643201+00:00",
+    "purpose": "P20既有署名教材公開目錄是否有114管束分類具體頁；不繞登入或付費限制。",
+    "error": "HTTP Error 403: Forbidden",
+    "rawPath": "/workspace/police-legal-research/p33-20261221/teaching-preview.html",
+    "bytes": 17,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+  },
+  "outcome": "公開教材入口403/error code1010，未讀目錄、頁數或內容；不等於無相關章節，不繞封鎖、不重送。P20既有證據保持，不聲稱本批重現。",
+  "custodyStatus": "待指定原頁：B安全安置分類、A未14社維移送及C具體處遇回送；現有原典與法條不可補造命題理由。",
+  "dutyNext": {
+    "target": "duty110_06",
+    "alreadyEstablished": "目前題庫A/B/C/D已具保訓會全國規定直接引文或明示涵攝，待核表仍稱A/C/D原文缺件是舊快照，現補正缺口描述，0新法源。",
+    "actualGap": "110考試所涉第2、4、6點適用版本及現行承接。不能把113.2.23前次修正日當無日期的第13點新修正日。",
+    "candidate": "警察機關強化勤務業務紀律實施要點",
+    "priorQueryCheck": {
+      "metadataFilesScanned": 373,
+      "normalFormFieldExactMatches": 0,
+      "scope": "僅本機*meta*.json及研究目錄metadata，不宣稱所有歷史檢索均未做；Muse一般官網關鍵字路徑已做。17組已保存正常NPA查詢亦無本題。"
+    },
+    "nextSingleAction": "一次正常NPA表單依完整名稱查詢，現行／廢止皆含；只核全文第2、4、6點及沿革，不重讀四份已採裁決或第13點比較表。查無原件即停，不換縮詞。"
+  },
+  "changes": {
+    "questions": 0,
+    "clearedItems": [],
+    "counts": {
+      "choiceReview": 83,
+      "essayReview": 4,
+      "curatedEvents": 91
+    },
+    "learningDataWrites": 0,
+    "published": false
+  }
+}
