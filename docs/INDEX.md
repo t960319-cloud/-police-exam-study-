@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（144 份）
+## 法規查證與證據（146 份）
+
+- [P21查訪法規第21題版本補證](legal-review-2026-12-21-p21.md)、[驗收](legal-review-2026-12-21-p21-audit.json)
 
 - [P20一題核清及另一題補證](legal-review-2026-12-21-p20.md)、[驗收](legal-review-2026-12-21-p20-audit.json)
 
