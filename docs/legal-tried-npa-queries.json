@@ -3,8 +3,8 @@
   "baselineGit": "dc8d8c112555ebccff03ad8c95fe2d5307dd029d",
   "scope": "僅收錄repo法源JSON內可還原formFields的正常NPA POST查詢；不是所有網站、搜尋引擎或所有歷史請求的全量索引。",
   "sourcePolicy": "沿用各證據原取得時間，不把索引建立日當下載日。只保存非秘密查詢欄位，來源檔／JSON位置及SHA供接續；結果仍須讀來源，不由HTTP200推定有原件。",
-  "requestRecordReferences": 16,
-  "distinctQueryConditions": 16,
+  "requestRecordReferences": 17,
+  "distinctQueryConditions": 17,
   "repetitionRule": "任一題被排成下一步前，先比對正式名稱、文號及同義縮詞；有舊紀錄即讀其結果與停止條件，不換詞重送。新原件URL或版本變更才另記新依據。",
   "knownSameTopicAliases": [
     {
@@ -43,6 +43,24 @@
           "sourceFileSha256": "2b56d3d553aeda25eb2b1c9f00e4fc65f9ad75fb2902e8c598a8c5a92ee0d596",
           "originalRetrievedAtUTC": "2026-12-18T00:03:23.813664+00:00",
           "requestKey": "npa-letter108-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "刑事鑑識手冊",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-21-p30-forensic-query.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "30559c9d1f55ba3845a85940291ff0fa402d360170dc03d493df638f8983ea68",
+          "originalRetrievedAtUTC": "2026-12-21T07:49:01.087085+00:00",
+          "requestKey": "p30-forensic-search",
           "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
         }
       ]
@@ -317,5 +335,6 @@
         }
       ]
     }
-  ]
+  ],
+  "updatedAtUTC": "2026-12-21T07:50:00.693482+00:00"
 }
