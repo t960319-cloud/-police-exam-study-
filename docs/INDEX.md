@@ -2,7 +2,7 @@
 
 > 查找入口：先看 [目前狀態](STATUS.md) 知道現在做到哪，再依下表分類找文件。法規與發布證據不刪、不搬，避免斷連結；新文件建立時請同步加到本索引對應分類。
 
-最後整理：2026-12-20（Asia/Taipei）
+最後整理：2026-12-21（Asia/Taipei）
 
 ## 快速查找
 
@@ -335,7 +335,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（36 份）
+## 發布與正式站證據（37 份）
+
+- [正式帳號寫入重驗斷點](production-account-recheck-2026-12-21.md)（安全登入工具中斷後仍未登入；0學習寫入，A2接共用瀏覽器登入，不冒稱通過）
 
 - [production-legal-p17a-release-2026-12-20.json](production-legal-p17a-release-2026-12-20.json)（v73同源880b61d，85／4、核清1題，全1009與原87歷史保持）
 
