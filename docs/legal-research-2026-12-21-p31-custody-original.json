@@ -1,0 +1,96 @@
+{
+  "recordedAtUTC": "2026-12-21T13:04:17.929985+00:00",
+  "baselineGit": "9c40cc80037f699e94572ca798e401905bfbc4da",
+  "checkpoint": "P31-1",
+  "target": "law114-inner-13",
+  "scope": "接未讀的管束分類段，不重跑已停三組附件；原著曾於其他研究下載，本次不宣稱新增下載或來源。",
+  "originalArticle": {
+    "key": "cpu-custody-article",
+    "url": "https://libir.cpu.edu.tw/articles/4089",
+    "retrievedAt": "2026-12-16T23:58:52.545387+00:00",
+    "response": "200 https://libir.cpu.edu.tw/articles/4089 text/html; charset=utf-8",
+    "exitCode": 0,
+    "bytes": 41714,
+    "sha256": "384d2a362a17d663ea4f08ca8bb9c323c39b880f10b6dfae258208fb338f1902",
+    "rawPath": "/tmp/police-close-root-cpu-custody-article",
+    "textPath": "/tmp/police-close-root-cpu-custody-article.txt"
+  },
+  "originalPDF": {
+    "key": "cpu-custody-pdf",
+    "url": "https://libir.cpu.edu.tw/articles/4089/attachments/24058/download",
+    "retrievedAt": "2026-12-16T23:59:13.229821+00:00",
+    "response": "200 https://libir.cpu.edu.tw/articles/4089/attachments/24058/download application/pdf",
+    "exitCode": 0,
+    "bytes": 2144149,
+    "sha256": "a45094d06c8a4bc33d50a175d5d2284cdfff2cf69640a50d3054fcbf29f67aff",
+    "rawPath": "/tmp/police-close-root-cpu-custody-pdf",
+    "textPath": "/tmp/police-close-root-cpu-custody-pdf.txt"
+  },
+  "bibliography": {
+    "author": "康順興",
+    "title": "行政執行法中警察管束類型化之探討",
+    "publication": "警學叢刊30卷3期",
+    "date": "1999-11（民國88年11月）",
+    "startingPrintedPage": 255
+  },
+  "readThisStep": [
+    {
+      "pdfPage": 1,
+      "printedPage": 255,
+      "method": "目視已存頁圖",
+      "result": "核標題、作者與88年11月，屬1999學術原典，不是114或115法規。"
+    },
+    {
+      "pdfPage": 11,
+      "printedPage": 265,
+      "method": "目視掃描原頁＋OCR對照",
+      "shortQuotes": [
+        "保護性管束、安全性管束、概括性管束、移送性管束、再逮捕性質管束",
+        "被救護者多係無自由意思決定之狀況"
+      ],
+      "result": "作者另列執行驅離等六態樣；移送性／再逮捕分列並連結刑訴與少事法；未涉及刑事違法、僅脫離監護的少年兒童另談保護私權，不能全歸刑事程序。"
+    },
+    {
+      "pdfPage": 12,
+      "printedPage": 266,
+      "method": "已存OCR閱讀前段",
+      "shortQuote": "仍應以具體之法律授權",
+      "result": "接續強調內容界限須有具體授權；其後司法審查討論亦有1999舊法背景，本次不回填現行。"
+    }
+  ],
+  "optionMatrix": [
+    {
+      "option": "A",
+      "usable": "直接證明1999原典已用移送性管束名詞，且強調法律授權。",
+      "notProved": "未逐字對應原題未滿14歲社維行為／無人管教安置前的全部前提。"
+    },
+    {
+      "option": "B",
+      "usable": "原著說明保護性目的與被救護者狀態。",
+      "notProved": "沒有直接把本題危害中的兒童移到安全處所定為唯一其他類型，不足單憑此原典證官方B為錯。"
+    },
+    {
+      "option": "C",
+      "usable": "直接核到再逮捕性質管束，且與移送性分列。",
+      "notProved": "不與題面合寫名稱逐字等同；未提供所有司法處遇機構擅自滯外者的通案回送授權。"
+    },
+    {
+      "option": "D",
+      "usable": "既有警職法20條2項直接依據保持。",
+      "notProved": "本次不重作已核D，不用1999論著代現行法。"
+    }
+  ],
+  "result": "Muse稱康文全文未得的狀態需補記為原典已存且分類頁已讀；仍缺題內A／B／C精確對應，尚未採納事件或解除待核。",
+  "newHTTPRequests": 0,
+  "newOriginalDownloads": 0,
+  "questionDataMutations": 0,
+  "newWholeItemsCleared": 0,
+  "counts": [
+    83,
+    4
+  ],
+  "curatedEvents": 90,
+  "learningDataWrites": 0,
+  "publication": "Git research only",
+  "next": "P31-A：在保留原B、原文／真假與全部給分前提下，只把原典可證的A／B／C名詞及授權界線補入；B判錯理由不預填，維持待核。先做Git／Sites源核對及90事件baseline，再驗1009項與全部給分。"
+}

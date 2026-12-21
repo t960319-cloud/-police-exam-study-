@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（157 份）
+## 法規查證與證據（158 份）
+
+- [P31管束分類原典讀頁及採否](legal-research-2026-12-21-p31-custody-original.json)（康順興1999，PDF11／原印265，下一有限採納）
 
 - [P30刑事鑑識手冊正常全名查詢](legal-research-2026-12-21-p30-forensic-query.json)（四類0，原件仍缺；停止同詞查詢，索引17組）
 
