@@ -54302,5 +54302,106 @@
         ]
       }
     ]
+  },
+  {
+    "eventId": "legal-review-20261221-p22",
+    "kind": "update",
+    "createdAt": 1797821432918,
+    "checkedAt": "2026-12-21",
+    "summary": "以113同年度桃園法定市款預算及115對照，核清113內軌警察法規第20題的經費分工。",
+    "sources": [
+      {
+        "title": "桃園市警察局113年度法定預算（局本部）第37頁：市款及擴大臨檢誤餐費",
+        "url": "https://www.typd.gov.tw/uploads/files/public/113C.pdf#page=39"
+      },
+      {
+        "title": "桃園市警察局115年度法定預算（局本部）第36至37頁：市款及擴大臨檢誤餐費",
+        "url": "https://www.typd.gov.tw/uploads/files/public/115C2.pdf#page=39"
+      },
+      {
+        "title": "考選部113年內軌四等警察法規概要原卷第4頁",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=603&code=113060&q=1&s=0902&t=Q#page=4"
+      },
+      {
+        "title": "考選部113年更正清冊第28頁（4601，20題A）",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=113060&t=A#page=28"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "law113-inner-20",
+        "verified": true,
+        "amendment": {
+          "status": "none",
+          "law": "警察法第8、16、18條；警察法施行細則第10、13條；各級警察機關學校武器彈藥統籌調配辦法第2、3、6條；警政署及所屬113、115年度法定預算；臺北市警察局局本部113、115年度法定預算；採驗尿液實施辦法114.4.22現行版第2、8、9條",
+          "checkedAt": "2026-12-21",
+          "effectiveStatus": "mixed",
+          "note": "依113年考題及同年度法定預算核清。考選部4601最後清冊第20題A，僅第19題改給分。A：113臺北市警局監視器安裝與傳輸預算是地方編列的實例；中央指定補助同時存在，故不是地方獨負。B：各級警察機關受統籌辦法約束，不得以一律各機關自行購買理解；原有維修／警校例外保留。C：113警政署及所屬法定預算可見刑事警察局編列尿液檢驗費，不是地方檢察署概括補助。D：113桃園市警察局法定預算原印第37頁，02保安工作下2000業務費明列市款5,496,000元，2054一般事務費下列擴大臨檢誤餐費150,000元。故不能概括全由警政署編列並全額補助。115桃園市警察局法定預算原印第36至37頁又列同名費項150,000元於市款項下，按年度分記。警政署113及115另有自己的年度編列，不排除特定中央專案全額撥付；本題核清限原題的概括說法及實際預算分工，不宣稱查明各案補助比率、同一費項實際決算，或今後一律地方負擔。原題原答案與所有給分保持。",
+          "oldRule": "此前A只援地方警察預算母法，C缺毒品人口定期尿檢直接編列原件；D對全額補助仍缺直接資料。",
+          "newRule": "地方警察編列監視規劃設置與管理經費，不排除依法接受中央補助；警察定期尿檢與保護管束採驗須分清，中央刑事局亦有直接尿檢預算，不能一律稱由地方檢察署補助。擴大臨檢全額補助命題仍待直接查證。",
+          "sources": [
+            {
+              "title": "警察法第8、16、18條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080001"
+            },
+            {
+              "title": "警察法施行細則第10、13條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080002"
+            },
+            {
+              "title": "各級警察機關學校武器彈藥統籌調配辦法第2、3、6條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080043"
+            },
+            {
+              "title": "警察職權行使法第10條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "內政部警政署及所屬113年度法定預算",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1199965554681581568&type=s"
+            },
+            {
+              "title": "內政部警政署及所屬115年度法定預算",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1561916414736994304&type=s"
+            },
+            {
+              "title": "臺北市政府警察局局本部113年度法定預算書",
+              "url": "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzYwL3JlbGZpbGUvMTAxMjMvOTEzMjMxMS85MjYxNmIwYi00Y2I5LTQ0ZTEtOWI0YS00OGU1YWQ0NTBiYjkucGRm&n=6K2m5a%2bf5bGA5bGA5pys6YOoMTEz5bm05bqm5rOV5a6a6aCQ566X5pu4KFBERikucGRm&icon=.pdf"
+            },
+            {
+              "title": "臺北市政府警察局局本部115年度法定預算書",
+              "url": "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzYwL3JlbGZpbGUvMTAxMjMvOTU0MzA2Mi82YTk4YTg4Ni0yODg4LTQzM2QtOGViZC1hYjNjZDUxZTk3NDQucGRm&n=6K2m5a%2bf5bGA5bGA5pys6YOoMTE15bm05bqm5rOV5a6a6aCQ566X5pu4KFBERikucGRm&icon=.pdf"
+            },
+            {
+              "title": "採驗尿液實施辦法（114.4.22修正）第2、8、9條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030029"
+            },
+            {
+              "title": "桃園市警察局113年度法定預算（局本部）第37頁：市款及擴大臨檢誤餐費",
+              "url": "https://www.typd.gov.tw/uploads/files/public/113C.pdf#page=39"
+            },
+            {
+              "title": "桃園市警察局115年度法定預算（局本部）第36至37頁：市款及擴大臨檢誤餐費",
+              "url": "https://www.typd.gov.tw/uploads/files/public/115C2.pdf#page=39"
+            },
+            {
+              "title": "考選部113年內軌四等警察法規概要原卷第4頁",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=603&code=113060&q=1&s=0902&t=Q#page=4"
+            },
+            {
+              "title": "考選部113年更正清冊第28頁（4601，20題A）",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=113060&t=A#page=28"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "113年桃園市警察局法定預算在明列市款的業務費中編列擴大臨檢執勤人員誤餐費15萬元。這是考試當年地方實際編列的反例。警政署另有中央預算，不能因此推成所有相關工作費均由中央編列並全額補助。",
+            "correction": "地方工作費與中央對特定專案的補助可以同時存在。第16條一般補助規定不是全額保證；113與115年度證據分開，也不把預算編列當成實支或推斷所有專案的補助比率。"
+          }
+        ]
+      }
+    ]
   }
 ]
