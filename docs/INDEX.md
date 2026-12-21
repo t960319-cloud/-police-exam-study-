@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（168 份）
+## 法規查證與證據（169 份）
+
+- [P39 113警察情境申論三A3注意事項函號](legal-review-2026-12-21-p39.md)
 
 - [P38 112勤務申論二督導地方原件](legal-review-2026-12-21-p38.md)
 
