@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（153 份）
+## 法規查證與證據（154 份）
+
+- [P28對質附件既存官方目錄核對](legal-research-2026-12-21-p28-annex-index.json)（2頁各15個下載，無目標附件；0HTTP，接P29）
 
 - [P24慰問分流及加給缺件狀態補正](legal-review-2026-12-21-p24.md)、[來源及已停路徑](legal-research-2026-12-21-p24-evidence.json)、[全量保護稽核](legal-review-2026-12-21-p24-audit.json)
 
