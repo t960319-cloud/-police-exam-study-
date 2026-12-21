@@ -14,7 +14,7 @@
 | 待辦事項 | [../todo.md](../todo.md) |
 | 未結問題與檢查紀錄 | [../Issue.md](../Issue.md) |
 | 操作歷史 | [../log.md](../log.md) |
-| 法規待核清單與缺件 | [legal-verification.md](legal-verification.md) |
+| 法規待核清單與缺件 | [89題逐題總表](legal-pending-register-2026-12-21.md)、[歷史查證](legal-verification.md) |
 | 法源上次做到哪、下一個具體動作 | [LEGAL-CHECKPOINT.md](LEGAL-CHECKPOINT.md) |
 | 某批法規查證證據 | 下方「法規查證與證據」，依日期找 `legal-evidence-YYYY-MM-DD-*.json` |
 | 某版正式發布證據 | 下方「發布與正式站證據」，依日期找 `production-*-release-YYYY-MM-DD.json` |
@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（141 份）
+## 法規查證與證據（142 份）
+
+- [85選擇／4申論待核逐題總表](legal-pending-register-2026-12-21.md)
 
 - [集遊第 22 題表件補證](legal-review-2026-12-20-p18-assembly-forms.md)、[官方索引紀錄](legal-research-2026-12-20-p18-assembly-index.json)
 
