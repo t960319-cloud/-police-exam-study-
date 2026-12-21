@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（142 份）
+## 法規查證與證據（144 份）
+
+- [P20一題核清及另一題補證](legal-review-2026-12-21-p20.md)、[驗收](legal-review-2026-12-21-p20-audit.json)
 
 - [85選擇／4申論待核逐題總表](legal-pending-register-2026-12-21.md)
 
