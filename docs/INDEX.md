@@ -30,7 +30,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（154 份）
+## 法規查證與證據（156 份）
+
+- [16組正常NPA已試查詢索引](legal-tried-npa-queries.json)、[P29避免重查的原紀錄核對](legal-research-2026-12-21-p29-prior-query-check.json)（0新HTTP；歷史下一步須先比對索引）
 
 - [P28對質附件既存官方目錄核對](legal-research-2026-12-21-p28-annex-index.json)（2頁各15個下載，無目標附件；0HTTP，接P29）
 

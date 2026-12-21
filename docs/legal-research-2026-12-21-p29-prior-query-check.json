@@ -1,0 +1,170 @@
+{
+  "recordedAtUTC": "2026-12-21T07:46:59.295378+00:00",
+  "baselineGit": "dc8d8c112555ebccff03ad8c95fe2d5307dd029d",
+  "checkpoint": "P29",
+  "targets": [
+    "investigation110_32",
+    "duty112_14"
+  ],
+  "priorCheck": {
+    "metadataFilesChecked": 643,
+    "scope": "既存retrieval與meta JSON的正常NPA Result URL及表單欄位；不是宣稱過去從未搜尋過該規定",
+    "matchingNormalFormRequests": [
+      {
+        "file": "/workspace/police-legal-research/v2-20261218/q1-crime-report-search-meta.json",
+        "key": "q1-crime-report-search",
+        "url": "https://ou3.npa.gov.tw/law/Search/Result",
+        "retrievedAt": "2026-12-18T00:58:12.826944+00:00"
+      }
+    ]
+  },
+  "matchedOfficialName": "各級警察機關處理刑案逐級報告紀律規定",
+  "originalEvidence": "docs/legal-research-2026-12-18-q1-crime-report.json",
+  "originalRequest": {
+    "key": "q1-crime-report-search",
+    "url": "https://ou3.npa.gov.tw/law/Search/Result",
+    "method": "POST",
+    "formFields": [
+      [
+        "__RequestVerificationToken",
+        "[normal public CSRF token omitted]"
+      ],
+      [
+        "cbType",
+        "all"
+      ],
+      [
+        "cbType",
+        "13"
+      ],
+      [
+        "cbType",
+        "02"
+      ],
+      [
+        "cbType",
+        "04"
+      ],
+      [
+        "cbType",
+        "06"
+      ],
+      [
+        "cbType",
+        "11"
+      ],
+      [
+        "cbType",
+        "03"
+      ],
+      [
+        "cbType",
+        "08"
+      ],
+      [
+        "cbType",
+        "19"
+      ],
+      [
+        "cbType",
+        "05"
+      ],
+      [
+        "cbType",
+        "16"
+      ],
+      [
+        "cbType",
+        "14"
+      ],
+      [
+        "cbType",
+        "24"
+      ],
+      [
+        "cbType",
+        "09"
+      ],
+      [
+        "cbType",
+        "28"
+      ],
+      [
+        "cbType",
+        "27"
+      ],
+      [
+        "CategoryID",
+        "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+      ],
+      [
+        "StartDate",
+        ""
+      ],
+      [
+        "EndDate",
+        ""
+      ],
+      [
+        "cbSearchItems",
+        "L"
+      ],
+      [
+        "cbSearchItems",
+        "D"
+      ],
+      [
+        "SearchItems",
+        "L,D"
+      ],
+      [
+        "cbState",
+        "O"
+      ],
+      [
+        "cbState",
+        "X"
+      ],
+      [
+        "State",
+        "O,X"
+      ],
+      [
+        "txtKeywords",
+        "各級警察機關處理刑案逐級報告紀律規定"
+      ],
+      [
+        "Keywords",
+        "各級警察機關處理刑案逐級報告紀律規定"
+      ],
+      [
+        "ReferenceNumber",
+        ""
+      ]
+    ],
+    "retrievedAt": "2026-12-18T00:58:12.826944+00:00",
+    "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+    "exitCode": 0,
+    "error": "",
+    "bytes": 10132,
+    "sha256": "95f2d5528d600e56ed149f48e8977388e1a25c77288ac958680eab4f690cdb14",
+    "rawPath": "/workspace/police-legal-research/v2-20261218/q1-crime-report-search",
+    "textPath": "/workspace/police-legal-research/v2-20261218/q1-crime-report-search.txt"
+  },
+  "storedOriginalHTMLGzipBase64": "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",
+  "result": "12/18正常表單全名查詢已回四類0；本次只讀舊存本／SHA，不新送全名或縮詞請求，不把歷史片段當新進度。",
+  "newHTTPRequests": 0,
+  "newOriginals": 0,
+  "questionDataMutations": 0,
+  "wholeItemsCleared": 0,
+  "curatedEvents": 90,
+  "counts": [
+    83,
+    4
+  ],
+  "learningDataWrites": 0,
+  "publishedThisBatch": false,
+  "indexFile": "docs/legal-tried-npa-queries.json",
+  "indexedDistinctConditions": 16,
+  "next": "逐級報告與附件十三均轉明確待件，不能再排成新查詢。選其他待核題時先比對本索引、Muse及停止記錄；新原件或未試且直接對應缺口的實際官方URL才續取。"
+}

@@ -1,0 +1,321 @@
+{
+  "recordedAtUTC": "2026-12-21T07:46:59.291571+00:00",
+  "baselineGit": "dc8d8c112555ebccff03ad8c95fe2d5307dd029d",
+  "scope": "僅收錄repo法源JSON內可還原formFields的正常NPA POST查詢；不是所有網站、搜尋引擎或所有歷史請求的全量索引。",
+  "sourcePolicy": "沿用各證據原取得時間，不把索引建立日當下載日。只保存非秘密查詢欄位，來源檔／JSON位置及SHA供接續；結果仍須讀來源，不由HTTP200推定有原件。",
+  "requestRecordReferences": 16,
+  "distinctQueryConditions": 16,
+  "repetitionRule": "任一題被排成下一步前，先比對正式名稱、文號及同義縮詞；有舊紀錄即讀其結果與停止條件，不換詞重送。新原件URL或版本變更才另記新依據。",
+  "knownSameTopicAliases": [
+    {
+      "canonical": "各級警察機關處理刑案逐級報告紀律規定",
+      "aliases": [
+        "刑事案件逐級報告紀律規定",
+        "刑案逐級報告",
+        "逐級報告",
+        "報告紀律"
+      ],
+      "priorEvidence": "docs/legal-research-2026-12-18-q1-crime-report.json",
+      "stop": "本全名正常查詢已做，禁止以縮詞重試。"
+    },
+    {
+      "canonical": "警察機關勤務督察實施規定",
+      "aliases": [
+        "勤務督察",
+        "勤務督導"
+      ],
+      "priorEvidence": "docs/LEGAL-CHECKPOINT.md",
+      "stop": "先讀Q2既存證據及停止條件，不因歷史下一步又重查。"
+    }
+  ],
+  "queries": [
+    {
+      "keywords": "",
+      "referenceNumber": "10801291321",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-18-v2-equipment.json",
+          "jsonPointer": "/continuations/0/retrievals/2",
+          "sourceFileSha256": "2b56d3d553aeda25eb2b1c9f00e4fc65f9ad75fb2902e8c598a8c5a92ee0d596",
+          "originalRetrievedAtUTC": "2026-12-18T00:03:23.813664+00:00",
+          "requestKey": "npa-letter108-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "刑警背心",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-21-p24-evidence.json",
+          "jsonPointer": "/retrievals/3",
+          "sourceFileSha256": "e5d75a6719dd97b6a558d79617ba52c95d086716088a47cc58b3d7f7c8f05eb2",
+          "originalRetrievedAtUTC": "2026-12-21T07:16:40.522382+00:00",
+          "requestKey": "p25-vest-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "各級警察機關處理刑案逐級報告紀律規定",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-18-q1-crime-report.json",
+          "jsonPointer": "/retrieval",
+          "sourceFileSha256": "f23c94c8c8c83ed46dd027149285fb3fc16b440d5998eb0afea8ce548ac45e69",
+          "originalRetrievedAtUTC": "2026-12-18T00:58:12.826944+00:00",
+          "requestKey": "q1-crime-report-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "員警執勤之警力數編配及應勤裝備攜行原則",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-18-v2-equipment.json",
+          "jsonPointer": "/continuations/1/retrievals/0",
+          "sourceFileSha256": "2b56d3d553aeda25eb2b1c9f00e4fc65f9ad75fb2902e8c598a8c5a92ee0d596",
+          "originalRetrievedAtUTC": "2026-12-18T00:08:37.413040+00:00",
+          "requestKey": "npa-old-carry-name-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "執行備勤勤務作業程序",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-19-p13-standby.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "14953cb48b7c7b362cc0a198540dcbcc0ea891d020b46e47d48e7f9fc3d872a9",
+          "originalRetrievedAtUTC": "2026-12-19T15:12:11.156850+00:00",
+          "requestKey": "p13-standby-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "未破案件",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-21-p24-evidence.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "e5d75a6719dd97b6a558d79617ba52c95d086716088a47cc58b3d7f7c8f05eb2",
+          "originalRetrievedAtUTC": "2026-12-21T07:14:37.987156+00:00",
+          "requestKey": "p24-victim-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "查贓",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-21-p24-evidence.json",
+          "jsonPointer": "/retrievals/5",
+          "sourceFileSha256": "e5d75a6719dd97b6a558d79617ba52c95d086716088a47cc58b3d7f7c8f05eb2",
+          "originalRetrievedAtUTC": "2026-12-21T07:16:44.845080+00:00",
+          "requestKey": "p26-stolen-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "槍械彈藥查核清點作業程序",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-19-p11-gun-count.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "9859c45c3e839ebe58050b4199d6df05f81c227eb0700db7197a811b279e3ed9",
+          "originalRetrievedAtUTC": "2026-12-19T00:49:38.868658+00:00",
+          "requestKey": "p11-gun-count-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "治安顧慮人口查訪作業規定",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-18-p9-population-checkpoint.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "62d09b5f429b17d20e1c0d8309cf0a425f73b1731e99bd46de8a700572d4cd9f",
+          "originalRetrievedAtUTC": "2026-12-18T08:51:25.763139+00:00",
+          "requestKey": "p9-population-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "治安顧慮人口查訪辦法",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-19-p12-patrol-box.json",
+          "jsonPointer": "/retrievals/3",
+          "sourceFileSha256": "b96a948d01935066092b30d2fbb0900208392c1440a422b6daead50c331def37",
+          "originalRetrievedAtUTC": "2026-12-19T01:05:41.897911+00:00",
+          "requestKey": "p12-known-law-control",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "警察勤務裝備機具配備標準",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-18-v2-equipment.json",
+          "jsonPointer": "/continuations/0/retrievals/1",
+          "sourceFileSha256": "2b56d3d553aeda25eb2b1c9f00e4fc65f9ad75fb2902e8c598a8c5a92ee0d596",
+          "originalRetrievedAtUTC": "2026-12-18T00:03:22.687799+00:00",
+          "requestKey": "npa-standard-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "警察機關勤務督察實施規定",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-18-q2-supervision.json",
+          "jsonPointer": "/retrieval",
+          "sourceFileSha256": "7b1370d61e0b20f3593bc1ad691c7fe916936a314699b6304e766b51f43bbd84",
+          "originalRetrievedAtUTC": "2026-12-18T01:00:29.873893+00:00",
+          "requestKey": "q2-supervision-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "警察機關實施指認犯罪嫌疑人注意事項",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-19-p15-identification.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "231e806fec29866e885c372ec6d90feca3e4046b1b659257f5025dffd9cf4fc4",
+          "originalRetrievedAtUTC": "2026-12-19T15:29:08.742122+00:00",
+          "requestKey": "p15-identification-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "警察機關設置及巡簽巡邏箱實施要點",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-19-p12-patrol-box.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "b96a948d01935066092b30d2fbb0900208392c1440a422b6daead50c331def37",
+          "originalRetrievedAtUTC": "2026-12-19T01:03:27.827567+00:00",
+          "requestKey": "p12-patrol-box-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "警察機關通報越區辦案應行注意事項",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-19-p14-crossdistrict.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "d5598d9f7964ef42a8630835bb5b2c3703a24d029ed527238ebdd60765889b16",
+          "originalRetrievedAtUTC": "2026-12-19T15:23:49.544848+00:00",
+          "requestKey": "p14-crossdistrict-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "道路交通事故處理規範",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-18-r1-traffic.json",
+          "jsonPointer": "/retrieval",
+          "sourceFileSha256": "64f07c557fd9ff03ed4685bfcc69974812296832bf111a9553dc7a4ad2b64f43",
+          "originalRetrievedAtUTC": "2026-12-18T00:15:46.373302+00:00",
+          "requestKey": "npa-traffic-norm-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    }
+  ]
+}
