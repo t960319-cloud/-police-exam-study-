@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（173 份）
+## 法規查證與證據（174 份）
+
+- [P44 核對114偵查20所涉秘密溝通草案兩版本](legal-review-2026-12-22-p44.md)
 
 - [P43 補113勤務25的地方條文並區分免辦條件](legal-review-2026-12-22-p43.md)
 
