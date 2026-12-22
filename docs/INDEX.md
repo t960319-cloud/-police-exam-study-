@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（177 份）
+## 法規查證與證據（178 份）
+
+- [P48 以保訓會決定核對112年普通刑案遲報門檻](legal-review-2026-12-22-p48.md)
 
 - [P47 釐清高危機家暴個案查訪與勤區定訪的區別](legal-review-2026-12-22-p47.md)
 
