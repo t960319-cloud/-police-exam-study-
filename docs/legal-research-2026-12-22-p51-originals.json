@@ -1,0 +1,92 @@
+{
+  "recordedAtUTC": "2026-12-22T02:57:08.480582+00:00",
+  "baselineGit": "08c8ec2d9b27c19cc7641afab5c17014f309f63f",
+  "stage": "P51-R原頁已讀，下一採入1選擇1申論",
+  "retrievals": [
+    {
+      "key": "npa11310-events",
+      "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1306861145763614720&module=events&type=s",
+      "retrievedAt": "2026-12-22T02:54:30.270410+00:00",
+      "rawPath": "/workspace/police-legal-research/p51-20261222/npa11410-events",
+      "purpose": "接P39／P41／P49未讀具體URL核讀，與已有政策原件分清；不重跑搜尋。",
+      "status": 200,
+      "finalUrl": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1306861145763614720&module=events&type=s",
+      "contentType": "application/pdf; charset=UTF-8",
+      "bytes": 197435,
+      "sha256": "ba1d20dce815857b0de052816a499800244e58fc70c780b8dba59d96e5cc5f72",
+      "isPDF": true,
+      "textExtractionExit": 0,
+      "textPath": "/workspace/police-legal-research/p51-20261222/npa11410-events.txt",
+      "localFilenameNote": "本地檔名npa11410-events為下載任務命名，原PDF首頁實為113年10月；證據與採納一律依PDF113年標題。"
+    },
+    {
+      "key": "seven-cctv",
+      "url": "https://www.7spc.npa.gov.tw/ch/app/faq/view?id=2775&module=faq&serno=ed092212-bbfb-413f-8606-01c441dff27c",
+      "retrievedAt": "2026-12-22T02:54:30.271182+00:00",
+      "rawPath": "/workspace/police-legal-research/p51-20261222/seven-cctv",
+      "purpose": "接P39／P41／P49未讀具體URL核讀，與已有政策原件分清；不重跑搜尋。",
+      "error": "HTTP Error 502: Bad Gateway",
+      "bytes": 153,
+      "sha256": "5121413b4ff7b9bfc4f371a36e10b7070a2f5f5c529b0584cfe39121aecfcf45",
+      "isPDF": false,
+      "textPath": "/workspace/police-legal-research/p51-20261222/seven-cctv.txt"
+    },
+    {
+      "key": "ntpc115-pawn",
+      "url": "https://doc2-exthird.ntpc.gov.tw/NTPC_SODPUBLISH/FILE/0000000/PUBLISH/114/4/11442.pdf",
+      "retrievedAt": "2026-12-22T02:54:30.271745+00:00",
+      "rawPath": "/workspace/police-legal-research/p51-20261222/ntpc115-pawn",
+      "purpose": "接P39／P41／P49未讀具體URL核讀，與已有政策原件分清；不重跑搜尋。",
+      "status": 200,
+      "finalUrl": "https://doc2-exthird.ntpc.gov.tw/NTPC_SODPUBLISH/FILE/0000000/PUBLISH/114/4/11442.pdf",
+      "contentType": "application/pdf",
+      "bytes": 1902450,
+      "sha256": "d1315ee49a8ba41086ab991163da085666d67f037409b85e62a067d2bc76ecb2",
+      "isPDF": true,
+      "textExtractionExit": 0,
+      "textPath": "/workspace/police-legal-research/p51-20261222/ntpc115-pawn.txt"
+    }
+  ],
+  "readings": [
+    {
+      "key": "npa11310-events",
+      "priorResearch": "docs/legal-review-2026-12-21-p39.md",
+      "readScope": "PDF1首頁標題及PDF2序號13、18",
+      "title": "警政署大事紀要〈113年10月〉",
+      "target": "scene113-e3",
+      "usable": "113.10.16警署交字1130165585修正A3攝錄製圖注意事項；113.10.21警署交字1130167284另修道路交通事故處理規範，兩函不同。",
+      "examDateEvidence": "沿P39已核考選部113060公告，原考試113.6.15–16；本機本批未重下載該公告，不聲稱另取其SHA。",
+      "limit": "紀要只證修正日期／文名／函號，不證施行日、全文、113.6舊版或115承接。現擬答把後出第20點接在考年依據中，應明示後版對照，不能默認回填。"
+    },
+    {
+      "key": "ntpc115-pawn",
+      "priorResearch": "docs/legal-review-2026-12-22-p41.md",
+      "readScope": "PDF10–11／原印8–9，刑警大隊組織規程第3條第6款及第11條；未採後頁交通或捷運組織規程。",
+      "target": "investigation115_18",
+      "usable": "第3條第6款肅竊組含當舖管理及典當建檔分析比對；114.10.8修正條文明定115.1.1施行。",
+      "limit": "是新北市局刑警大隊組內業務，不直接規定分局代收轉送、全國查贓時限或勤務次數，不拿它反推C錯。"
+    }
+  ],
+  "blocked": [
+    {
+      "key": "seven-cctv",
+      "outcome": "502 Bad Gateway，未取FAQ本文；不採入duty112_15、不重送；P49已有研究保持，未冒稱本機重現。"
+    }
+  ],
+  "cachedA3IndexCheck": {
+    "savedLinkFilesScanned": 333,
+    "rawSubstringA3Matches": 5,
+    "exactA3TrafficDocumentMatches": 0,
+    "reason": "5筆均為警大書目代碼A3，非A3事故製圖附件；沒有新原件URL，不重跑P39停止的函號查詢。"
+  },
+  "countsAfter": {
+    "choiceReview": 83,
+    "essayReview": 4,
+    "curatedEvents": 92
+  },
+  "questionChanges": 0,
+  "clearedItems": [],
+  "nextSingleAction": "採入investigation115_18 C地方分工界線，並修scene113-e3擬答的113.6考試／113.10後版時序；原題、C給分、申論兩項各10分保持，指定原件未齊仍待核。",
+  "learningDataWrites": 0,
+  "published": false
+}
