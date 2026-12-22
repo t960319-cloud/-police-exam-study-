@@ -55256,5 +55256,114 @@
       }
     ],
     "createdAt": 1797908357263
+  },
+  {
+    "eventId": "legal-review-20261222-p52a",
+    "kind": "update",
+    "checkedAt": "2026-12-22",
+    "summary": "補112情境5之C：核112.5手冊出版與1060906高危機評估表分開，舊記事一二不恢復列管，評估表不代全國定訪義務。原A及全部給分保持，0核清，未發布。",
+    "sources": [
+      {
+        "title": "衛福部《家庭暴力安全防護網操作實務手冊》・112.5出版頁PDF153、1060906評估表PDF110–111",
+        "url": "https://www.mohw.gov.tw/dl-84788-c59e8026-9ee1-4218-a8a7-60ca99e7c5ea.html#page=110"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "scene112-05",
+        "amendment": {
+          "status": "review",
+          "law": "考選部・112年四等警察情境實務概要原卷；考選部・112年本科標準答案（目錄未另列更正）；警察勤務區訪查辦法；家庭暴力防治法；警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表；警政署《警光》777期2021年4月・頁68—70勤查系統修正重點；警察職權行使法現行全文；治安顧慮人口查訪辦法現行全文；性侵害犯罪防治法現行全文・第7、41、42條；家庭暴力防治法現行全文・第48條；警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）；警察勤務區訪查作業規定112.9.25第26點修正對照表；警政署114.3.20處理家庭暴力案件作業程序全文4頁；性侵害犯罪加害人登記報到查訪及查閱辦法全文・113.11.19修正；家庭暴力防治法所存112.12.6版第29、30條（拘提審酌與定期訪查分開）；家庭暴力防治法完整沿革（第29、30條112當年／所存版同文）",
+          "checkedAt": "2026-12-22",
+          "note": "P52-A接P47未核出版及附表段，核PDF153出版112.5、PDF110–111表頭1060906，並確認親密伴侶高危機方案的範圍。出版年代缺口已核，但評估表不等於112全國定訪規定；PA6舊記事一二文字不能恢復記事二列管。只補C解析及來源範圍，原A、四選項真假與全部官方給分保持，仍缺112指定全國條點及115沿革，不解除待核。",
+          "oldRule": "第29、30條112當年與目前所存全文同文已核；拘提風險審酌與定期訪查分開。性侵加害人的報到與查訪頻率仍按各自專門法令，不由家暴條款替代。",
+          "newRule": "112.5出版與1060906表件版本分開；高危機評估欄位不代勤區定訪義務，不恢復舊記事二。",
+          "sources": [
+            {
+              "title": "考選部・112年四等警察情境實務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1205&q=1"
+            },
+            {
+              "title": "考選部・112年本科標準答案（目錄未另列更正）",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1205&q=1"
+            },
+            {
+              "title": "警察勤務區訪查辦法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080161"
+            },
+            {
+              "title": "家庭暴力防治法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050071"
+            },
+            {
+              "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+            },
+            {
+              "title": "警政署《警光》777期2021年4月・頁68—70勤查系統修正重點",
+              "url": "https://police.npa.gov.tw/ch/app/data/doc?detailNo=836535717369745408&module=wg079&type=s"
+            },
+            {
+              "title": "警察職權行使法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "治安顧慮人口查訪辦法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080147"
+            },
+            {
+              "title": "性侵害犯罪防治法現行全文・第7、41、42條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080079"
+            },
+            {
+              "title": "家庭暴力防治法現行全文・第48條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071"
+            },
+            {
+              "title": "警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+            },
+            {
+              "title": "警察勤務區訪查作業規定112.9.25第26點修正對照表",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFeit1NjYwWjVwNVNmb3NJejY2TjZ5Y2Jad05Fa25YZlZBQUpJMmtwWXdNaFJQV0VlNnRrVnZCa2phQkt4T0JUZXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WGJrWmhabURwSVBjWitDL3hOL01ncGtIejdycEdueXZ0czk4UGk3V0prUjZGNlhUSHFzUG9LM0pBbWEzTWdXVHU3T3BXUWZpTkI5c3grZWdFVXYrUDNpbXFWZVAyNU1DMWJJTitMZUthREcvUVdBeG94M2VMUjlBWE9OYzhQQkdROGNnc0JqQ0psVXRpaGZpVGRtT3FRSXNRYzJSc25SbElzQWE3SktvZEhTT3lkdjNNVDZaLzdTZnh6UnJmc3p0emUrSU5zWlpTS3VLNElMVHRVUFMxaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+            },
+            {
+              "title": "警政署114.3.20處理家庭暴力案件作業程序全文4頁",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=dGp4eXJqUTFMTWhjZXQzZHhyc2lHMHFnV3ZRU3FvVHdLZWpoMU9kQ3VRNStnMUl1RzRSTFZNc0dGTXVTckNoaDNaRjBuSkhJUXhxOXd5UnFTMGhMcVNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VDk0cVRiK1JBdyt4NTVRcUh5MU42NmN2SFFmZHU1bXR3VWU0UnhBSjVsb3lpVXl3ditMV2ZERHRrcUtlbDVueHU4dTVLNlRhRXlBOTVuL0pxR0lVTFBPaGE3UjU2WUtDaEhSazRlNUtua256c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967"
+            },
+            {
+              "title": "性侵害犯罪加害人登記報到查訪及查閱辦法全文・113.11.19修正",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000080"
+            },
+            {
+              "title": "全國法規資料庫・家暴法完整沿革（29、30條96全文後未改；112及所存版對照）",
+              "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050071"
+            },
+            {
+              "title": "警政署111年公布全國家暴加害人訪查計畫執行情形",
+              "url": "https://www.npa.gov.tw/ch/app/data/view?id=2206&module=wg054&serno=562af147-6d66-4292-b142-8553dc0cec5b"
+            },
+            {
+              "title": "新北市警局婦幼警察隊115.02.05家暴加害人訪查對象第(二)款第1項第3目",
+              "url": "https://www.cic.police.ntpc.gov.tw/cp-774-2000-28.html"
+            },
+            {
+              "title": "衛福部《家庭暴力安全防護網操作實務手冊》・112.5出版頁PDF153、1060906評估表PDF110–111",
+              "url": "https://www.mohw.gov.tw/dl-84788-c59e8026-9ee1-4218-a8a7-60ca99e7c5ea.html#page=110"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "C不是考選部所列錯項。警政署111年官方資料確認曾實施全國家暴加害人訪查；新北市警局115年官方說明明列長期連續家暴、違反保護令或酒藥物習慣等與本選項相符的訪查對象。 另核衛福部《家庭暴力安全防護網操作實務手冊》出版頁為112年5月，屬考前出版物；但附件3「高危機列管案件警察約制查訪加害人評估表」表頭仍註1060906。表內PC2、PC4有酒後與疑似毒品致行為情緒不穩的評估欄，對象與用途是親密伴侶高危機案件評估，沒有列出全國勤區定訪名單、頻率或停止條件。PA6保留記事一二舊語，也不能據此恢復A的記事二分類；出版年不等於附表更新年。",
+            "correction": "115新北是地方計畫，不能代112考試所涉的全國專門條點；家庭暴力防治法第30條是拘提審酌，不是定期訪查名單。C的112全國原件仍待。"
+          }
+        ],
+        "currentAnswer": "保留112年官方A。已核記事二已非獨立類別、性侵加害人與治安顧慮人口的專門規定，家暴法29／30條不直接等同定訪名單。P52核衛福手冊於112.5出版，但附件3仍註1060906且有記事一二舊語，只可作親密伴侶高危機個案評估的歷史表件；不能由出版時間或酒毒欄位推成C全國定期義務。112年題示對象與定期訪查義務的直接條點及115承接仍待原件。"
+      }
+    ],
+    "createdAt": 1797908852452
   }
 ]

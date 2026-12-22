@@ -1,0 +1,64 @@
+{
+  "recordedAtUTC": "2026-12-22T03:07:32.555338+00:00",
+  "baselineGit": "3c48bf2dc639d2aa389d0cde72cc2cda064cf687",
+  "eventId": "legal-review-20261222-p52a",
+  "targets": [
+    "scene112-05"
+  ],
+  "changedOptions": {
+    "scene112-05": [
+      2
+    ]
+  },
+  "sourceEvidence": "docs/legal-research-2026-12-22-p52-family-version.json",
+  "sourcePreflight": {
+    "siteHead": "880b61d1e71be4cd96dc04e71340a8f0adfb815e",
+    "localAndSiteUniqueCommitsAtCheck": "40\t0",
+    "sourceIsAncestor": true,
+    "siteVersion": 73,
+    "access": "public"
+  },
+  "curatedEventsBefore": 93,
+  "curatedEventsAfter": 94,
+  "countsBefore": [
+    83,
+    4
+  ],
+  "expectedCountsAfter": [
+    83,
+    4
+  ],
+  "newWholeItemsVerified": 0,
+  "unchangedScope": "原題、全部選項文字／真假／給分、correction、A／B／D與takeaway完整保持；其他1008項、66申論及33法條卡不改。",
+  "publication": "Git only; not deployed",
+  "learningDataWrites": 0,
+  "validation": {
+    "checkedAtUTC": "2026-12-22T03:12:03.690180+00:00",
+    "passed": [
+      "1009原始資料及93歷史事件保持",
+      "其他1008項／A B D／correction及全部申論法條卡相同",
+      "910題14560組給分",
+      "原PDF SHA與出版／表頭分讀",
+      "check-legal-updates.mjs",
+      "pnpm build（末次核清門檻文字修訂後）"
+    ],
+    "finalBuild": "passed",
+    "learningDataWrites": 0,
+    "publishedThisBatch": false
+  },
+  "turnSummary": {
+    "choiceQuestionsSupplemented": 7,
+    "optionExplanationsSupplemented": 12,
+    "essayModelsSupplemented": 1,
+    "wholeItemsCleared": 0,
+    "curatedEventsBefore": 91,
+    "curatedEventsAfter": 94,
+    "remainingChoices": 83,
+    "remainingEssays": 4,
+    "batches": [
+      "legal-review-20261222-p50a",
+      "legal-review-20261222-p51a",
+      "legal-review-20261222-p52a"
+    ]
+  }
+}

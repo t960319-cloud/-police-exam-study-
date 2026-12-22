@@ -31,7 +31,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（188 份）
+## 法規查證與證據（191 份）
+
+- [P52-A家暴表件界線成果](legal-review-2026-12-22-p52.md)
+- [P52-A採納與本輪總計](legal-review-2026-12-22-p52-apply.json)
+- [P52-A全量保護稽核](legal-review-2026-12-22-p52-audit.json)
 
 - [P52家暴手冊出版與舊表版本](legal-research-2026-12-22-p52-family-version.json)
 
