@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（178 份）
+## 法規查證與證據（179 份）
+
+- [P49 補受理報案錄音錄影的中央歷史查復](legal-review-2026-12-22-p49.md)
 
 - [P48 以保訓會決定核對112年普通刑案遲報門檻](legal-review-2026-12-22-p48.md)
 
