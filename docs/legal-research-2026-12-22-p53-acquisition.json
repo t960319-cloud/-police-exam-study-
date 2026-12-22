@@ -1,0 +1,170 @@
+{
+  "recordedAtUTC": "2026-12-22T08:48:43.135212+00:00",
+  "baselineGit": "79c2d6d69afeae2fa9b3467d3740c232f0e6a140",
+  "task": "P53將指定原件缺口轉成可審閱的官方洽詢稿；不重跑18組名稱查詢，不清旗標。",
+  "scope": "只有公開官方頁HTTP GET、個人Pages精確標題metadata搜尋與本機保存資料讀取。無登入、無個資填入、無POST或外部送件。",
+  "retrievals": [
+    {
+      "key": "npa-official-home",
+      "url": "https://www.npa.gov.tw/ch/index",
+      "retrievedAt": "2026-12-22T08:37:45.396887+00:00",
+      "purpose": "核官方資訊公開申請管道與表單；只讀，不送件、不填個資。",
+      "status": 200,
+      "finalUrl": "https://www.npa.gov.tw/ch/index",
+      "contentType": "text/html; charset=UTF-8",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-official-home",
+      "bytes": 140752,
+      "sha256": "6ddd2dd084b3ff106b2f477087ed2505c4b37ff99ee9eba663736c280371f73f"
+    },
+    {
+      "key": "npa-disclosure-entry",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1301&serno=2c255777-ad96-48c7-9760-3aa15102aa79",
+      "retrievedAt": "2026-12-22T08:38:16.121936+00:00",
+      "purpose": "循官方首頁可見連結核資訊公開程序；不送件。",
+      "status": 200,
+      "finalUrl": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1301&serno=2c255777-ad96-48c7-9760-3aa15102aa79",
+      "contentType": "text/html; charset=UTF-8",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-disclosure-entry",
+      "bytes": 96162,
+      "sha256": "43c80fb6033e682fadb2fe8f7109b9016dffc3d2485e4d914e22a8d260aa44b1"
+    },
+    {
+      "key": "npa-disclosure-folder",
+      "url": "https://www.npa.gov.tw/ch/app/folder/589",
+      "retrievedAt": "2026-12-22T08:38:16.122604+00:00",
+      "purpose": "循官方首頁可見連結核資訊公開程序；不送件。",
+      "status": 200,
+      "finalUrl": "https://www.npa.gov.tw/ch/app/folder/589",
+      "contentType": "text/html; charset=UTF-8",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-disclosure-folder",
+      "bytes": 106520,
+      "sha256": "a775be1a66b6ae0375346b9af80e1633c92f177ceec46d9e23dab7cdb54fc569"
+    },
+    {
+      "key": "npa-eform-index",
+      "url": "https://www.npa.gov.tw/ch/app/eform/list?module=eform&id=2248",
+      "retrievedAt": "2026-12-22T08:40:04.807130+00:00",
+      "purpose": "循官方可見索引找資訊申請表與尚未讀的家暴計畫實際原件URL；不送件、不做名稱查詢。",
+      "error": "HTTP Error 502: Bad Gateway",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-eform-index",
+      "bytes": 153,
+      "sha256": "5121413b4ff7b9bfc4f371a36e10b7070a2f5f5c529b0584cfe39121aecfcf45"
+    },
+    {
+      "key": "npa-gender-policy-index",
+      "url": "https://www.npa.gov.tw/ch/app/data/list?module=wg063&id=2233",
+      "retrievedAt": "2026-12-22T08:40:04.807846+00:00",
+      "purpose": "循官方可見索引找資訊申請表與尚未讀的家暴計畫實際原件URL；不送件、不做名稱查詢。",
+      "error": "HTTP Error 502: Bad Gateway",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-gender-policy-index",
+      "bytes": 153,
+      "sha256": "5121413b4ff7b9bfc4f371a36e10b7070a2f5f5c529b0584cfe39121aecfcf45"
+    },
+    {
+      "key": "npa-service-center",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=809&serno=ccf641d6-2d47-4678-bb0d-b2ce48f82d99",
+      "retrievedAt": "2026-12-22T08:41:21.316632+00:00",
+      "purpose": "核可受理洽詢的官方管道與限制；只讀，不送件。",
+      "status": 200,
+      "finalUrl": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=809&serno=ccf641d6-2d47-4678-bb0d-b2ce48f82d99",
+      "contentType": "text/html; charset=UTF-8",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-service-center",
+      "bytes": 91598,
+      "sha256": "255acf5623f7a8b67c798bcc2e418b5cfeed1a0978522f1e333aa829f1114620"
+    },
+    {
+      "key": "npa-director-mail-entry",
+      "url": "https://www.npa.gov.tw/ch/app/folder/2270",
+      "retrievedAt": "2026-12-22T08:41:21.317416+00:00",
+      "purpose": "核可受理洽詢的官方管道與限制；只讀，不送件。",
+      "status": 200,
+      "finalUrl": "https://www.npa.gov.tw/ch/app/folder/2270",
+      "contentType": "text/html; charset=UTF-8",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-director-mail-entry",
+      "bytes": 88382,
+      "sha256": "fe45ac163612c03a3db7359304a88c21c220829bcdebb7eacf705689cdfee597"
+    },
+    {
+      "key": "npa-mail-usage",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=18130&serno=286a9498-cdaa-423e-9518-326fac37f6f0",
+      "retrievedAt": "2026-12-22T08:44:08.002164+00:00",
+      "purpose": "只讀官方洽詢規則及空白欄位，備可審閱稿；無POST、無填值、無送件。",
+      "status": 200,
+      "finalUrl": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=18130&serno=286a9498-cdaa-423e-9518-326fac37f6f0",
+      "contentType": "text/html; charset=UTF-8",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-mail-usage",
+      "bytes": 92849,
+      "sha256": "5fdefc5c39dca8951aefb8d7ac07a4935dc38e6ad7bd93e03b2e52b9a4629d4a"
+    },
+    {
+      "key": "npa-mail-form",
+      "url": "https://www.npa.gov.tw/ch/mailbox/mailnpa/mailnpa?module=mailnpa&id=7448",
+      "retrievedAt": "2026-12-22T08:44:08.002709+00:00",
+      "purpose": "只讀官方洽詢規則及空白欄位，備可審閱稿；無POST、無填值、無送件。",
+      "error": "HTTP Error 502: Bad Gateway",
+      "rawPath": "/workspace/police-legal-research/p53-20261222/npa-mail-form",
+      "bytes": 153,
+      "sha256": "5121413b4ff7b9bfc4f371a36e10b7070a2f5f5c529b0584cfe39121aecfcf45"
+    }
+  ],
+  "connectedLookup": {
+    "service": "Pages find_pages，未指定Space時的個人範圍",
+    "queries": [
+      "刑事鑑識手冊",
+      "警察考試"
+    ],
+    "itemsReturned": [
+      0,
+      0
+    ],
+    "nextCursors": [
+      null,
+      null
+    ],
+    "partialResults": [
+      false,
+      false
+    ],
+    "boundary": "只證這兩次可存取範圍查詢未命中；不證全世界或其他帳戶無原件。沒有讀取私人內容或保存帳號ID。"
+  },
+  "savedOriginalRoleCheck": {
+    "rawPath": "/tmp/police-muse-essay115-npa-final.pdf",
+    "originalRetrievedUTC": "2026-12-16T23:04:19.315218Z",
+    "sha256": "71d1ec2f379abf36c62572df26c685010fc8aab80eb3eabce5d11ef6c51a865e",
+    "actualTitle": "警政署及所屬114年度單位決算",
+    "pages": 719,
+    "boundary": "僅本地檔名含essay115；原PDF是決算，不作114指引或鑑識手冊全文。未重新下載、改名或作新原件計數。"
+  },
+  "findings": {
+    "officialUsageUpdated": "114-12-31",
+    "officialUsageRead": "一般陳情需姓名、手機、縣市、email、主旨與內容；手機簡訊及email雙重驗證、5日內email確認才有效。",
+    "formStatus": "502，未取得欄位／字數上限；未重試或繞阻擋。",
+    "applicationDistinction": "官方資訊公開頁為分類索引；本次一般資料洽詢稿不是已完成的正式政府資訊公開申請。",
+    "mailboxNoReply": "npa3@npa.gov.tw是自動回函地址，官方明示勿直接回復，未當收件人。",
+    "genderPolicyIndexStatus": "首次直接讀可見索引URL回502，未有原件；不重送，沒有從空links推論無文件。"
+  },
+  "prepared": {
+    "draft": "docs/legal-source-request-2026-12-22.md",
+    "body": "docs/legal-source-request-2026-12-22.txt",
+    "mapping": "docs/legal-source-request-2026-12-22-map.json",
+    "primaryChoices": 22,
+    "primaryEssays": 4,
+    "followupChoices": 17,
+    "allMappedChoices": 39,
+    "allMappedEssays": 4,
+    "status": "draft-only-not-sent"
+  },
+  "questionChanges": 0,
+  "newOriginalsForQuestionValidation": 0,
+  "wholeItemsCleared": [],
+  "countsAfter": {
+    "choiceReview": 83,
+    "essayReview": 4,
+    "curatedEvents": 94
+  },
+  "learningDataWrites": 0,
+  "externalMessagesSent": 0,
+  "submissions": 0,
+  "published": false,
+  "nextSingleAction": "使用者決定是否授權第一批官方洽詢；需要本人在官方頁完成手機及email驗證。未授權前不送件。原件一到就依映射逐題驗，不把稿件視作答案。"
+}

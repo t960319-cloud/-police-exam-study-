@@ -1,0 +1,490 @@
+{
+  "baselineGit": "79c2d6d69afeae2fa9b3467d3740c232f0e6a140",
+  "scope": "索件對照；不是已取得、已送件或已核清名單。第一批與後續批分開授權。",
+  "primary": {
+    "choices": 22,
+    "essays": 4
+  },
+  "followup": {
+    "choices": 17,
+    "essays": 0
+  },
+  "allMapped": {
+    "choices": 39,
+    "essays": 4
+  },
+  "totalPending": {
+    "choices": 83,
+    "essays": 4
+  },
+  "groups": [
+    {
+      "id": "R01",
+      "batch": "primary",
+      "document": "刑事鑑識手冊114.7.11修訂相關條點及各考年適用版",
+      "choiceIds": [
+        "investigation110_03",
+        "investigation110_05",
+        "investigation111_06",
+        "investigation111_08",
+        "investigation111_15",
+        "investigation112_25",
+        "investigation113_06",
+        "investigation114_07",
+        "investigation114_08",
+        "investigation115_07",
+        "investigation115_08",
+        "investigation115_09",
+        "investigation115_10",
+        "investigation115_12",
+        "investigation115_39",
+        "investigation115_41",
+        "investigation115_42"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "investigation110_03",
+          "title": "生物跡證保存",
+          "year": 110
+        },
+        {
+          "id": "investigation110_05",
+          "title": "送鑑分工",
+          "year": 110
+        },
+        {
+          "id": "investigation111_06",
+          "title": "現場觀察分類",
+          "year": 111
+        },
+        {
+          "id": "investigation111_08",
+          "title": "由低而高勘察",
+          "year": 111
+        },
+        {
+          "id": "investigation111_15",
+          "title": "血液參考檢體",
+          "year": 111
+        },
+        {
+          "id": "investigation112_25",
+          "title": "血跡衣物乾燥",
+          "year": 112
+        },
+        {
+          "id": "investigation113_06",
+          "title": "型態性物證用語",
+          "year": 113
+        },
+        {
+          "id": "investigation114_07",
+          "title": "勘察由外而內",
+          "year": 114
+        },
+        {
+          "id": "investigation114_08",
+          "title": "生物參考檢體",
+          "year": 114
+        },
+        {
+          "id": "investigation115_07",
+          "title": "現場封鎖器材",
+          "year": 115
+        },
+        {
+          "id": "investigation115_08",
+          "title": "員警用槍比對子彈",
+          "year": 115
+        },
+        {
+          "id": "investigation115_09",
+          "title": "未報案性侵害證物保存",
+          "year": 115
+        },
+        {
+          "id": "investigation115_10",
+          "title": "跡證採取數量",
+          "year": 115
+        },
+        {
+          "id": "investigation115_12",
+          "title": "命案照相原卷用語",
+          "year": 115
+        },
+        {
+          "id": "investigation115_39",
+          "title": "火炸藥送鑑量",
+          "year": 115
+        },
+        {
+          "id": "investigation115_41",
+          "title": "手部槍擊殘跡時效",
+          "year": 115
+        },
+        {
+          "id": "investigation115_42",
+          "title": "毒品工廠證物送鑑",
+          "year": 115
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R02",
+      "batch": "primary",
+      "document": "警察機關勤前教育實施規定",
+      "choiceIds": [
+        "duty111_21",
+        "duty113_25"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "duty111_21",
+          "title": "勤前教育的時間與頻率",
+          "year": 111
+        },
+        {
+          "id": "duty113_25",
+          "title": "基層與聯合勤前教育",
+          "year": 113
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R03",
+      "batch": "primary",
+      "document": "警察機關勤務督察實施規定",
+      "choiceIds": [
+        "duty111_24",
+        "duty113_12",
+        "duty113_22"
+      ],
+      "essayIds": [
+        "duty112_s02"
+      ],
+      "choices": [
+        {
+          "id": "duty111_24",
+          "title": "勤務督察規劃層級與週期",
+          "year": 111
+        },
+        {
+          "id": "duty113_12",
+          "title": "勤務督導四類新架構",
+          "year": 113
+        },
+        {
+          "id": "duty113_22",
+          "title": "勤務督導的規劃及陳報",
+          "year": 113
+        }
+      ],
+      "essays": [
+        {
+          "id": "duty112_s02",
+          "title": "勤務督導三類舊制與後續四類",
+          "year": 112
+        }
+      ],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R04",
+      "batch": "followup",
+      "document": "執行備勤勤務作業程序",
+      "choiceIds": [
+        "duty114_21",
+        "duty115_25"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "duty114_21",
+          "title": "備勤工作的延續與安全",
+          "year": 114
+        },
+        {
+          "id": "duty115_25",
+          "title": "備勤非一般公文傳達",
+          "year": 115
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R05",
+      "batch": "primary",
+      "document": "96.7.6提升路檢盤查效能策進作法及114.6.27指引函附件",
+      "choiceIds": [],
+      "essayIds": [
+        "duty110_s01",
+        "duty115_s01"
+      ],
+      "choices": [],
+      "essays": [
+        {
+          "id": "duty110_s01",
+          "title": "110申論一：提升路檢盤查效能注意事項",
+          "year": 110
+        },
+        {
+          "id": "duty115_s01",
+          "title": "臨檢盤查前防攻擊與衝撞",
+          "year": 115
+        }
+      ],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R06",
+      "batch": "primary",
+      "document": "A3攝錄現場圖注意事項考前舊版及113.10.16對照",
+      "choiceIds": [],
+      "essayIds": [
+        "scene113-e3"
+      ],
+      "choices": [],
+      "essays": [
+        {
+          "id": "scene113-e3",
+          "title": "A3事故攝影現場圖的蒐證與返所製圖",
+          "year": 113
+        }
+      ],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R07",
+      "batch": "followup",
+      "document": "刑案逐級報告紀律第6及8點",
+      "choiceIds": [
+        "duty112_14",
+        "duty114_07",
+        "investigation110_32"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "duty112_14",
+          "title": "刑案逐級報告遲報標準",
+          "year": 112
+        },
+        {
+          "id": "duty114_07",
+          "title": "110報案複查小組・官方雙答",
+          "year": 114
+        },
+        {
+          "id": "investigation110_32",
+          "title": "重大刑案遲報",
+          "year": 110
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R08",
+      "batch": "followup",
+      "document": "受理報案錄音錄影立即辦理事項",
+      "choiceIds": [
+        "duty112_15"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "duty112_15",
+          "title": "受理報案錄影畫面",
+          "year": 112
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R09",
+      "batch": "followup",
+      "document": "家暴相對人列為警勤區定期訪查對象的全國條點",
+      "choiceIds": [
+        "scene112-05"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "scene112-05",
+          "title": "勤區定期訪查對象",
+          "year": 112
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R10",
+      "batch": "followup",
+      "document": "實施指認犯罪嫌疑人注意事項109.8.14版及沿革",
+      "choiceIds": [
+        "investigation110_28",
+        "investigation115_17"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "investigation110_28",
+          "title": "指認與辯護人",
+          "year": 110
+        },
+        {
+          "id": "investigation115_17",
+          "title": "指認等候辯護人",
+          "year": 115
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R11",
+      "batch": "followup",
+      "document": "通報越區辦案應行注意事項",
+      "choiceIds": [
+        "investigation115_02"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "investigation115_02",
+          "title": "急迫越區事後補報",
+          "year": 115
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R12",
+      "batch": "followup",
+      "document": "查贓作業規定題涉條點",
+      "choiceIds": [
+        "investigation115_18"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "investigation115_18",
+          "title": "當舖登記資料",
+          "year": 115
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R13",
+      "batch": "followup",
+      "document": "刑警背心著用時機及應注意事項",
+      "choiceIds": [
+        "investigation110_08"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "investigation110_08",
+          "title": "刑警背心穿著",
+          "year": 110
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R14",
+      "batch": "followup",
+      "document": "未破案件慰問之案類、期限與主官責任條點",
+      "choiceIds": [
+        "investigation110_26",
+        "investigation110_40"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "investigation110_26",
+          "title": "未破重大刑案慰問",
+          "year": 110
+        },
+        {
+          "id": "investigation110_40",
+          "title": "重大案件慰問時限",
+          "year": 110
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R15",
+      "batch": "followup",
+      "document": "強化勤務業務紀律實施要點第2、4、6點",
+      "choiceIds": [
+        "duty110_06"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "duty110_06",
+          "title": "受理報案與勤務紀律",
+          "year": 110
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    },
+    {
+      "id": "R16",
+      "batch": "followup",
+      "document": "治安顧慮人口查訪作業規定的題涉通知保密與分工",
+      "choiceIds": [
+        "duty113_10",
+        "law112-inner-21"
+      ],
+      "essayIds": [],
+      "choices": [
+        {
+          "id": "duty113_10",
+          "title": "治安顧慮人口動態通報",
+          "year": 113
+        },
+        {
+          "id": "law112-inner-21",
+          "title": "治安顧慮人口查訪保密",
+          "year": 112
+        }
+      ],
+      "essays": [],
+      "status": "draft-only-not-sent",
+      "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
+    }
+  ]
+}

@@ -31,7 +31,13 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（191 份）
+## 法規查證與證據（196 份）
+
+- [P53原件取得與使用者驗證斷點](legal-review-2026-12-22-p53.md)
+- [P53官方頁來源與停止證據](legal-research-2026-12-22-p53-acquisition.json)
+- [第一批索件審閱稿](legal-source-request-2026-12-22.md)
+- [索件主旨與903字正文](legal-source-request-2026-12-22.txt)
+- [16組題號與第一批／後續映射](legal-source-request-2026-12-22-map.json)
 
 - [P52-A家暴表件界線成果](legal-review-2026-12-22-p52.md)
 - [P52-A採納與本輪總計](legal-review-2026-12-22-p52-apply.json)
