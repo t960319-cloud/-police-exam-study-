@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（179 份）
+## 法規查證與證據（180 份）
+
+- [P50原頁核讀與5題採納斷點](legal-research-2026-12-22-p50-source-adoption.json)
 
 - [P49 補受理報案錄音錄影的中央歷史查復](legal-review-2026-12-22-p49.md)
 
