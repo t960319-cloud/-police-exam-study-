@@ -31,7 +31,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（184 份）
+## 法規查證與證據（187 份）
+
+- [P51-A選擇／申論成果](legal-review-2026-12-22-p51.md)
+- [P51-A採納](legal-review-2026-12-22-p51-apply.json)
+- [P51-A全量保護稽核](legal-review-2026-12-22-p51-audit.json)
 
 - [P51兩份原頁與A3時序接續](legal-research-2026-12-22-p51-originals.json)
 

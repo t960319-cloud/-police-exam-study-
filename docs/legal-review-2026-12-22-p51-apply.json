@@ -1,0 +1,52 @@
+{
+  "recordedAtUTC": "2026-12-22T02:59:17.342748+00:00",
+  "baselineGit": "b674685abe2e4f05aa454e20bc19e875fe93b3b7",
+  "eventId": "legal-review-20261222-p51a",
+  "targets": [
+    "investigation115_18",
+    "scene113-e3"
+  ],
+  "changedOptions": {
+    "investigation115_18": [
+      2
+    ]
+  },
+  "changedEssayModel": "scene113-e3",
+  "sourceEvidence": "docs/legal-research-2026-12-22-p51-originals.json",
+  "sourcePreflight": {
+    "siteHead": "880b61d1e71be4cd96dc04e71340a8f0adfb815e",
+    "localAndSiteUniqueCommitsAtCheck": "38\t0",
+    "sourceIsAncestor": true,
+    "siteVersion": 73,
+    "access": "public"
+  },
+  "curatedEventsBefore": 92,
+  "curatedEventsAfter": 93,
+  "countsBefore": [
+    83,
+    4
+  ],
+  "expectedCountsAfter": [
+    83,
+    4
+  ],
+  "newWholeItemsVerified": 0,
+  "unchangedScope": "全部原題／選項真假及官方給分；選擇correction／其他選項與takeaway保持；申論原題、總20及兩小題10分／allocation與checklist保持；其餘1007項不改。",
+  "publication": "Git only; not deployed",
+  "learningDataWrites": 0,
+  "validation": {
+    "checkedAtUTC": "2026-12-22T03:02:58.058168+00:00",
+    "passed": [
+      "1009原始資料及92歷史事件保持",
+      "其他1007項與全部選擇correction保持",
+      "申論原題及20分／10+10／allocation保持",
+      "910題14560組給分",
+      "3份原回應SHA",
+      "check-curated-updates.mjs",
+      "check-legal-updates.mjs",
+      "pnpm build"
+    ],
+    "learningDataWrites": 0,
+    "publishedThisBatch": false
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "eventId": "legal-review-20261222-p51a",
+  "corpus": 1009,
+  "curatedEvents": 93,
+  "preservedHistoricalEvents": 92,
+  "changedQuestionExplanations": {
+    "investigation115_18": [
+      2
+    ]
+  },
+  "changedOptions": 1,
+  "changedEssayModel": "scene113-e3",
+  "essayPromptAndBoth10PointPartsPreserved": true,
+  "allCorrectionsOtherOptionsAndTakeawaysUnchanged": true,
+  "unchangedOtherItems": 1007,
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "historyCanonicalSha256": "2f60306d96c21bc0fb1f730e5992899611cf7b170922da2a8b36d706425ff9b9",
+  "allOriginalTextsTruthValuesAndOfficialScoringPreserved": true,
+  "gradingCombinationsCompared": 14560,
+  "otherEssaysAndAllLawCardsUnchanged": true,
+  "countsBefore": {
+    "choiceReview": 83,
+    "essayReview": 4
+  },
+  "countsAfter": {
+    "choiceReview": 83,
+    "essayReview": 4
+  },
+  "wholeItemsCleared": [],
+  "allThreeSavedResponseSHA256Matched": true,
+  "learningDataWrites": 0,
+  "publishedThisBatch": false
+}

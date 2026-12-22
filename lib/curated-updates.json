@@ -55159,5 +55159,102 @@
       }
     ],
     "createdAt": 1797907842265
+  },
+  {
+    "eventId": "legal-review-20261222-p51a",
+    "kind": "update",
+    "checkedAt": "2026-12-22",
+    "summary": "接已核原頁補115查贓C的大隊／分局分工界線，並修A3申論把113.10考後版默認回填113.6原題的時序。1選擇1申論，0核清；原題、兩項各10分及全部官方給分保持，未發布。",
+    "sources": [
+      {
+        "title": "新北市政府公報114年冬字第2期・刑警大隊組織規程第3、11條（115.1.1生效；PDF10–11）",
+        "url": "https://doc2-exthird.ntpc.gov.tw/NTPC_SODPUBLISH/FILE/0000000/PUBLISH/114/4/11442.pdf#page=10"
+      },
+      {
+        "title": "警政署113年10月大事紀要・PDF2第13、18項兩不同修正函",
+        "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1306861145763614720&module=events&type=s#page=2"
+      },
+      {
+        "title": "考選部113060考試公告・113.6.15至16日（P39已核，本批沿用）",
+        "url": "https://wwwc.moex.gov.tw/main/exam/wFrmExamDetail.aspx?c=113060"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "investigation115_18",
+        "amendment": {
+          "status": "review",
+          "law": "當舖業法第2、22至25條：登記簿、查察與可疑物通報；警察偵查犯罪手冊115年版第8、15至17、30點（主文）；桃園市警察局108年公開《清查易銷贓場所作業程序》印刷34頁（援引全國查贓規定的地方SOP）",
+          "checkedAt": "2026-12-22",
+          "note": "P51-A接P41及已保存公報原頁，補115.1.1生效的新北大隊組內分工。第3條第6款與第11條不規定全國分局收件、下網時限或查贓次數；既有當舖業法期間份數保持。仍缺115全國查贓原件；原題、真假及所有官方給分不改。",
+          "oldRule": "分清全面清查週期、物品下網時限、業者二週送件與每月查贓勤務次數，四個不同制度不可互換。",
+          "newRule": "將法律主管機關、大隊內組職掌及分局收件分開；地方組織規程不代全國查贓路徑。",
+          "sources": [
+            {
+              "title": "當舖業法第2、22至25條：登記簿、查察與可疑物通報",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080075"
+            },
+            {
+              "title": "警察偵查犯罪手冊115年版第8、15至17、30點（主文）",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "桃園市警察局108年公開《清查易銷贓場所作業程序》印刷34頁（援引全國查贓規定的地方SOP）",
+              "url": "https://www.typd.gov.tw/uploads/files/public/1081122-PDF.pdf"
+            },
+            {
+              "title": "新北市政府公報114年冬字第2期・刑警大隊組織規程第3、11條（115.1.1生效；PDF10–11）",
+              "url": "https://doc2-exthird.ntpc.gov.tw/NTPC_SODPUBLISH/FILE/0000000/PUBLISH/114/4/11442.pdf#page=10"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "當舖業法第22條直接明定備置登記簿，每二星期以影印本二份送主管機關備查，支持本項期間、份數及備簿核心；依法查察仍須遵守其條件與權責。 新北市公報114年冬字第2期所載刑警大隊組織規程第3條第6款，將當舖管理、典當建檔分析比對列為肅竊組業務；第11條明定該次114.10.8修正條文自115.1.1施行。這是市局大隊的組內職掌，不是分局代收轉送的全國路徑，不能藉此把題示分局等同法定主管機關，或反推官方C應改判。",
+            "correction": "C保留官方正解；法條是送主管機關，分局實際收件屬內部分工，不能不經依據把分局直接等同第2條地方主管機關，仍待全國查贓分工原件。"
+          }
+        ],
+        "currentAnswer": "保留115年官方C。A半年與新108清查SOP三個月不符；C兩星期二份有當舖業法依據。B正確下網時限、D全國勤務次數及C分局收件完整分工仍待專項規定。 P51另核115.1.1生效的新北大隊肅竊組管理及建檔條款，僅補市局大隊內部分工，不能代證C分局收件或B、D全國時限及次數，整題仍待核。"
+      },
+      {
+        "targetId": "scene113-e3",
+        "amendment": {
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "checkedAt": "2026-12-22",
+          "law": "113年6月原題；道路交通事故處理辦法一般法條；113.10.16 A3注意事項修正與113.10.21事故處理規範修正（後版對照）",
+          "note": "P51-A接P39及NPA紀要原頁，分清考年與考後：113.10.16第1130165585號函修正A3注意事項，10.21第1130167284號函另修處理規範，均晚於原6月考試。紀要不證施行日、本文或115續用。移除擬答中把後出第20點適用／排除條件默認回填原考試的表述；一般法條及蒐證練習架構保持，考年專門原件未齊仍待核。原題、兩項各10分與總20分不改，本站擬答非官方評分標準。",
+          "sources": [
+            {
+              "title": "全國法規資料庫・道路交通事故處理辦法（113.2.17修正）",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+            },
+            {
+              "title": "警政署113.10.21道路交通事故處理規範部分規定修正・第20點（警專公開）",
+              "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969"
+            },
+            {
+              "title": "警政署113年10月大事紀要・PDF2第13、18項兩不同修正函",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1306861145763614720&module=events&type=s#page=2"
+            },
+            {
+              "title": "考選部113060考試公告・113.6.15至16日（P39已核，本批沿用）",
+              "url": "https://wwwc.moex.gov.tw/main/exam/wFrmExamDetail.aspx?c=113060"
+            }
+          ],
+          "oldRule": "先前已更正一般法條為第10條第2項，但擬答把113.10.21第20點並列原題依據，未明示晚於113年6月考試。",
+          "newRule": "考年一般法條、後出兩件修正及尚缺舊版注意事項分開；不以紀要或後版推定原題全部前提。"
+        },
+        "model": {
+          "intro": "本題為113年6月原卷，兩小題各10分。先以已核的道路交通事故處理辦法一般義務整理現場蒐證與返所製圖；113年10月後出的注意事項及處理規範修正，只作後版對照，不能默認回填考試當日。考年專門注意事項全文仍待核，以下不是官方評分標準。",
+          "basis": "已核一般法條為道路交通事故處理辦法第3條第2項、第9條第1項第4至6款及第10條第1、2項；科學儀器製作現場圖或草圖在第10條第2項，第8條是處理機關分工。另依警政署113年10月大事紀要：113.10.16警署交字第1130165585號函修正A3攝錄影製圖注意事項；113.10.21警署交字第1130167284號函修正的是道路交通事故處理規範。兩件均晚於6月原考試；後者第20點僅作後版對照。紀要不證其施行日或全文，考年舊版及115承接仍缺。",
+          "analysis": "一、現場攝影蒐證（10分）\n（一）依已核處理辦法第9條第1項第4、5款先設警戒、管制並維持安全，記錄題示無人傷亡、車輛可行駛、日間光線與攝影基準等事實；這些題示事實不等於已核出113年6月注意事項的全部適用要件。後出113.10.21第20點的車種、適用及排除範圍另作版本對照，不把它或地方機車例外直接當作6月考題的既定依據。\n（二）攝錄現場道路、方位、車道配置、兩車停止位置及其相互關係，再記錄車牌、車損、散落物與刮擦痕等跡證，使基準與待定位物能相互判讀，避免只拍車損近照。注意清晰度、光線、遮蔽與連續銜接，保存原始影像；影像無法表達的必要位置、距離仍應量測記錄。\n（三）現場必須變動時，依第9條第1項第6款先就未移動前的人、車、物狀態標繪及攝影存證；確認證據已保存後，依法協助移車至安全處續處，並詢問當事人及證人，記錄事故經過與爭議。以上為已核法源下的一般蒐證原則，不能冒稱已完成注意事項所列全部固定攝影程序。\n二、返所製圖（10分）\n（一）依原始影像與現場紀錄整理、選取可呈現道路及兩車相對位置的畫面，對應方位、基準、車號、行向及跡證；依規定製成現場圖或現場草圖，保留影像編號與製作可追溯性。\n（二）記載事故地點、時間、道路設施、各車代號、停止位置及重要跡證，將必要量測與示意連結；不憑記憶補造精確碰撞點或距離，不任意修改影像內容，依法記錄當事人陳述及異議。\n（三）注意事項全文未齊，現場張數、攝影方位配置、返所圖面編排、文字填註及簽認等具體要領仍待核，不能以本段一般原則取代原題要求的專門操作程序。\n【版本註】上述為一般蒐證與可追溯製圖的練習整理。113.10.16注意事項與10.21處理規範是兩件不同修正；紀要只供定位，不能補出未取得的固定攝影程序、返所製圖細目或考年施行狀態。",
+          "conclusion": "原題與現場10分、返所10分均保留。已核一般法條及兩件不同修正的時間、文名與函號，並修正將考後10月版默認並作6月依據的表述；仍須113年6月適用的注意事項原文或舊新對照，另核115承接，才可完成專門要領驗收。本擬答非官方評分標準，整題保持待核。"
+        }
+      }
+    ],
+    "createdAt": 1797908357263
   }
 ]
