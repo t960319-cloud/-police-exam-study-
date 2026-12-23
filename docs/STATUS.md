@@ -5,6 +5,8 @@
 
 ## 正式站
 
+- **2026-12-23 發布與驗收已排定，發布尚未執行**：候選 `37d8d5f` 包含手機 A、B 批及 11 筆未上線整理；本輪型別、相關 lint、法規事件、27 同步、6 排序與建置通過。正式仍 v73，兩頁 88 筆基準已讀回；封裝助手缺少受阻於 ISSUE-20261223-01，先由既有整合窗口完成同源發布，再做內容／手機唯讀驗收及獨立帳號 A2–A5。見[執行順序、門檻與實際範圍](release-acceptance-plan-2026-12-23.md)。未改 Git 同步排程，0 學習資料寫入。
+
 - 唯一正式入口：https://police-exam-study.middlelapwing4.chatgpt.site
 - Sites project_id：`appgprj_6af12822277881919dd2fcce0d109104`，沿用既有 Site 與正式 D1。
 - GitHub 共同來源：https://github.com/t960319-cloud/-police-exam-study- ，分支 `main`。其他 AI／對話一律從 GitHub 最新 `main` 抓取資料同時運作，不以舊快照為準。

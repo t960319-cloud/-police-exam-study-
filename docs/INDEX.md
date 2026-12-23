@@ -435,7 +435,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（37 份）
+## 發布與正式站證據（38 份）
+
+- [2026-12-23 發布與驗收安排](release-acceptance-plan-2026-12-23.md)（候選、88 筆正式基準、封裝受阻及發布後手機／帳號驗收順序）
 
 - [正式帳號寫入重驗斷點](production-account-recheck-2026-12-21.md)（安全登入工具中斷後仍未登入；0學習寫入，A2接共用瀏覽器登入，不冒稱通過）
 
