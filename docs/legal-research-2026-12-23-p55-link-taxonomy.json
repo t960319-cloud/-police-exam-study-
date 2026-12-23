@@ -1,0 +1,60 @@
+{
+  "batch": "P55",
+  "date": "2026-12-23",
+  "baselineGit": "42c8c6966e4dc620dc25724886b1bdfcdd248568",
+  "targetId": "investigation115_38",
+  "newNetworkRequests": 0,
+  "newQuestionChanges": 0,
+  "source": {
+    "title": "模糊最短路徑應用於犯罪網路模型之研究",
+    "authors": [
+      "張明桑",
+      "郭俊億",
+      "林中昱"
+    ],
+    "publicationYear": 2009,
+    "url": "https://eim.cpu.edu.tw/var/file/73/1073/img/1026/2009104.pdf",
+    "retrievedAtUTC": "2026-11-23T13:08:36.917924+00:00",
+    "priorMetadata": "/tmp/police-key50-root-retrievals.json",
+    "rawPath": "/tmp/police-key50-root-cpu-link",
+    "textPath": "/tmp/police-key50-root-cpu-link.txt",
+    "bytes": 430009,
+    "sha256": "27169553bd1540ca2dbeb34298486a21432dc21a05610c3d7b9d9ba52dd00b74",
+    "originalResponse": "200 200 application/pdf",
+    "pdfPagesWithRelevantTerms": [
+      2,
+      3,
+      7,
+      20
+    ]
+  },
+  "readPositions": [
+    {
+      "pdfPage": 3,
+      "printedPage": 65,
+      "finding": "原文明列連結分析可引導偵查、揭露疏漏資訊，未列本題三分法。"
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 69,
+      "finding": "資料萃取段明列實體紀錄可為人、組織、車輛、地點，同一犯罪事件可構成關聯。",
+      "verbatimExcerpt": "圖形中的節點代表實體的紀錄(人、組織、車輛、地點)"
+    }
+  ],
+  "decision": {
+    "adoptedAsNewTaxonomySource": false,
+    "cleared": false,
+    "reason": "這是一般犯罪網絡模型及資料萃取說明，沒有直接列出命題所用個體／事件／關聯三項主要目標，也未排除地點；不能以此補造三分法。既有詳解已保留地點可作節點的界線，故不重複新增事件。",
+    "officialAnswerPreserved": "D",
+    "pendingChoice": 82,
+    "pendingEssay": 4,
+    "curatedEvents": 95
+  },
+  "stoppedPaths": [
+    "同一2009論文的標題、關鍵字或重複下載，不再排為下一步；已停Mena出版商403、書籍API429等不重試。"
+  ],
+  "next": "P56先比對既有正常查詢紀錄；僅若防護型應勤裝備注意要點尚無同題正常表單查詢，才一次查全名（含現行／廢止），核是否有第2至5點與105以後沿革。無直接原件即停止，不改詞重送。",
+  "noDeployment": true,
+  "learningRecordWrites": 0,
+  "externalMessages": 0
+}

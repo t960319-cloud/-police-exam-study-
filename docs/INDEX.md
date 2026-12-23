@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（200 份）
+## 法規查證與證據（202 份）
+
+- [P55連結分類讀頁結論](legal-review-2026-12-23-p55.md)
+- [P55原UTC／SHA及未採理由](legal-research-2026-12-23-p55-link-taxonomy.json)
 
 - [P54-A名詞辨識核清成果](legal-review-2026-12-23-p54.md)
 - [P54-A採納](legal-review-2026-12-23-p54-apply.json)
