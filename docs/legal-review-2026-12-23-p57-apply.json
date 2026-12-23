@@ -1,0 +1,88 @@
+{
+  "recordedAtUTC": "2026-12-23T02:05:59.599742+00:00",
+  "baselineGit": "916ee91062ee924835d568df1506393dd318e6c4",
+  "eventId": "legal-review-20261223-p57a",
+  "targets": [
+    "duty113_04"
+  ],
+  "changedOptions": {
+    "duty113_04": [
+      0,
+      1,
+      2
+    ]
+  },
+  "sourceEvidence": "docs/legal-research-2026-12-23-p57-refusal-original.json",
+  "sourceHostProof": {
+    "retrievals": [
+      {
+        "url": "https://www.taichung.gov.tw/",
+        "retrievedAtUTC": "2026-12-23T02:03:38.776244+00:00",
+        "status": 200,
+        "finalUrl": "https://www.taichung.gov.tw/",
+        "rawPath": "/workspace/police-legal-research/p57-20261223/taichung-city-home",
+        "sha256": "5bc80f30c0d835fbcf2dc0b113fe34f0727676285f8fe413543dd67c6b4541a2",
+        "bytes": 87563,
+        "educationBureauLinks": [
+          {
+            "text": "各級學校網站",
+            "title": "各級學校網站(另開新視窗)",
+            "url": "https://www.tc.edu.tw/page/742002fa-06d9-49e7-a25e-05f80c87e6b5"
+          },
+          {
+            "text": "社區大學網站",
+            "title": "社區大學網站(另開新視窗)",
+            "url": "https://cc.tc.edu.tw/"
+          },
+          {
+            "text": "各級學校網站",
+            "title": "各級學校網站(另開新視窗)",
+            "url": "https://www.tc.edu.tw/page/742002fa-06d9-49e7-a25e-05f80c87e6b5"
+          },
+          {
+            "text": "社區大學網站",
+            "title": "社區大學網站(另開新視窗)",
+            "url": "https://cc.tc.edu.tw/"
+          }
+        ]
+      },
+      {
+        "url": "https://www.tc.edu.tw/",
+        "retrievedAtUTC": "2026-12-23T02:04:13.187071+00:00",
+        "status": 200,
+        "finalUrl": "https://www.tc.edu.tw/",
+        "rawPath": "/workspace/police-legal-research/p57-20261223/taichung-education-home",
+        "sha256": "05bc4be8ffca458be96c93de8b138a9404242e2c37da5245a270582626d2473d",
+        "bytes": 461948,
+        "title": "臺中市政府教育局-首頁"
+      }
+    ],
+    "newRequests": 2,
+    "allowedExactHostname": "www.tc.edu.tw",
+    "reason": "市府gov.tw首頁直接連結tc.edu.tw，該首頁標題為臺中市政府教育局；只新增www官方主機，不允許所有edu.tw或其子網域。原95事件無此host，核對新規則不激活歷史事件。",
+    "tests": "允許正式HTTPS來源，拒http、相似字尾、未核子域及userinfo混淆，event及amendment兩層皆驗。"
+  },
+  "sourcePreflight": {
+    "siteHead": "880b61d1e71be4cd96dc04e71340a8f0adfb815e",
+    "localAndSiteUniqueCommitsAtCheck": "47\t0",
+    "sourceIsAncestor": true,
+    "siteVersion": 73,
+    "access": "public"
+  },
+  "curatedEventsBefore": 95,
+  "curatedEventsAfter": 96,
+  "countsBefore": [
+    82,
+    4
+  ],
+  "expectedCountsAfter": [
+    82,
+    4
+  ],
+  "wholeItemsCleared": [],
+  "unchangedScope": "原始1009項、95歷史事件、其他1008項、D全部內容、910題14560組給分、66申論及33法條卡保持；不改verified或官方答案。",
+  "next": "只待D考時直接程序及115拒測正式承接；113完整拒測原文已取得，不再列為完全未取得，不重搜同一彙編。",
+  "publication": "Git only; not deployed",
+  "learningDataWrites": 0,
+  "externalMessagesSent": 0
+}

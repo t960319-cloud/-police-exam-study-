@@ -13,12 +13,12 @@ const bad=structuredClone(event);bad.patches[0].targetId='unknown';assert(!valid
 const wrongSource=structuredClone(event);wrongSource.sources[0].url='https://unofficial.example/tips';assert(!validateLegalEvent(wrongSource,new Set([q.id])));
 const taipeiSource=structuredClone(event);taipeiSource.sources[0].url='https://www-ws.gov.taipei/official.pdf';taipeiSource.patches[0].amendment.sources[0].url=taipeiSource.sources[0].url;assert(validateLegalEvent(taipeiSource,new Set([q.id])));
 for(const url of ['http://www-ws.gov.taipei/official.pdf','https://www-ws.gov.taipei.example/official.pdf','https://fake.gov.taipei/official.pdf']){const impersonation=structuredClone(taipeiSource);impersonation.sources[0].url=url;assert(!validateLegalEvent(impersonation,new Set([q.id])));}
-// Both official police schools use edu.tw; other schools and lookalike hosts remain excluded.
-for(const url of ['https://tpa.edu.tw/official.pdf','https://crime.tpa.edu.tw/official.pdf','https://cpu.edu.tw/official.pdf','https://libir.cpu.edu.tw/articles/883/attachments/7600/download']){
+// Official police schools and the verified Taichung Education Bureau host; other edu.tw hosts remain excluded.
+for(const url of ['https://tpa.edu.tw/official.pdf','https://crime.tpa.edu.tw/official.pdf','https://cpu.edu.tw/official.pdf','https://libir.cpu.edu.tw/articles/883/attachments/7600/download','https://www.tc.edu.tw/cms-file/691143b83f2563e5620f16ad.pdf']){
  const college=structuredClone(event);college.sources[0].url=url;college.patches[0].amendment.sources[0].url=url;
  assert(validateLegalEvent(college,new Set([q.id])));
 }
-for(const url of ['http://crime.tpa.edu.tw/official.pdf','https://other.edu.tw/official.pdf','https://fake-tpa.edu.tw/official.pdf','https://crime.tpa.edu.tw.example/official.pdf','http://libir.cpu.edu.tw/official.pdf','https://fake-cpu.edu.tw/official.pdf','https://libir.cpu.edu.tw.example/official.pdf']){
+for(const url of ['http://crime.tpa.edu.tw/official.pdf','https://other.edu.tw/official.pdf','https://fake-tpa.edu.tw/official.pdf','https://crime.tpa.edu.tw.example/official.pdf','http://libir.cpu.edu.tw/official.pdf','https://fake-cpu.edu.tw/official.pdf','https://libir.cpu.edu.tw.example/official.pdf','http://www.tc.edu.tw/official.pdf','https://www.tc.edu.tw.example/official.pdf','https://fake-tc.edu.tw/official.pdf','https://unverified.tc.edu.tw/official.pdf','https://www.tc.edu.tw@unofficial.example/official.pdf']){
  for(const scope of ['event','amendment']){
   const other=structuredClone(event);
   if(scope==='event')other.sources=[{title:'來源',url}];

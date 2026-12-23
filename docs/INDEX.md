@@ -31,7 +31,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（204 份）
+## 法規查證與證據（207 份）
+
+- [P57-A拒測原文採納成果](legal-review-2026-12-23-p57.md)
+- [P57-A採納及官方主機證據](legal-review-2026-12-23-p57-apply.json)
+- [P57-A全量保護稽核](legal-review-2026-12-23-p57-audit.json)
 
 - [P57完整拒測SOP原頁及採納界線](legal-research-2026-12-23-p57-refusal-original.json)
 
