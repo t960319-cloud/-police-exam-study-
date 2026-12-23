@@ -1,0 +1,172 @@
+{
+  "recordedAtUTC": "2026-12-23T01:40:32.779665+00:00",
+  "baselineGit": "a4bca9b79d0e7859c92dfcacd06fb3aa8e6a14e2",
+  "stage": "P54-R題意與來源核對完成；尚未修改題庫旗標",
+  "target": "investigation112_31",
+  "scope": "原題只問觀察法名稱；未指定刑事鑑識手冊、李文章2008全文或四套程序的逐項定義。按照實際問項核，不以官方答案補造技術程序。",
+  "sources": [
+    {
+      "key": "cpu-author-terms",
+      "url": "https://libir.cpu.edu.tw/articles/3374",
+      "retrievedAt": "2026-12-07T12:16:05.742150+00:00",
+      "rawPath": "/tmp/police-complete93-forensics-cpu-cctv-article",
+      "textPath": "/tmp/police-complete93-forensics-cpu-cctv-article.txt",
+      "sha256": "01cfff44efb3a7326d99f5d118a6b3c637b60eddf055c34256e2edbcd08e93ab",
+      "reusedStoredOriginal": true,
+      "version": "李文章，2008.11，警學叢刊39卷3期，原作者公開書目／摘要／關鍵字；正文受限，未下載。"
+    },
+    {
+      "key": "moex108-q",
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=503&code=108070&q=1&s=1403&t=Q",
+      "purpose": "接P40已讀考卷原URL保全位元組並核對原題與最終給分；不重搜，不計新來源。",
+      "reusedStoredOriginal": false,
+      "retrievedAt": "2026-12-23T01:36:49.334682+00:00",
+      "status": 200,
+      "finalUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=503&code=108070&q=1&s=1403&t=Q",
+      "contentType": "application/pdf",
+      "rawPath": "/workspace/police-legal-research/p54-20261223/moex108-q",
+      "bytes": 299868,
+      "sha256": "4e8f25561e693dfb0d52c7c403730175d51987173190714c312da3fc6e9e6cf9",
+      "isPDF": true,
+      "textPath": "/workspace/police-legal-research/p54-20261223/moex108-q.txt",
+      "textExtractionExit": 0
+    },
+    {
+      "key": "moex108-final",
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=108070&t=A",
+      "purpose": "接P40已讀考卷原URL保全位元組並核對原題與最終給分；不重搜，不計新來源。",
+      "reusedStoredOriginal": false,
+      "retrievedAt": "2026-12-23T01:36:49.335882+00:00",
+      "status": 200,
+      "finalUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=108070&t=A",
+      "contentType": "application/pdf",
+      "rawPath": "/workspace/police-legal-research/p54-20261223/moex108-final",
+      "bytes": 708942,
+      "sha256": "98c9c16454967de3fe62469d4db053d1d8c2edc1ab84deeab848859d101ae4e0",
+      "isPDF": true,
+      "textPath": "/workspace/police-legal-research/p54-20261223/moex108-final.txt",
+      "textExtractionExit": 0
+    },
+    {
+      "key": "moex112-q",
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=112070&q=1&s=1405&t=Q",
+      "purpose": "接P40已讀考卷原URL保全位元組並核對原題與最終給分；不重搜，不計新來源。",
+      "reusedStoredOriginal": true,
+      "priorMetadata": "/tmp/police-key50-root-last-retrievals.json",
+      "priorRawPath": "/tmp/police-key50-root-moex112-q",
+      "retrievedAt": "2026-11-23T13:14:45.645195+00:00",
+      "status": null,
+      "rawPath": "/workspace/police-legal-research/p54-20261223/moex112-q",
+      "bytes": 446328,
+      "sha256": "118d6030d6b407243179f929bb8259408f89acf92e5c18bfe66b87a724eeee4c",
+      "isPDF": true,
+      "textPath": "/workspace/police-legal-research/p54-20261223/moex112-q.txt",
+      "textExtractionExit": 0,
+      "originalResponse": "200 200 application/pdf"
+    },
+    {
+      "key": "moex112-final",
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=112070&t=A",
+      "purpose": "接P40已讀考卷原URL保全位元組並核對原題與最終給分；不重搜，不計新來源。",
+      "reusedStoredOriginal": false,
+      "retrievedAt": "2026-12-23T01:36:49.341380+00:00",
+      "status": 200,
+      "finalUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=112070&t=A",
+      "contentType": "application/pdf",
+      "rawPath": "/workspace/police-legal-research/p54-20261223/moex112-final",
+      "bytes": 347053,
+      "sha256": "af6258d5c75b49efec237c1599f592a02a66e241cf80c84d52fc08ae7525bab5",
+      "isPDF": true,
+      "textPath": "/workspace/police-legal-research/p54-20261223/moex112-final.txt",
+      "textExtractionExit": 0
+    }
+  ],
+  "verifiedTerms": {
+    "A": [
+      "逐一畫面分析法",
+      "Frame by Frame Analysis Method"
+    ],
+    "B": [
+      "時間次序法",
+      "Time-Sequence Method"
+    ],
+    "C": [
+      "時間區段比對法",
+      "Time-Period Matching Method"
+    ],
+    "D": [
+      "特定目標比對法",
+      "Target Matching Method"
+    ]
+  },
+  "officialComparisons": [
+    {
+      "sourceKey": "moex108-q",
+      "readScope": "PDF4／原印4-4，第17題",
+      "finding": "分格影像慢速觀察、確定細節及順序、重建犯罪過程，D為逐一畫面分析法。其他干擾選項與112卷不完全相同。",
+      "finalSource": "moex108-final",
+      "finalReadScope": "PDF15，三等刑事警察，5503犯罪偵查學",
+      "q17Answer": "D",
+      "note": "正式清冊本列無更正；只以第17題D對名詞，不把108位置帶入112。"
+    },
+    {
+      "sourceKey": "moex112-q",
+      "readScope": "PDF5／原印6-5，第31題",
+      "finding": "原題同樣限定分格慢速檢視犯罪過程，A為逐一畫面分析法。",
+      "finalSource": "moex112-final",
+      "finalReadScope": "PDF42，四等行政警察，3601犯罪偵查概要",
+      "q31to40": "ABCACBACBD",
+      "q31Answer": "A",
+      "otherCorrection": "該科第7題一律給分，與本題無關。"
+    }
+  ],
+  "acceptanceReason": [
+    "原作者公開原始關鍵字直接證四個中英名稱，是命名原件，不作論文正文定義。",
+    "112原題及最終答案直接核本題敘述所指名稱；108獨立原卷及最終清冊再核相同核心限定語與名稱，位置分別A／D。",
+    "題目未問三個干擾法的全套技術程序；刪除先前解析中未有原文支撐的細部程序描述，只保留命名、題幹限定語及官方跨年對讀。",
+    "核清範圍是本題的名稱辨識，不宣稱2008全文、四法詳細定義、115法定程序或所有影音分析技術都已讀完。",
+    "有明示指定法規／手冊之其他題仍須相應原件，不把本題範圍判定移用以清除其缺件。"
+  ],
+  "limitations": {
+    "article2008FullText": "未取得，不引用其正文、不重試IP／登入限制。",
+    "swgde": "既存章節不定義四個中文名，不把它當中文分類原典，這次不靠它補造定義。"
+  },
+  "otherBranch": {
+    "cibMethodsIndex": {
+      "url": "https://www.cib.npa.gov.tw/ch/app/data/view?module=wg122&id=1938&serno=c4730cde-3cca-4e47-8069-a0c932c84904",
+      "retrievedAt": "2026-12-13T13:45:29.982548+00:00",
+      "rawPath": "/tmp/police-all87-forensics-cib-methods",
+      "sha256": "44c9bde73154ad3e53fd336659baea1add761720bb6f32cf3742987b4849995f"
+    },
+    "gunMethods": {
+      "url": "https://www.cib.npa.gov.tw/ch/app/data/doc?module=wg122&detailNo=1303273310527688704&type=s",
+      "retrievedAt": "2026-12-13T13:46:04.498201+00:00",
+      "rawPath": "/tmp/police-all87-forensics-methods-0",
+      "sha256": "18ee751878ae4226f8ff72363dcd2f8c098d7cd702a68f5cce15aa00d510a0f6",
+      "readScope": "PDF1–2，末頁109.8.14",
+      "boundary": "為鑑定方法，不提供原題115_08所問每槍供樣數，未作該題依據。"
+    },
+    "gsrImageAttempt": {
+      "key": "cib-gsr-method-image",
+      "url": "https://www.cib.npa.gov.tw/ch/app/data/image?module=wg122&detailNo=1419977625975132160&init=N",
+      "purpose": "直接讀已存頁所見的GSR參考標準圖，不將圖當手冊全文或另查名稱。",
+      "reusedStoredOriginal": false,
+      "retrievedAt": "2026-12-23T01:32:37.554456+00:00",
+      "error": "HTTP Error 502: Bad Gateway",
+      "rawPath": "/workspace/police-legal-research/p54-20261223/cib-gsr-method-image",
+      "sha256": "5121413b4ff7b9bfc4f371a36e10b7070a2f5f5c529b0584cfe39121aecfcf45",
+      "bytes": 153
+    },
+    "outcome": "GSR圖新實際URL回502，未讀到圖，不重試、不據此核手冊時限。"
+  },
+  "questionChanges": 0,
+  "countsAtResearchCheckpoint": {
+    "choiceReview": 83,
+    "essayReview": 4,
+    "curatedEvents": 94
+  },
+  "nextSingleAction": "用本五份原始來源改寫112_31四項為有證據的命名辨識，移除未核的深度程序敘述；只有原題／全部給分／其他1008項與核清計數驗收後才改為已核。",
+  "learningDataWrites": 0,
+  "externalMessagesSent": 0,
+  "published": false
+}
