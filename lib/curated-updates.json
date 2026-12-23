@@ -55365,5 +55365,95 @@
       }
     ],
     "createdAt": 1797908852452
+  },
+  {
+    "eventId": "legal-review-20261223-p54a",
+    "kind": "update",
+    "checkedAt": "2026-12-23",
+    "summary": "核清112偵查31的名詞辨識1題：原作者原始中英名稱與108／112官方原卷、最終清冊互證；移除題外程序推論，不冒稱全文已讀。原題及全部給分保持，待核83→82選擇、4申論不變，未發布。",
+    "sources": [
+      {
+        "title": "中央警察大學李文章2008原始書目・四項中英關鍵字（僅命名，未引用正文）",
+        "url": "https://libir.cpu.edu.tw/articles/3374"
+      },
+      {
+        "title": "考選部112四等行政警察犯罪偵查概要・原卷PDF5 Q31",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=112070&q=1&s=1405&t=Q#page=5"
+      },
+      {
+        "title": "考選部112最終更正清冊・PDF42／3601第31題A",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=112070&t=A#page=42"
+      },
+      {
+        "title": "考選部108三等刑事警察犯罪偵查學・原卷PDF4 Q17",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=503&code=108070&q=1&s=1403&t=Q#page=4"
+      },
+      {
+        "title": "考選部108最終更正清冊・PDF15／5503第17題D",
+        "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=108070&t=A#page=15"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "investigation112_31",
+        "verified": true,
+        "amendment": {
+          "status": "none",
+          "checkedAt": "2026-12-23",
+          "effectiveStatus": "mixed",
+          "law": "錄影監視影像觀察法名詞辨識：原作者2008原始命名、108／112原卷與最終清冊",
+          "note": "P54-A按原題實際範圍核清：題目未指定法規、手冊或2008文章全文，只問觀察法名稱。原作者公開中英命名與112原卷／最終A直接對應，108原卷／最終D同名再互證；兩卷其餘選項並不完全相同，沒有混用字母位置。四項解析改為可核的命名與題幹辨識，移除未有原文的細部程序推論。2008全文仍未取得，未把書目冒充正文；核清本題不表示四套技術定義或115數位鑑識程序已全核。原題、選項真假、全部初始／最終／特殊給分保持。",
+          "oldRule": "原先因未讀2008全文與三干擾法詳細定義保持review；但原題只問既定名詞，並未要求四套完整程序。",
+          "newRule": "四個原始中英名稱及兩次官方同類問句／最終答案，足核本題限定的名稱辨識；不另增加未問程序作必要門檻，也不創作無來源的細部定義。",
+          "sources": [
+            {
+              "title": "中央警察大學李文章2008原始書目・四項中英關鍵字（僅命名，未引用正文）",
+              "url": "https://libir.cpu.edu.tw/articles/3374"
+            },
+            {
+              "title": "考選部112四等行政警察犯罪偵查概要・原卷PDF5 Q31",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=112070&q=1&s=1405&t=Q#page=5"
+            },
+            {
+              "title": "考選部112最終更正清冊・PDF42／3601第31題A",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=112070&t=A#page=42"
+            },
+            {
+              "title": "考選部108三等刑事警察犯罪偵查學・原卷PDF4 Q17",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=503&code=108070&q=1&s=1403&t=Q#page=4"
+            },
+            {
+              "title": "考選部108最終更正清冊・PDF15／5503第17題D",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=108070&t=A#page=15"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "原作者李文章2008年的警大公開原始書目，將「逐一畫面分析法」直接對應 Frame by Frame Analysis Method。112原卷第31題明說「分格影像畫面之慢速觀察」，最終清冊3601第31題為A。108三等原卷第17題也以相同核心限定語詢問，最終5503第17題D所指同樣是逐一畫面分析法；兩年選項位置不同，名稱一致。這裡核的是原始命名及題幹對應，沒有把書目當論文正文引文。",
+            "correction": "以完整限定語「分格、慢速觀察犯罪過程」對應逐一畫面分析法。108的正解字母D是其選項位置，112仍選A。"
+          },
+          {
+            "index": 1,
+            "explanation": "原作者公開關鍵字將「時間次序法」列為 Time-Sequence Method，與A的原始英文名稱分列。本道不是看到「順序」二字就單獨選B，還要連同分格、慢速觀察犯罪過程的限定語讀題；108與112官方原卷及最終答案對這組描述所採的名稱均是逐一畫面分析法。本項只說明命名與辨題，不補造時間次序法的實作流程。",
+            "correction": "區分原始名稱及題幹描述；順序是整句的一部分，依完整限定語辨識，不另引入未問的操作流程。"
+          },
+          {
+            "index": 2,
+            "explanation": "原作者公開關鍵字把「時間區段比對法」對應 Time-Period Matching Method，並非A的同一英文名稱。題幹要求辨認分格慢看這一觀察方式，沒有提出不同時段互相比對的資料；112官方原卷與最終給分明確採A，108同類問句亦採同名。完整區段比對的技術定義不在本題所問範圍。",
+            "correction": "先辨認題目要求的觀察法名稱；時間區段比對與逐一畫面在原作者命名上分列，詳細操作屬另題。"
+          },
+          {
+            "index": 3,
+            "explanation": "原作者公開關鍵字把「特定目標比對法」對應 Target Matching Method，與A分別命名。題幹重點在分格檢視犯罪過程的細節與先後，而未要求針對特定人或車作目標比對；這組限定語在兩個官方原卷中均對應逐一畫面分析法。本項沒有把目標比對的全部條件或技術程序當成已讀原文。",
+            "correction": "依本題描述選逐一畫面分析法，特定目標比對保留其原始名稱；四法可否搭配等實作問題不由本題推定。"
+          }
+        ],
+        "takeaway": "題幹「分格、慢速觀察犯罪過程」對應逐一畫面分析法。108與112官方卷的正解字母位置不同，名稱相同。",
+        "currentAnswer": "本題名詞辨識已核：原作者公開書目直接列Frame by Frame Analysis Method的中文名稱；112犯罪偵查概要Q31最終A、108犯罪偵查學Q17最終D均指逐一畫面分析法。原題只問名稱，詳細四法流程不作題外必要門檻；2008正文未取得，沒有引用其未讀定義或把本題擴張為115法定程序。原官方A及所有給分不變。"
+      }
+    ],
+    "createdAt": 1797990186906
   }
 ]

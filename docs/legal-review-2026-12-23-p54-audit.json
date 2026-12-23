@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "eventId": "legal-review-20261223-p54a",
+  "corpus": 1009,
+  "curatedEvents": 95,
+  "preservedHistoricalEvents": 94,
+  "changedQuestion": "investigation112_31",
+  "changedOptionExplanationsAndCorrections": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "unchangedOtherItems": 1008,
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "historyCanonicalSha256": "ae54ed66a5f82e718f4ddc9f0a99b1e283e01cb60572ad9a4880810aa9b1a96f",
+  "allOriginalTextsTruthValuesAndOfficialScoringPreserved": true,
+  "gradingCombinationsCompared": 14560,
+  "essaysAndLawCardsUnchanged": true,
+  "countsBefore": {
+    "choiceReview": 83,
+    "essayReview": 4
+  },
+  "countsAfter": {
+    "choiceReview": 82,
+    "essayReview": 4
+  },
+  "wholeItemsCleared": [
+    "investigation112_31"
+  ],
+  "verificationScope": "僅原題所問名詞辨識；原作者中英名稱＋兩官方原卷／最終清冊；沒有未核細部程序斷言。",
+  "allFivePrimarySourceSHA256Matched": true,
+  "articleFullTextNotClaimed": true,
+  "learningDataWrites": 0,
+  "externalMessagesSent": 0,
+  "publishedThisBatch": false
+}

@@ -31,7 +31,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（197 份）
+## 法規查證與證據（200 份）
+
+- [P54-A名詞辨識核清成果](legal-review-2026-12-23-p54.md)
+- [P54-A採納](legal-review-2026-12-23-p54-apply.json)
+- [P54-A全量保護稽核](legal-review-2026-12-23-p54-audit.json)
 
 - [P54錄影術語題範圍與原卷證據](legal-research-2026-12-23-p54-video-scope.json)
 

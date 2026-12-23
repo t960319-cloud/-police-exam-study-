@@ -1,0 +1,60 @@
+{
+  "recordedAtUTC": "2026-12-23T01:43:06.989719+00:00",
+  "baselineGit": "c2eb98f7e510f70446aed153f9d0d33c198cc26e",
+  "eventId": "legal-review-20261223-p54a",
+  "targets": [
+    "investigation112_31"
+  ],
+  "changedOptions": {
+    "investigation112_31": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "sourceEvidence": "docs/legal-research-2026-12-23-p54-video-scope.json",
+  "sourcePreflight": {
+    "siteHead": "880b61d1e71be4cd96dc04e71340a8f0adfb815e",
+    "localAndSiteUniqueCommitsAtCheck": "43\t0",
+    "sourceIsAncestor": true,
+    "siteVersion": 73,
+    "access": "public"
+  },
+  "curatedEventsBefore": 94,
+  "curatedEventsAfter": 95,
+  "countsBefore": [
+    83,
+    4
+  ],
+  "expectedCountsAfter": [
+    82,
+    4
+  ],
+  "wholeItemsCleared": [
+    "investigation112_31"
+  ],
+  "verificationScope": "僅原題所問名詞辨識；原作者中英名稱＋兩官方原卷／最終清冊；沒有未核細部程序斷言。",
+  "unobtainedArticleFullTextStillDisclosed": true,
+  "unchangedScope": "全部1009原始文字與選項真假、910題全部給分；其他1008項及66申論／33法條卡保持；本題只動4項解析修正、takeaway、currentAnswer、amendment及verified。",
+  "publication": "Git only; not deployed",
+  "learningDataWrites": 0,
+  "externalMessagesSent": 0,
+  "validation": {
+    "checkedAtUTC": "2026-12-23T01:47:22.565095+00:00",
+    "passed": [
+      "1009原始資料及94歷史事件保護",
+      "其他1008項／66申論／33法條卡不變",
+      "910題14560組給分保持",
+      "五份原始來源SHA",
+      "唯一核清investigation112_31，83→82／4不變",
+      "check-curated-updates.mjs",
+      "check-legal-updates.mjs",
+      "pnpm build",
+      "JSON／文件連結／diff"
+    ],
+    "learningDataWrites": 0,
+    "externalMessagesSent": 0,
+    "publishedThisBatch": false
+  }
+}
