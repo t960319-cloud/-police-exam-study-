@@ -435,9 +435,10 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（38 份）
+## 發布與正式站證據（39 份）
 
-- [2026-12-23 發布與驗收安排](release-acceptance-plan-2026-12-23.md)（候選、88 筆正式基準、封裝受阻及發布後手機／帳號驗收順序）
+- [production-integrated-release-2026-12-23.json](production-integrated-release-2026-12-23.json)（v74同源51543d8、手機與11筆新整理上線，99事件／96整理與全1009項讀回相符，原88歷史保留）
+- [2026-12-23 發布與驗收安排](release-acceptance-plan-2026-12-23.md)（v74發布完成、內容讀回通過；完整手機與帳號驗收接續）
 
 - [正式帳號寫入重驗斷點](production-account-recheck-2026-12-21.md)（安全登入工具中斷後仍未登入；0學習寫入，A2接共用瀏覽器登入，不冒稱通過）
 

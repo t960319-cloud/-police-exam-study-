@@ -1,0 +1,142 @@
+{
+  "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+  "version_number": 74,
+  "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_2e09eefce2bc81919342a16cbe062ae1",
+  "commit_sha": "51543d89e7f0576483662c35edca95d5663e03be",
+  "deployment_id": "appgdep_6b2b9803d75c8191a76a489a89f26869",
+  "deployment_status": "succeeded",
+  "production_url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+  "environment_revision": 0,
+  "archive_storage": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000bdf092069cf15fdf9946663b",
+    "content_hash": "sha256:cdbc50232f4fa842a0f41d055d7ccb5e55648f8fbf88bd74fe466d5e1a296833",
+    "size_bytes": 23736320,
+    "file_count": 188
+  },
+  "access_mode": "public",
+  "authClientUnchanged": true,
+  "githubAndSitesSourceBeforeSaving": "51543d89e7f0576483662c35edca95d5663e03be",
+  "normalSourcePush": true,
+  "recordedAt": "2026-12-23T09:49:11.034992+00:00",
+  "archive": {
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "commit_sha": "51543d89e7f0576483662c35edca95d5663e03be",
+    "archive": "/workspace/police-release-20261223/police-release-51543d8-v2.tar",
+    "sha256": "01651d8e6f5860fb873d97dec41b2e1d449be4d52c391b0506810e247c1cf700",
+    "bytes": 24023040,
+    "fileCount": 188,
+    "curatedUpdatesCompiled": 96,
+    "migrationFilesMatched": 7,
+    "databaseBinding": "DB",
+    "localCredentialsAndDatabasesIncluded": false,
+    "workerEntry": "dist/server/index.js",
+    "archiveLayout": "Root hosting manifest plus canonical dist/server and dist/client paths."
+  },
+  "readback": {
+    "pages": [
+      {
+        "page": 1,
+        "events": 50,
+        "http": 200,
+        "connect": 200,
+        "hasNext": true
+      },
+      {
+        "page": 2,
+        "events": 49,
+        "http": 200,
+        "connect": 200,
+        "hasNext": false
+      }
+    ],
+    "formalEventCount": 99,
+    "preservedHistoryCount": 88,
+    "curatedPayloadMatches": 96,
+    "newEventsReadBack": 11,
+    "http": [
+      {
+        "endpoint": "/",
+        "http": 200,
+        "connect": 200
+      },
+      {
+        "endpoint": "/api/session",
+        "http": 200,
+        "connect": 200
+      }
+    ],
+    "studyDataWrites": 0,
+    "authenticatedAcceptance": "not performed"
+  },
+  "replay": {
+    "formalEvents": 99,
+    "curatedSourceEvents": 96,
+    "questions": 910,
+    "essays": 66,
+    "laws": 33,
+    "all1009ItemsMatchSource": true,
+    "pendingQuestions": 82,
+    "pendingEssays": 4,
+    "changedTargets": {
+      "questions": [
+        "duty111_21",
+        "duty111_22",
+        "duty112_14",
+        "duty113_04",
+        "duty113_25",
+        "duty114_07",
+        "investigation110_26",
+        "investigation112_31",
+        "investigation115_09",
+        "investigation115_18",
+        "law112-inner-21",
+        "law113-inner-19",
+        "law113-inner-20",
+        "law114-inner-13",
+        "scene112-05"
+      ],
+      "essays": [
+        "scene113-e3"
+      ],
+      "laws": []
+    },
+    "studyDataWrites": 0
+  },
+  "publicationAuthorization": "User explicitly requested direct publication after the documented helper blocker.",
+  "workflow": "Existing project build, canonical tar archive, normal source Git push, native Sites save and deploy.",
+  "reusedChecks": {
+    "inputsUnchangedFrom": "37d8d5fd0b0789f26da6b7fceb6f66daa3feeffa",
+    "typeScript": true,
+    "affectedESLint": true,
+    "legalAndCuratedChecks": true,
+    "synchronizationTests": 27,
+    "priorityTests": 6
+  },
+  "rebuiltSourceCommit": "51543d89e7f0576483662c35edca95d5663e03be",
+  "buildCommand": "npm run build",
+  "buildExit": 0,
+  "workerSyntaxCheck": true,
+  "protectedDatabaseMigrationsAndHostingUnchanged": true,
+  "archiveCorrection": {
+    "initialRejectedAs": "invalid_archive: canonical dist/server/index.js not present at expected path",
+    "initialSavedVersionCreated": false,
+    "correctedWorkerEntry": "dist/server/index.js",
+    "correctedArchiveAccepted": true
+  },
+  "checksumBoundary": "Local tar SHA256 and the platform-normalized tar content_hash are recorded separately; both archives report 188 files.",
+  "browserSmoke": {
+    "productionPageReloaded": true,
+    "essayPageOpened": true,
+    "viewportWidth": 1180,
+    "pageWidth": 1165,
+    "horizontalOverflow": false,
+    "essayPickerCount": 1,
+    "essayPickerOptions": 66,
+    "authenticatedAcceptance": false,
+    "fullFourViewportSweep": false,
+    "realDeviceAcceptance": false
+  },
+  "studyDataWrites": 0,
+  "remainingAcceptance": "Complete the planned mobile viewport sweep and A2–A5 with an independent authenticated test account, preserving all existing versions."
+}
