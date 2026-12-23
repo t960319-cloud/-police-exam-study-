@@ -1,10 +1,10 @@
 {
-  "recordedAtUTC": "2026-12-21T13:29:02.016305+00:00",
-  "baselineGit": "055b4039633f8b4f63b86ccc9032dea2050b6fd7",
+  "recordedAtUTC": "2026-12-23T01:57:22.010088+00:00",
+  "baselineGit": "b5a3db3b28fe5a45493eecfeabc1e59fdefbbfdb",
   "scope": "僅收錄repo法源JSON內可還原formFields的正常NPA POST查詢；不是所有網站、搜尋引擎或所有歷史請求的全量索引。",
   "sourcePolicy": "沿用各證據原取得時間，不把索引建立日當下載日。只保存非秘密查詢欄位，來源檔／JSON位置及SHA供接續；結果仍須讀來源，不由HTTP200推定有原件。",
-  "requestRecordReferences": 18,
-  "distinctQueryConditions": 18,
+  "requestRecordReferences": 19,
+  "distinctQueryConditions": 19,
   "repetitionRule": "任一題被排成下一步前，先比對正式名稱、文號及同義縮詞；有舊紀錄即讀其結果與停止條件，不換詞重送。新原件URL或版本變更才另記新依據。",
   "knownSameTopicAliases": [
     {
@@ -26,6 +26,16 @@
       ],
       "priorEvidence": "docs/LEGAL-CHECKPOINT.md",
       "stop": "先讀Q2既存證據及停止條件，不因歷史下一步又重查。"
+    },
+    {
+      "canonical": "警察人員使用防護型應勤裝備注意要點",
+      "aliases": [
+        "防護型應勤裝備",
+        "防護型噴霧器",
+        "1050164333"
+      ],
+      "priorEvidence": "docs/legal-research-2026-12-23-p56-protective-query.json",
+      "stop": "全名正常查詢已做，四類0；不以縮詞或原105函號重試。"
     }
   ],
   "queries": [
@@ -349,6 +359,24 @@
           "sourceFileSha256": "64f07c557fd9ff03ed4685bfcc69974812296832bf111a9553dc7a4ad2b64f43",
           "originalRetrievedAtUTC": "2026-12-18T00:15:46.373302+00:00",
           "requestKey": "npa-traffic-norm-search",
+          "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "keywords": "警察人員使用防護型應勤裝備注意要點",
+      "referenceNumber": "",
+      "searchItems": "L,D",
+      "state": "O,X",
+      "method": "POST",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "evidence": [
+        {
+          "repoPath": "docs/legal-research-2026-12-23-p56-protective-query.json",
+          "jsonPointer": "/retrievals/1",
+          "sourceFileSha256": "a66c56d9c4ac04e42489df902d27bc318476fbb963c81c7220fdbb78a729bbcd",
+          "originalRetrievedAtUTC": "2026-12-23T01:55:23.347474+00:00",
+          "requestKey": "p56-protective-search",
           "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8"
         }
       ]

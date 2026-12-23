@@ -16,7 +16,7 @@
 | 操作歷史 | [../log.md](../log.md) |
 | 法規待核清單與缺件 | [89題逐題總表](legal-pending-register-2026-12-21.md)、[歷史查證](legal-verification.md) |
 | 法源上次做到哪、下一個具體動作 | [LEGAL-CHECKPOINT.md](LEGAL-CHECKPOINT.md) |
-| 正常官網查詢是否已試過 | [18組已試查詢索引](legal-tried-npa-queries.json)（另須讀Muse與各來源停止條件） |
+| 正常官網查詢是否已試過 | [19組已試查詢索引](legal-tried-npa-queries.json)（另須讀Muse與各來源停止條件） |
 | 某批法規查證證據 | 下方「法規查證與證據」，依日期找 `legal-evidence-YYYY-MM-DD-*.json` |
 | 某版正式發布證據 | 下方「發布與正式站證據」，依日期找 `production-*-release-YYYY-MM-DD.json` |
 
@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（202 份）
+## 法規查證與證據（203 份）
+
+- [P56防護型裝備正常全名查詢及停止結果](legal-research-2026-12-23-p56-protective-query.json)
 
 - [P55連結分類讀頁結論](legal-review-2026-12-23-p55.md)
 - [P55原UTC／SHA及未採理由](legal-research-2026-12-23-p55-link-taxonomy.json)

@@ -1,0 +1,182 @@
+{
+  "batch": "P56",
+  "date": "2026-12-23",
+  "baselineGit": "b5a3db3b28fe5a45493eecfeabc1e59fdefbbfdb",
+  "targets": [
+    "duty110_20",
+    "duty112_10"
+  ],
+  "priorQueryCheck": {
+    "parsedJsonFiles": 2664,
+    "matchingNormalQueryRecords": []
+  },
+  "priorCheckScope": "掃描可讀既存JSON內formFields，不等於網路或所有歷史搜尋的全量索引。Muse既有全文與版本缺口先讀，不重搜原105全文。",
+  "retrievals": [
+    {
+      "key": "p56-fresh-form",
+      "url": "https://ou3.npa.gov.tw/law/Search/MainSearch",
+      "method": "GET",
+      "formFields": null,
+      "retrievedAt": "2026-12-23T01:55:21.419833+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/MainSearch text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 22587,
+      "sha256": "f8ea2f6bc9233cfe03691ea184d2f1a2a041d5b5df3aae31657b34e9356ebaf9",
+      "rawPath": "/workspace/police-legal-research/p56-20261223/p56-fresh-form",
+      "textPath": "/workspace/police-legal-research/p56-20261223/p56-fresh-form.txt"
+    },
+    {
+      "key": "p56-protective-search",
+      "url": "https://ou3.npa.gov.tw/law/Search/Result",
+      "method": "POST",
+      "formFields": [
+        [
+          "__RequestVerificationToken",
+          "[normal public CSRF token omitted]"
+        ],
+        [
+          "cbType",
+          "all"
+        ],
+        [
+          "cbType",
+          "13"
+        ],
+        [
+          "cbType",
+          "02"
+        ],
+        [
+          "cbType",
+          "04"
+        ],
+        [
+          "cbType",
+          "06"
+        ],
+        [
+          "cbType",
+          "11"
+        ],
+        [
+          "cbType",
+          "03"
+        ],
+        [
+          "cbType",
+          "08"
+        ],
+        [
+          "cbType",
+          "19"
+        ],
+        [
+          "cbType",
+          "05"
+        ],
+        [
+          "cbType",
+          "16"
+        ],
+        [
+          "cbType",
+          "14"
+        ],
+        [
+          "cbType",
+          "24"
+        ],
+        [
+          "cbType",
+          "09"
+        ],
+        [
+          "cbType",
+          "28"
+        ],
+        [
+          "cbType",
+          "27"
+        ],
+        [
+          "CategoryID",
+          "all,13,02,04,06,11,03,08,19,05,16,14,24,09,28,27"
+        ],
+        [
+          "StartDate",
+          ""
+        ],
+        [
+          "EndDate",
+          ""
+        ],
+        [
+          "cbSearchItems",
+          "L"
+        ],
+        [
+          "cbSearchItems",
+          "D"
+        ],
+        [
+          "SearchItems",
+          "L,D"
+        ],
+        [
+          "cbState",
+          "O"
+        ],
+        [
+          "cbState",
+          "X"
+        ],
+        [
+          "State",
+          "O,X"
+        ],
+        [
+          "txtKeywords",
+          "警察人員使用防護型應勤裝備注意要點"
+        ],
+        [
+          "Keywords",
+          "警察人員使用防護型應勤裝備注意要點"
+        ],
+        [
+          "ReferenceNumber",
+          ""
+        ]
+      ],
+      "retrievedAt": "2026-12-23T01:55:23.347474+00:00",
+      "response": "200 https://ou3.npa.gov.tw/law/Search/Result text/html; charset=utf-8",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 10123,
+      "sha256": "c531803eaa9836b0674cc92b3bc44410d38f40660998dc487a132820dff5025a",
+      "rawPath": "/workspace/police-legal-research/p56-20261223/p56-protective-search",
+      "textPath": "/workspace/police-legal-research/p56-20261223/p56-protective-search.txt"
+    }
+  ],
+  "readResult": "現在位置： 綜合查詢 綜合查詢結果 法規名稱0 條文內容0 行政函令0 地方法規0 無符合之查詢結果，請重新查詢",
+  "categoryCounts": {
+    "法規名稱": 0,
+    "條文內容": 0,
+    "行政函令": 0,
+    "地方法規": 0
+  },
+  "decision": "一次正常公開表單，以正式全名、名稱及條文、現行及廢止全部勾選仍0筆；僅證明本次查詢未找到，不能推定原規範不存在、已失效或105版持續有效。",
+  "missing": "105.11.10警署行字第1050164333號函後，第2至5點於110／112考年及115現行的正式沿革或承接。105完整附錄及114個案已讀，不重算新取得。",
+  "stop": "同題不以噴霧器／防護型或函號縮詞重送；有具體新官方原件或版本變動才能開啟。",
+  "questionChanges": 0,
+  "newClears": 0,
+  "countsAfter": {
+    "choice": 82,
+    "essay": 4,
+    "curated": 95
+  },
+  "next": "P57只檢查已存實際連結索引中的拒測SOP附件，並比對原URL曾否讀取；有未讀直接原件才取文，不把酒駕SOP轉引當成拒測全文。",
+  "published": false,
+  "learningRecordWrites": 0,
+  "externalMessages": 0
+}
