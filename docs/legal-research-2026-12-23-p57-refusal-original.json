@@ -1,0 +1,112 @@
+{
+  "batch": "P57-R",
+  "date": "2026-12-23",
+  "baselineGit": "ac8b3a13325f771bbc7e80e1b109f597a3ea7a14",
+  "targetId": "duty113_04",
+  "source": {
+    "key": "traffic-coll",
+    "url": "https://www.tc.edu.tw/cms-file/691143b83f2563e5620f16ad.pdf",
+    "retrievedAt": "2026-12-04T03:08:34.197063+00:00",
+    "response": "200 200 application/pdf",
+    "exitCode": 0,
+    "sha256": "27455bb5e0c6aed54c0f56251d432ad6be4172d7fb8adb19c75079d7cc3268db",
+    "bytes": 3196794,
+    "rawPath": "/tmp/police-finish50-law-b4-traffic-coll",
+    "textPath": "/tmp/police-finish50-law-b4-traffic-coll.txt"
+  },
+  "titleVerifiedByCover": "臺中市政府警察局交通執法防貪指引手冊",
+  "issuer": "臺中市政府警察局",
+  "publication": "114年10月",
+  "coverVisualRead": true,
+  "newNetworkRequests": 0,
+  "cacheLinkCheck": {
+    "savedLinkFilesScanned": 353,
+    "hits": []
+  },
+  "exactCachedTextScan": {
+    "matchedFiles": [
+      "/tmp/police-batch100-pending-list.txt",
+      "/tmp/police-review109-essays-duty-exam113-duty.txt",
+      "/tmp/police-plus50-pending-list.txt",
+      "/tmp/police-finish50-law-b4-traffic-coll.txt",
+      "/tmp/police-plus50-duty-scene-district113-Q.txt",
+      "/tmp/police-next87-training-tpa-practice115winter-file.txt"
+    ],
+    "decision": "353份已存連結索引0命中，不重搜網站。六份精確文字命中中，實習表僅列名稱，交通防貪手冊實際含完整程序；從既存原文接讀，非新找到URL。"
+  },
+  "readPositions": [
+    {
+      "pdfPages": [
+        43,
+        44,
+        45,
+        46
+      ],
+      "printedPages": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "versionLabel": "113年04月01日最新版本",
+      "title": "取締酒駕拒測處理作業程序",
+      "completeFourPagesRead": true,
+      "details": [
+        "PDF43二(一)(二)：客觀不能安全駕駛與現行／準現行犯條件；無該客觀情事則人員放行。",
+        "PDF44二(三)2(1)至(5)：通報偵查隊、檢察官鑑定許可書、強制抽血，未核准仍依法移送。",
+        "PDF44二(四)：單純無不能安全駕駛情事者，依第35條第4項舉發、車輛移置保管、人員放行。",
+        "PDF45四(二)至(四)：資料、鑑定許可書及未核發許可書的具體程序；PDF46續疫情注意事項不作115常態程序。"
+      ]
+    },
+    {
+      "pdfPages": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "printedPages": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "versionLabel": "112年07月19日最新版本",
+      "title": "取締酒後駕車作業程序",
+      "readScope": "頁首／日期與PDF40、41相關注意事項，未將其稱115最新版本。",
+      "details": [
+        "PDF40五(一)2：任意強制帶離的法律／犯罪情節門檻。",
+        "PDF40五(一)4：客觀無法吐氣時，經其同意後送醫採血；補C的考前年份程序文字。"
+      ]
+    }
+  ],
+  "adoptionPlan": {
+    "optionIndexes": [
+      0,
+      1,
+      2
+    ],
+    "scope": "只把A／B由概括法條與酒駕SOP轉引補為拒測SOP直接條點，C補112.7.19考前版本人同意；既有115.10.31與115.12.31尚未施行界線保持。",
+    "doNotAdoptAs": "114.10編印日不是113程序生效證明；章節頁尾最新版本只屬所載標示，不證截至115.12.23無後續修正。拒測SOP不是肇事採血一律授權，疫情部分不作現行執勤指令。",
+    "retainPending": true,
+    "missing": "113題D肇事採血當期完整對應、115拒測SOP正式承接或現行全文；不要求未問的疫情或所有表單欄位才能驗題。"
+  },
+  "questionChanges": 0,
+  "countsAfter": {
+    "choice": 82,
+    "essay": 4,
+    "curated": 95
+  },
+  "next": "P57-A先核Git與Sites源並保存95事件／1009項基準；有限補duty113_04 A／B／C，D、原C答案及全部給分保持，驗收後才計採納。",
+  "published": false,
+  "learningRecordWrites": 0,
+  "externalMessages": 0
+}

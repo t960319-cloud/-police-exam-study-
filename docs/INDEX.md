@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（203 份）
+## 法規查證與證據（204 份）
+
+- [P57完整拒測SOP原頁及採納界線](legal-research-2026-12-23-p57-refusal-original.json)
 
 - [P56防護型裝備正常全名查詢及停止結果](legal-research-2026-12-23-p56-protective-query.json)
 
