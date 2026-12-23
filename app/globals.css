@@ -129,3 +129,88 @@
   .mobile-bottom-nav button { min-height: 48px; }
   .main-content { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
 }
+
+.question-row .row-foot { flex-wrap: wrap; }
+.essay-picker { display: none; }
+.essay-ending { white-space: nowrap; }
+
+@media screen and (max-width: 650px) {
+  .topbar :is(.mobile-menu, .top-search, .sync-status, .running-timer),
+  .question-row-actions > .icon-button, .focus-card button,
+  .main-content .button, .filter-tools :is(summary, button),
+  .main-content :is(.mastery-group, .segmented) button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .topbar-actions { gap: 4px; }
+  .topbar .top-search { justify-content: center; }
+  .topbar .sync-status, .mobile-bottom-nav button,
+  .stats-grid .stat-card :is(p, small), .focus-card > p, .focus-card .focus-dot,
+  .focus-card .timer-presets button, .question-row .row-foot,
+  .question-row .status-label, .essay-source-filters > span { font-size: 12px; }
+  .focus-card .timer-presets {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .focus-card .timer-play { padding-inline: 8px; font-size: 13px; }
+  .page-heading p { font-size: 14px; text-wrap: pretty; }
+  .page-heading .heading-actions, .segmented.review-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+  .page-heading .heading-actions .button, .segmented.review-tabs button {
+    padding: 6px 4px;
+    font-size: 13px;
+    white-space: normal;
+    line-height: 1.4;
+  }
+  .bank-panel { padding: 12px; }
+  .bank-filter-controls, .bank-filter-controls .primary-filters { padding-bottom: 4px; }
+  .bank-filter-controls .filter-search { margin-bottom: 8px; }
+  .bank-panel .list-heading { padding-block: 10px; }
+  .question-row-main > p { font-size: 15px; line-height: 1.65; }
+  .question-row h3 { font-size: 16px; }
+  .question-row .row-foot { flex-wrap: wrap; gap: 6px; }
+  .question-row .status-label { white-space: nowrap; }
+  .paper-overview-disclosure .table-scroll::before {
+    content: "可左右滑動查看完整表格";
+    display: block;
+    font-size: 12px;
+    padding-bottom: 8px;
+  }
+  .essay-source-filters, .essay-picker {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .essay-source-filters > :is(select:first-child, span), .essay-picker select {
+    grid-column: 1 / -1;
+  }
+  .essay-source-filters select, .essay-picker select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    font-size: 16px;
+    text-overflow: ellipsis;
+  }
+  .essay-picker {
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    column-gap: 16px;
+    font-size: 14px;
+  }
+  .essay-layout .essay-list { display: none; }
+  .essay-picker .button { font-size: 14px; }
+  .essay-editor :is(textarea, .essay-prompt) { font-size: 16px; }
+}
+@media screen and (max-width: 420px) {
+  .topbar-actions:has(.running-timer) .user-avatar { display: none; }
+  .focus-card { grid-template-columns: minmax(0, 1fr) auto; }
+}

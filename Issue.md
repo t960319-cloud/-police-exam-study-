@@ -1704,3 +1704,8 @@ C新增112.5出版、1060906表頭及親密伴侶方案範圍；PA6舊記事二�
 1009原始項、95歷史事件、其他1008項、D全部內容與14560給分相同；原PDF及2份網域證據SHA相符，既有2項檢查、ESLint及pnpm build、JSON／連結／diff通過。此輪P54已核清1題，P57補另一題3項，未發布，0學習寫入、0對外訊息；索件稿仍未送出。下一依P53實際到件附件映射先驗，19已停查詢與113完整拒測章節不重查。
 
 [成果](docs/legal-review-2026-12-23-p57.md)、[全量稽核](docs/legal-review-2026-12-23-p57-audit.json)。
+
+### 2026-12-23 手機版 A、B 驗證與本機測試冷啟動
+
+- 本機 Playwright MCP 量測 320、390、650、1280px 七頁，整頁及抽查的控制區無水平溢出。390px 申論切至第 2 題、選末題停用下一題、回第 65 題均正常。未驗證真機或正式登入。未初始化的本機預覽 /api/legal-updates 回 503，預覽數量不作正式資料驗收。
+- 執行 npm run test:browser 時隔離 Vite 首次同步多次出現 Network connection lost、GET /api/records 500，於 queueEmpty 等待逾時。另起測試，在服務就緒時先以 X-Study-User 為 local-preview 對隔離測試站 GET /api/records 得 200，原腳本完整通過 24 組。未改測試或正式 API。冷啟動原因仍待釐清，後續比對首次路由載入順序及 worker 日誌。
