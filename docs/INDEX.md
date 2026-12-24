@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（215 份）
+## 法規查證與證據（216 份）
+
+- [P63使用者新詳解驗收標準及完整性盤點](legal-review-2026-12-24-p63-acceptance.json)
 
 - [P62第一批22選擇＋4申論題號與逐題待核點](legal-review-items-2026-12-24-primary26.md)
 - [P62依指示不送件與清單核對證據](legal-research-2026-12-24-p62-no-send.json)
