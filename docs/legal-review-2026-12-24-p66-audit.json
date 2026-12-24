@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "acceptance": "依使用者有詳解即可、缺法源備註的新標準；非新增法源核實",
+  "curatedEvents": 100,
+  "historicalEventsPreserved": 97,
+  "completedChoices": 82,
+  "completedEssays": 4,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "unchangedSourceNotes": [
+    82,
+    4
+  ],
+  "rawCorpusItems": 1009,
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "allOriginalTextsOfficialGradesExplanationsModelsAndSourceMetadataUnchanged": true,
+  "onlyAddedIndependentExplanationReview": true,
+  "gradingCombinationsCompared": 14560,
+  "all82ReviewedQuestionsEligibleWithoutPersonalFlag": true,
+  "personalFlagsBookmarksNotesAttemptsAndCountsPreserved": true,
+  "learningWrites": 0,
+  "externalMessages": 0,
+  "publishedThisBatch": false,
+  "verification": {
+    "browser": {
+      "passed": true,
+      "checkpoints": [
+        "answer, bookmark, note, mastery, day log and reload",
+        "per-question reset confirmation, stored counts, preserved note/bookmark/day, and reload",
+        "sampling remedy, repealed-law notice and official Taipei source in legal history",
+        "law and essay persistence, filtered draft isolation, offline reload and retry",
+        "actual D1 conflict choice and prior-version restore",
+        "cloud deletion confirmation, failure retention, immediate update and local-copy preservation",
+        "backup export/import",
+        "account isolation, history access, cookie signout and forged-header rejection",
+        "same-browser account switch preserves the prior account queue",
+        "atomic server version checks prevent concurrent overwrite",
+        "current-version protection, failed-write preservation and strict 20-version retention",
+        "weak-topic ranking and matching daily practice",
+        "historical grading and source notes after explanation completion, with no attempt recorded",
+        "mobile common filters, retained advanced conditions, reset and year/subject combination",
+        "completion-aware choice/essay queue, preserved personal flags and stacked mobile source comparison",
+        "retained investigation filtering, original figure, four detailed corrections and unchanged study progress",
+        "reviewed investigation explanations and all four corrections visible without recording attempts",
+        "police-law installment explanation visible without recording an attempt",
+        "filtered practice honors year, subject and advanced topic, leaves progress unchanged, keeps empty filters and retains global practice",
+        "recent-content history default after edit and reload, newer day does not steal selection, manual selection survives refresh",
+        "offline cached history remains visible, restores locally and synchronizes after reconnect without changing other records",
+        "late history reply isolation, visible version excerpts, restoration targets correct record and direct question-history entry",
+        "mobile layout and no browser exceptions",
+        "production anonymous GET/PUT/DELETE denied"
+      ],
+      "logSha256": "9f13f7f504a1eb6c415ae100d5efac6e1b68ba1c2968a06aa982b35ec48925a9",
+      "isolatedLocalDatabase": true,
+      "localFixtureWritesOnly": true,
+      "productionLearningWrites": 0,
+      "realAccountAcceptanceRepeated": false
+    },
+    "finalTypecheck": {
+      "command": "pnpm exec tsc --noEmit",
+      "exitCode": 0
+    },
+    "finalBuild": {
+      "command": "pnpm build",
+      "exitCode": 0
+    },
+    "affectedBrowserScriptLint": {
+      "command": "pnpm exec eslint scripts/check-study-browser.mjs",
+      "exitCode": 0
+    },
+    "previousMechanismChecks": "P64詳解完成／重開／來源及個人紀錄回歸、既有法規與整理事件檢查、6組學習排序及受影響程式ESLint均通過；程式未再修改。",
+    "testHarnessCorrections": [
+      "原生Node測試改由JSON讀取申論，避免應用程式無副檔名匯入",
+      "法規事件API逐頁讀取全部歷史而非只取首50筆",
+      "手機先開導覽選單再切頁",
+      "空篩選提示及練習候選改用詳解完成的新口徑"
+    ],
+    "buildWarnings": [
+      "框架既有大於500kB的client chunk與部分路由靜態分類提示，建置完成；未另作無關拆包。"
+    ]
+  }
+}

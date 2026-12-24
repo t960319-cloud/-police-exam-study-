@@ -1,16 +1,18 @@
 import assert from 'node:assert/strict';
 import { spawn, spawnSync } from 'node:child_process';
-import { mkdir, mkdtemp, writeFile, readFile, rm } from 'node:fs/promises';
+import { mkdir, mkdtemp, writeFile, readFile, readdir, rm } from 'node:fs/promises';
 import { createWriteStream } from 'node:fs';
 import { createServer } from 'node:net';
 import { request } from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { applyLegalEvents } from '../lib/legal-updates.ts';
-import { ALL_ESSAYS } from '../lib/past-exams.ts';
+import { ESSAYS as BASE_ESSAYS } from '../lib/study-data.ts';
 import { hasCompletedExplanationReview, needsLegalReview } from '../lib/study-priorities.ts';
 
 const project=fileURLToPath(new URL('../',import.meta.url));
+const paperFiles=(await readdir(path.join(project,'lib/past-papers'))).filter(n=>/^(duty|scenario|law|investigation)-.*\.json$/.test(n));
+const ALL_ESSAYS=[...BASE_ESSAYS,...(await Promise.all(paperFiles.map(async n=>JSON.parse(await readFile(path.join(project,'lib/past-papers',n),'utf8'))))).flatMap(p=>p.essays)];
 const {chromium}=await import(process.env.STUDY_BROWSER_MODULE||'playwright-core');
 await mkdir(path.join(project,'.sites-runtime'),{recursive:true});
 const temp=await mkdtemp(path.join(project,'.sites-runtime/browser-check-'));
@@ -46,8 +48,18 @@ try{
  },{},{timeout:60000});
  const headers={'X-Study-User':'local-preview'};
  const records=async()=>{const r=await context.request.get(root+'/api/records',{headers});assert.equal(r.status(),200);return(await r.json()).records;};
- const navigate=async name=>page.locator('nav[aria-label="主要導覽"]').getByRole('button',{name,exact:true}).click();
- await page.goto(root,{waitUntil:'domcontentloaded',timeout:60000});await queueEmpty(page);
+ const contentHistory=async()=>{
+  const events=[],seen=new Set();let cursor=null,latestCheck=null,pages=0;
+  do{const response=await context.request.get(root+'/api/legal-updates'+(cursor?'?cursor='+encodeURIComponent(cursor):''));assert.equal(response.status(),200);const data=await response.json();events.push(...data.events);latestCheck=data.latestCheck;cursor=data.nextCursor;if(cursor){assert(!seen.has(cursor));seen.add(cursor);}pages++;}while(cursor);
+  assert(pages>=2);return {events,latestCheck};
+ };
+ const navigate=async name=>{
+  const target=page.locator('nav[aria-label="主要導覽"]').getByRole('button',{name,exact:true});
+  if(!await target.isVisible())await page.getByRole('button',{name:'開啟導覽選單',exact:true}).click();
+  await target.click();
+ };
+ await page.goto(root,{waitUntil:'networkidle',timeout:60000});
+ await queueEmpty(page);
  await page.getByRole('button',{name:'全部題庫',exact:true}).click();await page.locator('.question-row-main').first().click();
  let dialog=page.getByRole('dialog');await dialog.getByRole('button',{name:'收藏這題',exact:true}).click();await dialog.locator('.answer-option').nth(0).click();await dialog.getByRole('button',{name:'確認答案',exact:true}).click();await dialog.getByLabel('我的錯因筆記').fill('三小時自攔停起算');await dialog.getByRole('button',{name:'已掌握',exact:true}).click();await dialog.getByRole('button',{name:'關閉視窗'}).click();await queueEmpty(page);
  let db=await records();const qKey=Object.keys(db).find(k=>k.startsWith('q:'));assert.equal(db[qKey].value.bookmarked,true);assert.equal(db[qKey].value.attempts,1);assert.equal(db[qKey].value.status,'mastered');
@@ -69,7 +81,9 @@ try{
  await navigate('法條速記');await page.locator('.law-card-title').first().click();await page.getByRole('dialog').getByRole('button',{name:'已掌握',exact:true}).click();await page.getByRole('button',{name:'關閉視窗'}).click();await queueEmpty(page);db=await records();assert(Object.entries(db).some(([k,r])=>k.startsWith('law:')&&r.value==='mastered'));
  await page.locator('.law-card-title').filter({hasText:'刑訴法第205-4條'}).click();assert((await page.getByRole('dialog').innerText()).includes('不得抗告'));assert((await page.getByRole('dialog').innerText()).includes('十日'));await page.getByRole('button',{name:'關閉視窗'}).click();
  await page.locator('.law-card-title').filter({hasText:'解送人犯辦法第6條'}).click();assert((await page.getByRole('dialog').innerText()).includes('已廢止'));assert((await page.getByRole('dialog').innerText()).includes('110.12.13'));await page.getByRole('button',{name:'關閉視窗'}).click();
- const legalEvents=await(await context.request.get(root+'/api/legal-updates')).json();assert(legalEvents.events.some(e=>e.eventId.endsWith('-escort-repeal')));
+ const legalEvents=await contentHistory();assert(legalEvents.events.some(e=>e.eventId.endsWith('-escort-repeal')));
+ const checkedInUpdates=JSON.parse(await readFile(path.join(project,'lib/curated-updates.json'),'utf8'));
+ for(const event of checkedInUpdates.filter(e=>e.kind==='update'))assert(legalEvents.events.some(e=>e.eventId===event.eventId),`Missing paginated event ${event.eventId}`);
  const religiousUpdate=legalEvents.events.find(e=>e.eventId==='legal-review-20261116-identity-and-remedies');assert(religiousUpdate);
  assert(religiousUpdate.sources.some(s=>s.url.startsWith('https://www-ws.gov.taipei/')));assert(religiousUpdate.patches.some(p=>p.targetId==='duty113_s02'&&p.verified===false));
  console.log('PASS sampling remedy, repealed-law notice and official Taipei source in legal history');
@@ -160,7 +174,7 @@ try{
  // Historical grading stays intact; comparison is shown only after reveal.
  await navigate('主題題庫');await page.getByLabel('篩選年度',{exact:true}).selectOption('112');await page.getByLabel('篩選科目',{exact:true}).selectOption('警察勤務');
  const escort=JSON.parse(await readFile(path.join(project,'lib/past-papers/duty-112.json'),'utf8')).questions.find(q=>q.paperNumber===9);
- const explanationEvents=(await(await context.request.get(root+'/api/legal-updates')).json()).events;
+ const explanationEvents=(await contentHistory()).events;
  const escortContent=applyLegalEvents([escort],[],explanationEvents).questions[0];
  const escortComplete=hasCompletedExplanationReview(escortContent);
  const escortBefore=(await records())[`q:${escort.id}`];
@@ -215,6 +229,13 @@ try{
  assert.equal(await queue.locator('.legal-queue-row').count(),Math.min(expectedPendingEssays,8));
  if(expectedPendingEssays){const pendingEssayTitle=await queue.locator('.legal-queue-row strong').first().innerText();await queue.locator('.legal-queue-row').first().click();assert((await page.locator('.essay-editor').innerText()).includes(pendingEssayTitle));}
  else assert((await queue.locator('.legal-queue-empty').innerText()).includes('沒有符合搜尋條件的待補題目'));
+ const notedEssay=applyLegalEvents([],ALL_ESSAYS,explanationEvents).essays.find(hasCompletedExplanationReview);
+ if(notedEssay){
+  const draftBefore=(await records())[`essay:${notedEssay.id}`];await navigate('申論練習');await page.getByLabel('選擇申論題目',{exact:true}).selectOption(notedEssay.id);
+  assert((await page.locator('.essay-editor .explanation-review-note').innerText()).includes('詳解已補完成'));
+  assert((await page.locator('.essay-editor .explanation-review-note').innerText()).includes('不是官方評分標準'));
+  assert.deepEqual((await records())[`essay:${notedEssay.id}`],draftBefore);
+ }
  console.log('PASS completion-aware choice/essay queue, preserved personal flags and stacked mobile source comparison');
  // Retain the investigation papers imported after the handoff's source base.
  await page.setViewportSize({width:1280,height:900});await navigate('主題題庫');await page.getByLabel('篩選年度',{exact:true}).selectOption('110');await page.getByLabel('篩選科目',{exact:true}).selectOption('犯罪偵查');
@@ -260,9 +281,10 @@ try{
  await page.getByLabel('搜尋題目、考點或法條',{exact:true}).fill('');
  await page.getByLabel('篩選年度',{exact:true}).selectOption('110');await page.getByLabel('篩選科目',{exact:true}).selectOption('警察法規');
  const scopedPapers=await Promise.all(['inner','outer'].map(async track=>JSON.parse(await readFile(path.join(project,`lib/past-papers/law-110-${track}.json`),'utf8'))));
- const firstEligible=scopedPapers[0].questions.find(q=>q.verified&&q.amendment?.status!=='review'&&q.amendment?.effectiveStatus!=='unverified');
+ const scopedQuestions=applyLegalEvents(scopedPapers.flatMap(p=>p.questions),[],explanationEvents).questions;
+ const firstEligible=scopedQuestions.find(q=>!needsLegalReview(q));
  await page.locator('.advanced-filters>summary').click();await page.getByLabel('篩選主題',{exact:true}).selectOption(firstEligible.topic);await page.locator('.advanced-filters>summary').click();
- const scopedCandidates=scopedPapers.flatMap(p=>p.questions).filter(q=>q.topic===firstEligible.topic&&q.verified&&q.amendment?.status!=='review'&&q.amendment?.effectiveStatus!=='unverified');
+ const scopedCandidates=scopedQuestions.filter(q=>q.topic===firstEligible.topic&&!needsLegalReview(q));
  const scopedBefore=await records();await page.getByRole('button',{name:'練習目前篩選',exact:true}).click();
  const selectedTitles=[];const sessionTitle=await page.getByRole('dialog').locator('.modal-bar').innerText();assert(sessionTitle.includes('篩選內練習'));
  const sessionCount=Number(sessionTitle.match(/1\/(\d+)/)[1]);assert.equal(sessionCount,Math.min(8,scopedCandidates.length));
@@ -274,7 +296,7 @@ try{
  assert.equal(new Set(selectedTitles).size,sessionCount);assert.deepEqual(await records(),scopedBefore);
  await page.getByRole('button',{name:'關閉視窗'}).click();
  await page.getByLabel('搜尋題目、考點或法條',{exact:true}).fill('__no_matching_study_question__');await page.getByRole('button',{name:'練習目前篩選',exact:true}).click();
- assert.equal(await page.getByRole('dialog').count(),0);assert((await page.locator('.toast').innerText()).includes('目前篩選沒有已核對'));
+ assert.equal(await page.getByRole('dialog').count(),0);assert((await page.locator('.toast').innerText()).includes('目前篩選沒有可自動練習的題目'));
  assert.equal(await page.getByLabel('篩選年度',{exact:true}).inputValue(),'110');assert.equal(await page.getByLabel('篩選科目',{exact:true}).inputValue(),'警察法規');
  await page.getByRole('button',{name:'全站每日8題',exact:true}).click();assert((await page.getByRole('dialog').locator('.modal-bar').innerText()).includes('全站每日練習'));
  assert.equal(await page.getByRole('dialog').locator('h2').first().innerText(),weak.title);await page.getByRole('button',{name:'關閉視窗'}).click();
