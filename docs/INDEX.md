@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（220 份）
+## 法規查證與證據（221 份）
+
+- [P65-B本批確認稽核](legal-review-2026-12-24-p65-b-audit.json)
 
 - [P65-A本批確認稽核](legal-review-2026-12-24-p65-a-audit.json)
 - [P65三批詳解確認與來源備註](legal-review-2026-12-24-p65.md)
