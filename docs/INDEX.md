@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（213 份）
+## 法規查證與證據（215 份）
+
+- [P62第一批22選擇＋4申論題號與逐題待核點](legal-review-items-2026-12-24-primary26.md)
+- [P62依指示不送件與清單核對證據](legal-research-2026-12-24-p62-no-send.json)
 
 - [P61-A官方最終來源採納及未清原因](legal-review-2026-12-24-p61.md)
 - [P61-A採納](legal-review-2026-12-24-p61-apply.json)
@@ -62,7 +65,7 @@
 
 - [P53原件取得與使用者驗證斷點](legal-review-2026-12-22-p53.md)
 - [P53官方頁來源與停止證據](legal-research-2026-12-22-p53-acquisition.json)
-- [第一批索件審閱稿](legal-source-request-2026-12-22.md)
+- [歷史索件稿（依指示不送件）](legal-source-request-2026-12-22.md)
 - [索件主旨與903字正文](legal-source-request-2026-12-22.txt)
 - [16組題號與第一批／後續映射](legal-source-request-2026-12-22-map.json)
 

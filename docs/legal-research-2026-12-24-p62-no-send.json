@@ -1,0 +1,79 @@
+{
+  "batch": "P62",
+  "recordedAtUTC": "2026-12-24T05:01:37.062305+00:00",
+  "baselineGit": "962f38b5ac5135de4656e40754c3337ece44b58a",
+  "userInstruction": "使用者要求列22選擇及4申論題號，明確不需要送件；停止全部對外索件流程，改以持有詳解逐題對照。",
+  "formInspection": {
+    "url": "https://www.npa.gov.tw/ch/mailbox/mailnpa/mailnpa?module=mailnpa&id=7448",
+    "browserObservedTitle": "署長信箱--內政部警政署全球資訊網",
+    "initialNavigationTimedOut": true,
+    "actualPageSubsequentlyObserved": true,
+    "recoveredByBindingExistingTab": true,
+    "reloadsOrBypasses": 0,
+    "formGate": "個人資料使用保護說明",
+    "checkboxStateAfterRejectedAction": false,
+    "personalFieldsEntered": false,
+    "submission": false,
+    "automaticApprovalReview": {
+      "decision": "rejected",
+      "action": "勾選個人資料同意並進入下一步",
+      "reason": "使用者當時授權查看，未授權代接受個資條款或通過此前提。",
+      "retriedOrBypassed": false
+    },
+    "screenshotLocalOnly": {
+      "path": "/workspace/shared/police-npa-consent-2026-12-24.jpg",
+      "sha256": "c90b49931d2c9165c051ac8731d9474a2309702ec638596bb90305eb1bfe55ac",
+      "containsUserPersonalData": false
+    }
+  },
+  "selectionSource": "docs/legal-source-request-2026-12-22-map.json#/groups[batch=primary]",
+  "choiceIds": [
+    "investigation110_03",
+    "investigation110_05",
+    "investigation111_06",
+    "investigation111_08",
+    "investigation111_15",
+    "investigation112_25",
+    "investigation113_06",
+    "investigation114_07",
+    "investigation114_08",
+    "investigation115_07",
+    "investigation115_08",
+    "investigation115_09",
+    "investigation115_10",
+    "investigation115_12",
+    "investigation115_39",
+    "investigation115_41",
+    "investigation115_42",
+    "duty111_21",
+    "duty111_24",
+    "duty113_12",
+    "duty113_22",
+    "duty113_25"
+  ],
+  "essayIds": [
+    "duty110_s01",
+    "duty112_s02",
+    "scene113-e3",
+    "duty115_s01"
+  ],
+  "validation": {
+    "choices": 22,
+    "essays": 4,
+    "uniqueIds": 26,
+    "eachExistsAndCurrentlyPending": true,
+    "currentMergedEvents": 97,
+    "notAnErrorList": true
+  },
+  "listFile": "docs/legal-review-items-2026-12-24-primary26.md",
+  "next": "使用者提供所持答案／詳解後，依上述題號逐題比對法源與版本；不再把送件、授權送件或本人信箱驗證排成待辦。",
+  "coreDataChanges": 0,
+  "newlyCleared": [],
+  "pending": [
+    82,
+    4
+  ],
+  "learningWrites": 0,
+  "externalMessages": 0,
+  "publishedThisBatch": false
+}

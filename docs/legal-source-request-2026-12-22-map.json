@@ -1,6 +1,6 @@
 {
   "baselineGit": "79c2d6d69afeae2fa9b3467d3740c232f0e6a140",
-  "scope": "索件對照；不是已取得、已送件或已核清名單。第一批與後續批分開授權。",
+  "scope": "歷史原件與題號對照；使用者2026-12-24明確不送件，保留原映射，不再作待送件或待授權名單。",
   "primary": {
     "choices": 22,
     "essays": 4
@@ -130,7 +130,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -155,7 +155,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -194,7 +194,7 @@
           "year": 112
         }
       ],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -219,7 +219,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -244,7 +244,7 @@
           "year": 115
         }
       ],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -263,7 +263,7 @@
           "year": 113
         }
       ],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -294,7 +294,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -313,7 +313,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -332,7 +332,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -357,7 +357,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -376,7 +376,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -395,7 +395,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -414,7 +414,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -439,7 +439,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -458,7 +458,7 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     },
     {
@@ -483,8 +483,15 @@
         }
       ],
       "essays": [],
-      "status": "draft-only-not-sent",
+      "status": "cancelled-by-user-no-send",
       "acceptance": "取得指定版本及題涉完整條點後逐題驗收；不是本表所列全部自動核清。"
     }
-  ]
+  ],
+  "submissionPolicy": {
+    "status": "cancelled-by-user",
+    "date": "2026-12-24",
+    "sendAllowed": false,
+    "newWorkflow": "使用者所持答案與詳解逐題對照",
+    "currentQuestionList": "docs/legal-review-items-2026-12-24-primary26.md"
+  }
 }
