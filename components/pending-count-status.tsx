@@ -21,7 +21,7 @@ export function PendingCountStatus({
     return (
       <p className="pending-count-status" role="status" aria-live="polite" aria-busy="true">
         <LoaderCircle className="spin" size={15} aria-hidden="true" />
-        正在讀取最新待核狀態…
+        正在讀取最新詳解補充狀態…
       </p>
     );
   }
@@ -29,7 +29,7 @@ export function PendingCountStatus({
   if (status === "offline" && !hasData) {
     return (
       <p className="pending-count-status is-offline" role="status" aria-live="polite">
-        暫時無法取得待核數量；連線恢復後將自動更新。
+        暫時無法取得待補數量；連線恢復後將自動更新。
       </p>
     );
   }
@@ -37,14 +37,14 @@ export function PendingCountStatus({
   if (status === "offline") {
     return (
       <p className="pending-count-status is-offline" role="status" aria-live="polite">
-        目前離線，法規更新使用上次同步資料；待核：{counts}。
+        目前離線，使用上次同步資料；待補詳解或個人待查：{counts}。
       </p>
     );
   }
 
   return (
     <p className="pending-count-status" role="status" aria-live="polite">
-      尚有{counts}待核，集中查看版本疑點。
+      {questionCount + essayCount ? `尚有${counts}待補詳解或個人待查。` : "目前沒有待補詳解；法源缺口已於各題備註。"}
     </p>
   );
 }

@@ -1,4 +1,4 @@
-import type { ExamFields, Law, Question } from "./study-data";
+import type { Essay, ExamFields, Law, Question } from "./study-data";
 import type { StudyRecords } from "./study-records";
 
 export type Mastery = "unseen" | "mastered" | "review" | "verify";
@@ -25,8 +25,23 @@ export function resetQuestionProgress(progress: QProgress): QProgress {
 export function questionProgress(records: StudyRecords, id: string): QProgress {
   return (records[`q:${id}`]?.value as QProgress | undefined) ?? DEFAULT_QUESTION_PROGRESS;
 }
-export function needsLegalReview(item: ExamFields & { verified: boolean }): boolean {
+type ReviewItem = ExamFields & { verified: boolean; options?: Question["options"]; model?: Essay["model"] };
+export function hasCompleteExplanation(item: ReviewItem): boolean {
+  const filled = (value: unknown) => typeof value === "string" && value.trim().length > 0;
+  if (item.options) return item.options.length === 4 && item.options.every(o => filled(o.explanation) && filled(o.correction));
+  if (item.model) return [item.model.intro, item.model.basis, item.model.analysis, item.model.conclusion].every(filled);
+  return false;
+}
+export function hasCompletedExplanationReview(item: ReviewItem): boolean {
+  return item.explanationReview?.status === "complete" && hasCompleteExplanation(item);
+}
+export function hasUnverifiedLegalSources(item: ExamFields & { verified: boolean }): boolean {
   return !item.verified || item.amendment?.status === "review" || item.amendment?.effectiveStatus === "unverified";
+}
+export function needsLegalReview(item: ReviewItem): boolean {
+  if (item.explanationReview?.status === "needs-work") return true;
+  if (item.explanationReview?.status === "complete") return !hasCompleteExplanation(item);
+  return hasUnverifiedLegalSources(item);
 }
 function daysSince(date: string | undefined, today: string): number {
   if (!date) return 30;

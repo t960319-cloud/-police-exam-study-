@@ -26,7 +26,8 @@ export const TOPICS = [
   { id: "investigation_basics", name: "偵查基本原則", short: "合法、秘密與安全", subject: "犯罪偵查", color: "indigo", description: "掌握偵查不公開、比例原則與勤務安全。" },
 ];
 export type AmendmentNote = { status:"changed"|"review"|"none"; note:string; law?:string; date?:string; oldRule?:string; newRule?:string; sources?:{title:string;url:string}[]; checkedAt?:string; effectiveStatus?:"in-force"|"announced"|"mixed"|"unverified"; effectiveDate?:string };
-export type ExamFields = { paperSubject?:"警察勤務"|"警察情境實務"|"警察法規"|"犯罪偵查"; analysisMode?:"answer-key"; figure?:{url:string;description:string}; currentAnswer?:string; paperYear?:number; paperTrack?:"內軌"|"外軌"; paperNumber?:number; answerStatus?:string; initialAnswer?:number; initialAnswers?:number[]; correctionNote?:string; amendment?:AmendmentNote; sources?:{title:string;url:string}[] };
+export type ExplanationReview = { status:"complete"|"needs-work"; checkedAt:string; note:string };
+export type ExamFields = { explanationReview?:ExplanationReview; paperSubject?:"警察勤務"|"警察情境實務"|"警察法規"|"犯罪偵查"; analysisMode?:"answer-key"; figure?:{url:string;description:string}; currentAnswer?:string; paperYear?:number; paperTrack?:"內軌"|"外軌"; paperNumber?:number; answerStatus?:string; initialAnswer?:number; initialAnswers?:number[]; correctionNote?:string; amendment?:AmendmentNote; sources?:{title:string;url:string}[] };
 export type Law = {
   amendment?: AmendmentNote;
   id: string; topic: string; title: string; subtitle: string; original: string; originalLabel: string;

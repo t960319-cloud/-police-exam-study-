@@ -7,6 +7,8 @@ import { request } from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { applyLegalEvents } from '../lib/legal-updates.ts';
+import { ALL_ESSAYS } from '../lib/past-exams.ts';
+import { hasCompletedExplanationReview, needsLegalReview } from '../lib/study-priorities.ts';
 
 const project=fileURLToPath(new URL('../',import.meta.url));
 const {chromium}=await import(process.env.STUDY_BROWSER_MODULE||'playwright-core');
@@ -158,18 +160,25 @@ try{
  // Historical grading stays intact; comparison is shown only after reveal.
  await navigate('主題題庫');await page.getByLabel('篩選年度',{exact:true}).selectOption('112');await page.getByLabel('篩選科目',{exact:true}).selectOption('警察勤務');
  const escort=JSON.parse(await readFile(path.join(project,'lib/past-papers/duty-112.json'),'utf8')).questions.find(q=>q.paperNumber===9);
+ const explanationEvents=(await(await context.request.get(root+'/api/legal-updates')).json()).events;
+ const escortContent=applyLegalEvents([escort],[],explanationEvents).questions[0];
+ const escortComplete=hasCompletedExplanationReview(escortContent);
  const escortBefore=(await records())[`q:${escort.id}`];
  await page.getByLabel('搜尋題目、考點或法條',{exact:true}).fill(escort.title);await page.locator('.question-row-main').first().click();
  assert.equal(await page.locator('.answer-comparison').count(),0);
- assert((await page.getByRole('dialog').innerText()).includes('當年官方答案保留計分'));
+ assert((await page.getByRole('dialog').innerText()).includes(escortComplete?'詳解已補完成':'當年官方答案保留計分'));
  await page.getByRole('button',{name:'直接看解析（不計作答）'}).click();
  const comparison=page.getByRole('region',{name:'當年答案與現行作答對照'});
  await comparison.waitFor();assert((await comparison.locator('.historical-answer').innerText()).includes('112年考試答案'));
  assert((await comparison.locator('.historical-answer strong').innerText()).includes(String.fromCharCode(65+escort.answer)));
- assert((await comparison.locator('.current-answer').innerText()).includes('尚待核對'));
+ assert((await comparison.locator('.current-answer').innerText()).includes(escortComplete?'詳解已補・來源備註':'尚待核對'));
+ if(escortComplete){assert((await page.getByRole('dialog').locator('.explanation-review-note').innerText()).includes(escortContent.explanationReview.note));assert((await comparison.innerText()).includes('不當作確定的現行法定論'));}
  await page.getByRole('button',{name:'關閉視窗'}).click();
  assert.deepEqual((await records())[`q:${escort.id}`],escortBefore);
- console.log('PASS historical answer preservation, pending warning and comparison after reveal without recording an attempt');
+ console.log('PASS historical grading and source notes after explanation completion, with no attempt recorded');
+ const personalEscort={...(escortBefore?.value??{status:'unseen',bookmarked:false,wrong:false,attempts:0,correct:0}),status:'verify'};
+ assert.equal((await context.request.put(root+'/api/records',{headers,data:{key:`q:${escort.id}`,value:personalEscort,updatedAt:Date.now()+3000,baseUpdatedAt:escortBefore?.updatedAt??null}})).status(),200);
+ await page.reload({waitUntil:'networkidle'});await queueEmpty(page);
  // Common filters stay visible on a phone; advanced selections stay active while folded.
  await navigate('主題題庫');await page.setViewportSize({width:390,height:844});
  await page.getByLabel('篩選年度',{exact:true}).waitFor({state:'visible'});await page.getByLabel('篩選科目',{exact:true}).waitFor({state:'visible'});await page.getByLabel('篩選練習紀錄',{exact:true}).waitFor({state:'visible'});
@@ -191,19 +200,22 @@ try{
  assert((await page.locator('.question-row-main').count())>0);
  for(const row of await page.locator('.question-row-main').all()){assert((await row.innerText()).includes('110年'));assert((await row.innerText()).includes('警察法規'));}
  console.log('PASS mobile common filters, retained advanced conditions, reset and year/subject combination');
- // A single queue contains choices and essays and opens the precise source item.
- await page.getByRole('button',{name:/^待核題目 /}).click();
- const queue=page.getByRole('region',{name:/尚待核對的題目/});await queue.waitFor();
- await page.getByLabel('待核題型',{exact:true}).selectOption('question');await page.getByLabel('搜尋待核題目',{exact:true}).fill(escort.title);
+ // Personal flags survive content completion; the queue contains only unfinished or personally flagged items.
+ await page.getByRole('button',{name:/^待補／待查 /}).click();
+ const queue=page.getByRole('region',{name:/尚待補充的題目/});await queue.waitFor();
+ await page.getByLabel('待補題型',{exact:true}).selectOption('question');await page.getByLabel('搜尋待補題目',{exact:true}).fill(escort.title);
+ if(escortComplete)assert((await queue.locator('.legal-queue-row').innerText()).includes('個人標記待查'));
  await queue.locator('.legal-queue-row').first().click();
  assert.equal(await page.getByRole('dialog').locator('h2').first().innerText(),escort.title);await page.getByRole('button',{name:'直接看解析（不計作答）'}).click();
  assert.equal(await page.locator('.answer-comparison-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),1);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  await comparison.scrollIntoViewIfNeeded();await page.screenshot({path:path.join(project,'.sites-runtime/study-mobile-answer-comparison.png')});
- await page.getByRole('button',{name:'關閉視窗'}).click();await page.getByLabel('搜尋待核題目',{exact:true}).fill('');await page.getByLabel('待核題型',{exact:true}).selectOption('essay');
- const pendingEssayTitle=await queue.locator('.legal-queue-row strong').first().innerText();await queue.locator('.legal-queue-row').first().click();
- assert((await page.locator('.essay-editor').innerText()).includes(pendingEssayTitle));
- console.log('PASS centralized choice/essay pending queue, exact navigation and stacked mobile comparison');
+ await page.getByRole('button',{name:'關閉視窗'}).click();await page.getByLabel('搜尋待補題目',{exact:true}).fill('');await page.getByLabel('待補題型',{exact:true}).selectOption('essay');
+ const expectedPendingEssays=applyLegalEvents([],ALL_ESSAYS,explanationEvents).essays.filter(needsLegalReview).length;
+ assert.equal(await queue.locator('.legal-queue-row').count(),Math.min(expectedPendingEssays,8));
+ if(expectedPendingEssays){const pendingEssayTitle=await queue.locator('.legal-queue-row strong').first().innerText();await queue.locator('.legal-queue-row').first().click();assert((await page.locator('.essay-editor').innerText()).includes(pendingEssayTitle));}
+ else assert((await queue.locator('.legal-queue-empty').innerText()).includes('沒有符合搜尋條件的待補題目'));
+ console.log('PASS completion-aware choice/essay queue, preserved personal flags and stacked mobile source comparison');
  // Retain the investigation papers imported after the handoff's source base.
  await page.setViewportSize({width:1280,height:900});await navigate('主題題庫');await page.getByLabel('篩選年度',{exact:true}).selectOption('110');await page.getByLabel('篩選科目',{exact:true}).selectOption('犯罪偵查');
  const investigation=JSON.parse(await readFile(path.join(project,'lib/past-papers/investigation-110.json'),'utf8')).questions.find(q=>q.figure);

@@ -1,8 +1,9 @@
-import type { AmendmentNote, Essay, Law, Question } from "./study-data";
+import type { AmendmentNote, Essay, ExplanationReview, Law, Question } from "./study-data";
 
 export type LegalPatch = {
   targetId: string;
-  amendment: AmendmentNote;
+  amendment?: AmendmentNote;
+  explanationReview?: ExplanationReview;
   verified?: boolean;
   optionOverrides?: { index: number; explanation: string; correction: string; trueStatement?: boolean }[];
   takeaway?: string;
@@ -37,6 +38,12 @@ export function validateLegalEvent(value: unknown, targetIds: Set<string>): valu
     if (!targetIds.has(p.targetId) || seen.has(p.targetId)) return false;
     seen.add(p.targetId);
     const a = p.amendment;
+    const review = p.explanationReview;
+    if (review !== undefined && (!review || typeof review !== "object" || Array.isArray(review) || !["complete", "needs-work"].includes(review.status) || review.checkedAt !== v.checkedAt || !bounded(review.note, 3000))) return false;
+    if (a === undefined) {
+      // A completion-only record cannot alter answers, source verification or explanation text.
+      return review !== undefined && [p.verified, p.optionOverrides, p.takeaway, p.model, p.currentAnswer, p.lawContent].every(x => x === undefined);
+    }
     if(p.verified !== undefined && typeof p.verified !== "boolean")return false;
     if (!a || !["changed", "review", "none"].includes(a.status) || !bounded(a.note) || !officialSources(a.sources)) return false;
     if (a.checkedAt !== v.checkedAt) return false;
@@ -62,9 +69,9 @@ export function applyLegalEvents(questions: Question[], essays: Essay[], events:
   return {
     questions: questions.map(q => {
       const p = patches.get(q.id); if (!p) return q;
-      return { ...q, amendment:p.amendment, ...(p.verified !== undefined ? {verified:p.verified}:{}), ...(p.currentAnswer !== undefined ? {currentAnswer:p.currentAnswer??undefined} : {}), ...(p.takeaway ? {takeaway:p.takeaway} : {}), options:q.options.map((o,index)=>({...o,...p.optionOverrides?.find(x=>x.index===index)})) };
+      return { ...q, ...(p.amendment ? {amendment:p.amendment}:{}), ...(p.explanationReview ? {explanationReview:{...p.explanationReview}}:{}), ...(p.verified !== undefined ? {verified:p.verified}:{}), ...(p.currentAnswer !== undefined ? {currentAnswer:p.currentAnswer??undefined} : {}), ...(p.takeaway ? {takeaway:p.takeaway} : {}), options:q.options.map((o,index)=>({...o,...p.optionOverrides?.find(x=>x.index===index)})) };
     }),
-    essays: essays.map(e => { const p=patches.get(e.id); return p ? {...e,amendment:p.amendment,...(p.verified!==undefined?{verified:p.verified}:{}),...(p.model?{model:p.model}:{}),...(p.currentAnswer!==undefined?{currentAnswer:p.currentAnswer??undefined}:{})} : e; }),
-    laws: laws.map(l=>{const p=patches.get(l.id);return p?{...l,...p.lawContent,amendment:p.amendment}:l;}),
+    essays: essays.map(e => { const p=patches.get(e.id); return p ? {...e,...(p.amendment?{amendment:p.amendment}:{}),...(p.explanationReview?{explanationReview:{...p.explanationReview}}:{}),...(p.verified!==undefined?{verified:p.verified}:{}),...(p.model?{model:p.model}:{}),...(p.currentAnswer!==undefined?{currentAnswer:p.currentAnswer??undefined}:{})} : e; }),
+    laws: laws.map(l=>{const p=patches.get(l.id);return p?{...l,...p.lawContent,...(p.amendment?{amendment:p.amendment}:{})}:l;}),
   };
 }

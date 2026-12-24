@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（216 份）
+## 法規查證與證據（218 份）
+
+- [P64詳解完成與法源備註的獨立機制](legal-review-2026-12-24-p64.md)
+- [P64原1009項與14560給分保護稽核](legal-review-2026-12-24-p64-audit.json)
 
 - [P63使用者新詳解驗收標準及完整性盤點](legal-review-2026-12-24-p63-acceptance.json)
 
