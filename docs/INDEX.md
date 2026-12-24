@@ -31,7 +31,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（210 份）
+## 法規查證與證據（213 份）
+
+- [P61-A官方最終來源採納及未清原因](legal-review-2026-12-24-p61.md)
+- [P61-A採納](legal-review-2026-12-24-p61-apply.json)
+- [P61-A全量保護稽核](legal-review-2026-12-24-p61-audit.json)
 
 - [P60連結Drive元資料查詢及原件阻礙](legal-research-2026-12-24-p60-connected-files.json)
 

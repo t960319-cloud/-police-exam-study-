@@ -13,9 +13,11 @@
 
 > P57-A後續更新：113勤務4補A／B／C三項，D與給分保持；Git待核仍**82選擇／4申論**、96整理。113拒測原文已取得，不再以完全未得重查。見[P57成果與剩餘缺件](legal-review-2026-12-23-p57.md)。
 
+> P61-A後續更新：勤務8補官方最終來源，Git97整理、仍**82選擇／4申論**；本輪0新增法源核清。v74已上線96筆，新1筆僅Git，見[P61成果及缺件](legal-review-2026-12-24-p61.md)。
+
 ## 本輪可增加的官方證據
 
-1. **115 年勤務第 8 題（`duty115_08`）**：[考選部原題](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=0907&t=Q)與[初始答案](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=0907&t=S)可對讀，初始鍵為 A，不在此另改官方給分。[警察職權行使法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145)法規庫頁標示最近修正為100.4.27，第28條第2項是其他機關無法或不能即時排除危害時的補充性限制。釋字689[部分不同意見書第4頁](https://cons.judicial.gov.tw/download/download.aspx?id=442986#page=4)明確區分排除私權爭執所生急迫危害與取代民事法院；這是**個別意見**，不是多數解釋或考選部釋義，也不能代證B至D。PDF 12/21 02:15 UTC 該批讀取，第4頁 SHA-256（全檔）：`daf39949df48ff6c1c119ba3c7d256434a6a2949fa860f633e9b98f7a4d076a1`。
+1. **115 年勤務第 8 題（`duty115_08`）**：[考選部原題](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=0907&t=Q)與[初始答案](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=0907&t=S)可對讀，初始鍵為 A；P59／P61已另核並採[最終清冊PDF17／6241](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A#page=17)第8題仍A、無更正，給分未變。[警察職權行使法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145)法規庫頁標示最近修正為100.4.27，第28條第2項是其他機關無法或不能即時排除危害時的補充性限制。釋字689[部分不同意見書第4頁](https://cons.judicial.gov.tw/download/download.aspx?id=442986#page=4)明確區分排除私權爭執所生急迫危害與取代民事法院；這是**個別意見**，不是多數解釋或考選部釋義，也不能代證B至D。PDF 12/21 02:15 UTC 該批讀取，第4頁 SHA-256（全檔）：`daf39949df48ff6c1c119ba3c7d256434a6a2949fa860f633e9b98f7a4d076a1`。
 2. **111／113 年勤前教育（`duty111_21`、`duty113_25`）**：研究讀到的[監察院公報3318期第60頁（PDF第62頁）](https://www-ws.cy.gov.tw/001/Upload/3/relfile/8916/26407/10f3142a-593a-40fa-a64b-065437e64d6e.pdf#page=62)及[警政署補充說明簡報第38頁](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/60065#page=38)可作104.8.5警署行字第1040131191號修正函的歷史公文旁證，不是完整修正附件，不能證111或113版人數／頻率。執行環境未取到PDF檔（403），無檔案校驗值；保留為定位線索，不作原件。
 3. **114 年報案複查（`duty114_07`）**：[監察院調查報告第40頁](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/50362#page=40)為歷史個案線索，提及複查小組與督察人員，但不證114年全國名單、召集人或表單。執行環境未取到PDF檔（403），保留線索。原官方B／C雙答不變。
 4. **採血檢體新制原始發布佐證（`scene110-17`、`duty113_04`）**：既有解析早已採 [全國法規資料庫辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080234)。這次加存[行政院公報原發布頁](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032224/ch02/type1/gov10/num2/Eg.htm)，原始發布資料：115.12.3 台內警字第11508751232號，**115.12.31才施行**，不到期不援用；不回推110或113，且不得當成採樣後留置受檢人的獨立授權。公報HTML 12/21 02:15 UTC 該批讀取，SHA-256：`f466f998a46affe5d21f1561368b0942301f38561db54a0a3620a5db2a4de7ea`。這是既有結論的獨立原始發布佐證，不另計為核清。
@@ -60,7 +62,7 @@
 | `duty114_07` | 110報案複查小組・官方雙答 | `legal-review-20261222-p50a` | P50已核臺北114.2.7第3／4點與原卷B督察用語，修正舊解析誤引第2點。官方B／C均給分；仍缺全國第8點、原表及115沿革，地方條文不代。 |
 | `duty114_18` | 執法操作題 | `legal-review-20261218-u1` | 仍待核；只登記題號與狀態，不補述操作細節。 |
 | `duty114_21` | 備勤工作的延續與安全 | `legal-review-20261208-select89` | 缺全國《執行備勤勤務作業程序》112.6.19原函附件。以A續辦、C聯繫、D傳送分工三段為限，B不重核。 |
-| `duty115_08` | 私權保護與補充性原則辨義 | `legal-review-20261120-plus50-a` | 第28條第2項與釋字689個別意見可區分公法補充性與民事司法救濟。仍缺A判錯的命題依據，以及B至D權變／責任分類直接原典。 |
+| `duty115_08` | 私權保護與補充性原則辨義 | `legal-review-20261224-p61a` | 已直接核最終清冊PDF17／6241，第8題仍A、無更正；本題A項及來源已補。仍缺A精確判錯依據與B至D權變／責任分類原典，官方給分不取代學理驗證。 |
 | `duty115_25` | 備勤非一般公文傳達 | `legal-review-20261208-finishupload` | 缺全國《執行備勤勤務作業程序》原函附件及115適用資訊。限核題目所列工作分類，地方轉錄不代全國版。 |
 
 ## 刑事鑑識（22）
