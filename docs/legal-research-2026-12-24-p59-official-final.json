@@ -1,0 +1,126 @@
+{
+  "batch": "P59-R",
+  "date": "2026-12-24",
+  "baselineGit": "a40fded0a7978cc83dc75ca66965f8819245a06b",
+  "priorCheck": {
+    "jsonFilesScanned": 2645,
+    "matchingFinalAorMRecords": 0,
+    "scope": "code=115060且t=A／M的可還原取得紀錄，URL參數正規化比對；不是所有歷史讀取的絕對證明。"
+  },
+  "sourceAndScoringAudit": {
+    "passed": true,
+    "source": {
+      "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A",
+      "retrievedAtUTC": "2026-12-24T02:05:02.292861+00:00",
+      "status": 200,
+      "finalUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A",
+      "contentType": "application/pdf",
+      "bytes": 253117,
+      "sha256": "f7bb15fb6bb88020e7cbf5175c7a9e934ad1627770fa47b9a1fd6a1bb253ab88",
+      "rawPath": "/workspace/police-legal-research/p59-20261224/moex115-final",
+      "isPDF": true,
+      "textPath": "/workspace/police-legal-research/p59-20261224/moex115-final.txt",
+      "textExtractionExit": 0,
+      "pdfPages": 46,
+      "textChunksIncludingTrailingBlank": 47
+    },
+    "totalQuestions": 145,
+    "gradingCombinationsCompared": 2320,
+    "papers": [
+      {
+        "file": "duty-115.json",
+        "questions": 25,
+        "pdfPage": 17,
+        "subjectCode": "6241",
+        "subject": "警察勤務概要",
+        "finalRow": "CDBCDBDABCBBCBDAABCBCBBAB",
+        "remark": "無更正紀錄"
+      },
+      {
+        "file": "investigation-115.json",
+        "questions": 50,
+        "pdfPage": 16,
+        "subjectCode": "3241",
+        "subject": "犯罪偵查概要",
+        "finalRow": "CDB#DBCADCBCCDA#DCBAACBDBCDBABBCDCDADDBDCABACADCDD",
+        "remark": "第4題答C給分,第16題一律給分。"
+      },
+      {
+        "file": "scenario-115.json",
+        "questions": 20,
+        "pdfPage": 16,
+        "subjectCode": "4241",
+        "subject": "警察情境實務概要(包括警察法規、實務操作標準作業程序、人權保障與正當法律程序)",
+        "finalRow": "DBABDCDACBCCACDBADAB",
+        "remark": "無更正紀錄"
+      },
+      {
+        "file": "law-115-inner.json",
+        "questions": 25,
+        "pdfPage": 16,
+        "subjectCode": "2241",
+        "subject": "警察法規概要(包括警察法、行政執行法、社會秩序維護法、警械使用條例、集會遊行法、警察職權行使法、公務人員行政中立法)",
+        "finalRow": "CDDABBABBABACCACABCADAACD",
+        "remark": "無更正紀錄"
+      },
+      {
+        "file": "law-115-outer.json",
+        "questions": 25,
+        "pdfPage": 26,
+        "subjectCode": "2441",
+        "subject": "警察法規概要(包括警察法、行政執行法、社會秩序維護法、警械使用條例、集會遊行法、警察職權行使法、行政程序法、公務人員行政中立法)",
+        "finalRow": "DCDDCDADADDBDCDABCDDBABBD",
+        "remark": "無更正紀錄"
+      }
+    ],
+    "mismatches": [],
+    "officialValidSingleSelectionComparisons": 580,
+    "applicationInvalidSelectionContractChecks": 1740,
+    "scope": "官方清冊核合法單選及更正；非單選只核本站既定拒絕契約，不把清冊一律給分自行解作未答／複選的國考處理規則。",
+    "specialCases": [
+      {
+        "id": "investigation115_04",
+        "officialFinal": "C only",
+        "existingInitialAStillPreserved": true
+      },
+      {
+        "id": "investigation115_16",
+        "officialFinal": "all credited",
+        "allFourValidSingleAnswersCredited": true,
+        "nationalBlankOrMultipleSelectionRuleNotAssumed": true
+      }
+    ],
+    "focus": {
+      "id": "duty115_08",
+      "officialInitial": "A",
+      "officialFinal": "A",
+      "pdfPage": 17,
+      "subjectCode": "6241",
+      "remark": "無更正紀錄",
+      "legalReasonStillUnresolved": true
+    },
+    "questionOrGradingChanges": 0,
+    "corpusSize": 1009,
+    "pendingChoice": 82,
+    "pendingEssay": 4,
+    "curatedEvents": 96,
+    "publishedThisBatch": false,
+    "learningWrites": 0
+  },
+  "newNetworkRequests": 1,
+  "readResult": "考選部最終更正清冊PDF17／6241，勤務第8題最終A，備註無更正紀錄；不能再把目前依據限寫為初始A。另直接核PDF16與26的其餘四份本站115原卷，145題合法單選計分皆與清冊相符。",
+  "legalDecision": "最終A只核官方給分，不解決A補充性原則的精確判錯理由，也不自動證成B至D的全部學理；維持待核，絕不因清冊改造法理解釋。",
+  "gradingScope": "580組合法單選核官方清冊；1740組非單選只核本站既定拒絕輸入契約，不把本清冊當作國考空白或複選處理規則。犯罪偵查第4題僅C、第16題四個合法單選均給分，既存資料已正確，未改給分。",
+  "questionChanges": 0,
+  "clearedItems": [],
+  "counts": {
+    "choicePending": 82,
+    "essayPending": 4,
+    "curated": 96
+  },
+  "adoptionPending": "P59最終清冊尚未採入勤務8的詳解來源；可於下一有實質資料補充時一併採入，不以研究提交冒稱網站已更新。",
+  "next": "P60讀Google Drive技能及既有R3查詢：偵查犯罪手冊／對質筆錄PDF名稱已查0不重跑；對尚無該語料查詢紀錄的刑事鑑識手冊精確檔名，作一次連結Drive元資料查找。NPA正常全名查0及公網舊入口已停，這次只補114.7.11原件缺口，不從搜尋引擎重找。",
+  "publishedThisBatch": false,
+  "learningWrites": 0,
+  "externalMessages": 0
+}
