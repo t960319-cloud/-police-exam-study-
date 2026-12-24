@@ -1,0 +1,79 @@
+{
+  "batch": "P58",
+  "date": "2026-12-24",
+  "baselineGit": "072a055b372dda4d6f910e73e0352bfa3a8dcf11",
+  "target": "investigation114_08",
+  "startup": {
+    "githubFastForwardCommits": 3,
+    "githubSynced": true,
+    "workspaceCheckPassed": true,
+    "anonymousHomepageAndSessionHTTP": 200,
+    "configurationKeyMatches": true,
+    "observationsCurrent": true,
+    "networkMode": "unrestricted",
+    "scope": "僅匿名HTTP，不作登入或學習保存驗收；正式v74依整合窗口既存發布紀錄，不重發。"
+  },
+  "priorCheck": {
+    "jsonFilesScanned": 2641,
+    "matchingFiles": 3,
+    "uniquePriorRetrievals": [
+      {
+        "url": "https://www.cib.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1452&serno=4b83570d-d278-4b0d-b3d6-f31a4a14d0d2",
+        "retrievedAt": "2026-12-07T22:45:29.893025Z",
+        "rawPath": "/tmp/police-nextlegal-forensics/cib-dna-methods.raw",
+        "response": "200"
+      },
+      {
+        "url": "https://www.cib.npa.gov.tw/ch/app/data/list?module=wg123&id=1946",
+        "retrievedAt": "2026-12-07T22:45:30.018805Z",
+        "rawPath": "/tmp/police-nextlegal-forensics/cib-dna-laws.raw",
+        "response": "200"
+      },
+      {
+        "url": "https://www.cib.npa.gov.tw/ch/app/data/view?module=wg123&id=1946&serno=07c5285f-c960-44cc-a717-cbae110c3cf0",
+        "retrievedAt": "2026-12-07T22:46:08.276573Z",
+        "rawPath": "/tmp/police-nextlegal-forensics/cib-dna-fingerprint.raw",
+        "response": "200"
+      },
+      {
+        "url": "https://www.cib.npa.gov.tw/ch/app/data/view?module=wg123&id=1946&serno=9a5343e6-52b5-4830-b962-0ac4028424fb",
+        "retrievedAt": "2026-12-07T22:46:08.276850Z",
+        "rawPath": "/tmp/police-nextlegal-forensics/cib-dna-nonarchive.raw",
+        "response": "200"
+      }
+    ],
+    "evidence": "docs/legal-evidence-2026-12-08-nextlegal.json#/retrievals/304",
+    "scope": "只比對既存URL取得紀錄；DNA方法及法令已取不重取，小百科原URL未見取得紀錄才一次GET。"
+  },
+  "source": {
+    "url": "https://www.cib.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1453&serno=bcd19417-56b0-4081-aced-abb081538c2d",
+    "retrievedAtUTC": "2026-12-24T02:01:47.525324+00:00",
+    "status": 200,
+    "finalUrl": "https://www.cib.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1453&serno=bcd19417-56b0-4081-aced-abb081538c2d",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 84046,
+    "sha256": "43c497054b05c264c859141215b4c1d98c813622d090ad906b346244f7da6e1b",
+    "rawPath": "/workspace/police-legal-research/p58-20261224/cib-dna-encyclopedia",
+    "textPath": "/workspace/police-legal-research/p58-20261224/cib-dna-encyclopedia.txt",
+    "matchedRelevantTerms": [
+      "血液",
+      "小百科"
+    ]
+  },
+  "readResult": "正文為DNA鑑定流程及相關科普，明列檢體萃取、定量與基因位分析等。沒有B所需無法即送時冷凍／冷藏分流，沒有D血液及胚胎鑑定後3／6個月保存、通知或銷毀條款。",
+  "adopted": false,
+  "reason": "不以一般鑑定流程或頁面更新日補造保存規則；本題已有R2採樣準則與103歷史原文，不重算。",
+  "stop": "此小百科及已讀DNA方法／法令頁不再排為保存條款下一步；須實際對應B、D的官方條點或適用版本才重開。",
+  "questionChanges": 0,
+  "clearedItems": [],
+  "counts": {
+    "choicePending": 82,
+    "essayPending": 4,
+    "curated": 96
+  },
+  "newNetworkRequests": 1,
+  "next": "P59針對duty115_08先比對既有115060最終答案清冊／更正紀錄，核是否僅持有初始A；有存本直接讀，沒有才依已知官方考選部URL保全。先確認最終給分，不由學理衝突自行改答案。",
+  "publishedThisBatch": false,
+  "learningWrites": 0,
+  "externalMessages": 0
+}

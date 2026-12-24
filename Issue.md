@@ -1722,3 +1722,9 @@ C新增112.5出版、1060906表頭及親密伴侶方案範圍；PA6舊記事二�
 
 - 本機 Playwright MCP 量測 320、390、650、1280px 七頁，整頁及抽查的控制區無水平溢出。390px 申論切至第 2 題、選末題停用下一題、回第 65 題均正常。未驗證真機或正式登入。未初始化的本機預覽 /api/legal-updates 回 503，預覽數量不作正式資料驗收。
 - 執行 npm run test:browser 時隔離 Vite 首次同步多次出現 Network connection lost、GET /api/records 500，於 queueEmpty 等待逾時。另起測試，在服務就緒時先以 X-Study-User 為 local-preview 對隔離測試站 GET /api/records 得 200，原腳本完整通過 24 組。未改測試或正式 API。冷啟動原因仍待釐清，後續比對首次路由載入順序及 worker 日誌。
+
+## 2026-12-24 法源P58：接最新main，DNA科普不代保存規範
+
+乾淨工作樹正常快轉3提交至072a055，環境設定尾碼相同、網路unrestricted／connected，check-workspace的Git與兩個匿名HTTP200通過；未做登入寫入。已讀v74整合發布紀錄，不重發。讀Muse及既存取得索引，DNA方法／法令不重取，未取過的小百科循已知URL一次GET200；正文無本題B、D直接條點，不採作法源、不減數。82／4、96整理保持。JSON／原SHA、連結及diff檢查，純文件未重跑建置。下一P59只核115勤務8的最終答案來源，不能只以初始A或學理倒推改答。
+
+[原UTC／SHA、讀頁及停止點](docs/legal-research-2026-12-24-p58-dna-scope.json)。0學習寫入、0對外訊息。
