@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（209 份）
+## 法規查證與證據（210 份）
+
+- [P60連結Drive元資料查詢及原件阻礙](legal-research-2026-12-24-p60-connected-files.json)
 
 - [P59考選部115最終清冊及145題給分稽核](legal-research-2026-12-24-p59-official-final.json)
 

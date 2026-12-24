@@ -1,0 +1,57 @@
+{
+  "batch": "P60-R",
+  "date": "2026-12-24",
+  "baselineGit": "0a1c2bd07cfa5d47b1c7885e605b6c29862dc985",
+  "timestampBoundary": "Connector未提供原始HTTP或精確取得UTC；記錄日期是本次作業日期，不虛構上游時間／SHA。",
+  "skill": "google-drive:google-drive",
+  "corpus": "使用者已連結Google Drive可見的document元資料；非公網搜尋或機關內網。",
+  "queries": [
+    {
+      "request": {
+        "item_type": "document",
+        "best_effort_fetch": false,
+        "special_filter_query_str": "trashed = false and name contains '刑事鑑識手冊'",
+        "topn": 100
+      },
+      "providerResult": {
+        "results": []
+      }
+    },
+    {
+      "request": {
+        "item_type": "document",
+        "best_effort_fetch": false,
+        "special_filter_query_str": "trashed = false and name contains '勤務督察實施規定'",
+        "topn": 100
+      },
+      "providerResult": {
+        "results": []
+      }
+    },
+    {
+      "request": {
+        "item_type": "document",
+        "best_effort_fetch": false,
+        "special_filter_query_str": "trashed = false and name contains '勤前教育實施規定'",
+        "topn": 100
+      },
+      "providerResult": {
+        "results": []
+      }
+    }
+  ],
+  "prior": "R3僅查偵查犯罪手冊、對質筆錄PDF名稱0，本次不重跑；P53已查Pages兩標題0亦不重跑。",
+  "outcome": "三個條件各回results=[]，皆未提供next_page_token。0檔案正文讀取、0原件取得；只證明此帳號可見範圍的條件沒有匹配，不推文件不存在或任何版本有效。",
+  "stop": "這三個Drive條件不重送或換詞重開；有實際新原件／新可見檔案或使用者提供具體URL才續讀。",
+  "questionChanges": 0,
+  "newClears": 0,
+  "counts": {
+    "choicePending": 82,
+    "essayPending": 4,
+    "curated": 96
+  },
+  "next": "P61先將P59已核最終A清冊採入duty115_08來源及現行說明；僅確認官方最終給分，不清除學理待核。之後等待P53第一批指定原件，外部索件未授權／未送件，手機及email驗證不能代做。",
+  "publishedThisBatch": false,
+  "learningWrites": 0,
+  "externalMessages": 0
+}
