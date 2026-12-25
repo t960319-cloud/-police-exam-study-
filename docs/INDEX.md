@@ -480,15 +480,17 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（43 份）
+## 發布與正式站證據（45 份）
 
 - [P69 v75原生發布與115筆完整讀回](production-content-completion-release-2026-12-26.json)
+- [P69正式四寬度七頁及3項內容唯讀驗收](production-content-completion-ui-2026-12-26.json)
+- [P69正式站詳解完成畫面](production-content-completion-ui-2026-12-26.jpg)
 
 - [P69補充資料整合發布斷點](production-content-completion-2026-12-26.md)
 - [P69正式99筆公開基準](production-content-completion-2026-12-26-baseline.json)
 
 - [production-integrated-release-2026-12-23.json](production-integrated-release-2026-12-23.json)（v74同源51543d8、手機與11筆新整理上線，99事件／96整理與全1009項讀回相符，原88歷史保留）
-- [2026-12-23 發布與驗收安排](release-acceptance-plan-2026-12-23.md)（v74發布完成、內容讀回通過；完整手機與帳號驗收接續）
+- [2026-12-23 發布與驗收安排](release-acceptance-plan-2026-12-23.md)（v74歷史安排；P69已完成v75內容與四寬度七頁唯讀驗收，帳號重驗另案）
 
 - [正式帳號寫入重驗斷點](production-account-recheck-2026-12-21.md)（安全登入工具中斷後仍未登入；0學習寫入，A2接共用瀏覽器登入，不冒稱通過）
 

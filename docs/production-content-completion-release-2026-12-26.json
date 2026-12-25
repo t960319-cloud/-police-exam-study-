@@ -94,12 +94,36 @@
     "studyDataWrites": 0
   },
   "browserSmoke": {
-    "status": "in progress",
-    "headlessAttempt": "ERR_CERT_AUTHORITY_INVALID; TLS verification kept enabled",
-    "sharedBrowserHome": "loaded successfully with completed-content notice",
-    "fullFourViewportSweep": "not yet verified"
+    "status": "passed",
+    "report": "production-content-completion-ui-2026-12-26.json",
+    "reportSha256": "0938fdf9977a2621e4d2f5f69c9b37bc0102e3ab3eb1e34106f7266ab9a6046e",
+    "screenshot": "production-content-completion-ui-2026-12-26.jpg",
+    "screenshotSha256": "12403872f31a4b2c2460d26bf162b2c61bc175e8020797371c606fff29a093ca",
+    "checkedAtUtc": "2026-12-25T17:37:57.988Z",
+    "responsiveViewports": [
+      320,
+      390,
+      650,
+      1280
+    ],
+    "sectionsPerViewport": 7,
+    "responsiveChecksPassed": 28,
+    "contentSamplesPassed": 3,
+    "completionNotice": "目前沒有待補詳解；法源缺口已於各題備註。",
+    "siteConsoleErrorsObserved": 0,
+    "headlessAttempt": "ERR_CERT_AUTHORITY_INVALID; certificate validation left enabled; shared Chrome used with normal trust",
+    "method": "Chrome responsive emulation; keyboard navigation; no real-device or touch assertion",
+    "notRechecked": [
+      "real-device touch/pointer interaction",
+      "previous/next question boundary behavior",
+      "formal account login/write recheck and cross-device restoration"
+    ]
   },
   "studyDataWrites": 0,
   "formalAccountLoginOrWriteRecheckPerformed": false,
-  "recordedAtUtc": "2026-12-25T17:26:25.238783+00:00"
+  "recordedAtUtc": "2026-12-25T17:26:25.238783+00:00",
+  "accessPolicyUnchanged": true,
+  "authClientUnchanged": true,
+  "completionStatus": "content supplementation, native publication and readonly production acceptance completed",
+  "completedAtUtc": "2026-12-25T17:37:57.988Z"
 }
