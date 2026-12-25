@@ -5,6 +5,8 @@
 
 ## 正式站
 
+- **P69接續正式整合發布（進行中）**：依最新「用到完成」接續資料結案後最後上線。原生仍v74／51543d8，公開99筆基準已存；本輪串行同源build／save／deploy與正式回讀，不並行發布不同快照。112整理、詳解待補0／0、來源備註82／4；DB、遷移、records／session與同步程式自v74保持。0學習寫入，尚未部署。[發布斷點](production-content-completion-2026-12-26.md)、[公開基準](production-content-completion-2026-12-26-baseline.json)。
+
 - **2026-12-23 已直接發布 v74，正式內容讀回通過**：同源 `51543d8` 包含手機 A、B 批及 11 筆新整理；原生部署 succeeded。正式兩頁50＋49共99筆，原88筆歷史、96筆整理payload及全部1009項來源重播完全相符，待核82／4。首頁／session均HTTP200／CONNECT200，正式申論頁1180px初步檢查無水平溢出；完整手機四寬度與獨立帳號A2–A5仍待續。ISSUE-20261223-01已解除，未改Git同步排程，0學習資料寫入。見[發布證據](production-integrated-release-2026-12-23.json)與[驗收安排](release-acceptance-plan-2026-12-23.md)。
 
 - 唯一正式入口：https://police-exam-study.middlelapwing4.chatgpt.site
