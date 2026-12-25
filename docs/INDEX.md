@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（231 份）
+## 法規查證與證據（232 份）
+
+- [P67-C30題及來源／給分保護稽核](legal-review-2026-12-26-p67-c-audit.json)
 
 - [P67-B30題及來源／給分保護稽核](legal-review-2026-12-26-p67-b-audit.json)
 

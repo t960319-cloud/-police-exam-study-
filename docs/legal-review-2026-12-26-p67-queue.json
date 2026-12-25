@@ -255,7 +255,7 @@
       "audit": "legal-review-2026-12-26-p67-b-audit.json"
     },
     "c": {
-      "status": "pending",
+      "status": "complete",
       "targets": [
         {
           "id": "law114-outer-13",
@@ -377,9 +377,10 @@
           "id": "law115-outer-06",
           "title": "警察官制與官規"
         }
-      ]
+      ],
+      "audit": "legal-review-2026-12-26-p67-c-audit.json"
     }
   },
-  "completed": 60,
-  "remaining": 30
+  "completed": 90,
+  "remaining": 0
 }
