@@ -1,0 +1,105 @@
+{
+  "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+  "version_number": 75,
+  "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_10fba4ed5db48191bda7da49d8a1c7b2",
+  "commit_sha": "b259561e01c84055fae8735bf278e7f1ff0fb01c",
+  "deployment_id": "appgdep_6b2ea467987c8191a3ba933aa555668d",
+  "deployment_status": "succeeded",
+  "production_url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+  "access_mode": "public",
+  "environment_revision": 0,
+  "archive": {
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "commit_sha": "b259561e01c84055fae8735bf278e7f1ff0fb01c",
+    "archive": "/workspace/police-release-20261226-p69/police-release-b259561.tar",
+    "sha256": "9ba56999accfffeab7441de17ab69558f89f40e39aee2761f578c049fc215dba",
+    "bytes": 24053760,
+    "fileCount": 188,
+    "curatedUpdatesCompiled": 112,
+    "migrationFilesMatched": 7,
+    "sqlMigrationsMatched": 3,
+    "databaseBinding": "DB",
+    "workerEntry": "dist/server/index.js",
+    "credentialsLocalDatabasesOrLearningRecordsIncluded": false
+  },
+  "archive_storage": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000006e89206b3be458d397a7d57",
+    "content_hash": "sha256:3d9d8688eb71d4eccb05d6c377a0e3cc84a98ad8710b7f7d18486b8f460dfaee",
+    "size_bytes": 23859200,
+    "file_count": 188
+  },
+  "githubAndSitesSourceBeforeSaving": "b259561e01c84055fae8735bf278e7f1ff0fb01c",
+  "normalSourcePush": true,
+  "buildExit": 0,
+  "checks": {
+    "contentCompleteness": "passed",
+    "typescript": "passed",
+    "curatedHistory": "passed",
+    "syncTests": 27,
+    "priorityTests": 6
+  },
+  "protectedDatabaseMigrationsHostingAndSyncCodeUnchanged": true,
+  "readback": {
+    "readAtUtc": "2026-12-25T17:15:47.241465+00:00",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "pages": [
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "b7a2c15d7e16a1ead18184583071329eb0fd26b0672953a81db47c8111eb808f"
+      },
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "80e0b7906fea754eede3d6646cee47213562f0a9f802aee9a0a3ba126e5fed1a"
+      },
+      {
+        "http": 200,
+        "events": 15,
+        "sha256": "b4b86ef05b8515833e6440129f23ca8eee2d3a78389c9a49bc459c41d3d9a1dd"
+      }
+    ],
+    "eventCount": 115,
+    "pageCount": 3,
+    "studyDataWrites": 0
+  },
+  "replay": {
+    "passed": true,
+    "productionEvents": 115,
+    "pages": [
+      50,
+      50,
+      15
+    ],
+    "originalProductionEventsPreserved": 99,
+    "curatedPayloadsMatchSource": 112,
+    "newEventsPublished": 16,
+    "all1009ItemsReplayEqualToSource": true,
+    "mergedCanonicalSha256": "0f0e2ca90e3aabda94ab3a003d2ac7bf100e4573899de7a12d0b10a1fa9677a4",
+    "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+    "gradingCombinationsCompared": 14560,
+    "pendingExplanations": [
+      0,
+      0
+    ],
+    "sourceNotes": [
+      82,
+      4
+    ],
+    "enrichedQuestionTakeawaysPublished": 90,
+    "specificFeedbackOptionsPublished": 116,
+    "agentExplanationCorrected": true,
+    "originalOfficialAnswerPreserved": "D",
+    "studyDataWrites": 0
+  },
+  "browserSmoke": {
+    "status": "in progress",
+    "headlessAttempt": "ERR_CERT_AUTHORITY_INVALID; TLS verification kept enabled",
+    "sharedBrowserHome": "loaded successfully with completed-content notice",
+    "fullFourViewportSweep": "not yet verified"
+  },
+  "studyDataWrites": 0,
+  "formalAccountLoginOrWriteRecheckPerformed": false,
+  "recordedAtUtc": "2026-12-25T17:26:25.238783+00:00"
+}

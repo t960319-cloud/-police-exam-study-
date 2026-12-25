@@ -480,7 +480,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（42 份）
+## 發布與正式站證據（43 份）
+
+- [P69 v75原生發布與115筆完整讀回](production-content-completion-release-2026-12-26.json)
 
 - [P69補充資料整合發布斷點](production-content-completion-2026-12-26.md)
 - [P69正式99筆公開基準](production-content-completion-2026-12-26-baseline.json)
