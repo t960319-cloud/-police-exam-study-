@@ -57382,5 +57382,505 @@
       }
     ],
     "createdAt": 1798216130934
+  },
+  {
+    "eventId": "explanation-feedback-20261226-p68a",
+    "kind": "update",
+    "checkedAt": "2026-12-26",
+    "summary": "P68-A：依同一選項既有具體解析補齊30題正確項回饋，取代泛用無須修正文字；不增加新法理、不變更原題、給分或原法源核對日期。",
+    "sources": [
+      {
+        "title": "警察法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+      },
+      {
+        "title": "公務人員行政中立法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0110036"
+      },
+      {
+        "title": "集會遊行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080058"
+      },
+      {
+        "title": "警察職權行使法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080145"
+      },
+      {
+        "title": "行政執行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030023"
+      },
+      {
+        "title": "行政程序法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030055"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "law112-inner-01",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "官等、俸給及職務等階是警察人事官規事項。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：官等、俸給及職務等階是警察人事官規事項。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-02",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "保安警察必要時派往地方執勤，受當地行政首長指揮監督。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：保安警察必要時派往地方執勤，受當地行政首長指揮監督。"
+          },
+          {
+            "index": 1,
+            "explanation": "刑事警察的犯罪偵查業務兼受當地檢察官指揮監督。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：刑事警察的犯罪偵查業務兼受當地檢察官指揮監督。"
+          },
+          {
+            "index": 2,
+            "explanation": "專業警察就事業主管業務受各該主管機關指揮監督。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：專業警察就事業主管業務受各該主管機關指揮監督。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-03",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "警察命令由內政部或直轄市、縣市政府依法發布，不能由個別員警自行創設。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：警察命令由內政部或直轄市、縣市政府依法發布，不能由個別員警自行創設。"
+          },
+          {
+            "index": 2,
+            "explanation": "違警處分依警察法令法定程序，不是司法刑事審判。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：違警處分依警察法令法定程序，不是司法刑事審判。"
+          },
+          {
+            "index": 3,
+            "explanation": "刑事偵查應依刑事訴訟法受檢察官調度，不能以警察法替代刑訴。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：刑事偵查應依刑事訴訟法受檢察官調度，不能以警察法替代刑訴。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-04",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "因拒絕違反中立禁止行為而遭不利處置，依公務人員保障法救濟。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：因拒絕違反中立禁止行為而遭不利處置，依公務人員保障法救濟。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-09",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "各級法院在法定禁制區列舉內，周邊範圍由內政部劃定公告，最多三百公尺。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：各級法院在法定禁制區列舉內，周邊範圍由內政部劃定公告，最多三百公尺。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-11",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "本題罰鍰屬行政秩序罰。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：本題罰鍰屬行政秩序罰。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-13",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "受毒品戒治人執行完畢或假釋出獄，屬法定查訪對象。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：受毒品戒治人執行完畢或假釋出獄，屬法定查訪對象。"
+          },
+          {
+            "index": 2,
+            "explanation": "組織犯罪經執行完畢或假釋出獄，屬法定列舉。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：組織犯罪經執行完畢或假釋出獄，屬法定列舉。"
+          },
+          {
+            "index": 3,
+            "explanation": "持有毒品罪經執行完畢或假釋出獄，屬法定列舉。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：持有毒品罪經執行完畢或假釋出獄，屬法定列舉。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-14",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "對被管收人每月至少提詢三次，以檢視管收必要及財產狀況。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：對被管收人每月至少提詢三次，以檢視管收必要及財產狀況。"
+          },
+          {
+            "index": 2,
+            "explanation": "義務人死亡，得對其遺產依法強制執行。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：義務人死亡，得對其遺產依法強制執行。"
+          },
+          {
+            "index": 3,
+            "explanation": "管收是促使履行的方法，不會使金錢義務免除。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：管收是促使履行的方法，不會使金錢義務免除。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-15",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "社維法同時設行為處罰及程序、救濟規定，具程序法性質。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：社維法同時設行為處罰及程序、救濟規定，具程序法性質。"
+          },
+          {
+            "index": 2,
+            "explanation": "警察勤務條例規範勤務組織運作，本身未設人民救濟章節。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：警察勤務條例規範勤務組織運作，本身未設人民救濟章節。"
+          },
+          {
+            "index": 3,
+            "explanation": "保全業法就業務及人員行為設規範，具有行為法性質。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：保全業法就業務及人員行為設規範，具有行為法性質。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-16",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "督導與獎懲屬警察機關管理權限，不是個別警察對人民的職權。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：督導與獎懲屬警察機關管理權限，不是個別警察對人民的職權。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-17",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "下班參與公投連署不當然違法，仍不得動用職權或行政資源。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：下班參與公投連署不當然違法，仍不得動用職權或行政資源。"
+          },
+          {
+            "index": 1,
+            "explanation": "學校場地出借應依法公平辦理，不因拒絕個別選舉借用即當然違反中立。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：學校場地出借應依法公平辦理，不因拒絕個別選舉借用即當然違反中立。"
+          },
+          {
+            "index": 2,
+            "explanation": "未兼行政職務的公立學校教師不是中立法一律準用對象。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：未兼行政職務的公立學校教師不是中立法一律準用對象。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-18",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "海上運輸及走私等全國性專業警察事項由中央依法掌理。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：海上運輸及走私等全國性專業警察事項由中央依法掌理。"
+          },
+          {
+            "index": 2,
+            "explanation": "核能及科學園區等特定區域專業警察業務屬中央法定分工。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：核能及科學園區等特定區域專業警察業務屬中央法定分工。"
+          },
+          {
+            "index": 3,
+            "explanation": "國土保育及特定砂石取締等全國性業務須依中央法規分工執行。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：國土保育及特定砂石取締等全國性業務須依中央法規分工執行。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-19",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "每次不得逾一年，必要得延長一次，合計至多二年；無蒐集必要應即停止。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：每次不得逾一年，必要得延長一次，合計至多二年；無蒐集必要應即停止。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-20",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "資料應保密建檔並指定專人依法管理、銷毀，不能由承辦人自行留用。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：資料應保密建檔並指定專人依法管理、銷毀，不能由承辦人自行留用。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-inner-25",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "不服申復結果仍須依法訴願，不能直接跳過訴願提行政訴訟。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：不服申復結果仍須依法訴願，不能直接跳過訴願提行政訴訟。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-01",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "條例所稱警察人員為制定法、形式意義的警察。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：條例所稱警察人員為制定法、形式意義的警察。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-02",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "初任警佐有四十歲年齡限制，並須注意法定例外。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：初任警佐有四十歲年齡限制，並須注意法定例外。"
+          },
+          {
+            "index": 1,
+            "explanation": "陞任官等須符訓練與年齡等資格，本題五十二歲不當然阻卻陞任。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：陞任官等須符訓練與年齡等資格，本題五十二歲不當然阻卻陞任。"
+          },
+          {
+            "index": 2,
+            "explanation": "任用時具有法定消極資格而事後發現，應依法撤銷任用。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：任用時具有法定消極資格而事後發現，應依法撤銷任用。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-03",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "行政執行分署得通知義務人到場為必要陳述。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：行政執行分署得通知義務人到場為必要陳述。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-07",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "禁止集會通知應經原分局向上級警察局申復；考選部更正明認本項可給分。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：禁止集會通知應經原分局向上級警察局申復；考選部更正明認本項可給分。"
+          },
+          {
+            "index": 1,
+            "explanation": "公立文化中心拒絕場地使用如具行政處分性，依訴願法救濟；官方初答及更正均保留本項。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：公立文化中心拒絕場地使用如具行政處分性，依訴願法救濟；官方初答及更正均保留本項。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-08",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "許可制須明確許可處分，報備制以履行申報義務為核心。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：許可制須明確許可處分，報備制以履行申報義務為核心。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-09",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "警職法第二十一條危害防止扣留為即時強制。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：警職法第二十一條危害防止扣留為即時強制。"
+          },
+          {
+            "index": 1,
+            "explanation": "集遊法扣留危險物品為當下危害防止措施。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：集遊法扣留危險物品為當下危害防止措施。"
+          },
+          {
+            "index": 3,
+            "explanation": "警職法第二十六條緊急救護進入為即時強制。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：警職法第二十六條緊急救護進入為即時強制。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-10",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "第三人可歸責事由，法院得依法減輕或免除金額。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：第三人可歸責事由，法院得依法減輕或免除金額。"
+          },
+          {
+            "index": 2,
+            "explanation": "損失補償原則以金錢為之。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：損失補償原則以金錢為之。"
+          },
+          {
+            "index": 3,
+            "explanation": "自損失發生後五年為客觀期間，另須注意知悉損失的主觀期間。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：自損失發生後五年為客觀期間，另須注意知悉損失的主觀期間。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-11",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "內部人事管理規定應下達下級機關或屬官。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：內部人事管理規定應下達下級機關或屬官。"
+          },
+          {
+            "index": 1,
+            "explanation": "解釋性規定廢止應依原規定發布程序及下達要求辦理。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：解釋性規定廢止應依原規定發布程序及下達要求辦理。"
+          },
+          {
+            "index": 3,
+            "explanation": "裁量基準的訂定及廢止有首長簽署及登載政府公報要求。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：裁量基準的訂定及廢止有首長簽署及登載政府公報要求。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-13",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "警察法施行細則由內政部依法訂定。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：警察法施行細則由內政部依法訂定。"
+          },
+          {
+            "index": 2,
+            "explanation": "各級警察機關設備標準由內政部訂定。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：各級警察機關設備標準由內政部訂定。"
+          },
+          {
+            "index": 3,
+            "explanation": "武器彈藥統籌調配辦法由內政部依法訂定。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：武器彈藥統籌調配辦法由內政部依法訂定。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-14",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "警察教育由中央立法執行，或依法交直轄市、縣市執行。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：警察教育由中央立法執行，或依法交直轄市、縣市執行。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-15",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "分署認異議無理由，送直接上級行政執行署決定。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：分署認異議無理由，送直接上級行政執行署決定。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-16",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "書面限期後仍不履行，得代履行並命負擔必要費用。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：書面限期後仍不履行，得代履行並命負擔必要費用。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-17",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "未待義務成立履行即依法緊急進入、使用或損壞物品，性質為即時強制。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：未待義務成立履行即依法緊急進入、使用或損壞物品，性質為即時強制。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-21",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "管束須有法定危險及非管束不能救護或預防的必要性。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：管束須有法定危險及非管束不能救護或預防的必要性。"
+          },
+          {
+            "index": 1,
+            "explanation": "危險結束即終止，二十四小時只是上限，並須通知或交付適當保護人。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：危險結束即終止，二十四小時只是上限，並須通知或交付適當保護人。"
+          },
+          {
+            "index": 2,
+            "explanation": "抗拒、攻擊毀損、自殺自傷時，才可在必要範圍使用經核定戒具。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：抗拒、攻擊毀損、自殺自傷時，才可在必要範圍使用經核定戒具。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-22",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "新證據包括處分前存在未及調查及處分後才存在者，仍須符合有利及無重大過失等要件。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：新證據包括處分前存在未及調查及處分後才存在者，仍須符合有利及無重大過失等要件。"
+          }
+        ]
+      }
+    ],
+    "createdAt": 1798217051201
   }
 ]
