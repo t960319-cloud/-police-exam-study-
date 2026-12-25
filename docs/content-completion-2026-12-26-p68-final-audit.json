@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "checkedAtUtc": "2026-12-25T16:47:20.716Z",
+  "scope": "Content fields, concrete feedback, essay allocations, law-card fields, source notes and unchanged grading; not a new substantive legal review",
+  "questions": 910,
+  "options": 3640,
+  "essays": 66,
+  "lawCards": 33,
+  "curatedEvents": 112,
+  "blankOrPlaceholderFields": 0,
+  "identicalFourOptionExplanations": 0,
+  "knownGenericFeedbackRemaining": 0,
+  "essayModelsAndAllocationsComplete": true,
+  "lawCardContentFieldsComplete": true,
+  "unresolvedSourcesHaveNotes": true,
+  "gradingCombinationsCompared": 14560,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "productionLearningWrites": 0,
+  "sourceResearchPerformed": false,
+  "productionDeploymentPerformed": false,
+  "contentSupplementationAccepted": true,
+  "acceptance": "使用者明定有詳解即可、缺法源備註；資料補充完成，正式發布另行整合",
+  "feedbackCleanup": {
+    "questions": 59,
+    "options": 116,
+    "remaining": 0,
+    "onlySameOptionExistingExplanationsUsed": true,
+    "newLegalAssertions": 0
+  },
+  "baselineCommit": "51fc15d7318e12d6f3e8de466fa43a030ce09541",
+  "contentCommit": "5ad1e428c3958f93af7d6e5a50eda8530e79fee6",
+  "priorCuratedEventsPreserved": 110,
+  "originalQuestionsAndOfficialGradesUnchanged": true,
+  "allExistingExplanationsTakeawaysAndSourceMetadataUnchanged": true,
+  "all66ModelsAnd33CardsUnchanged": true,
+  "checks": {
+    "allCuratedHistory": "passed in both batches",
+    "legalEvents": "passed in both batches",
+    "contentCompleteness": "node --experimental-strip-types scripts/check-content-completeness.mjs passed",
+    "newCheckLint": "pnpm exec eslint scripts/check-content-completeness.mjs passed",
+    "build": "pnpm build passed",
+    "browser": "No UI changes; prior P66 result retained, no new production login or write acceptance"
+  },
+  "buildLogSha256": "20e574390e2381d502674807099a6fc09a0fdc41ce8abca90d47e4c6e475e00f"
+}
