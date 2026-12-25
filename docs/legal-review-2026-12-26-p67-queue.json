@@ -129,7 +129,7 @@
       "audit": "legal-review-2026-12-26-p67-a-audit.json"
     },
     "b": {
-      "status": "pending",
+      "status": "complete",
       "targets": [
         {
           "id": "law112-outer-01",
@@ -251,7 +251,8 @@
           "id": "law114-inner-25",
           "title": "社維法處罰機關與條文遷移"
         }
-      ]
+      ],
+      "audit": "legal-review-2026-12-26-p67-b-audit.json"
     },
     "c": {
       "status": "pending",
@@ -379,6 +380,6 @@
       ]
     }
   },
-  "completed": 30,
-  "remaining": 60
+  "completed": 60,
+  "remaining": 30
 }
