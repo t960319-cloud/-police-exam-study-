@@ -57882,5 +57882,513 @@
       }
     ],
     "createdAt": 1798217051201
+  },
+  {
+    "eventId": "explanation-feedback-20261226-p68b",
+    "kind": "update",
+    "checkedAt": "2026-12-26",
+    "summary": "P68-B：依同一選項既有具體解析補齊29題正確項回饋，取代泛用無須修正文字；不增加新法理、不變更原題、給分或原法源核對日期。",
+    "sources": [
+      {
+        "title": "行政程序法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030055"
+      },
+      {
+        "title": "公務人員行政中立法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0110036"
+      },
+      {
+        "title": "集會遊行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080058"
+      },
+      {
+        "title": "行政執行法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030023"
+      },
+      {
+        "title": "警械使用條例",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080042"
+      },
+      {
+        "title": "警察職權行使法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080145"
+      },
+      {
+        "title": "警察法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080001"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "law112-outer-23",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "裁量處分得附款；羈束處分僅在法律明定或確保法定要件履行等情形得為。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：裁量處分得附款；羈束處分僅在法律明定或確保法定要件履行等情形得為。"
+          },
+          {
+            "index": 1,
+            "explanation": "附款不得違反處分目的，並應具正當合理關聯。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：附款不得違反處分目的，並應具正當合理關聯。"
+          },
+          {
+            "index": 3,
+            "explanation": "附款原則得以行政契約約定代替，仍受法定權限與目的限制。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：附款原則得以行政契約約定代替，仍受法定權限與目的限制。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-24",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "為配偶站台助講、遊行拜票為法律明定例外，仍不得利用職權或行政資源。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：為配偶站台助講、遊行拜票為法律明定例外，仍不得利用職權或行政資源。"
+          }
+        ]
+      },
+      {
+        "targetId": "law112-outer-25",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "集遊法設違反命令等刑事犯罪與刑罰，具有附屬刑法性質。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：集遊法設違反命令等刑事犯罪與刑罰，具有附屬刑法性質。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-03",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "代履行費用逾期未繳，屬公法金錢給付執行，移送分署。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：代履行費用逾期未繳，屬公法金錢給付執行，移送分署。"
+          },
+          {
+            "index": 2,
+            "explanation": "間接強制不能達目的，符法定條件時得直接強制。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：間接強制不能達目的，符法定條件時得直接強制。"
+          },
+          {
+            "index": 3,
+            "explanation": "怠金後仍不履行，得依法連續處怠金並審查比例。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：怠金後仍不履行，得依法連續處怠金並審查比例。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-04",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "第三人為請求主體，死亡時依補償辦法由法定繼承人請求。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：第三人為請求主體，死亡時依補償辦法由法定繼承人請求。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-06",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "經原分局向警察局申復，仍不服循市縣政府訴願。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：經原分局向警察局申復，仍不服循市縣政府訴願。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-07",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "逾期未繳依法移法務部行政執行署所屬分署執行。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：逾期未繳依法移法務部行政執行署所屬分署執行。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-08",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "跨甲警察局兩分局向甲警察局申請；乙局僅一分局則向該分局申請。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：跨甲警察局兩分局向甲警察局申請；乙局僅一分局則向該分局申請。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-09",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "原題一般未經許可集會的程序為警告、命令解散、不解散再制止；仍須排除緊急偶發及合憲限制。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：原題一般未經許可集會的程序為警告、命令解散、不解散再制止；仍須排除緊急偶發及合憲限制。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-14",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "抗拒留置或管束時，仍須符合使用戒具必要性。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：抗拒留置或管束時，仍須符合使用戒具必要性。"
+          },
+          {
+            "index": 1,
+            "explanation": "攻擊警察或他人時，得依法採必要戒具控制。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：攻擊警察或他人時，得依法採必要戒具控制。"
+          },
+          {
+            "index": 2,
+            "explanation": "自殺、自傷風險得作戒具使用事由，應個別評估。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：自殺、自傷風險得作戒具使用事由，應個別評估。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-15",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "保護對象生命身體自由財產遭危害或脅迫，屬條例法定警刀槍械時機。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：保護對象生命身體自由財產遭危害或脅迫，屬條例法定警刀槍械時機。"
+          },
+          {
+            "index": 2,
+            "explanation": "持兇器意圖滋事，經告誡拋棄不從，為法定時機，仍須比例與必要。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：持兇器意圖滋事，經告誡拋棄不從，為法定時機，仍須比例與必要。"
+          },
+          {
+            "index": 3,
+            "explanation": "奪取警槍或其他可能致傷亡裝備機具，屬法定槍械時機。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：奪取警槍或其他可能致傷亡裝備機具，屬法定槍械時機。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-17",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "帶往查證應製作交付法定通知書，記錄原因及時間。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：帶往查證應製作交付法定通知書，記錄原因及時間。"
+          },
+          {
+            "index": 1,
+            "explanation": "涉及人身自由拘束，應告知本人及指定親友提審救濟意旨。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：涉及人身自由拘束，應告知本人及指定親友提審救濟意旨。"
+          },
+          {
+            "index": 2,
+            "explanation": "從攔停起算三小時上限，不得到所後重新起算。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：從攔停起算三小時上限，不得到所後重新起算。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-22",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "扣留應簽發清單交所有人、持有人或保管人。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：扣留應簽發清單交所有人、持有人或保管人。"
+          },
+          {
+            "index": 1,
+            "explanation": "物品特性不宜警察保管時，得依法委託其他機關或私人。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：物品特性不宜警察保管時，得依法委託其他機關或私人。"
+          },
+          {
+            "index": 3,
+            "explanation": "清單無法交付須製作紀錄敘明理由附卷，不能省略紀錄。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：清單無法交付須製作紀錄敘明理由附卷，不能省略紀錄。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-24",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "扣留、收取交付、解除占有及限制使用動不動產，屬法定直接強制。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：扣留、收取交付、解除占有及限制使用動不動產，屬法定直接強制。"
+          },
+          {
+            "index": 1,
+            "explanation": "進入封閉拆除處所，屬法定直接強制方法，仍須必要性。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：進入封閉拆除處所，屬法定直接強制方法，仍須必要性。"
+          },
+          {
+            "index": 2,
+            "explanation": "收繳註銷證照屬法定方法，不可無法源任意採用。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：收繳註銷證照屬法定方法，不可無法源任意採用。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-inner-25",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "持刀互砍具犯罪現行性，得依法逮捕並制止危險。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：持刀互砍具犯罪現行性，得依法逮捕並制止危險。"
+          },
+          {
+            "index": 1,
+            "explanation": "醉者於車道危險行走，非管束不能救護時可依法管束。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：醉者於車道危險行走，非管束不能救護時可依法管束。"
+          },
+          {
+            "index": 2,
+            "explanation": "住宅自殺具迫切生命危險時，可依即時強制法源必要進入救護。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：住宅自殺具迫切生命危險時，可依即時強制法源必要進入救護。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-03",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "刑事警察犯罪偵查兼受檢察官指揮監督。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：刑事警察犯罪偵查兼受檢察官指揮監督。"
+          },
+          {
+            "index": 2,
+            "explanation": "專業警察就主管業務受事業主管機關依法指揮。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：專業警察就主管業務受事業主管機關依法指揮。"
+          },
+          {
+            "index": 3,
+            "explanation": "警政署出入國境警察相關業務須與移民機關分工理解，本題保留原卷之警察業務用語。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：警政署出入國境警察相關業務須與移民機關分工理解，本題保留原卷之警察業務用語。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-04",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "違反中立義務得依懲戒法追究，並非只能行政罰。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：違反中立義務得依懲戒法追究，並非只能行政罰。"
+          },
+          {
+            "index": 1,
+            "explanation": "中立法公務人員定義以法定機關有給專任依法任派人員為核心。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：中立法公務人員定義以法定機關有給專任依法任派人員為核心。"
+          },
+          {
+            "index": 2,
+            "explanation": "視情節得依考績法等懲處。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：視情節得依考績法等懲處。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-05",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "公立學校依法聘用僱用人員是法定準用對象。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：公立學校依法聘用僱用人員是法定準用對象。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-07",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "兩種措施均納入提審法保障，不因行政名義而排除。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：兩種措施均納入提審法保障，不因行政名義而排除。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-09",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "符合對任務不再有幫助要件即依法註銷銷毀，屬羈束行政。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：符合對任務不再有幫助要件即依法註銷銷毀，屬羈束行政。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-10",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "依法發布警察命令為法定列舉職權。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：依法發布警察命令為法定列舉職權。"
+          },
+          {
+            "index": 1,
+            "explanation": "協助偵查犯罪屬警察法定職權，刑訴權限另依刑訴。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：協助偵查犯罪屬警察法定職權，刑訴權限另依刑訴。"
+          },
+          {
+            "index": 3,
+            "explanation": "依法作成違警處分為法定列舉，程序依社維等法規。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：依法作成違警處分為法定列舉，程序依社維等法規。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-13",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "未帶警械時，得依條例使用現場足以達目的物品作輔助工具。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：未帶警械時，得依條例使用現場足以達目的物品作輔助工具。"
+          },
+          {
+            "index": 2,
+            "explanation": "依法取用現場物品作輔助工具，於條例適用上視為警械。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：依法取用現場物品作輔助工具，於條例適用上視為警械。"
+          },
+          {
+            "index": 3,
+            "explanation": "死亡或重傷爭議案件由法定調查小組調查用械時機過程與行政責任，並不取代司法裁判。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：死亡或重傷爭議案件由法定調查小組調查用械時機過程與行政責任，並不取代司法裁判。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-14",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "致命武器危險物品或交通工具攻擊他人，須並具將危及生命身體的急迫情況。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：致命武器危險物品或交通工具攻擊他人，須並具將危及生命身體的急迫情況。"
+          },
+          {
+            "index": 2,
+            "explanation": "有事實足認持致命武器意圖攻擊員警，並具將危及生命身體急迫性，得逕射。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：有事實足認持致命武器意圖攻擊員警，並具將危及生命身體急迫性，得逕射。"
+          },
+          {
+            "index": 3,
+            "explanation": "奪槍並具將危及生命身體的急迫情況，符合逕射法定情形。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：奪槍並具將危及生命身體的急迫情況，符合逕射法定情形。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-17",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "不得利用職權介入黨派紛爭，維持行政中立。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：不得利用職權介入黨派紛爭，維持行政中立。"
+          },
+          {
+            "index": 1,
+            "explanation": "不得兼任候選人競選辦事處職務。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：不得兼任候選人競選辦事處職務。"
+          },
+          {
+            "index": 3,
+            "explanation": "不得兼任政黨或政治團體職務，與單純黨籍有別。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：不得兼任政黨或政治團體職務，與單純黨籍有別。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-19",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "保安處分裁判確定且執行中，屬法定不得任應許可集會負責人事由。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：保安處分裁判確定且執行中，屬法定不得任應許可集會負責人事由。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-20",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "危險消失應立即終止，不得等到期限用盡。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：危險消失應立即終止，不得等到期限用盡。"
+          },
+          {
+            "index": 2,
+            "explanation": "最長二十四小時為上限，不是最低或通常拘束期間。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：最長二十四小時為上限，不是最低或通常拘束期間。"
+          },
+          {
+            "index": 3,
+            "explanation": "合法管束得為安全依法檢查身體及攜帶物，範圍須合目的必要。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：合法管束得為安全依法檢查身體及攜帶物，範圍須合目的必要。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-23",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "原機關認無理由，原則收受申復起二日內連卷送上級警察機關，緊急事件另依縮短期限。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：原機關認無理由，原則收受申復起二日內連卷送上級警察機關，緊急事件另依縮短期限。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-24",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "目的未消失時不因抽象時間經過即當然刪除，但仍須審查法定期限與必要性。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：目的未消失時不因抽象時間經過即當然刪除，但仍須審查法定期限與必要性。"
+          }
+        ]
+      },
+      {
+        "targetId": "law113-outer-25",
+        "explanationOnly": true,
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "詢問限查證身分必要範圍，不能以身分查證名義蒐集無關資料。",
+            "correction": "保留本項敘述。依本題既有版本，重點為：詢問限查證身分必要範圍，不能以身分查證名義蒐集無關資料。"
+          }
+        ]
+      }
+    ],
+    "createdAt": 1798217174016
   }
 ]

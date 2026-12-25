@@ -13,8 +13,9 @@
 ## 批次紀錄
 
 - P68-A：30題／57欄，[原文、具體回饋及14560給分保護稽核](content-completion-2026-12-26-p68-a-audit.json)。
+- P68-B：29題／59欄，[原文、具體回饋及14560給分保護稽核](content-completion-2026-12-26-p68-b-audit.json)。
 
-目前累計30題／57欄，剩29題。下一P68-B固定處理餘29題，再驗收全910選擇、66申論及33卡，不重開法源索件。
+目前累計59題／116欄，剩0題。59題116個泛用回饋已全補齊；下一只跑全站完成檢查、最終建置及發布交接，不再任意擴充新數量。
 
 ## 固定清單（不重選）
 
@@ -48,34 +49,34 @@
 - law112-outer-17：已完成
 - law112-outer-21：已完成
 - law112-outer-22：已完成
-- law112-outer-23：P68-B接續
-- law112-outer-24：P68-B接續
-- law112-outer-25：P68-B接續
-- law113-inner-03：P68-B接續
-- law113-inner-04：P68-B接續
-- law113-inner-06：P68-B接續
-- law113-inner-07：P68-B接續
-- law113-inner-08：P68-B接續
-- law113-inner-09：P68-B接續
-- law113-inner-14：P68-B接續
-- law113-inner-15：P68-B接續
-- law113-inner-17：P68-B接續
-- law113-inner-22：P68-B接續
-- law113-inner-24：P68-B接續
-- law113-inner-25：P68-B接續
-- law113-outer-03：P68-B接續
-- law113-outer-04：P68-B接續
-- law113-outer-05：P68-B接續
-- law113-outer-07：P68-B接續
-- law113-outer-09：P68-B接續
-- law113-outer-10：P68-B接續
-- law113-outer-13：P68-B接續
-- law113-outer-14：P68-B接續
-- law113-outer-17：P68-B接續
-- law113-outer-19：P68-B接續
-- law113-outer-20：P68-B接續
-- law113-outer-23：P68-B接續
-- law113-outer-24：P68-B接續
-- law113-outer-25：P68-B接續
+- law112-outer-23：已完成
+- law112-outer-24：已完成
+- law112-outer-25：已完成
+- law113-inner-03：已完成
+- law113-inner-04：已完成
+- law113-inner-06：已完成
+- law113-inner-07：已完成
+- law113-inner-08：已完成
+- law113-inner-09：已完成
+- law113-inner-14：已完成
+- law113-inner-15：已完成
+- law113-inner-17：已完成
+- law113-inner-22：已完成
+- law113-inner-24：已完成
+- law113-inner-25：已完成
+- law113-outer-03：已完成
+- law113-outer-04：已完成
+- law113-outer-05：已完成
+- law113-outer-07：已完成
+- law113-outer-09：已完成
+- law113-outer-10：已完成
+- law113-outer-13：已完成
+- law113-outer-14：已完成
+- law113-outer-17：已完成
+- law113-outer-19：已完成
+- law113-outer-20：已完成
+- law113-outer-23：已完成
+- law113-outer-24：已完成
+- law113-outer-25：已完成
 
 原始1009項、既有歷史事件、原題與全部給分保持，來源verified／amendment及核對日期不變。每批既有整理歷史回歸及法規事件驗證通過；無UI或同步功能修改，不重做正式登入與學習寫入。最終全站檢查與建置另記結果，尚未完成者不冒稱通過。

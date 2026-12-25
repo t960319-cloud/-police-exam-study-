@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（235 份）
+## 法規查證與證據（236 份）
+
+- [P68-B具體回饋與原始資料保護稽核](content-completion-2026-12-26-p68-b-audit.json)
 
 - [P68資料補充完成標準與固定收尾清單](content-completion-2026-12-26-p68.md)
 - [P68-A具體回饋與原始資料保護稽核](content-completion-2026-12-26-p68-a-audit.json)
