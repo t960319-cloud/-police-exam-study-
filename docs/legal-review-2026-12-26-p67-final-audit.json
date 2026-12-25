@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "acceptance": "原詳解補充0待補已結案，本輪額外加強90題教學判讀；來源缺口繼續備註",
+  "curatedEvents": 110,
+  "historicalEventsPreserved": 100,
+  "enrichedQuestions": 90,
+  "changedExplanationsAtOneQuestion": {
+    "id": "law112-outer-12",
+    "optionCount": 4,
+    "issue": "多數代理應為二人以上均得單獨代理",
+    "officialAnswerUnchanged": "D"
+  },
+  "editorialOnlyTargets": 89,
+  "sourceMetadataUnchangedForEditorialOnlyTargets": true,
+  "original82ChoicesAnd4EssaysExactlyUnchanged": true,
+  "otherItemsExactlyUnchanged": 919,
+  "all66EssaysAnd33LawCardsUnchanged": true,
+  "rawCorpusItems": 1009,
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "originalQuestionsOptionTextsTruthAndOfficialGradingPreserved": true,
+  "gradingCombinationsCompared": 14560,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "fixedQueueCompleted": 90,
+  "fixedQueueRemaining": 0,
+  "productionLearningWrites": 0,
+  "externalMessages": 0,
+  "published": false,
+  "checks": {
+    "curatedHistory": "passed in all three batches",
+    "legalEvents": "passed in all three batches",
+    "explanationCompletion": "passed in all three batches",
+    "typescript": "passed",
+    "affectedLint": "passed",
+    "build": "pnpm build passed",
+    "browser": "P66 24-check result retained; no UI changes, not rerun"
+  },
+  "buildLogSha256": "b4fbb4ab0ffa6c2e130bee4e0c3ebd3950a83b949a2330e0f59e122a640de7d3",
+  "contentCommit": "eebb01f7d75300086f1469ab41a69a3ca6233e9f"
+}
