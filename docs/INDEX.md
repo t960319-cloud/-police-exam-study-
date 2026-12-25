@@ -2,7 +2,7 @@
 
 > 查找入口：先看 [目前狀態](STATUS.md) 知道現在做到哪，再依下表分類找文件。法規與發布證據不刪、不搬，避免斷連結；新文件建立時請同步加到本索引對應分類。
 
-最後整理：2026-12-24（Asia/Taipei）
+最後整理：2026-12-26（Asia/Taipei）
 
 ## 快速查找
 
@@ -31,7 +31,11 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（227 份）
+## 法規查證與證據（230 份）
+
+- [P67逐題教學加強與實質勘誤](legal-review-2026-12-26-p67.md)
+- [P67固定90題接續佇列](legal-review-2026-12-26-p67-queue.json)
+- [P67-A30題及來源／給分保護稽核](legal-review-2026-12-26-p67-a-audit.json)
 
 - [P66詳解驗收結案與整合發布交接](legal-review-2026-12-24-p66.md)
 - [P66全1009項、14560給分及86項完成稽核](legal-review-2026-12-24-p66-audit.json)

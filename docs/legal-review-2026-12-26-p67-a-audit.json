@@ -1,0 +1,343 @@
+{
+  "passed": true,
+  "batch": "P67-A",
+  "editedAt": "2026-12-26",
+  "baselineCommit": "c341cb71696f3e7565577dbda607dcfaf654683f",
+  "targetIds": [
+    "law112-inner-11",
+    "law114-inner-02",
+    "law112-inner-08",
+    "law112-outer-12",
+    "law115-outer-20",
+    "law110-outer-11",
+    "law111-outer-09",
+    "law114-inner-04",
+    "law115-inner-17",
+    "law110-outer-25",
+    "law111-inner-05",
+    "law113-outer-18",
+    "law114-outer-03",
+    "law114-outer-06",
+    "law114-outer-11",
+    "law110-outer-16",
+    "law110-outer-24",
+    "law112-inner-01",
+    "law112-inner-06",
+    "law112-inner-07",
+    "law112-outer-03",
+    "law112-outer-18",
+    "law113-outer-05",
+    "law114-outer-10",
+    "law115-outer-16",
+    "law110-outer-02",
+    "law110-outer-10",
+    "law111-inner-01",
+    "law111-outer-13",
+    "law112-inner-05"
+  ],
+  "questionsEnriched": 30,
+  "optionExplanationsCorrected": 4,
+  "eventsAdded": [
+    "explanation-enrichment-20261226-p67a-20261110",
+    "explanation-enrichment-20261226-p67a-20261117",
+    "explanation-enrichment-20261226-p67a-20261226",
+    "explanation-enrichment-20261226-p67a-20261116"
+  ],
+  "curatedEvents": 104,
+  "priorEventsUnchanged": true,
+  "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+  "originalQuestionsAnswersGradesAndTruthFlagsUnchanged": true,
+  "otherItemsUnchanged": 979,
+  "allEssaysAndLawCardsUnchanged": true,
+  "sourceMetadataUnchangedExcept": [
+    "law112-outer-12"
+  ],
+  "gradingCombinationsCompared": 14560,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "newSourceRequests": 3,
+  "original82ChoicesAnd4EssaysNotRepeated": true,
+  "productionLearningWrites": 0,
+  "published": false,
+  "sourceEvidence": [
+    {
+      "article": 24,
+      "officialUrl": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=24",
+      "retrievedUtc": "2026-12-25T16:17:50.317246+00:00",
+      "sha256": "c9cb8bd1e81b8cb401a5c11807e682bdd73d30f4baa4536e7279bf50120b5194",
+      "excerpt": "第 24 條 當事人得委任代理人。但依法規或行政程序之性質不得授權者，不得為之。 每一當事人委任之代理人，不得逾三人。 代理權之授與，及於該行政程序有關之全部程序行為。但申請之撤回，非受特別授權，不得為之。 行政程序代理人應於最初為行政程序行為時，提出委任書。 代理權授與之撤回，經通知行政機關後，始對行政機關發生效力。 "
+    },
+    {
+      "article": 25,
+      "officialUrl": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=25",
+      "retrievedUtc": "2026-12-25T16:18:26.209489+00:00",
+      "sha256": "cb67196377199460ce09ce93a03fe259a35894645336efc0a751717e7d0277b2",
+      "excerpt": "第 25 條 代理人有二人以上者，均得單獨代理當事人。 違反前項規定而為委任者，其代理人仍得單獨代理。 代理人經本人同意得委任他人為複代理人。 "
+    },
+    {
+      "article": 26,
+      "officialUrl": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=26",
+      "retrievedUtc": "2026-12-25T16:18:25.833487+00:00",
+      "sha256": "492c8d097748856bbdfba7db9b64466d9a0a3be4296cb693b524edd57ae23311",
+      "excerpt": "第 26 條 代理權不因本人死亡或其行政程序行為能力喪失而消滅。法定代理有變更或行政機關經裁併或變更者，亦同。 "
+    }
+  ],
+  "items": [
+    {
+      "id": "law112-inner-11",
+      "title": "不解散的罰鍰性質",
+      "originalTakeaway": "本題罰鍰屬行政秩序罰。",
+      "addedExplanation": "先辨處罰目的：本題罰鍰針對已發生的違法行為，屬行政秩序罰；不是用怠金促使履行，也不是刑事罰金。題目使用『不解散』這個行為描述，並不因此把罰鍰變成行政執行罰。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law114-inner-02",
+      "title": "管收停止與釋放的區別",
+      "originalTakeaway": "停止管收與釋放是不同法定程序。",
+      "addedExplanation": "先圈題目問的『釋放』，再核對釋放事由，不能把停止管收的情形直接搬進來。義務全部履行、期限屆滿、提供確實擔保，與懷胎或生產情形分開記；本題測的是不同程序的法定分類。",
+      "sourceCheckDateBefore": "2026-11-17",
+      "sourceCheckDateAfter": "2026-11-17"
+    },
+    {
+      "id": "law112-inner-08",
+      "title": "違序案件書表訂定權",
+      "originalTakeaway": "書表格式依第63條由警政署訂定。",
+      "addedExplanation": "遇到訂定權限題，直接對照規定所指機關的全名與層級。內政部、警政署、刑事警察局不是可互換的稱呼；本題書表格式由警政署訂定，不能因刑事警察局也處理案件就替換法定機關。",
+      "sourceCheckDateBefore": "2026-11-17",
+      "sourceCheckDateAfter": "2026-11-17"
+    },
+    {
+      "id": "law112-outer-12",
+      "title": "行政程序代理人",
+      "originalTakeaway": "代理人經本人同意得委任複代理人。",
+      "addedExplanation": "分四格記：人數上限三人；二人以上均得單獨代理；最初為程序行為時提出委任書；經本人同意得委任複代理人。B的『三人以上』不是第25條的法定表述，不能因此反推多數代理須共同進行；原官方答案D保持。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-12-26"
+    },
+    {
+      "id": "law115-outer-20",
+      "title": "無故撥110經勸阻不聽",
+      "originalTakeaway": "無故撥報案專線，須經勸阻仍不聽。",
+      "addedExplanation": "把題幹事實逐一接回要件：多次撥打、員警到場後稱沒事、已勸阻仍繼續。次數多本身不能取代『無故』及『經勸阻不聽』，也不能直接推成謊報災害或聚眾喧嘩。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law110-outer-11",
+      "title": "處分對外直接法效",
+      "originalTakeaway": "須對外直接發生法律效果，非間接即可。",
+      "addedExplanation": "判斷行政處分要把公權力、具體事件、單方性及對外直接法律效果一起看。C把『間接』混入成立要件；某措施即使讓民眾感到不便，也不等於已直接變動其公法上權利義務。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law111-outer-09",
+      "title": "社維調查及證物保管",
+      "originalTakeaway": "可為證據或應沒入之物應帶案妥為保管。",
+      "addedExplanation": "調查啟動、證物保管及到場方式是三個不同問題。不要把『須調查』誤讀成只能等民眾舉報，也不要從證人未到場直接推出一律罰鍰；本題正確項著重證據物及應沒入物的妥善保管。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law114-inner-04",
+      "title": "集會警察到場與比例原則",
+      "originalTakeaway": "集會到場先辨原則得、負責人請求後應。",
+      "addedExplanation": "先辨『得』與『應』：警察原則得到場，負責人請求到場的情形另判。許可、限制與解散仍須審查必要性及比例，不能因法律容許到場或限制某事項，就省略具體衡量。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law115-inner-17",
+      "title": "使用警械傷亡的現場義務",
+      "originalTakeaway": "現場員警先救護；所屬機關調查及輔助。",
+      "addedExplanation": "用『誰在何時做什麼』拆解：現場執行員警迅速通報救護或送醫；所屬機關後續處理調查、涉訟輔助與諮商輔導。選項雖都與事件有關，義務主體不同就不能混選。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law110-outer-25",
+      "title": "中央警察主管機關",
+      "originalTakeaway": "警察法第4條中央警察主管機關為內政部。",
+      "addedExplanation": "本題問中央警察『主管機關』，不是最高行政機關，也不是執行全國警察行政事務的機關。把內政部與警政署分兩欄記，避免看到『警察』二字就直接選警政署。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law111-inner-05",
+      "title": "蛇行危害攔停",
+      "originalTakeaway": "蛇行客觀易生交通危害，得依第8條攔停。",
+      "addedExplanation": "三個判點分開：身分表明的制服或證件、合理懷疑的客觀基礎、交通工具已生或易生危害的事實。蛇行對應交通危害攔停，不表示攔停後任何檢查措施都當然合法。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law113-outer-18",
+      "title": "沒收與沒入用語",
+      "originalTakeaway": "社維法六種處罰中的財物處分稱「沒入」。",
+      "addedExplanation": "題目問『非屬』法定種類，應比對完整法律用語；刑事法常見的『沒收』不能替換本題社維法的『沒入』。拘留、勒令歇業、申誡則是本題所列的處罰名稱。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law114-outer-03",
+      "title": "警察表明身分與異議紀錄",
+      "originalTakeaway": "攔查與確認性異議紀錄表的法律性質分開。",
+      "addedExplanation": "先分清被爭執的標的是攔停措施、當場異議，還是書面異議紀錄表；三者不因出現在同一事件就必然同一法律性質。當場異議也不是訴願或行政訴訟的一律前置程序，紀錄表性質仍須結合題引判決及具體內容。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law114-outer-06",
+      "title": "公法請求權消滅時效",
+      "originalTakeaway": "行政機關5年，人民10年；特別法優先。",
+      "addedExplanation": "看到公法請求權時效，先問請求權屬於行政機關還是人民，再看有無特別法。題目主體是原處分機關，一般五年；人民一般十年不能套用，另須留意有無中斷等影響期間的事由。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law114-outer-11",
+      "title": "罰鍰、怠金與代履行",
+      "originalTakeaway": "罰鍰是行政罰；怠金、代履行是間接強制。",
+      "addedExplanation": "先把罰鍰歸入行政罰，把怠金、代履行歸入間接強制，再判斷後續執行。代履行費用逾期未繳轉為金錢義務執行，與直接強制的適用順序是不同問題，不能顛倒兩者。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law110-outer-16",
+      "title": "跨警察局集遊申請",
+      "originalTakeaway": "依施行細則分別向所經各警察局或分局申請。",
+      "addedExplanation": "圈出『跨越二個以上警察局』，對照各該轄區的申請機關，不是只向出發地申請。跨轄本身也不會把集遊許可權一律上移到警政署；本題依所列版本分別申請。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law110-outer-24",
+      "title": "拘提裁定五日",
+      "originalTakeaway": "第17條法院原則五日內裁定拘提，非十日。",
+      "addedExplanation": "數字必須連同動作及起算點記：法院裁定拘提原則五日；不服拘提、管收裁定的抗告十日；訊問與暫予留置合計二十四小時。另有自拘提時起聲請管收的二十四小時，不能把同為二十四小時的程序合成一條。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law112-inner-01",
+      "title": "官規與其他警察法制事項",
+      "originalTakeaway": "官等、俸給及職務等階是警察人事官規事項。",
+      "addedExplanation": "以內容分類而不是以是否與警察有關分類：官等、俸給、職務等階是人事官規；教育種類階段、組織編制及勤務組合各有不同事項。四個選項都與警察制度有關，仍須選到題目指定的類別。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law112-inner-06",
+      "title": "媒合性交易的處罰與救濟",
+      "originalTakeaway": "先按法定刑判斷由法院裁定，再選抗告途徑。",
+      "addedExplanation": "先看本題法定處罰包含拘留，確定法院裁定的程序，再選不服救濟。三日、重大情節得加重至五日及併處罰鍰分別記；不能因同時有罰鍰，就把法院裁定改成警察處分的聲明異議。",
+      "sourceCheckDateBefore": "2026-11-17",
+      "sourceCheckDateAfter": "2026-11-17"
+    },
+    {
+      "id": "law112-inner-07",
+      "title": "意圖鬥毆聚眾的裁處機關",
+      "originalTakeaway": "罰鍰專處案由警察處分，不服依法聲明異議。",
+      "addedExplanation": "本題專處罰鍰的分工，與前題包含拘留的分工分開。警察訊問後原則作成處分，有繼續調查必要時例外；不服警察處分的救濟，不能直接套法院裁定的抗告規則。",
+      "sourceCheckDateBefore": "2026-11-17",
+      "sourceCheckDateAfter": "2026-11-17"
+    },
+    {
+      "id": "law112-outer-03",
+      "title": "金錢執行程序",
+      "originalTakeaway": "行政執行分署得通知義務人到場為必要陳述。",
+      "addedExplanation": "把調查財產、聲請拘提及對遺產執行逐項判斷。得通知到場陳述，不等於拒報財產即可立即拘提；義務人死亡也不等於當然無財產可執行，遺產與繼承人個人財產仍須分清。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law112-outer-18",
+      "title": "警械調查小組權責",
+      "originalTakeaway": "小組調查和建議，不等於直接決定國賠爭議。",
+      "addedExplanation": "調查小組的調查、妥適性判斷及教育訓練建議，與國賠爭議的法定處理程序分開。題目問『不包括』，不能因國賠與用械事件相關，就認為調查小組有權直接決定賠不賠及金額。",
+      "sourceCheckDateBefore": "2026-11-17",
+      "sourceCheckDateAfter": "2026-11-17"
+    },
+    {
+      "id": "law113-outer-05",
+      "title": "準用與本來適用的區別",
+      "originalTakeaway": "公立學校依法聘用僱用人員是法定準用對象。",
+      "addedExplanation": "先判斷身分是本來適用、法律明定準用，還是未列準用，再選人員。公立機關或學校任職這個外觀不足以決定答案；本題D的依法聘用、僱用人員，與未兼行政教師、研究人員要分開。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law114-outer-10",
+      "title": "違序報案專線案件的救濟",
+      "originalTakeaway": "法定刑含拘留先移簡易庭；不服裁定走抗告。",
+      "addedExplanation": "管轄與救濟先看法定處罰是否含拘留，不只看最後實際裁了二千元。法院裁定的不服走抗告，不能因結果是罰鍰就改走聲明異議；期間也要區分送達之日與送達翌日。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law115-outer-16",
+      "title": "集遊逾期未通知視為許可",
+      "originalTakeaway": "逾法定通知期限，集遊法明文「視為許可」。",
+      "addedExplanation": "原則三日的通知義務與逾期效果成一組記。選項用『視為』或『推定』是在測法律明文效果，本題應選視為許可；不是機關沒有回覆就視為不許可。",
+      "sourceCheckDateBefore": "2026-11-16",
+      "sourceCheckDateAfter": "2026-11-16"
+    },
+    {
+      "id": "law110-outer-02",
+      "title": "第三人不得發證",
+      "originalTakeaway": "第三人不是警察志工，不得發給任何證明文件。",
+      "addedExplanation": "把身分、費用及權限分開：經遴選合作的第三人不是因此成為警察志工，也不因可支工作費用就取得警察職權。不得發給證明文件與不得行使警察職權，都是本題的辨別重點。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law110-outer-10",
+      "title": "委任所屬下級",
+      "originalTakeaway": "行政程序法第15條，交所屬下級機關稱委任。",
+      "addedExplanation": "先看接手對象是否為所屬下級機關，再判名稱。交所屬下級為委任；不相隸屬機關的委託、其他法制的委辦及職務協助不能只因都有『請他人辦事』就混用。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law111-inner-01",
+      "title": "警察預算與武器保養",
+      "originalTakeaway": "警用武器彈藥保養修理費由使用機關自行編列。",
+      "addedExplanation": "預算題先分經費種類、編列機關及核定流程。警用武器彈藥保養修理由使用機關自行編列，與地方預算標準核定、地方經費不足補助及協助偵查的事業費，不能用同一套機關名稱代入。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law111-outer-13",
+      "title": "禁制區核准例外",
+      "originalTakeaway": "集遊法6條禁制區經主管機關核准得例外舉行。",
+      "addedExplanation": "禁制區先核對列舉場所，再看劃定機關、周邊範圍及核准例外。不要把法院擴張成所有司法或矯正機關，也不要把任何中央部會都視為同樣禁制區；原則禁止與經核准例外須一起讀。",
+      "sourceCheckDateBefore": "2026-11-10",
+      "sourceCheckDateAfter": "2026-11-10"
+    },
+    {
+      "id": "law112-inner-05",
+      "title": "違序裁處的確定時點",
+      "originalTakeaway": "分清警察處分異議、簡易庭裁定及普通庭抗告。",
+      "addedExplanation": "確定時點必須連同案件類型及裁處機關記：警察處分未異議、簡易庭的異議裁定、普通庭的抗告裁定與撤回，各走不同節點。C把抗告裁定的機關寫成簡易庭，不能只看見『裁定宣示或送達』就選對。",
+      "sourceCheckDateBefore": "2026-11-17",
+      "sourceCheckDateAfter": "2026-11-17"
+    }
+  ],
+  "validation": {
+    "allCuratedHistoryRegression": "passed",
+    "legalEventAndEditorialSourceDateGuards": "passed",
+    "explanationCompletionRegression": "passed",
+    "typescript": "passed in A; code unchanged thereafter",
+    "affectedLint": "passed in A; code unchanged thereafter",
+    "gradingCombinations": 14560,
+    "browser": "UI unchanged; previous P66 24-check suite retained, not repeated for this content batch",
+    "build": "final after all three content batches"
+  }
+}

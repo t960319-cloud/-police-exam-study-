@@ -27,6 +27,18 @@ for(const url of ['http://crime.tpa.edu.tw/official.pdf','https://other.edu.tw/o
  }
 }
 const wrongDate=structuredClone(event);wrongDate.patches[0].amendment.checkedAt='2026-11-08';assert(!validateLegalEvent(wrongDate,new Set([q.id])));
+// Editorial text has its own event date and cannot refresh source verification or grading.
+const editorial={...event,eventId:'editorial-test',checkedAt:'2026-11-10',patches:[{targetId:q.id,explanationOnly:true,takeaway:'辨別題目所問的對象及程序',optionOverrides:[{index:0,explanation:'補充判讀',correction:'保留原判斷'}]}]};
+assert(validateLegalEvent(editorial,new Set([q.id])));
+const sourceQuestion={...q,verified:false,amendment:event.patches[0].amendment};
+const editorialResult=applyLegalEvents([sourceQuestion],[],[{...editorial,createdAt:3}]).questions[0];
+assert.deepEqual(editorialResult.amendment,sourceQuestion.amendment);assert.equal(editorialResult.verified,false);
+assert.equal(editorialResult.options[0].trueStatement,true);assert.equal(editorialResult.answer,q.answer);
+for(const change of [{verified:true},{amendment:event.patches[0].amendment},{currentAnswer:'更改現行答案'},{explanationReview:{status:'complete',checkedAt:'2026-11-10',note:'不能混入來源確認'}},{optionOverrides:[{index:0,explanation:'新解析',correction:'新修正',trueStatement:false}]},{optionOverrides:[{index:0,explanation:'新解析',correction:'新修正'},{index:0,explanation:'重複',correction:'重複'}]},{model:{intro:'不完整'}},{takeaway:' '}]){
+ const invalid={...editorial,patches:[{...editorial.patches[0],...change}]};assert(!validateLegalEvent(invalid,new Set([q.id])));
+}
+assert(!validateLegalEvent({...editorial,patches:[{targetId:q.id,explanationOnly:true}]},new Set([q.id])));
+assert(!validateLegalEvent({...editorial,patches:[{targetId:q.id,explanationOnly:false,takeaway:'文字'}]},new Set([q.id])));
 assert(validateLegalEvent({eventId:'check-test',kind:'check',checkedAt:'2026-11-09',summary:'未有新變動',sources:[official]},new Set()));
 const law={id:'law-test',title:'法條卡',original:'舊法條原文',core:'舊重點'};
 const lawEvent=structuredClone(event);lawEvent.patches=[{targetId:law.id,amendment:event.patches[0].amendment,lawContent:{original:'已生效原文',originalLabel:'法條原文',core:'新重點',points:['常考'],traps:['易錯'],memory:'短背誦',scenario:'情境',version:'已生效版本',verified:true,verificationNote:'核對日期及條次',sources:[official]}}];

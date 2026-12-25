@@ -4,6 +4,7 @@ export type LegalPatch = {
   targetId: string;
   amendment?: AmendmentNote;
   explanationReview?: ExplanationReview;
+  explanationOnly?: true;
   verified?: boolean;
   optionOverrides?: { index: number; explanation: string; correction: string; trueStatement?: boolean }[];
   takeaway?: string;
@@ -40,6 +41,15 @@ export function validateLegalEvent(value: unknown, targetIds: Set<string>): valu
     const a = p.amendment;
     const review = p.explanationReview;
     if (review !== undefined && (!review || typeof review !== "object" || Array.isArray(review) || !["complete", "needs-work"].includes(review.status) || review.checkedAt !== v.checkedAt || !bounded(review.note, 3000))) return false;
+    if (p.explanationOnly !== undefined && p.explanationOnly !== true) return false;
+    if (p.explanationOnly) {
+      // Editorial additions preserve the prior source status and its original check date.
+      if ([a, review, p.verified, p.currentAnswer, p.lawContent].some(x => x !== undefined)) return false;
+      if (p.takeaway === undefined && !p.optionOverrides?.length && p.model === undefined) return false;
+      if (p.takeaway !== undefined && !bounded(p.takeaway)) return false;
+      if (p.optionOverrides && (!Array.isArray(p.optionOverrides) || p.optionOverrides.length > 4 || new Set(p.optionOverrides.map(o=>o.index)).size !== p.optionOverrides.length || !p.optionOverrides.every(o=>Number.isInteger(o.index) && o.index >= 0 && o.index < 4 && bounded(o.explanation) && bounded(o.correction) && o.trueStatement === undefined))) return false;
+      return p.model === undefined || ["intro", "basis", "analysis", "conclusion"].every(k=>bounded(p.model?.[k as keyof Essay["model"]]));
+    }
     if (a === undefined) {
       // A completion-only record cannot alter answers, source verification or explanation text.
       return review !== undefined && [p.verified, p.optionOverrides, p.takeaway, p.model, p.currentAnswer, p.lawContent].every(x => x === undefined);
