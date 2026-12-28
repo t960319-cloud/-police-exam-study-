@@ -214,3 +214,82 @@
   .topbar-actions:has(.running-timer) .user-avatar { display: none; }
   .focus-card { grid-template-columns: minmax(0, 1fr) auto; }
 }
+
+/* Reading controls stay local to the filtered list. */
+@media screen {
+  .law-grid { align-items: start; }
+  .law-card { scroll-margin-top: 150px; }
+  .law-jump {
+    position: sticky;
+    top: 76px;
+    z-index: 10;
+    background: var(--surface);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .law-jump select { width: 100%; min-width: 0; text-overflow: ellipsis; }
+  .law-jump :is(select, button), .law-toggle, .law-body .law-open,
+  .legal-history-item summary, .revision-year summary, .modal-bar button {
+    min-height: 44px;
+    cursor: pointer;
+  }
+  .law-jump button { font-size: 13px; padding-inline: 8px; }
+  .law-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+    border-top: 1px solid var(--line);
+    color: var(--primary);
+    font-size: 14px;
+  }
+  .law-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .law-toggle[aria-expanded="false"] + .law-body { display: none; }
+  .law-body .law-open { width: 100%; font-size: 14px; }
+  .law-body .law-core, .law-body .memory-strip, .legal-history-item > p,
+  .past-updates .past-update-row > span:not(.pill) { font-size: 15px; line-height: 1.8; }
+  .revision-year summary { padding: 14px 20px; border-top: 1px solid var(--line); font-weight: 600; }
+  .legal-watch-panel, .revision-year, .detail-content, .essay-editor { overflow-wrap: anywhere; }
+  .legal-watch-panel .legal-history-item summary { font-size: 15px; }
+  .modal-bar button { min-width: 44px; }
+  .law-detail .original-text, .detail-content .detail-section :is(p,li),
+  .explanation-section .option-analysis p, .essay-editor .essay-model p {
+    font-size: 16px;
+    line-height: 1.9;
+  }
+  .original-text, .option-analysis p, .essay-model p { text-wrap: pretty; }
+}
+@media screen and (max-width: 860px) {
+  .law-jump { top: 64px; }
+}
+@media screen and (max-width: 650px) {
+  .law-jump { top: 60px; gap: 4px; padding: 6px; }
+  .law-jump select, .law-filters :is(input,select),
+  .modal :is(input:not([type=checkbox]),textarea,select) { font-size: 16px; min-width: 0; }
+  .law-jump button { padding-inline: 5px; }
+  .law-filters select, .modal .text-button { min-height: 44px; }
+  .past-updates .past-update-row strong { max-width: 100%; font-size: 15px; }
+}
+@media screen {
+  .legal-watch-panel > button { margin-top: 14px; }
+  .custom-editor select[multiple] option { white-space: normal; overflow-wrap: anywhere; padding: 8px; }
+  .custom-editor select[multiple] { min-height: 180px; }
+  .detail-top { flex-wrap: wrap; }
+  .detail-tools .icon-button { min-width: 44px; min-height: 44px; }
+  .detail-content .option-analysis-title strong { font-size: 15px; }
+  .modal .modal-bar, .modal .law-original-heading button, .modal .custom-editor label,
+  .modal .search-dialog button strong, .modal .settings-content .text-button { font-size: 14px; }
+  .modal .option-analysis-title .pill, .modal .search-dialog small { font-size: 12px; }
+  .essay-editor .self-check label { min-height: 44px; font-size: 14px; }
+}
+@media screen and (max-width: 650px) {
+  .past-updates .panel-header { flex-direction: column; align-items: start; gap: 6px; }
+  .legal-watch-panel .panel-header { flex-wrap: wrap; }
+  .legal-watch-panel .panel-header button { min-height: 44px; }
+}
