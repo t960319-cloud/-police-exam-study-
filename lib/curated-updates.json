@@ -58390,5 +58390,665 @@
       }
     ],
     "createdAt": 1798217174016
+  },
+  {
+    "eventId": "legal-20261228-p70-statute-additions",
+    "kind": "update",
+    "checkedAt": "2026-12-28",
+    "summary": "P70-A：依官方法條補8選擇、2申論的個資分流、裁量層次、少年戒具、家暴保護與查訪、救護及盤查救濟界線。保留原內規／手冊／學理缺口、原題及官方給分；現行條文不冒充當年指定版本。",
+    "sources": [
+      {
+        "title": "全國法規資料庫・執行拘提逮捕解送使用戒具實施辦法第3、5、6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030058"
+      },
+      {
+        "title": "全國法規資料庫・個人資料保護法第5、6、15、16條（非114尚未施行修正條文）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+      },
+      {
+        "title": "全國法規資料庫・家庭暴力防治法第48、50條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071"
+      },
+      {
+        "title": "全國法規資料庫・警察職權行使法第3、4、18、19、29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+      },
+      {
+        "title": "全國法規資料庫・兒童及少年福利與權益保障法第56、57條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001"
+      },
+      {
+        "title": "全國法規資料庫・行政程序法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030055"
+      },
+      {
+        "title": "全國法規資料庫・行政罰法第1、18、19條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030210"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "law112-inner-21",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部112年四等內軌警察法規原卷；考選部當年度初始標準答案；警察職權行使法；治安顧慮人口查訪辦法第2至9條；警察人員人事條例第6、10條之1；森林法第50、52條；最高法院93年度台上字第860號刑事判決全文；內政部常見問答：治安顧慮人口資料不得任意提供里長；警察職權行使法第14、15、17條・查訪、到場及資料利用；內政部FAQ第679題・不得任意提供治安顧慮人口資料給里長；警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）；警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表；內政部102.4.24台內警字10208715663號令・治安顧慮人口不得任用範圍",
+          "checkedAt": "2026-12-28",
+          "note": "2026-12-07（Asia/Taipei）核讀。新增實讀內政部102.4.24台內警字10208715663號解釋令，明確說明受毒品戒治人包括觀察勒戒及強制戒治，並援引曾列治安顧慮人口的不得任用事由；這只補D的身分查核，不證成C禁止所有中性轉達。 保留原題、四選項文字、真偽標記及當年度最終官方給分；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。 P21補證：行政院公報原發布日112.3.30；警政署沿革另記台內警字第11208782822號自112.4.1施行，原題考時已適用，所查現行沿革於此後未列第2條再修。主管機關總說明確認森林法第50條第2項贓物罪排除，不以樹種本身定性。115年地院判決例只補在管理支配下之森林主產物可被竊取，非全案規則，也不回套為考試當年的判決。題C仍缺可區分中性轉達與揭露的官方直接原件，D及其他選項不重算。 【2026-12-28條文補充】新增個資第5、6、15、16條的分流；C中性轉達與揭露列管身分的專門涵攝原件仍缺。 本批核的是下列法條的明示範圍，未核齊原缺內規、手冊或分類學理；現行條文與考年原件分開，原官方給分及詳解完成標記保持。",
+          "oldRule": "2026-12-06（Asia/Taipei）核讀。新增核對全國訪查作業規定第11、14、18點：進入住居須同意引導，拒訪可側訪但應受目的及個資限制。這份警勤區通則不是治安顧慮人口專門作業規定，不能將其冒充禁止所有中性轉達的直接原文。 保留原題、選項文字、trueStatement及當年最終官方給分；查核日不是修法日。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "拒訪時可依法側訪，不代表可把受訪人的前科、列管身分或查訪紀錄透露鄰居。",
+          "sources": [
+            {
+              "title": "考選部112年四等內軌警察法規原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1202&q=1"
+            },
+            {
+              "title": "考選部當年度初始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1202&q=1"
+            },
+            {
+              "title": "警察職權行使法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080145"
+            },
+            {
+              "title": "治安顧慮人口查訪辦法第2至9條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080147"
+            },
+            {
+              "title": "警察人員人事條例第6、10條之1",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020005"
+            },
+            {
+              "title": "森林法第50、52條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0040001"
+            },
+            {
+              "title": "最高法院93年度台上字第860號刑事判決全文",
+              "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=B%2C93%2C%E5%8F%B0%E4%B8%8A%2C860%2C001&kw=&type=J1"
+            },
+            {
+              "title": "內政部常見問答：治安顧慮人口資料不得任意提供里長",
+              "url": "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&_Query=8aad0325-4cff-40ef-8903-22b6257c01a1&n=174&page=23&sms=9015"
+            },
+            {
+              "title": "警察職權行使法第14、15、17條・查訪、到場及資料利用",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "內政部FAQ第679題・不得任意提供治安顧慮人口資料給里長",
+              "url": "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&n=174&page=23&sms=9015"
+            },
+            {
+              "title": "警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+            },
+            {
+              "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+            },
+            {
+              "title": "內政部102.4.24台內警字10208715663號令・治安顧慮人口不得任用範圍",
+              "url": "https://glrs.moi.gov.tw/LawContent.aspx?id=GL000504"
+            },
+            {
+              "title": "行政院公報：112.3.30內政部修正查訪辦法第二條全文",
+              "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029059/ch02/type1/gov10/num3/Eg.htm"
+            },
+            {
+              "title": "警政署官方沿革：台內警字第11208782822號，自112.4.1施行",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailBase/F1000073"
+            },
+            {
+              "title": "警政署112.3.30修正總說明：森林竊盜與贓物區分",
+              "url": "https://www.npa.gov.tw/ch/app/data/view?id=2306&module=wg076&serno=00ff417f-5028-4ada-8ad9-93ab80700585"
+            },
+            {
+              "title": "臺北地院113年度原訴字第10號刑事判決第17頁（115年援引最高法院見解）",
+              "url": "https://judgment.judicial.gov.tw/FILES/TPDM/113%2C%E5%8E%9F%E8%A8%B4%2C10%2C20260326%2C2.pdf#page=17"
+            },
+            {
+              "title": "考選部112年最終答案清冊第43頁（4601，原答案C）",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=112070&t=A#page=43"
+            },
+            {
+              "title": "全國法規資料庫・個人資料保護法第5、6、15、16條（非114尚未施行修正條文）",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "辦法第5條要求避免影響工作及名譽；新核訪查規定第18點又要求簿冊資料遵守個資法。這足以限制向鄰居揭露列管資訊，但沒有明文把一切不揭露身分的聯繫均列為禁止。 【2026-12-28法條補充】個資法第5條另要求利用不得逾越特定目的必要範圍。若向第三人傳遞的內容涉及犯罪前科，還須先審第6條的原則禁止及各款例外、安全維護措施；第15、16條的通常蒐集／利用規定明文排除第6條第1項資料，不能直接以一般公共利益例外跳過特種資料審查。治安顧慮人口標籤與法定犯罪前科資料仍須就內容判別，不把所有列管資訊都自動等同犯罪前科。",
+            "correction": "C仍按官方錯誤項；聯繫應採保護身分的方法，不能把側訪授權擴張成任意提供前科或查訪結果。 涉及前科時，先審第6條；一般聯繫仍審第5條必要性與名譽。這不等於已取得禁止一切中性鄰里轉達的專門函釋。"
+          }
+        ],
+        "takeaway": "拒訪時可依法側訪，不代表可把受訪人的前科、列管身分或查訪紀錄透露鄰居。 法條補充：一般個資與涉及犯罪前科的資料分流，不能以一般公共利益四字直接免除第6條審查。"
+      },
+      {
+        "targetId": "duty110_13",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "警察職權行使法現行全文；考選部110年內軌四等警察勤務概要原卷；考選部標準答案；考選部最終答案及更正清冊；法務部107.9.4法律字10703513160號・ETC收費資料轉超速舉發的兩層審查（不同事實對照）；法務部103.4.9法制字10302509360號・地方監視系統影像與目的外利用（歷史法制意見）；個人資料保護法第5、15、16條・110與115所需條文版本；個人資料保護法完整沿革・104修正及105.3.15施行、112／114不改三條；個人資料保護法施行細則第9條・法律與具體明確授權法規命令；個資法施行細則完整沿革・105.3.15施行，第9條110／目前同版",
+          "checkedAt": "2026-12-28",
+          "note": "接續P10官方原件核讀，新增兩份具體依據：107.9.4法律字10703513160號把ETC收費資料轉超速舉發認為目的外利用，要求審查公共利益、必要性、可預見性，並另洽交通部釐清道交7之2；這是ETC事實，不是本題城市治安／流量監視器的直接裁判。103.4.9法制字10302509360號則直接審地方監視系統，指出可比對識別車主之影像受個資法拘束，地方自治規則不充第16條但書第1款的法律依據，急迫調閱也須審法定要件。版本分列：15／16於104修、105.3.15施行後未改，5於99後未改，107／110／目前所需三條相同；細則9於105修並自105.3.15施行，110／目前相同。103函早於兩次修正，未宣稱整條與後版相同，其法律位階界線另由目前16及細則9核對。114尚未施行修正不涉上述條文；沿革整編截至115.12.11。個資16的公共利益例外不直接代替依警職法蒐集資料所受第17條之專門審查。保留既有114交682親見違規佐證的事實界線，未取得原題城市影像轉交通舉發之直接涵攝原件，維持review／unverified。原題、四選項文字、真假與當年官方C及全部給分不變；查核日不是修法日。 【2026-12-28條文補充】補第18條第1、2項的提前註銷及停止利用規範；城市監視影像轉作交通舉發之指定直接涵攝仍缺。 本批核的是下列法條的明示範圍，未核齊原缺內規、手冊或分類學理；現行條文與考年原件分開，原官方給分及詳解完成標記保持。",
+          "oldRule": "已有警職法目的限制及親見違規後調影像佐證的區分，尚未列明地方監視系統法制意見的法律位階界線與ETC函對資料轉用、舉發程序分審的具體依據。",
+          "newRule": "資料用途與舉發程序分別審查；地方自治規則不能直接充當目的外利用的法律依據，其他法定例外仍須具體審查。",
+          "sources": [
+            {
+              "title": "警察職權行使法第10、17、18條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "道路交通管理處罰條例第7條之2",
+              "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7-2&pcode=K0040012"
+            },
+            {
+              "title": "臺北高等行政法院地方庭114年度交字第682號判決・員警親見與影像佐證",
+              "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPTA%2C114%2C%E4%BA%A4%2C682%2C20250620%2C1"
+            },
+            {
+              "title": "考選部110年內軌四等警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部最終答案及更正清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+            },
+            {
+              "title": "法務部107.9.4法律字10703513160號・ETC收費資料轉超速舉發的兩層審查（不同事實對照）",
+              "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE315633&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype5"
+            },
+            {
+              "title": "法務部103.4.9法制字10302509360號・地方監視系統影像與目的外利用（歷史法制意見）",
+              "url": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?id=FE283839&type=E&kw=%e7%9b%a3%e8%a6%96&etype=etype3"
+            },
+            {
+              "title": "個人資料保護法第5、15、16條・110與115所需條文版本",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+            },
+            {
+              "title": "個人資料保護法完整沿革・104修正及105.3.15施行、112／114不改三條",
+              "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0050021"
+            },
+            {
+              "title": "個人資料保護法施行細則第9條・法律與具體明確授權法規命令",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022"
+            },
+            {
+              "title": "個資法施行細則完整沿革・105.3.15施行，第9條110／目前同版",
+              "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0050022"
+            },
+            {
+              "title": "全國法規資料庫・警察職權行使法第3、4、18、19、29條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "警職法第10條第2項對治安監視資料設一年銷毀上限，但因調查犯罪嫌疑或其他違法行為而有保存必要者是例外；並非所有影像永不例外地一年內銷毀。第18條是一般規則，不能用其五年期限取代第10條。 【2026-12-28法條補充】第18條第1、2項還有任務必要性與停止利用兩道要求：資料對完成任務不再有幫助時原則應註銷或銷毀；應註銷或銷毀的資料不得傳遞，也不得作不利利用。資料註銷或銷毀將危及被蒐集對象值得保護利益的例外須另審。第三項五年是無特別規定時的最遲期限，不是可一律留存五年的最低保證，更不能取代第10條監視資料的特別規定。",
+            "correction": "刪去「一律」及「不得延長」；先確認資料是依哪項職權蒐集，再審查保存例外。 先查特別保存規定，再審任務必要性及第18條停止傳遞／不利利用要求；不能只檢查檔案是否超過一年。"
+          }
+        ],
+        "takeaway": "能保存不等於能改作他用；看到影像也不等於符合逕行舉發要件。 法條補充：保存期限未屆滿不當然代表任何利用都合法；應銷毀資料的傳遞與不利利用另受禁止。"
+      },
+      {
+        "targetId": "duty115_08",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "警察職權行使法現行全文；臺灣高等檢察署官方刊載・蔡茂寅〈警察職權行使法上之即時強制〉全文（頁52—54補充性原則）；考選部115年警察勤務概要原卷；考選部標準答案；考選部115最終更正清冊PDF17／6241",
+          "checkedAt": "2026-12-28",
+          "note": "已讀警職法第28條及高檢署官方刊載蔡茂寅全文頁52—54。後者明確將私權保護及法院不能及時介入置於補充性原則討論；未取得本題命題所據完整教材與B—D全部法理來源，不能反過來宣稱補充性原則不存在。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。 P61-A補官方最終依據：2026.12.24取得115最終更正清冊，PDF17／科目6241的第8題仍A，備註無更正；本站145題115原卷之580組合法單選與同清冊均符，更正題4僅C及16一律給分已正確，無給分變更。這只確認當年官方最終給分，不解決A的精確判錯理由或B至D完整學理，不把答案鍵當補充性原則不存在的證明。82選擇／4申論待核保持；原題、選項真假與全部給分不改。 【2026-12-28條文補充】新增行政程序法10及行政罰法18、19的裁量層次；仍未以這些條文代解A精確判錯理由或D全部學理。 本批核的是下列法條的明示範圍，未核齊原缺內規、手冊或分類學理；現行條文與考年原件分開，原官方給分及詳解完成標記保持。",
+          "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
+          "newRule": "警察可補充填補急迫保護缺口，但要有法源、危害與必要性；不能靠題目答案否定補充性原則。 官方初始與最終均A；當年計分依最終清冊，法理解釋仍分開查核。",
+          "sources": [
+            {
+              "title": "警察職權行使法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "臺灣高等檢察署官方刊載・蔡茂寅〈警察職權行使法上之即時強制〉全文（頁52—54補充性原則）",
+              "url": "https://www.tph.moj.gov.tw/media/77633/8829403289.pdf"
+            },
+            {
+              "title": "考選部115年警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+            },
+            {
+              "title": "考選部115年最終標準答案更正清冊・PDF17／6241勤務第8題A、無更正紀錄",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A#page=17"
+            },
+            {
+              "title": "全國法規資料庫・行政程序法第10條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030055"
+            },
+            {
+              "title": "全國法規資料庫・行政罰法第1、18、19條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030210"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "第28條有「得」字，但高檢署文章頁54另討論立法意旨與警察不得以法無明文推託危害保護，提醒裁量受目的、比例及保護義務拘束。 【2026-12-28法條補充】行政程序法第10條直接要求行政裁量不得逾越法定範圍，且須符合授權目的。因此判斷是否、何時、如何介入時，須先有合法權限，再依危害與個案目的裁量；不是只從條文的得字推論可以任意不作為。",
+            "correction": "權變並非想做就做或不做；本題全部權變法理仍待指定教材全文。 將有無裁量、裁量範圍及授權目的分別寫出；不把權變原則當作免除法定保護義務。"
+          },
+          {
+            "index": 3,
+            "explanation": "刑事強制處分及裁罰須各依法定要件；但D的「並無」權變適用是一項廣泛學理斷語，不能只憑第28條即證明所有刑事／裁罰處置均沒有裁量。 【2026-12-28法條補充】行政罰法第18條對罰鍰量定明定責難程度、影響、所得利益及得考量資力；第19條則在法定最高額三千元以下且情節輕微、認不處罰適當等條件下容許免罰。這是區分是否處罰與處罰量定的具體例子，並不直接證成或否定本題學理所稱權變原則；亦須依第1條但書審其他法律的特別規定，不得將三千元例外套用所有警察裁罰或刑事強制處分。",
+            "correction": "勿把依法處分與毫無裁量混同；D完整適用範圍待核，不因官方A而自動宣告D所有情境皆正確。 依法裁罰不等於每一層次均無裁量；量定、法定免罰與本題權變學理須分列，維持原官方A及D原真偽標記。"
+          }
+        ],
+        "takeaway": "警察可補充填補急迫保護缺口，但要有法源、危害與必要性；不能靠題目答案否定補充性原則。 法條補充：有無權限、是否處置及罰鍰量定分開；法定免罰有門檻，不等於所有案件可任意不處罰。"
+      },
+      {
+        "targetId": "law114-inner-13",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部114年警察四等警察法規概要原卷；考選部原始標準答案；警察職權行使法；社會秩序維護法；警察職權行使法第19、20條；社會秩序維護法第8條；兒童及少年福利與權益保障法第56、57條・保護安置及72小時程序；刑事訴訟法第88條之1・在押脫逃急迫拘提的特定例示；康順興1999管束類型原典印265頁（歷史學理，非現行法）",
+          "checkedAt": "2026-12-28",
+          "note": "本次核對12/16已存康順興1999原著，目視PDF1／11及讀12接段，補移送性與再逮捕分列、保護性目的及具體授權界線。原文屬1999學理及舊法背景，不作114或115現行法授權；原著並未逐字對應A未滿14歲社維情境、B兒童安全安置的官方判錯理由或C全部司法處遇回送類型。A／B／C新增直接原典說明，既有法條／蔡茂寅論著及D說明保持。研究稿中「康文全文未得」已補正，但取得原典不等於本題四項分類已核。保留原題、真假、原官方B及全部給分，維持待核；查核日不是修法日。 【2026-12-28條文補充】補兒少56、57與警職19、20的機關、24／72小時及程序分流；不以此定出B在學理分類上必錯。 本批核的是下列法條的明示範圍，未核齊原缺內規、手冊或分類學理；現行條文與考年原件分開，原官方給分及詳解完成標記保持。",
+          "oldRule": "2026-11-29（Asia/Taipei）核讀。追加將兒少權益法第56條主管機關保護/緊急安置與警察協助，第57條72小時及法院繼續安置，逐項對照警職法第19條危害消失即止且最長24小時。A另受社維法第8條無人管教等前提限制；C的司法處遇種類未明，不虛構單一回送授權。D有警職法第20條第2項直接禁止。原學理分類整體仍保留待核。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "學理名詞先核原典分類，再分別核具體法律授權；保護目的不等於任何安置皆屬同一類管束，1999原著不回填現行法。",
+          "sources": [
+            {
+              "title": "考選部114年警察四等警察法規概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=601&s=1002&q=1"
+            },
+            {
+              "title": "考選部原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=114060&c=601&s=1002&q=1"
+            },
+            {
+              "title": "警察職權行使法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080145"
+            },
+            {
+              "title": "社會秩序維護法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080067"
+            },
+            {
+              "title": "警察職權行使法第19、20條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "社會秩序維護法第8條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067"
+            },
+            {
+              "title": "兒童及少年福利與權益保障法第56、57條・保護安置及72小時程序",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001"
+            },
+            {
+              "title": "刑事訴訟法第88條之1・在押脫逃急迫拘提的特定例示",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            },
+            {
+              "title": "中央警察大學保存・康順興1999〈行政執行法中警察管束類型化之探討〉原印265頁（PDF11，學理原典）",
+              "url": "https://libir.cpu.edu.tw/articles/4089/attachments/24058/download#page=11"
+            },
+            {
+              "title": "中央警察大學警學知識庫・康順興原著書目：警學叢刊30卷3期、1999年11月",
+              "url": "https://libir.cpu.edu.tw/articles/4089"
+            },
+            {
+              "title": "全國法規資料庫・兒童及少年福利與權益保障法第56、57條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001"
+            },
+            {
+              "title": "全國法規資料庫・警察職權行使法第3、4、18、19、29條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "兒少權益法第56、57條的保護及安置由主管機關辦理，警察依法協助；新讀官方刊載論文又把走失兒童救護納入第19條保護性概括事例，說明不能僅按名稱判斷全部合法性。康文同頁將保護性管束的目的說為保護當事人，被救護者「多」無自由意思決定之狀況；不是全部個案一律須無意思能力。原著未直接把本題兒童由危害處移至安全處所定為唯一其他類型，不能據此補造官方B判錯理由。 【2026-12-28法條補充】兒少權益法第56條第1、3項將保護／安置的決定與必要時的警察協助分開；第57條緊急安置原則不得超過72小時，仍不足保護者須聲請法院繼續安置。這與警職法第19條危險結束即應終止、最長24小時的警察管束是不同權限及程序，不能互相借用時限延長。機關、授權與司法控制要先辨明，再討論保護性或移送性的學理名稱。",
+            "correction": "官方仍選B，但解說須註明分類差異；緊急安置的七十二小時及法院續置，不能套用一般管束二十四小時上限。 先區分主管機關依兒少法緊急安置與警察依警職法管束，再核個案必要性、通知與法院程序；不以安置72小時替警察另創拘束期間。"
+          },
+          {
+            "index": 3,
+            "explanation": "警職法第20條第2項直接禁止以管束令人民供述，官方刊載論文亦說明這是強制力與詢問合作義務的界線，不會因查證身分或有其他疑問就消失。 【2026-12-28法條補充】第20條第2項禁止依管束令人民供述，須與第19條的救護、防止危害目的合讀；不能因需要問話或核對案情就借用24小時管束。",
+            "correction": "D可保留；如需查證或詢問，依各該程序辦理，不得以續行管束或其他限制自由壓迫陳述。 先有管束要件才有相應措施，供述需求本身不構成管束事由。"
+          }
+        ],
+        "takeaway": "「保護」「安置」「移送」先看授權與處置目的，再看學理分類；名稱本身不能授權限制自由。 法條補充：兒少緊急安置72小時與警察管束24小時分屬不同權限，期限不能相互挪用。"
+      },
+      {
+        "targetId": "duty112_09",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "臺灣警察專科學校刑事警察科・公開標示115年新版偵查犯罪手冊第218、221、222點（PDF34至35頁）；臺灣警察專科學校刑事警察科・115年新版手冊附件入口；全國法規資料庫・刑事訴訟法第89條之1、92及130條；全國法規資料庫・執行拘提逮捕解送使用戒具實施辦法；考選部・112年警勤原卷；考選部・112年標準答案；全國法規資料庫・解送人犯辦法",
+          "checkedAt": "2026-12-28",
+          "note": "本輪使用既存成功存本的實質補充：修正既有引文過廣：明示第222點公用交通工具前提，並將如廁處理與法定辯護聯絡另行分流。 完整最新獨立解送SOP、固定座位與警力細則仍缺，B至D全部程序未核齊。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。 【2026-12-28條文補充】新增一般戒具第3、6條直接原文，區別手冊222公用運輸情境；固定座位、警力及通報細節的專門SOP仍缺。 本批核的是下列法條的明示範圍，未核齊原缺內規、手冊或分類學理；現行條文與考年原件分開，原官方給分及詳解完成標記保持。",
+          "oldRule": "依警專官方公開標示115年新版之偵查犯罪手冊第218、221、222點補充；本批核對該附件所載版本，未取得全部後續沿革、獨立解送SOP或固定警力座位細則。解送人犯辦法110.12.13廢止，舊條文不作現行授權。 已更正A的現行法源，B至D涉及的全部配套未核完，保留整題待核。",
+          "newRule": "先辨一般解送與長途公用交通工具，再分戒具必要、如廁安全及法定聯絡權。",
+          "sources": [
+            {
+              "title": "臺灣警察專科學校刑事警察科・公開標示115年新版偵查犯罪手冊第218、221、222點（PDF34至35頁）",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "臺灣警察專科學校刑事警察科・115年新版手冊附件入口",
+              "url": "https://crime.tpa.edu.tw/p/405-1016-10084%2Cc968.php"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第89條之1、92及130條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            },
+            {
+              "title": "全國法規資料庫・執行拘提逮捕解送使用戒具實施辦法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030058"
+            },
+            {
+              "title": "考選部・112年警勤原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部・112年標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "全國法規資料庫・解送人犯辦法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007"
+            },
+            {
+              "title": "全國法規資料庫・執行拘提逮捕解送使用戒具實施辦法第3、5、6條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030058"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A有115版偵查犯罪手冊第222點第1款直接支持，但該點的總前提是長途解送需使用公用交通工具。一般戒具必要性另依第221點、刑訴第89條之1及戒具實施辦法判斷。 【2026-12-28法條補充】戒具實施辦法第6條直接要求比例、身體及名譽維護、避免公然暴露及避免破損不潔戒具；這是一般依法拘提、逮捕、解送使用戒具的規範，不必把手冊第222點公用交通工具前提移植成所有解送的共同前提。第3條另禁止把戒具當懲罰。",
+            "correction": "保留當年A；援引222點時明示公用交通工具前提，一般解送也須個別審查戒具必要及名譽安全，不能只靠有押送就一律上銬。 依使用戒具的法定要件、比例及身體名譽保障逐層審查，不以避免暴露為由忽略拘束本身是否必要。"
+          }
+        ],
+        "takeaway": "先辨一般解送與長途公用交通工具，再分戒具必要、如廁安全及法定聯絡權。 法條補充：戒具不作懲罰；一般身體名譽與避免公然暴露義務直接見第6條，不只限於公用交通工具。"
+      },
+      {
+        "targetId": "duty113_21",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "警察人員使用警銬規範第4、5點；警備車及解送程序",
+          "checkedAt": "2026-12-28",
+          "note": "111年警銬規範的少年及腳踝使用部分已有保訓會教材與戒具辦法；汽車解送位置、啟動次序及全國勤務程序完整原件仍待查，保留待核。 【2026-12-28條文補充】補戒具第3、5條原則、刑度與其他危險及少年保護事件準用；A發動順序與C座位的警備車SOP仍缺。 本批核的是下列法條的明示範圍，未核齊原缺內規、手冊或分類學理；現行條文與考年原件分開，原官方給分及詳解完成標記保持。",
+          "sources": [
+            {
+              "title": "公務人員保障暨培訓委員會教材引述警政署111年警銬規範第1至7點",
+              "url": "https://ws.csptc.gov.tw/Download.ashx?n=MTE05L2Q5Y2H5q2jX%2Be3muS4iuewoeWgsTIo5Yuk5YuZ5Z%2B36KGMLuitpuWvn%2BWft%2BWLpC7liJHkuovms5Xku6QpX%2BitpuWvn%2BS6uuWToS5wZGY%3D&u=LzAwMS9VcGxvYWQvNy9yZWxmaWxlLzEyMDIwLzQzMTIzL2E4MDUxY2I2LTQ0NzMtNDgyNC1hOTYxLTY4Y2NiYzYxYzFhZC5wZGY%3D"
+            },
+            {
+              "title": "執行拘提逮捕解送使用戒具實施辦法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030058"
+            },
+            {
+              "title": "刑事訴訟法第89、89條之1、92、93及130條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            },
+            {
+              "title": "全國法規資料庫・執行拘提逮捕解送使用戒具實施辦法第3、5、6條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030058"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "111年規範第5點因罪名刑度而得加銬腳踝，要求最輕本刑10年以上；有具體脫逃等危險另須依法評估。 【2026-12-28法條補充】戒具實施辦法第5條第1款列的是死刑、無期徒刑或最輕本刑十年以上，並另列拒捕、劫持、脫逃、自殘及攻擊等風險情形。故B的三年以上七年以下不能單憑刑度啟動第1款，但也不能反推此刑度者在有其他法定危險時絕對不得合併使用戒具。",
+            "correction": "三年以上七年以下並非僅憑刑度即符合該項門檻。 把刑度條件與個別危險條件分列，再審比例；不得把刑度不符誤記成所有情境一律禁用。"
+          },
+          {
+            "index": 3,
+            "explanation": "戒具辦法第3條及111年規範第4點均要求依少年年齡、身心、環境與具體風險評估。 【2026-12-28法條補充】第3條第3項以不使用為原則，再依年齡、身心、暴力情形、環境或其他事實，認有防止自傷、傷人、脫逃或嚴重毀壞財物必要等法定情形例外處理；第4項另規定少年保護事件的同行、協尋或護送，在性質不相違反時得準用。不能因成年犯罪嫌疑人的常見作法，就省略少年個別必要性與事件性質審查。",
+            "correction": "有防止脫逃或嚴重毀損財物之必要時得依法使用；本題選D。 少年先審不使用原則與具體必要性；保護事件準用須與性質相容，並非只要解送便當然上銬。"
+          }
+        ],
+        "takeaway": "少年使用戒具須有具體必要性；車輛啟動順序與座位仍待SOP原件。 法條補充：少年不使用是原則、必要使用為例外；十年以上是刑度款，具體脫逃攻擊風險另有款次。"
+      },
+      {
+        "targetId": "scene112-05",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・112年四等警察情境實務概要原卷；考選部・112年本科標準答案（目錄未另列更正）；警察勤務區訪查辦法；家庭暴力防治法；警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表；警政署《警光》777期2021年4月・頁68—70勤查系統修正重點；警察職權行使法現行全文；治安顧慮人口查訪辦法現行全文；性侵害犯罪防治法現行全文・第7、41、42條；家庭暴力防治法現行全文・第48條；警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）；警察勤務區訪查作業規定112.9.25第26點修正對照表；警政署114.3.20處理家庭暴力案件作業程序全文4頁；性侵害犯罪加害人登記報到查訪及查閱辦法全文・113.11.19修正；家庭暴力防治法所存112.12.6版第29、30條（拘提審酌與定期訪查分開）；家庭暴力防治法完整沿革（第29、30條112當年／所存版同文）",
+          "checkedAt": "2026-12-28",
+          "note": "P52-A接P47未核出版及附表段，核PDF153出版112.5、PDF110–111表頭1060906，並確認親密伴侶高危機方案的範圍。出版年代缺口已核，但評估表不等於112全國定訪規定；PA6舊記事一二文字不能恢復記事二列管。只補C解析及來源範圍，原A、四選項真假與全部官方給分保持，仍缺112指定全國條點及115沿革，不解除待核。 【2026-12-28條文補充】補家暴48及50的保護令前措施、書面紀錄與24小時通報；112全國定訪條點、頻率及115承接仍以原備註保留。 本批核的是下列法條的明示範圍，未核齊原缺內規、手冊或分類學理；現行條文與考年原件分開，原官方給分及詳解完成標記保持。",
+          "oldRule": "第29、30條112當年與目前所存全文同文已核；拘提風險審酌與定期訪查分開。性侵加害人的報到與查訪頻率仍按各自專門法令，不由家暴條款替代。",
+          "newRule": "112.5出版與1060906表件版本分開；高危機評估欄位不代勤區定訪義務，不恢復舊記事二。",
+          "sources": [
+            {
+              "title": "考選部・112年四等警察情境實務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1205&q=1"
+            },
+            {
+              "title": "考選部・112年本科標準答案（目錄未另列更正）",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1205&q=1"
+            },
+            {
+              "title": "警察勤務區訪查辦法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080161"
+            },
+            {
+              "title": "家庭暴力防治法",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050071"
+            },
+            {
+              "title": "警察勤務區訪查作業規定112.4.24第2、16、26點修正對照表",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=NGNGZHFiRmV2OVVCQmMwQUZOZHNBNEZucVh6SjF1SXhmeHEzWlpwc2pXTllVSnhpWFNna1dVVjZxTDU5bkdhS256T29KMFZnTFBraThrZ0RpczlodUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=R3hHYldXRUs2ZWhodGNGaW90TlJ3bDNtRTl4UG9vdHVTdytXQUhMeGF4NUpQbHBzbzlURFd0UXI3YUtwMVN3Z21aVnljTi9YTHI1SWlTU2c1Vko4VEE5WmVYaWNNbTBjTG5TUUQ3RGZpbmVQYk5oNkVCWlZUZ0FQK3l1cFdjaTlsc3d1MXhBY2lySytrYWwvQklTSE9wMXdqWmdkTVVnTW8zZ0FlUnVzNHVRWVdMNS81aVM2VjIrd2NpTFdYN1Q4cExCZDFWbi9vcy92aStWdzF1eDNtY3pURXBjNkZMNVEzK2Q3L1A1UFNwOWNnS3hJR2I5bTlZQjQ3SmZBeHJaRktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=967"
+            },
+            {
+              "title": "警政署《警光》777期2021年4月・頁68—70勤查系統修正重點",
+              "url": "https://police.npa.gov.tw/ch/app/data/doc?detailNo=836535717369745408&module=wg079&type=s"
+            },
+            {
+              "title": "警察職權行使法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "治安顧慮人口查訪辦法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080147"
+            },
+            {
+              "title": "性侵害犯罪防治法現行全文・第7、41、42條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080079"
+            },
+            {
+              "title": "家庭暴力防治法現行全文・第48條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071"
+            },
+            {
+              "title": "警政署警察勤務區訪查作業規定111.12.14完整28點（須併112年修正）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d1hOcENBY1UrSTN2aklidHpVaUl3VU1DMkhCcHVWamIxNWRveWhQSFd1c0d4MnB3bkVrQXFvc1llcjN1WTFtdndjcnkyUXBBbCtvSzRmVVdBNk03bFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=YXV0a0x4bWhNQktsUUxkNkgweXlqL3ZpSFJXK1lTV3JrNTQ0WjJrZVNkY2w3a3lybk1zcHVtQ3NmYmxiRm8yR3IvMUpsR0tGTEtiNENIaGRiSmN3dHhqTldiYkRnUUViRUsyQzNUcnhCNVZXMjFhUHZPNEFuWGIyRzNaMWJOckFLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+            },
+            {
+              "title": "警察勤務區訪查作業規定112.9.25第26點修正對照表",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VndUUHZhaUZaa3NrNnQ5aG1CTHhFeit1NjYwWjVwNVNmb3NJejY2TjZ5Y2Jad05Fa25YZlZBQUpJMmtwWXdNaFJQV0VlNnRrVnZCa2phQkt4T0JUZXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WGJrWmhabURwSVBjWitDL3hOL01ncGtIejdycEdueXZ0czk4UGk3V0prUjZGNlhUSHFzUG9LM0pBbWEzTWdXVHU3T3BXUWZpTkI5c3grZWdFVXYrUDNpbXFWZVAyNU1DMWJJTitMZUthREcvUVdBeG94M2VMUjlBWE9OYzhQQkdROGNnc0JqQ0psVXRpaGZpVGRtT3FRSXNRYzJSc25SbElzQWE3SktvZEhTT3lkdjNNVDZaLzdTZnh6UnJmc3p0emUrSU5zWlpTS3VLNElMVHRVUFMxaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+            },
+            {
+              "title": "警政署114.3.20處理家庭暴力案件作業程序全文4頁",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=dGp4eXJqUTFMTWhjZXQzZHhyc2lHMHFnV3ZRU3FvVHdLZWpoMU9kQ3VRNStnMUl1RzRSTFZNc0dGTXVTckNoaDNaRjBuSkhJUXhxOXd5UnFTMGhMcVNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VDk0cVRiK1JBdyt4NTVRcUh5MU42NmN2SFFmZHU1bXR3VWU0UnhBSjVsb3lpVXl3ditMV2ZERHRrcUtlbDVueHU4dTVLNlRhRXlBOTVuL0pxR0lVTFBPaGE3UjU2WUtDaEhSazRlNUtua256c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967"
+            },
+            {
+              "title": "性侵害犯罪加害人登記報到查訪及查閱辦法全文・113.11.19修正",
+              "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000080"
+            },
+            {
+              "title": "全國法規資料庫・家暴法完整沿革（29、30條96全文後未改；112及所存版對照）",
+              "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050071"
+            },
+            {
+              "title": "警政署111年公布全國家暴加害人訪查計畫執行情形",
+              "url": "https://www.npa.gov.tw/ch/app/data/view?id=2206&module=wg054&serno=562af147-6d66-4292-b142-8553dc0cec5b"
+            },
+            {
+              "title": "新北市警局婦幼警察隊115.02.05家暴加害人訪查對象第(二)款第1項第3目",
+              "url": "https://www.cic.police.ntpc.gov.tw/cp-774-2000-28.html"
+            },
+            {
+              "title": "衛福部《家庭暴力安全防護網操作實務手冊》・112.5出版頁PDF153、1060906評估表PDF110–111",
+              "url": "https://www.mohw.gov.tw/dl-84788-c59e8026-9ee1-4218-a8a7-60ca99e7c5ea.html#page=110"
+            },
+            {
+              "title": "全國法規資料庫・家庭暴力防治法第48、50條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "C不是考選部所列錯項。警政署111年官方資料確認曾實施全國家暴加害人訪查；新北市警局115年官方說明明列長期連續家暴、違反保護令或酒藥物習慣等與本選項相符的訪查對象。 另核衛福部《家庭暴力安全防護網操作實務手冊》出版頁為112年5月，屬考前出版物；但附件3「高危機列管案件警察約制查訪加害人評估表」表頭仍註1060906。表內PC2、PC4有酒後與疑似毒品致行為情緒不穩的評估欄，對象與用途是親密伴侶高危機案件評估，沒有列出全國勤區定訪名單、頻率或停止條件。PA6保留記事一二舊語，也不能據此恢復A的記事二分類；出版年不等於附表更新年。 【2026-12-28法條補充】家暴法第48條第1項第1款明定法院核發緊急保護令前即可依法採必要守護或安全措施，第4、5款另列查訪告誡相對人及訪查被害人；第2項要求製作書面紀錄。第50條又規定警察等法定通報人員知有疑似家暴即應通報，至遲不逾24小時。保護、通報與勤區定期訪查名單／頻率是三件事，不能等列入固定名單或拿到保護令才救急，也不能把24小時通報誤作每24小時一次訪查。",
+            "correction": "115新北是地方計畫，不能代112考試所涉的全國專門條點；家庭暴力防治法第30條是拘提審酌，不是定期訪查名單。C的112全國原件仍待。 有危險先依法保護並通報、留書面紀錄；是否屬本題指定定訪對象及其週期，仍按當期內規核對。"
+          }
+        ],
+        "takeaway": "性侵加害人每六個月報到與警察每月至少查訪一次是不同義務；地方婦幼規劃仍須符合專門法令最低要求。 法條補充：保護令前必要保護、24小時內通報與定期查訪頻率分開，不能互相取代。"
+      },
+      {
+        "targetId": "scene111-02",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "警專官方・111.12.20警察機關勤務指揮中心作業規定及附件全文25頁；考選部111年內軌四等警察情境實務概要原卷；考選部原始標準答案；考選部最終更正答案",
+          "checkedAt": "2026-12-28",
+          "note": "已讀111.12.20勤務指揮中心作業規定全文第18、19點，原則應受理、紀錄、派遣及管制到場。未取得A—C所涉重複、不實或無具體內容案件之不派遣例外完整規定，不能只由答案D倒推三項均無條件適用。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。 【2026-12-28條文補充】補警職19救護必要性、終止與通知；A至C不再派遣例外及簽准完整SOP仍缺。 本批核的是下列法條的明示範圍，未核齊原缺內規、手冊或分類學理；現行條文與考年原件分開，原官方給分及詳解完成標記保持。",
+          "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
+          "newRule": "110原則要受理、派遣及紀錄；特殊不派遣須有依據，不能以地方習慣代替。",
+          "sources": [
+            {
+              "title": "警專官方・111.12.20警察機關勤務指揮中心作業規定及附件全文25頁",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VWJZZ1JxeS8zQmh0MUtsemIyYVFwK2xLVTR4TFE5dGNDOUFWU2ZWZ2RPZ1Bwa2lVWndHaWFVWGs4VkZ4WE13ckU3LzBENlFyMDF6YTg3YlZHTi96akNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=ckFVU21mT1Roa2JxdW1rOTJSVDVuT0tzNFo3bXN5bXJ1Y1lKSnhRdy9pTElZeTFQR1FicFlURm4rZXBYWVNYRUR1ODhpcHBjMUhyaGhCZXNiajdFR1h1Wnd1NnlrR3JCdmRITUtvcHdpVGtXRmdNZU9FQmluczdWQjd4R3lxNVl3Ui92SEZDQUFRc2lCQUNmUjlrUGdBK0trTmNhUk4rUjlmN3BOT3lFL3RFcFZCL2lFMkZ3T21UeWNRQng5V1Fa&cg=967"
+            },
+            {
+              "title": "考選部111年內軌四等警察情境實務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=601&s=1105&q=1"
+            },
+            {
+              "title": "考選部原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=111070&c=601&s=1105&q=1"
+            },
+            {
+              "title": "考選部最終更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=111070&c=601&s=1105&q=1"
+            },
+            {
+              "title": "全國法規資料庫・警察職權行使法第3、4、18、19、29條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "C並非只因精神異常或酒醉即不派遣，文字還有「無具體內容」「得簽准結案」；完整內規未取，不能由症狀標籤推定無需救護或無真實危險。 【2026-12-28法條補充】警職法第19條第1項第1、4款仍須有生命身體危險、救護或公共安全危害，且非管束不能救護／預防等要件；精神異常或酒醉的標籤本身不足以當然管束，也不能只因無具體報案內容就忽略已能辨識的危險。依法管束後危險結束即應終止、最長不得逾24小時，並須即時依法通知或交保護。這只補法定救護界線，不替代C簽准結案的派遣內規。",
+            "correction": "應先判斷是否有具體危害或救援需求並依法處理，例外簽結的要件、核准及紀錄待原文。 先辨有無具體救護或危險事實；無危險不任意管束，有危險不只憑來電內容空泛即一律不處理。"
+          }
+        ],
+        "takeaway": "110原則要受理、派遣及紀錄；特殊不派遣須有依據，不能以地方習慣代替。 法條補充：精神異常或酒醉不是自動不派遣或自動管束的充分理由，須看具體危險及救護必要性。"
+      },
+      {
+        "targetId": "duty110_s01",
+        "verified": false,
+        "model": {
+          "intro": "本題指定96年7月6日策進作法，應依該版本列點回答；目前指定原件未取得，以下先列依法作答的練習架構。",
+          "basis": "已核警察職權行使法第3、4、6至8及29條；110.01.27臨檢安全工作指引屬後續版本參考，不能代替96.07.06指定文件。",
+          "analysis": "一、法源與發動要件\n區分第6、7條身分查證與第8條交通工具攔停；具體事實符合要件始採必要措施，並表明身分、告知事由。\n二、必要措施與執勤安全\n依個案要件查驗證件、檢查危險物或要求離車，不因盤查名義概括搜索。衡量勤務時地、警戒分工、車流與周邊風險，妥適攜行裝備及蒐證，危急時請求支援。\n三、程序與事後處理\n帶往查證須已依詢問與出示證明文件等方法顯然無法查證身分；非遇抗拒不得使用強制力，自攔停起不得逾三小時，並即報勤指中心及通知指定親友或律師。當場異議依第29條處理。\n以上為已核法律架構，96年策進作法的全部注意事項、排列與文字仍缺，不能據此作完整指定版本背誦稿。\n\n【2026-12-28法條補充，與指定指引原文分列】\n當場異議須依第29條具體處理：認有理由應立即停止或更正；認無理由得繼續執行，但義務人或利害關係人請求時，應將異議理由製作紀錄交付，不能只概稱事後可申訴而省略當場處理。另依第3條第2項，目的已達成或依當時情形認不能達成時，應終止執行；三小時是帶往查證上限，不是每次查證都可用滿的時間。以上是法條作答補充，不是96年指引新增列點。",
+          "conclusion": "保留原題與25分配分；取得96年指定原件後，才能完成該行政規則列點的版本驗收。"
+        },
+        "amendment": {
+          "status": "review",
+          "effectiveStatus": "unverified",
+          "law": "96.07.06提升路檢盤查效能策進作法（指定版本待核）；警察職權行使法",
+          "checkedAt": "2026-12-28",
+          "note": "題目明指96.07.06策進作法。新取得110.01.27臨檢安全工作指引全文，能核一般合法性與安全作為，卻不是指定96年版本，不能據此宣稱完整指定擬答已核。 本站擬答非考選部官方評分標準；原題及配分均保留。 【2026-12-28條文補充】補第3條終止義務及第29條當場異議的有理由／無理由／請求交付紀錄分流；96.07.06指定列點仍缺。 本站擬答非官方評分標準；指定舊／新版指引缺口保持，不以此補造其原文或配分。",
+          "sources": [
+            {
+              "title": "全國法規資料庫・警察職權行使法第3、4、6至8及29條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "臺灣警察專科學校・110.01.27警署行字第1100051971號函及臨檢安全工作指引",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TG5MNmZra2VMWjRuRWZEOHRpdVpXSVFKRnhHRDd0NWJQaEtGb0FjVXdCb0xHdkhpUVRXdmpFZmVtRUpyNW1iQVBzS2tpUkZ0bEwyTVMxVHJKeDFCcENsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=eGxObHpjTStOWG41L3JxVXFBTWZYamNjUUNYelUzaUVPU1d6c0dSUlZSUUMzcHpVMlY4U2VtejZLR2pqQzY4UzFwT2JDVjBadk5kVW9QUy9VNkdqNmZJSWZ2WmpONWxGWEtMUlVIRHRxK3liQ0pZLzlCRHQ0ak9tcldWTEFEUFRMaTEreXBmOGtqd2pBd0ViZkgvWXdDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "全國法規資料庫・警察職權行使法第3、4、18、19、29條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            }
+          ]
+        }
+      },
+      {
+        "targetId": "duty115_s01",
+        "verified": false,
+        "model": {
+          "intro": "臨檢盤查前應先具合法發動要件，再完成環境與人車風險評估。以下區分110版已核五項與114修正的警政署官方摘要；115試題所據修正後完整列點仍待核。",
+          "basis": "110.01.27警署行字第1100051971號函頒指引，陸「為避免遭受被盤查者攻擊或車輛衝撞，臨檢盤查前應注意事項」；警政署114年6月大事記PDF第3頁序26確認114.06.27以警署行字第1140123663號函修正；114年度警政署及所屬決算書總說明第39頁列修正安全重點。另依警職法第3、4、6至8條。",
+          "analysis": "依已核110版陸，五項標題如下：\n一、巡邏車停放適當位置：事前考量車流、接近與撤離空間，避免將員警置於衝撞動線。\n二、與被盤查人、車保持適當位置：接近前觀察車內及周邊，保持能反應與掩護的位置。\n三、警戒位置及監視重點：事先分工接觸、查驗與警戒，注意手部、可疑物及車輛動態。\n四、提高警覺，應勤裝備使用前之預備：確認通訊、錄影及防護裝備狀況，依實際威脅作必要準備。\n五、對周邊狀況監控與掌握：觀察周邊人車、同夥與環境變化，情勢升高即通報請求支援。\n五項標題為110版直接原文；冒號後為教學解說，不是原件細項或官方配分。\n\n114修正的官方摘要另可補充下列安全限制：\n（一）執行臨檢盤查時，應確認停車位置及警力任務分工。\n（二）嚴禁頭、手伸入車內，或以自身身體攀附阻擋等攔檢危險行為。\n（三）應結合「組合警力執行攔檢、盤查、逮捕、帶離等執勤安全觀念及執勤要領」。\n這三項係依警政署114年度決算書總說明第39頁修正摘要所作的教學歸納，不是修正後「陸、一至三」原文或原件款次，亦未補足各項停車位置、任務分工的詳細規定。114年6月大事記第3頁可確認114.06.27以警署行字第1140123663號函修正；但該函附件及修正對照表尚缺，不能將110五項或決算摘要冒稱115試題所據新版完整答案，本題保留待核。\n\n【2026-12-28法條補充，與指定指引原文分列】\n安全評估不取代法定程序。依第4條，員警應著制服或出示證件表明身分並告知事由；未依規定者人民得拒絕，不能只因其要求表明身分就逕視為抗拒而升高強制。依第3條，應選對人民權益侵害最少的適當方法，目的已達成或當時已無法達成即終止；具體危險升高時依法調整位置與分工、通報支援，不能把安全指引當成不受比例及程序限制的概括授權。這是現行法條的執勤界線，不冒充114修正後陸一至三。",
+          "conclusion": "臨檢盤查應事前確認位置與分工，維持警戒及裝備準備，並嚴禁頭手伸入車內及以自身身體攀附阻擋。現可核對110版五項及114官方修正摘要，尚不能宣稱已核115試題所據新版全部內容。"
+        },
+        "amendment": {
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "law": "提升臨檢盤查效能及安全工作指引110.01.27版陸；114.06.27警署行字第1140123663號修正重點（函附件全文待核）",
+          "checkedAt": "2026-12-28",
+          "date": "114.06.27（官方大事記PDF第3頁序26，已視覺核對日期合併儲存格）",
+          "oldRule": "此前擬答只列110版五項及一般性安全解說，尚未納入114年度警政署官方修正摘要明載的攔檢危險行為禁制。",
+          "newRule": "補入114年度決算直接明載的停車位置、任務分工、嚴禁頭手伸入車內及以自身身體攀附阻擋，並結合組合警力執勤安全觀念及要領；保留舊五項為110版，不冒列為新版陸一至三或完整答案。",
+          "note": "本輪直接取得警政署114年6月大事記PDF第3頁與114年度決算書PDF第45頁／印頁39。前者6/27日期合併儲存格涵蓋序25至29，序26明載1140123663號修正函；後者明載停車位置、任務分工、嚴禁頭手伸入車內及以自身身體攀附阻擋等攔檢危險行為，並結合組合警力要領，已據以實質補充擬答。決算只屬修正重點的官方摘要，尚缺1140123663號函附件全文與修正對照，陸一至三完整原文及舊五項新位置仍待核，故verified=false、保留review。本站擬答非考選部官方評分標準；原題與配分均保持。查核日不是修正或生效日。 【2026-12-28條文補充】補第3、4條表明身分、告知事由、合法拒絕與比例／終止義務；1140123663函附件及陸一至三仍缺。 本站擬答非官方評分標準；指定舊／新版指引缺口保持，不以此補造其原文或配分。",
+          "sources": [
+            {
+              "title": "臺灣警察專科學校・110.01.27警署行字第1100051971號函及臨檢安全工作指引",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=TG5MNmZra2VMWjRuRWZEOHRpdVpXSVFKRnhHRDd0NWJQaEtGb0FjVXdCb0xHdkhpUVRXdmpFZmVtRUpyNW1iQVBzS2tpUkZ0bEwyTVMxVHJKeDFCcENsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=eGxObHpjTStOWG41L3JxVXFBTWZYamNjUUNYelUzaUVPU1d6c0dSUlZSUUMzcHpVMlY4U2VtejZLR2pqQzY4UzFwT2JDVjBadk5kVW9QUy9VNkdqNmZJSWZ2WmpONWxGWEtMUlVIRHRxK3liQ0pZLzlCRHQ0ak9tcldWTEFEUFRMaTEreXBmOGtqd2pBd0ViZkgvWXdDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "臺灣警察專科學校113.10.15附件・提升臨檢盤查效能及安全工作指引（內文仍為110.01.27版7頁）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=cm56ejcwTk1Hd2pIRWZjSHFwRzNVdVJPbFBvMEUrcnhyWHB6SHlpY2J0MWRCRHNuRzhZaFNFRFpHYStBMWNPVGJGTFJsL1BiRGh3VUFzL0w3a2xxTGlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=WUd0ZzJHdnVSWG52RE1qUUJZOUNzcjZrZ2R4R29UVGRKTnR3THZhT1N1U293UHA3MXFRWFlGN3Jrby9zVU5jY2RuY0t2VDZBVTFGSVcySkNjelJVQTB6Y05ld1BWbS9WYXphRVFRam8wWHlnYVYrSGoxS0FMQXM1RmJGYU9najJLVlFmNGhOaGNEcGs4bkVBY2ZWa0dRPT0=&cg=967"
+            },
+            {
+              "title": "內政部警政署114年6月大事紀要・PDF第3頁序26（6/27合併日期儲存格）",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?module=events&detailNo=1392776354088357888&type=s"
+            },
+            {
+              "title": "全國法規資料庫・警察職權行使法第3、4、6至8及29條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "內政部警政署・114年度警政署及所屬決算書（審定版）總說明第39頁／PDF第45頁，修正臨檢指引實質安全重點",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?module=govinfo&detailNo=1471758870165590016&type=s"
+            },
+            {
+              "title": "全國法規資料庫・警察職權行使法第3、4、18、19、29條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            }
+          ]
+        }
+      }
+    ],
+    "createdAt": 1798416919139
   }
 ]

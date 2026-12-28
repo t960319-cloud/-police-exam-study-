@@ -1,0 +1,149 @@
+{
+  "batch": "P70-A",
+  "passed": true,
+  "checkedAtUTC": "2026-12-28T00:16:57.751Z",
+  "updatedChoices": 8,
+  "updatedEssays": 2,
+  "updatedOptionExplanations": 11,
+  "targets": [
+    {
+      "id": "law112-inner-21",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "privacy"
+      ],
+      "remainingGap": "新增個資第5、6、15、16條的分流；C中性轉達與揭露列管身分的專門涵攝原件仍缺。"
+    },
+    {
+      "id": "duty110_13",
+      "kind": "choice",
+      "options": [
+        0
+      ],
+      "sources": [
+        "police"
+      ],
+      "remainingGap": "補第18條第1、2項的提前註銷及停止利用規範；城市監視影像轉作交通舉發之指定直接涵攝仍缺。"
+    },
+    {
+      "id": "duty115_08",
+      "kind": "choice",
+      "options": [
+        2,
+        3
+      ],
+      "sources": [
+        "procedure",
+        "penalty"
+      ],
+      "remainingGap": "新增行政程序法10及行政罰法18、19的裁量層次；仍未以這些條文代解A精確判錯理由或D全部學理。"
+    },
+    {
+      "id": "law114-inner-13",
+      "kind": "choice",
+      "options": [
+        1,
+        3
+      ],
+      "sources": [
+        "children",
+        "police"
+      ],
+      "remainingGap": "補兒少56、57與警職19、20的機關、24／72小時及程序分流；不以此定出B在學理分類上必錯。"
+    },
+    {
+      "id": "duty112_09",
+      "kind": "choice",
+      "options": [
+        0
+      ],
+      "sources": [
+        "restraints"
+      ],
+      "remainingGap": "新增一般戒具第3、6條直接原文，區別手冊222公用運輸情境；固定座位、警力及通報細節的專門SOP仍缺。"
+    },
+    {
+      "id": "duty113_21",
+      "kind": "choice",
+      "options": [
+        1,
+        3
+      ],
+      "sources": [
+        "restraints"
+      ],
+      "remainingGap": "補戒具第3、5條原則、刑度與其他危險及少年保護事件準用；A發動順序與C座位的警備車SOP仍缺。"
+    },
+    {
+      "id": "scene112-05",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "domestic"
+      ],
+      "remainingGap": "補家暴48及50的保護令前措施、書面紀錄與24小時通報；112全國定訪條點、頻率及115承接仍以原備註保留。"
+    },
+    {
+      "id": "scene111-02",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "police"
+      ],
+      "remainingGap": "補警職19救護必要性、終止與通知；A至C不再派遣例外及簽准完整SOP仍缺。"
+    },
+    {
+      "id": "duty110_s01",
+      "kind": "essay",
+      "sources": [
+        "police"
+      ],
+      "remainingGap": "補第3條終止義務及第29條當場異議的有理由／無理由／請求交付紀錄分流；96.07.06指定列點仍缺。"
+    },
+    {
+      "id": "duty115_s01",
+      "kind": "essay",
+      "sources": [
+        "police"
+      ],
+      "remainingGap": "補第3、4條表明身分、告知事由、合法拒絕與比例／終止義務；1140123663函附件及陸一至三仍缺。"
+    }
+  ],
+  "curatedEvents": 113,
+  "priorEventsPreserved": 112,
+  "unchangedQuestions": 902,
+  "unchangedEssays": 64,
+  "unchangedLawCards": 33,
+  "allRaw1009ItemsUnchanged": true,
+  "originalPromptsOptionsTruthOfficialGradingAndEssayAllocationsUnchanged": true,
+  "gradingCombinationsCompared": 14560,
+  "priorExplanationCompletionMetadataUnchanged": true,
+  "unverifiedSourceStatusesRetained": true,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "mergedDataSha256": "32741e7b7d2c3ab2e9a4048d867f092e5415956b090c107c9916e7c01f27e376",
+  "eventSha256": "98940a606691a65fede2359aa374296ac5ca14e8bafdb193f44b541f3d9bfb09",
+  "legalSourceExcerptSha256": "b3968d9a02aaaf34ece42048d201ceb2114de51843038a11a5f3ec94a9496dd7",
+  "productionLearningWrites": 0,
+  "productionDeploymentPerformed": false,
+  "checks": {
+    "completeness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "passed",
+    "build": "passed"
+  }
+}

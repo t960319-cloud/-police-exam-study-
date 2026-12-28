@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（239 份）
+## 法規查證與證據（241 份）
+
+- [P70已補8選擇及2申論的逐題範圍](legal-review-2026-12-28-p70.md)
+- [P70全部1009項與14560給分保護稽核](legal-review-2026-12-28-p70-audit.json)
 
 - [P70七部法規條文與固定8＋2採入範圍](legal-research-2026-12-28-p70-statutes.json)
 - [P70官方條文原文摘錄、版本及取得雜湊](legal-sources/p70-2026-12-28-statutes.json)
