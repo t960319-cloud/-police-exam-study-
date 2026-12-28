@@ -10,7 +10,7 @@ export type LegalPatch = {
   takeaway?: string;
   model?: Essay["model"];
   currentAnswer?: string | null;
-  lawContent?: Pick<Law,"original"|"originalLabel"|"core"|"points"|"traps"|"memory"|"scenario"|"version"|"verified"|"verificationNote"|"sources">;
+  lawContent?: Pick<Law,"original"|"originalLabel"|"core"|"points"|"traps"|"memory"|"scenario"|"version"|"verified"|"verificationNote"|"sources"> & Partial<Pick<Law,"subtitle">>;
 };
 export type LegalEvent = {
   eventId: string;
@@ -63,6 +63,7 @@ export function validateLegalEvent(value: unknown, targetIds: Set<string>): valu
     if (p.model && !["intro", "basis", "analysis", "conclusion"].every(k => bounded(p.model?.[k as keyof Essay["model"]]))) return false;
     if (p.lawContent) {
       const l=p.lawContent;
+      if(l.subtitle!==undefined&&!bounded(l.subtitle,300))return false;
       if(!["original","originalLabel","core","memory","scenario","version","verificationNote"].every(k=>bounded(l[k as keyof typeof l])) || typeof l.verified!=="boolean" || !officialSources(l.sources))return false;
       if(![l.points,l.traps].every(a=>Array.isArray(a)&&a.length>0&&a.length<=40&&a.every(t=>bounded(t))))return false;
     }
