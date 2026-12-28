@@ -1,0 +1,288 @@
+{
+  "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+  "version_number": 76,
+  "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_b7f94157dc3481918a078b15533d9618",
+  "commit_sha": "9e5015d2d2cf009e78de6c86d449deb0f7665e67",
+  "deployment": {
+    "id": "appgdep_6b31ab5446e48191a20a59172ff4521a",
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "title": "警察四等特考複習站",
+    "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_b7f94157dc3481918a078b15533d9618",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6af12822277881919dd2fcce0d109104",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-28T00:20:49.619738+00:00"
+  },
+  "archive_storage": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000029449206aae21cb5ac38dbc7",
+    "content_hash": "sha256:e3bd6833a8368e248e7ffdaca5874f259fdc476a3ada2eed7af593693ed350a6",
+    "size_bytes": 23920640,
+    "file_count": 188
+  },
+  "access": {
+    "version": 76,
+    "status": "active",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "accessMode": "public",
+    "accessPolicyUnchanged": true,
+    "authClientUnchanged": true
+  },
+  "normalGithubAndSitesPushBeforeSave": true,
+  "archive": {
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "commit_sha": "9e5015d2d2cf009e78de6c86d449deb0f7665e67",
+    "archive": "/workspace/police-p70/police-release-9e5015d.tar",
+    "sha256": "450e235e2bf460ef9cbcff20aa3143c6dc737a685efd3b9fd487c87825bfa0b7",
+    "bytes": 24104960,
+    "fileCount": 188,
+    "curatedUpdatesCompiled": 113,
+    "migrationFilesMatched": 7,
+    "sqlMigrationsMatched": 3,
+    "databaseBinding": "DB",
+    "workerEntry": "dist/server/index.js",
+    "credentialsLocalDatabasesOrLearningRecordsIncluded": false
+  },
+  "beforeHttp": {
+    "readAtUtc": "2026-12-28T00:17:33.389287+00:00",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "pages": [
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "b7a2c15d7e16a1ead18184583071329eb0fd26b0672953a81db47c8111eb808f"
+      },
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "80e0b7906fea754eede3d6646cee47213562f0a9f802aee9a0a3ba126e5fed1a"
+      },
+      {
+        "http": 200,
+        "events": 15,
+        "sha256": "b4b86ef05b8515833e6440129f23ca8eee2d3a78389c9a49bc459c41d3d9a1dd"
+      }
+    ],
+    "eventCount": 115,
+    "pageCount": 3,
+    "studyDataWrites": 0
+  },
+  "readback": {
+    "readAtUtc": "2026-12-28T00:21:04.681043+00:00",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "pages": [
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "b7a2c15d7e16a1ead18184583071329eb0fd26b0672953a81db47c8111eb808f"
+      },
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "40ac237cff5917cec102564fbda49abd274177ccf3367b9922969c505b993ef3"
+      },
+      {
+        "http": 200,
+        "events": 16,
+        "sha256": "7401631ba0cb83cb16bbf1309c0d73153bdd9d514b6be3d5ed88c9d9096ec456"
+      }
+    ],
+    "eventCount": 116,
+    "pageCount": 3,
+    "studyDataWrites": 0
+  },
+  "replay": {
+    "passed": true,
+    "productionEvents": 116,
+    "pages": [
+      50,
+      50,
+      16
+    ],
+    "originalProductionEventsPreserved": 115,
+    "curatedPayloadsMatchSource": 113,
+    "newEventsPublished": 1,
+    "all1009ItemsReplayEqualToSource": true,
+    "mergedCanonicalSha256": "92faac8df27c3a474b63de9a387059c488d79afdad5fca4fbb3057f9b0b9a108",
+    "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+    "gradingCombinationsCompared": 14560,
+    "pendingExplanations": [
+      0,
+      0
+    ],
+    "sourceNotes": [
+      82,
+      4
+    ],
+    "enrichedQuestionTakeawaysPublished": 90,
+    "specificFeedbackOptionsPublished": 116,
+    "agentExplanationCorrected": true,
+    "originalOfficialAnswerPreserved": "D",
+    "studyDataWrites": 0,
+    "statutorySupplementChoices": 8,
+    "statutorySupplementEssays": 2,
+    "supplementedOptionExplanations": 11,
+    "formalAccountLoginOrWritesRetested": false,
+    "browserViewportMatrixRerun": false
+  },
+  "contentAudit": {
+    "batch": "P70-A",
+    "passed": true,
+    "checkedAtUTC": "2026-12-28T00:16:57.751Z",
+    "updatedChoices": 8,
+    "updatedEssays": 2,
+    "updatedOptionExplanations": 11,
+    "targets": [
+      {
+        "id": "law112-inner-21",
+        "kind": "choice",
+        "options": [
+          2
+        ],
+        "sources": [
+          "privacy"
+        ],
+        "remainingGap": "新增個資第5、6、15、16條的分流；C中性轉達與揭露列管身分的專門涵攝原件仍缺。"
+      },
+      {
+        "id": "duty110_13",
+        "kind": "choice",
+        "options": [
+          0
+        ],
+        "sources": [
+          "police"
+        ],
+        "remainingGap": "補第18條第1、2項的提前註銷及停止利用規範；城市監視影像轉作交通舉發之指定直接涵攝仍缺。"
+      },
+      {
+        "id": "duty115_08",
+        "kind": "choice",
+        "options": [
+          2,
+          3
+        ],
+        "sources": [
+          "procedure",
+          "penalty"
+        ],
+        "remainingGap": "新增行政程序法10及行政罰法18、19的裁量層次；仍未以這些條文代解A精確判錯理由或D全部學理。"
+      },
+      {
+        "id": "law114-inner-13",
+        "kind": "choice",
+        "options": [
+          1,
+          3
+        ],
+        "sources": [
+          "children",
+          "police"
+        ],
+        "remainingGap": "補兒少56、57與警職19、20的機關、24／72小時及程序分流；不以此定出B在學理分類上必錯。"
+      },
+      {
+        "id": "duty112_09",
+        "kind": "choice",
+        "options": [
+          0
+        ],
+        "sources": [
+          "restraints"
+        ],
+        "remainingGap": "新增一般戒具第3、6條直接原文，區別手冊222公用運輸情境；固定座位、警力及通報細節的專門SOP仍缺。"
+      },
+      {
+        "id": "duty113_21",
+        "kind": "choice",
+        "options": [
+          1,
+          3
+        ],
+        "sources": [
+          "restraints"
+        ],
+        "remainingGap": "補戒具第3、5條原則、刑度與其他危險及少年保護事件準用；A發動順序與C座位的警備車SOP仍缺。"
+      },
+      {
+        "id": "scene112-05",
+        "kind": "choice",
+        "options": [
+          2
+        ],
+        "sources": [
+          "domestic"
+        ],
+        "remainingGap": "補家暴48及50的保護令前措施、書面紀錄與24小時通報；112全國定訪條點、頻率及115承接仍以原備註保留。"
+      },
+      {
+        "id": "scene111-02",
+        "kind": "choice",
+        "options": [
+          2
+        ],
+        "sources": [
+          "police"
+        ],
+        "remainingGap": "補警職19救護必要性、終止與通知；A至C不再派遣例外及簽准完整SOP仍缺。"
+      },
+      {
+        "id": "duty110_s01",
+        "kind": "essay",
+        "sources": [
+          "police"
+        ],
+        "remainingGap": "補第3條終止義務及第29條當場異議的有理由／無理由／請求交付紀錄分流；96.07.06指定列點仍缺。"
+      },
+      {
+        "id": "duty115_s01",
+        "kind": "essay",
+        "sources": [
+          "police"
+        ],
+        "remainingGap": "補第3、4條表明身分、告知事由、合法拒絕與比例／終止義務；1140123663函附件及陸一至三仍缺。"
+      }
+    ],
+    "curatedEvents": 113,
+    "priorEventsPreserved": 112,
+    "unchangedQuestions": 902,
+    "unchangedEssays": 64,
+    "unchangedLawCards": 33,
+    "allRaw1009ItemsUnchanged": true,
+    "originalPromptsOptionsTruthOfficialGradingAndEssayAllocationsUnchanged": true,
+    "gradingCombinationsCompared": 14560,
+    "priorExplanationCompletionMetadataUnchanged": true,
+    "unverifiedSourceStatusesRetained": true,
+    "pendingExplanations": [
+      0,
+      0
+    ],
+    "sourceNotes": [
+      82,
+      4
+    ],
+    "mergedDataSha256": "32741e7b7d2c3ab2e9a4048d867f092e5415956b090c107c9916e7c01f27e376",
+    "eventSha256": "98940a606691a65fede2359aa374296ac5ca14e8bafdb193f44b541f3d9bfb09",
+    "legalSourceExcerptSha256": "b3968d9a02aaaf34ece42048d201ceb2114de51843038a11a5f3ec94a9496dd7",
+    "productionLearningWrites": 0,
+    "productionDeploymentPerformed": false
+  },
+  "recordedAtUTC": "2026-12-28T00:22:16.095685+00:00",
+  "checks": {
+    "contentCompleteness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "passed",
+    "build": "passed"
+  },
+  "databaseHostingMigrationsIdentityAndStudySyncCodeUnchanged": true,
+  "productionLearningWrites": 0,
+  "formalLoginAndWriteRecheckPerformed": false,
+  "browserQa": "No interface or runtime code change. P69 four-viewport readonly results retained; not rerun in this content-only batch. Full production legal API and all1009-item replay verified.",
+  "legalScope": "8選擇／2申論、11處解析；只新增已讀官方法條可支持範圍，原指定內規、手冊及學理缺口仍保留。"
+}
