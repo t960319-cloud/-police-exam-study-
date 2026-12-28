@@ -492,7 +492,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（46 份）
+## 發布與正式站證據（47 份）
+
+- [P71 v77原生發布及117事件／114整理／全1009項讀回](production-legal-p71-release-2026-12-28.json)
 
 - [P70 v76原生發布及116事件／113整理／全1009項回讀](production-legal-p70-release-2026-12-28.json)
 

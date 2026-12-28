@@ -1,0 +1,330 @@
+{
+  "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+  "version_number": 77,
+  "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_9c1b8d76d1dc8191bac61e0e830d7274",
+  "commit_sha": "4a2513c349fce3ebbe00b38fba82aa9af97dfb12",
+  "deployment": {
+    "id": "appgdep_6b31af910fd4819184ea66acf2f0d24b",
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "title": "警察四等特考複習站",
+    "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_9c1b8d76d1dc8191bac61e0e830d7274",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6af12822277881919dd2fcce0d109104",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-28T00:38:53.137341+00:00"
+  },
+  "archive_storage": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000b8e09206ad1ec51f49334b39",
+    "content_hash": "sha256:bf13ef6f24267a6b43153804e9a50966d437a3cd71cf5ac8e5f636ff19689fbc",
+    "size_bytes": 23982080,
+    "file_count": 188
+  },
+  "access": {
+    "version": 77,
+    "status": "active",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "accessMode": "public",
+    "accessPolicyUnchanged": true,
+    "authClientUnchanged": true
+  },
+  "normalGithubAndSitesPushBeforeSave": true,
+  "archive": {
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "commit_sha": "4a2513c349fce3ebbe00b38fba82aa9af97dfb12",
+    "archive": "/workspace/police-p71/police-release-4a2513c.tar",
+    "sha256": "2e45db37e1c10bb92534afbe5a44d60feff48a8f4f08c0a41225fba65bee8437",
+    "bytes": 24176640,
+    "fileCount": 188,
+    "curatedUpdatesCompiled": 114,
+    "migrationFilesMatched": 7,
+    "sqlMigrationsMatched": 3,
+    "databaseBinding": "DB",
+    "workerEntry": "dist/server/index.js",
+    "credentialsLocalDatabasesOrLearningRecordsIncluded": false
+  },
+  "beforeHttp": {
+    "readAtUtc": "2026-12-28T00:35:11.716454+00:00",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "pages": [
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "4bbaf4322d28e63d51904d3c631b441544b48b050177e8810f950f415bb3a104"
+      },
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "40ac237cff5917cec102564fbda49abd274177ccf3367b9922969c505b993ef3"
+      },
+      {
+        "http": 200,
+        "events": 16,
+        "sha256": "7401631ba0cb83cb16bbf1309c0d73153bdd9d514b6be3d5ed88c9d9096ec456"
+      }
+    ],
+    "eventCount": 116,
+    "pageCount": 3,
+    "studyDataWrites": 0
+  },
+  "readback": {
+    "readAtUtc": "2026-12-28T00:39:16.955223+00:00",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "pages": [
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "c72c092b12098585506783a1b83351c48a829a10cb01c9c32c8838dea7c899db"
+      },
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "d75ced100b205a43f464c1b5cddd650cc15c57a178fe168e7d11a0ee5e332ee4"
+      },
+      {
+        "http": 200,
+        "events": 17,
+        "sha256": "b0c7f46239c807ee819d1bd88ebf26b7acb90000559ebc2da84c03c7bfd7257d"
+      }
+    ],
+    "eventCount": 117,
+    "pageCount": 3,
+    "studyDataWrites": 0
+  },
+  "replay": {
+    "passed": true,
+    "productionEvents": 117,
+    "pages": [
+      50,
+      50,
+      17
+    ],
+    "originalProductionEventsPreserved": 116,
+    "curatedPayloadsMatchSource": 114,
+    "newEventsPublished": 1,
+    "all1009ItemsReplayEqualToSource": true,
+    "mergedCanonicalSha256": "753578f90f4597bd69c4e7afc7c442ae7a4ce2ba7e707d0201dd72d5b19de81a",
+    "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+    "gradingCombinationsCompared": 14560,
+    "pendingExplanations": [
+      0,
+      0
+    ],
+    "sourceNotes": [
+      82,
+      4
+    ],
+    "enrichedQuestionTakeawaysPublished": 90,
+    "specificFeedbackOptionsPublished": 116,
+    "agentExplanationCorrected": true,
+    "originalOfficialAnswerPreserved": "D",
+    "studyDataWrites": 0,
+    "statutorySupplementChoices": 13,
+    "statutorySupplementEssays": 0,
+    "supplementedOptionExplanations": 20,
+    "formalAccountLoginOrWritesRetested": false,
+    "browserViewportMatrixRerun": false
+  },
+  "contentAudit": {
+    "batch": "P71-A",
+    "passed": true,
+    "checkedAtUTC": "2026-12-28T00:35:08.190Z",
+    "updatedChoices": 13,
+    "updatedEssays": 0,
+    "updatedOptionExplanations": 20,
+    "targets": [
+      {
+        "id": "investigation110_13",
+        "kind": "choice",
+        "options": [
+          0,
+          3
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "補刑訴5與230、231的法院／警察分工及立即調查；110年詐欺面交優先專則原件仍缺。"
+      },
+      {
+        "id": "investigation110_28",
+        "kind": "choice",
+        "options": [
+          1
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "補刑訴245訊問通知及在場保障，未拿它取代110年指認專門通知／等待原件。"
+      },
+      {
+        "id": "investigation110_39",
+        "kind": "choice",
+        "options": [
+          3
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "新增刑訴8的法院繫屬與警察受理先後區別；110匯款詐欺專則及其後承接仍缺。"
+      },
+      {
+        "id": "investigation112_04",
+        "kind": "choice",
+        "options": [
+          3
+        ],
+        "sources": [
+          "wiretap"
+        ],
+        "remainingGap": "補監察書期間／方法等範圍及執行、建置機關區別；C指定投單系統及層級原件仍缺。"
+      },
+      {
+        "id": "investigation114_03",
+        "kind": "choice",
+        "options": [
+          0
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "補法院繫屬、警方立即調查與主辦協調的層次，當期手冊與特別分工仍未全核。"
+      },
+      {
+        "id": "investigation114_08",
+        "kind": "choice",
+        "options": [
+          0,
+          2
+        ],
+        "sources": [
+          "dna-rules",
+          "dna-act"
+        ],
+        "remainingGap": "補採血人員與第8條拒絕重採的三種例外；114手冊及性侵證物保存版本仍缺。"
+      },
+      {
+        "id": "investigation114_09",
+        "kind": "choice",
+        "options": [
+          2
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "補刑訴42、43的法定筆錄／目錄及製作責任；主機專用蒐證表件原件仍缺。"
+      },
+      {
+        "id": "investigation114_10",
+        "kind": "choice",
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "補扣押標的、筆錄／收據、封緘標識及無留存必要發還；介面封緘、初篩與送刑事局規則仍缺。"
+      },
+      {
+        "id": "investigation114_20",
+        "kind": "choice",
+        "options": [
+          2
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "補第182條拒絕證言與文件搜索扣押的不同制度；C自製自持完整情形之原判決直接依據仍缺。"
+      },
+      {
+        "id": "investigation115_02",
+        "kind": "choice",
+        "options": [
+          3
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "補越區協調與搜索票／強制處分授權分流；A、C指定注意事項完整115版仍缺。"
+      },
+      {
+        "id": "investigation115_17",
+        "kind": "choice",
+        "options": [
+          3
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "新增31條之1與93條之1兩種四小時的程序區別；仍未取得115指認專門等待及例外全文。"
+      },
+      {
+        "id": "investigation115_18",
+        "kind": "choice",
+        "options": [
+          1,
+          2,
+          3
+        ],
+        "sources": [
+          "pawn"
+        ],
+        "remainingGap": "補當舖法2及23至25的主管、查察與業者通報方向；下網時限、每月次數及分局代收全國路徑仍缺。"
+      },
+      {
+        "id": "investigation115_27",
+        "kind": "choice",
+        "options": [
+          3
+        ],
+        "sources": [
+          "criminal"
+        ],
+        "remainingGap": "補刑訴98、100條之2的詢問方法禁止與準用；原附件十三四步驟仍待原件。"
+      }
+    ],
+    "curatedEvents": 114,
+    "priorEventsPreserved": 113,
+    "unchangedQuestions": 897,
+    "unchangedEssays": 66,
+    "unchangedLawCards": 33,
+    "allRaw1009ItemsUnchanged": true,
+    "originalPromptsOptionsTruthOfficialGradingAndEssayAllocationsUnchanged": true,
+    "gradingCombinationsCompared": 14560,
+    "priorExplanationCompletionMetadataUnchanged": true,
+    "unverifiedSourceStatusesRetained": true,
+    "pendingExplanations": [
+      0,
+      0
+    ],
+    "sourceNotes": [
+      82,
+      4
+    ],
+    "mergedDataSha256": "199efe7ccf6462c1905e7a9a69bba95333e455629b30f5bb0d618241d1828034",
+    "eventSha256": "59f6786d3850f7618c842c54168acf335386a6be9dd624a6c24ca73f45e1d4f8",
+    "legalSourceExcerptSha256": "059cf74b635d9459380ef283bae8ee74e60a72afe2c8c452117c5efb1e0feec1",
+    "productionLearningWrites": 0,
+    "productionDeploymentPerformed": false
+  },
+  "recordedAtUTC": "2026-12-28T00:40:49.819809+00:00",
+  "checks": {
+    "contentCompleteness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "passed",
+    "build": "passed"
+  },
+  "databaseHostingMigrationsIdentityAndStudySyncCodeUnchanged": true,
+  "productionLearningWrites": 0,
+  "formalLoginAndWriteRecheckPerformed": false,
+  "browserQa": "Content-only changes; interface and runtime code unchanged. P69 responsive readonly results retained, not rerun. Full production legal API and all1009-item replay verified.",
+  "legalScope": "13選擇、20處解析、13題短背；只補所讀條文的程序界線，未改原指定內規缺口或當年給分。"
+}
