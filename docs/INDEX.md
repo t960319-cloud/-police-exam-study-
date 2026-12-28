@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（255 份）
+## 法規查證與證據（256 份）
+
+- [P74至P76固定44選擇／1申論逐題處置及接續](legal-research-2026-12-28-p74-final-pass.json)
 
 - [P73證物保全7題11處解析](legal-review-2026-12-28-p73.md)
 - [P73原115整理及給分保護稽核](legal-review-2026-12-28-p73-audit.json)
@@ -409,7 +411,9 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（91 份）
+## 法規原文節錄（92 份）
+
+- [P74勤務條例機構／教育／督導原文](legal-sources/p74-2026-12-28-duty-framework.json)
 
 - [113道路事故規範部分修正原PDF](legal-sources/2026-12-18-road-accident113-partial.pdf)（既存4頁原UTC保留；不是全本）
 
