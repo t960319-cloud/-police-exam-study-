@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（250 份）
+## 法規查證與證據（252 份）
+
+- [P73證物保全7題來源與接續](legal-research-2026-12-28-p73-evidence.json)
+- [P73證物保全法條原文及SHA](legal-sources/p73-2026-12-28-evidence.json)
 
 - [P72勤務與採證10＋1逐題成果](legal-review-2026-12-28-p72.md)
 - [P72原1009、114事件及給分保護稽核](legal-review-2026-12-28-p72-audit.json)
