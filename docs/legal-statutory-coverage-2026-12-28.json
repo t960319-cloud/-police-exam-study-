@@ -36,16 +36,43 @@
         "investigation115_27"
       ],
       "essays": []
+    },
+    {
+      "batch": "P72-A",
+      "choices": [
+        "duty110_06",
+        "duty113_07",
+        "duty113_10",
+        "duty114_21",
+        "duty115_25",
+        "duty114_18",
+        "duty114_05",
+        "investigation111_15",
+        "investigation115_09",
+        "duty112_15"
+      ],
+      "essays": [
+        "scene113-e3"
+      ]
     }
   ],
   "uniqueChoiceIds": [
+    "duty110_06",
     "duty110_13",
     "duty112_09",
+    "duty112_15",
+    "duty113_07",
+    "duty113_10",
     "duty113_21",
+    "duty114_05",
+    "duty114_18",
+    "duty114_21",
     "duty115_08",
+    "duty115_25",
     "investigation110_13",
     "investigation110_28",
     "investigation110_39",
+    "investigation111_15",
     "investigation112_04",
     "investigation114_03",
     "investigation114_08",
@@ -53,6 +80,7 @@
     "investigation114_10",
     "investigation114_20",
     "investigation115_02",
+    "investigation115_09",
     "investigation115_17",
     "investigation115_18",
     "investigation115_27",
@@ -63,22 +91,11 @@
   ],
   "uniqueEssayIds": [
     "duty110_s01",
-    "duty115_s01"
-  ],
-  "nextBatch": "P72-A",
-  "plannedChoiceIds": [
-    "duty110_06",
-    "duty113_07",
-    "duty113_10",
-    "duty114_21",
-    "duty115_25",
-    "duty114_18",
-    "duty114_05",
-    "investigation111_15",
-    "investigation115_09",
-    "duty112_15"
-  ],
-  "plannedEssayIds": [
+    "duty115_s01",
     "scene113-e3"
-  ]
+  ],
+  "nextBatch": "P73-R then P73-A",
+  "uniqueChoiceCount": 31,
+  "uniqueEssayCount": 3,
+  "publicationStatus": "P70及P71已上線；P72內容檢查完成，待與P73同源發布"
 }

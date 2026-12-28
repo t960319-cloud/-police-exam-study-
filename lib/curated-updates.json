@@ -59702,5 +59702,662 @@
       }
     ],
     "createdAt": 1798418090180
+  },
+  {
+    "eventId": "legal-20261228-p72-duty-additions",
+    "kind": "update",
+    "checkedAt": "2026-12-28",
+    "summary": "P72-A：10選擇與1申論補勤務紀律、行政協助、查訪、備勤與指揮、採樣封緘、性侵保存例外及事故兩種七日。只採已核條文，考年指定內規、口令及數值保留備註；原題與給分不變。",
+    "sources": [
+      {
+        "title": "全國法規資料庫・公務員服務法第3、5、6、8、11條（111修正版作現行對照）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020038"
+      },
+      {
+        "title": "全國法規資料庫・警察勤務條例第11、17、18、21、22條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+      },
+      {
+        "title": "全國法規資料庫・性侵害犯罪防治法第15、17條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080079"
+      },
+      {
+        "title": "全國法規資料庫・道路交通事故處理辦法第10、13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+      },
+      {
+        "title": "全國法規資料庫・治安顧慮人口查訪辦法第5至9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080147"
+      },
+      {
+        "title": "全國法規資料庫・行政程序法第19條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030055"
+      },
+      {
+        "title": "全國法規資料庫・個人資料保護法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+      },
+      {
+        "title": "全國法規資料庫・去氧核醣核酸樣本採集準則第5、6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080196"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "duty110_06",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "checkedAt": "2026-12-28",
+          "effectiveStatus": "mixed",
+          "law": "警察機關強化勤務業務紀律實施要點第2、4、6點之官方個案引文（完整當期與現行原件仍缺）",
+          "oldRule": "A原僅據報案流程及一般繪圖品質分析，D原主要以地方守望細則對照，C未列明第6點的勤務範圍。",
+          "newRule": "補上全國第4點第10款禁止繪圖草率、勤務中從事無關事務，以及第6點以執行勤務時為範圍的直接引文；依題面限縮涵攝，未取得要點完整指定版本者仍待核。",
+          "note": "接續已保存原下載UTC的保訓會114／115年決定，本輪重核全文hash。A由114公審000724直接引第4點第10款，毋須取得全部繪圖技術規則才能說明不得草率；C依115公審000120第6點「執行勤務時」與題面「勤餘」分開判斷，不假造購餐許可條；D依115公審003204第4點勤務無關事務及守望聊天個案補強，不把所有併崗一律視為違紀。這些是個案引文及有限涵攝，不冒充110年或最新要點完整原件；當期全文與沿革未齊，verified=false、review保持。原題、選項、真假及官方全部給分不動；查核日不是修法日。 【P72條文補充】補事故記錄、受理勤勉、勤餘與擅離及守望任務；110指定紀律全文沿革仍缺。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "sources": [
+            {
+              "title": "考選部110年內軌四等警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=110070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部最終答案及更正清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+            },
+            {
+              "title": "警專公開・1100719警察機關受理報案e化平臺作業程序完整3頁",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=OWNEZm1sS1dtSExEWVIxTlhmbCtGY1ZuOVB4d0FlVWpqM3RIMHNQQ2ZmN2Z1Mk5iSmN6WFFtSlpXV2xCd3MwckZ2cE44S0tLdzJIR05jVUFyUFNmL0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=MkRkKzFPUlJPTEUvTFRyZ1h5UlhEb0hzZllzM3Q3MTRSdllqNTQ3K3J2WUtWR3QxN0NIMDJ2dHZXTGMxNWdaRzJFTEVZaTNaaWVmeFpES1JVRnJFTkpLRUJlYzBBWXNHUm8wU2lnQ0xzYjFzQmFzdkFUUllkS1h3OXdTaWZGVGNJQUlNakRFclZPd3VwL0c3dys3TDlDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "保訓會111公審決字第000627號完整決定書",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=174264"
+            },
+            {
+              "title": "保訓會114公審決字第000724號（114.9.30），理由一第4點第10款引文",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186435"
+            },
+            {
+              "title": "保訓會115公審決字第003204號（115.9.15），理由一勤務無關事務及守望個案",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=187848"
+            },
+            {
+              "title": "保訓會115公審決字第000120號，理由一第6點執行勤務範圍",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=186459"
+            },
+            {
+              "title": "全國法規資料庫・公務員服務法第3、5、6、8、11條（111修正版作現行對照）",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020038"
+            },
+            {
+              "title": "全國法規資料庫・警察勤務條例第11、17、18、21、22條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+            },
+            {
+              "title": "全國法規資料庫・道路交通事故處理辦法第10、13條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "保訓會114公審000724理由一直接引用全國紀律要點第4點第10款：「處理交通事故態度不佳、蒐證不全、繪圖草率、執法不公或敷衍了事。」A自稱繪圖草率卻以本人看得懂為足，與這項要求不符；不必另外取得全部測繪技術規則才能辨認這個違失。 【2026-12-28勤務法條補充】事故處理辦法第10條不以本人看得懂為足，要求現場圖或草圖及攝影、詳實調查紀錄，並記錄當事人與證人陳述。製圖是可供後續核對的蒐證紀錄，不只是承辦人自己的工作便條。",
+            "correction": "趕辦時效與正確記錄須同時兼顧；事故圖應供案件處理與後續查核使用，不能只求承辦人自行辨讀。該決定的114年個案不代替110年指定版全文。 圖面及紀錄應可與現場跡證、陳述相互核對；不能用趕時效免除詳實紀錄。"
+          },
+          {
+            "index": 1,
+            "explanation": "B不能只以態度懇切就認定已妥善受理。新增111公審000627理由一直接引「警察機關強化勤務業務紀律實施要點」第2點：應迅速依法妥善處理，禁止藉故推諉怠忽、無故延誤，以及不當勸阻民眾報案。這補上原題指定紀律要點本身的直接文字，不再只有e化流程交叉分析；是否及如何移轉交通專業單位仍須交通事故程序具體判斷。 【2026-12-28勤務法條補充】現行公務員服務法第8條要求執行職務切實，不得畏難規避、互相推諉或無故稽延。這提供一般義務，仍須依法受理、交接或移轉，不因稱專業單位處理較好就當然完成原受理義務；111版只作現行對照，不冒充110當年紀律要點。",
+            "correction": "先依法受理並處理，再依權責合法移轉；禮貌請去交通分隊不能單獨證成履行受理義務。這份決定針對性騷擾、傷害報案，不把個案處理細目套成A3交通事故全部移轉規則。 態度與受理處置是不同層次，專業轉介仍須依法處理。"
+          },
+          {
+            "index": 2,
+            "explanation": "115公審000120理由一引第6點，以「執行勤務時」要求服裝整潔、儀容端莊、態度和藹。題面C明說勤餘，且僅述著制服購買午餐，沒有擅離崗位、服儀不整或影響勤務等事實；不能只因穿制服便推定正在服勤或自行添入違紀事實。 【2026-12-28勤務法條補充】現行服務法第11條禁止未經同意擅離職守，但勤餘購餐與擅離當班崗位不是同一事實。題目沒有當班擅離等情節，不能只看制服就自行補入違失。",
+            "correction": "保留官方C；這是對題面事實及規範範圍的有限涵攝，不是找到一條概括准許所有勤餘制服活動的規定，仍應遵守適用的服儀與行為要求。 先確認當時是否負有勤務及是否擅離，保留原官方C，不增加題面未述事實。"
+          },
+          {
+            "index": 3,
+            "explanation": "115公審003204理由一直接引第4點第4款禁止勤務中從事與公務無關事務，並在金融守望個案審認私人聊天影響守望工作。D的問題在以併崗閒聊取代指定觀察、警戒與勤務，這補上全國紀律要求的直接引文，不再僅有地方守望細則。 【2026-12-28勤務法條補充】勤務條例第11條第4款把守望界定為在一定位置執行警戒、警衛、管制等工作；現行服務法第6條另有謹慎勤勉義務。不得讓私人閒聊取代應執行的觀察與勤務，但不是說任何兩警同處都當然違法。",
+            "correction": "依勤務分配及任務維持守望；同僚聯絡應服務勤務。依法令或命令組合警力與因私併崗聊天須分清，不能把一切同崗、正常聯絡都概括為違紀。個案不冒充超商守望全部專項規定。 判斷是否影響法定勤務，不僅看是否站在一起。"
+          }
+        ],
+        "takeaway": "事故圖不得草率；勤餘與在勤分開判斷，守望聯絡應服務勤務。完整指定要點及版本尚缺，原官方C保留。 法條對照：服勤事實、受理處置與可供核對的紀錄分別判斷，不自行補入違紀情節。"
+      },
+      {
+        "targetId": "duty113_07",
+        "verified": false,
+        "amendment": {
+          "status": "changed",
+          "law": "113.5.13行政協助回歸法定程序函；113.7.1警署行字第1130122520號函及《警察機關職務協助執行原則》第6點修正全文",
+          "checkedAt": "2026-12-28",
+          "note": "接續採用2026-12-13已保存的警政署113.7.1警署行字第1130122520號函及第6點全文，並以原始hash核對，未在2026-12-14重新下載。第6點除依法規規定應協助者外，增補按請求機關可能遭受危害、轄區地方狀況、駐地特性、執勤能量及警力運用等因素，依權責審酌是否同意協助；判斷無具體危安預警情資時，得以巡邏勤務兼服。此為原113.5.13法定權限及請求／拒絕程序框架的實質補充，僅補協助審酌及派勤方式，未列爆竹、食安、防疫、空污四案類，亦未證明舊減化表已廢止或如何承接。保留原題、四選項文字、真偽標記與官方給分；四案類核心仍待核，查核日不是修法日。 【P72條文補充】補書面請求、應拒絕／得拒絕及爭議決定程序；四案類減化原表未補造。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "既有113.5.13函已要求協助回歸行政程序法第19條、行政執行法第6條，並遵守權限範圍及請求／拒絕程序；此前未補入113.7.1第6點的具體衡酌因素與巡邏兼服方式。",
+          "newRule": "除依法規應協助者外，按危害、地方狀況、駐地特性、執勤能量及警力運用個案審酌；無具體危安預警情資時得巡邏兼服。這不代替四案類協辦舊表的分類與版本證據。",
+          "sources": [
+            {
+              "title": "臺灣警察專科學校113.5.13警專行字第1130004413號函・行政協助回歸法定程序（完整2頁）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=ajFGbHpvVlRydHYvTFJVM3FzbVZSbTIxQUkzaWRWS1ErV2ZlckFUWmNIazd1SExzaG4xUDZMc0pVMEM1M1FhV1FhWityVUNTSE9UN3lTZ2lqaFRLSFNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dXlYN2ZmZHhoUU9vMk0yS1VNODkzVWdxb3h3eXc1Uyt6eTI0clgzODdZMDE3Y1FkTmpYRTltM05Iekk4N1ZpbjVlSUdlVjYwekdjemxQQkFMbTZsWmEySzNtV0ZUOTg0T0lGdjh0bHFLdmZ6c3h1dnFrZlBoVXRHa005TGdmMEU=&cg=967"
+            },
+            {
+              "title": "內政部警政署113.7.1警署行字第1130122520號函（警專公開原件）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=R1FkUStEMUl4Z0x0L1Yyd0lnbXo3RnYzZEJXUEhHNzVGQU5SaHJ3STNaVjFueGw3SysxYkxxd2UrL3NBRDRPaXo0NlpTc0RHZEhGYmF0ZGxZaFRDd0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=aHlJSnlLTlRRRzRHVTFiNHp5SVExL3BPa3FEVllvKzhJZjczZi9kU0Y2emlyT0dlNXJNcHE3bkdDU2NVTVA0aUpJeUQ1ZUxlQjlMa3ErRnQyanNqVWpoZWR5VXQzL0dLR01ia1l4WmkzQXZpdTk4clZlVWNwTkRuRVhHTHhtWlk5TzRiOVBHbG5HQzUyMVJkTGROVHdpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "警察機關職務協助執行原則第六點修正規定全文（113.7.1）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=R1FkUStEMUl4Z0x0L1Yyd0lnbXo3SE5QVHBzd216U3NNZGRCaVp2VFFSUnBZMDBpWWhJYjc5Rk5tMWRoM21pZno0NlpTc0RHZEhGYmF0ZGxZaFRDd0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=aHlJSnlLTlRRRzRHVTFiNHp5SVExL3BPa3FEVllvKzhJZjczZi9kU0Y2emlyT0dlNXJNcHE3bkdDU2NVTVA0aUpJeUQ1ZUxlQjlMa3ErRnQyanNqVWpoZWR5VXQzL0dLR01ia1l4WmkzQXZpdTk4clZlVWNwTkRuRVhHTHhtWllHdFJYYkdFNW9zakJEQWVSYUhoNjRpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "全國法規資料庫・行政程序法第19條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030055"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "原官方選A所依的爆竹煙火「例行性檢查或取締」分類尚缺原表；完整113.5.13函只要求協助事項回歸法定權限與程序，未直接列出本選項。 【2026-12-28勤務法條補充】行政程序法第19條先要求在機關權限內互助；協助行為非其權限或依法不得為，及協助將嚴重妨害自身職務時，屬應拒絕情形。這不是把任何機關提出的檢查事項都轉成警察本身的取締權，也不能直接由一般條文推出四案類減化表的唯一答案。",
+            "correction": "原題給分保留A；將例行主管業務與依法請求的具體協助分開，不能從本函推成遇任何危害均不得協助。 先核協助本身是否屬權限，再核拒絕要件；減化分類原表仍另核。"
+          },
+          {
+            "index": 2,
+            "explanation": "113.7.1警政署函所附第6點，直接將請求機關可能遭受危害、轄區地方狀況、駐地特性、執勤能量及警力運用列為職務協助審酌因素；除依法規應協助者外，警察得依權責決定是否同意。這補強噴藥人員安全協助應按危安及警力需求審查的框架，仍未直接列出原題防疫案類的協辦分類。 【2026-12-28勤務法條補充】第19條區分應拒絕與有正當理由不能協助的得拒絕，並要求將無義務或拒絕理由通知請求機關。警力考量應落在具體法定條件與個案事實，不能只以協助兩字認為無條件必派，也不能把略有不便等同嚴重妨害本務。",
+            "correction": "依法規應協助者仍依規定辦理；其餘合法請求按個案衡酌，無具體危安預警情資時得以巡邏勤務兼服。人員安全維護與代行噴藥分開，不能只由本次第6點推成防疫安全一律同意或一律拒絕。 記明危安、警力及拒絕理由；依法應協助的事項仍須按法處理。"
+          },
+          {
+            "index": 3,
+            "explanation": "攔查車輛污染排放涉及環保主管機關職權與警察實際協助範圍；完整函要求回歸法定程序，不能只憑「攔查」二字推定必須或絕不協助。 【2026-12-28勤務法條補充】同條要求除緊急情形外以書面請求，機關間對協助義務有異議時，交共同上級決定，無共同上級則由被請求機關上級決定。協助流程與環保攔查本身的權限依據須分別具備。",
+            "correction": "核對主管權責、合法請求及警察權限後決定具體協助，四類原表未齊前不宣稱已完成分類核對。 緊急口頭請求例外不創設新的攔查權，爭議按法定層級處理。"
+          }
+        ],
+        "takeaway": "行政協助先審法定權責及請求程序；除依法應協助外，再衡酌危害、地方與駐地狀況、執勤能量及警力。無具體危安預警時得巡邏兼服，四案類舊分類仍須另核。 法條對照：行政協助有權限、請求形式及拒絕條件，不是把其他機關職權概括移給警察。"
+      },
+      {
+        "targetId": "duty113_10",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "治安顧慮人口查訪辦法現行全文；警察職權行使法現行全文；考選部・113年警勤原卷；考選部・113年標準答案",
+          "checkedAt": "2026-12-28",
+          "note": "已回讀113年官方標準答案，第10題為C；修正既有說明誤稱D之處。已核治安顧慮人口查訪辦法第4、8、9條，但暫停聯繫、複查分工及他轄活動期間的完整作業規定未取得。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。 【P72條文補充】補查訪時間、身分與名譽及第9條前提；暫停聯繫及兩類員警分工仍待指定原件。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "原解析的條件、例外、版本差異或逐選項依據尚待補充，保留原官方給分。",
+          "newRule": "協尋通報是警察局；官方C要保留，暫停查訪及刑勤分工須查完整作業規定。",
+          "sources": [
+            {
+              "title": "治安顧慮人口查訪辦法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080147"
+            },
+            {
+              "title": "警察職權行使法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080145"
+            },
+            {
+              "title": "考選部・113年警勤原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=601&s=0909&q=1"
+            },
+            {
+              "title": "考選部・113年標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=113060&c=601&s=0909&q=1"
+            },
+            {
+              "title": "全國法規資料庫・治安顧慮人口查訪辦法第5至9條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080147"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "辦法第8條支持發現有違法之虞時以勸告或其他適當方法促其不再犯；但沒有本項所寫「刑責區發現→警勤區複查」的內部分工，完整作業規定尚缺。 【2026-12-28勤務法條補充】辦法第5至7條另要求適當時間地點、避免影響工作名譽、原則日間查訪（約定例外），並著制服或出示證件表明身分及告知事由。第8條有違法之虞的勸告，不等於可將疑慮直接當作已犯罪處罰，也未創設選項所寫刑責區到警勤區的複查分工。",
+            "correction": "不能把關懷勸告的法律要求，與未核妥的複查分工混為一項已核結論；責由何員警複查仍待原文。 維持依法查訪的時間、身分與名譽保障；勸告權不填補內部分工缺件。"
+          },
+          {
+            "index": 3,
+            "explanation": "辦法第9條規範發現行方不明人口資料時通報戶籍地警察機關，但不能據此證明D所稱他轄居住超過3個月的門檻。先前解析稱本項無須修正與官方C不符。 【2026-12-28勤務法條補充】第9條的通報場景，是依警職法第6至10條身分查證與資料蒐集發現行方不明人口的法定資料；它不是戶籍外任何活動超過三個月才通報的通案門檻。應核本項欲援的動態通報內規，不能替換第9條前提。",
+            "correction": "他轄活動通報期間及程序待完整作業規定；不把3個月寫成已核現行標準，也不憑C推算其他數字。 行方不明資料通報與他轄居住期間規則分開；不自行增設三個月的法定起算門檻。"
+          }
+        ],
+        "takeaway": "協尋通報是警察局；官方C要保留，暫停查訪及刑勤分工須查完整作業規定。 法條對照：日間原則、約定例外與表明身分皆須注意，行方不明通報不是三個月居住規則。"
+      },
+      {
+        "targetId": "duty114_21",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部114年警察勤務概要原卷；考選部標準答案；考選部更正答案；臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）；臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點；保訓會114公審決字第001123號完整決定書",
+          "checkedAt": "2026-12-28",
+          "effectiveStatus": "unverified",
+          "note": "新增114公審001123的備勤SOP直接引文，確定B明哨用語錯誤，取代原先僅有裝備規定的間接分析。 A、C、D題用要領未完整取得，尤其跨班原人員續辦及重要公文傳送，仍維持待核。 原題、原選項文字、真偽標記、初始及官方最終給分均保留；所引個案的條點適用不等於證成整份規則現行沿革。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。 【P72條文補充】補勤務變更、中央勤指調度權及保密義務；指定備勤續辦及傳送程序仍缺。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "補臺中市公開原文的三個不同程序。112年全國備勤SOP尚未取得，尤其警戒類型、聯絡對象和特定公文傳送程序未全核。",
+          "newRule": "備勤協助門衛的題用SOP文字為暗哨；警戒名稱不能靠攜裝規定代證。",
+          "sources": [
+            {
+              "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "考選部114年警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+            },
+            {
+              "title": "臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+              "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+            },
+            {
+              "title": "保訓會114公審決字第001123號完整決定書",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=185951"
+            },
+            {
+              "title": "全國法規資料庫・警察勤務條例第11、17、18、21、22條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+            },
+            {
+              "title": "全國法規資料庫・公務員服務法第3、5、6、8、11條（111修正版作現行對照）",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020038"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A為原題官方答案。臺中市細則第11條的一般未了事故是交接給接勤者；第32條是臨時任務完成後返回記錄並續任備勤，兩者都不能改寫本題問的跨班續辦。 【2026-12-28勤務法條補充】勤務條例第18條要求按日勤務分配表及變更均陳報上級備查；本題原人員續辦的SOP要領不能自行當作可略過調派與勤務銜接的例外。原人員處理與主管依法調整、補充警力仍須相互配合，精確跨班續辦條件仍按指定原件核。",
+            "correction": "保留A；看題目是全國備勤續辦、地方一般交接，還是臨派完成後回所，不把任一規則一律套到三種情境。 保留原A，將個案續辦與正式勤務變更紀錄分開。"
+          },
+          {
+            "index": 2,
+            "explanation": "C誤把勤務派遣聯繫對象寫成負責人事行政的單位。臺中市細則另將當日勤務掌握與緊急處置分給勤務指揮中心，可作地方對照，仍不是這道題指定程序的精確用語。 【2026-12-28勤務法條補充】勤務條例第22條明定勤務指揮中心統一調度、指揮、管制所屬警力；這是新補的中央法律依據，不僅是地方細則。人事行政與勤務派遣職掌不同，仍不能從第22條補出巡邏線備勤全部口令、時序。",
+            "correction": "答題不把人事單位當派遣管制單位；本題要求的全國指定聯繫對象仍等原文。 聯繫對象按勤務指揮權限判斷，不把人事單位當勤指中心。"
+          },
+          {
+            "index": 3,
+            "explanation": "D把機密封緘視為可交工友傳送的充分條件。CPU109釋疑舊規列傳達重要公文為備勤項目，但並未因此授權工友承辦，也未取代機密、時效及送達安全的專屬規範。 【2026-12-28勤務法條補充】現行服務法第5條的保密義務不以是否主管該事件或是否仍在職為限。密封只是傳送安全的一個環節，不當然證明收送者有適當權限及程序；該條也未一律禁止所有工友接觸任何密件，具體可否仍核專門傳送規範。",
+            "correction": "重要、時效及機密公文各按合法傳遞人員與保密程序處理；封緘與人員資格分別核對，不以封緘代替整套要求。 不得以封緘代替權限與保密程序審查，也不把一般保密條文誤寫成工友全面禁止條款。"
+          }
+        ],
+        "takeaway": "備勤協助門衛的題用SOP文字為暗哨；警戒名稱不能靠攜裝規定代證。 法條對照：勤指與人事職掌不同；續辦、勤務變更及密件傳送各核自己的程序。"
+      },
+      {
+        "targetId": "duty115_25",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部115年警察勤務概要原卷；考選部標準答案；全國法規資料庫・警察勤務條例第11、22、28條；臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）；臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點；保訓會113公審決字第000038號完整決定書",
+          "checkedAt": "2026-12-28",
+          "effectiveStatus": "mixed",
+          "note": "113年官方學校考題已晚於112.6.19。B臨時勤務之派遣、C替補缺勤之派遣、D傳達重要公文、E解送戒護人犯均列為正確工作項目；可新增duty115_25選項A替補缺勤及選項C臨時派遣的113年直接官方考試旁證，取代只有109年歷史清單的時間缺口。對選項B一般公文僅可呈現「重要公文」的官方字面對照，不能稱為全類清單的直接排除證明。 原卷未明示112.6.19函號或修正版，也未列「其他指定或交辦事項」。未取得五類工作清單完整新版SOP，不能標整題已核；不以校題答案推定最新全文。 警大原卷與最終答案連結列於題目補充來源；屬官方學校考試旁證，沒有冒充行政規則全文。保留原題與官方給分，整題仍待核；查核日不是修法日。 【P72條文補充】補缺勤替班機動警力及臨時勤務合法命令；112版完整工作清單仍未核齊。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "新增113公審000038的112.8.28備勤實際適用與工作項目直接引文，補強C超過109舊清單的適用證據。 決定未明示112.6.19修正版文號，也未引完整五類清單，A、B、D分類仍未用新版直接原件核齊；未以未問流程擋核。 原題、原選項文字、真偽標記、初始及官方最終給分均保留；所引個案的條點適用不等於證成整份規則現行沿革。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
+          "newRule": "備勤替補缺勤與臨時派遣有113年官方校卷旁證；重要／一般公文及完整分類須查原規範。",
+          "sources": [
+            {
+              "title": "全國法規資料庫・警察勤務條例第11、22、28條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+            },
+            {
+              "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "考選部115年警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=241&s=0907&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115060&c=241&s=0907&q=1"
+            },
+            {
+              "title": "臺灣警察專科學校・113.1.1生效警力數編配及應勤裝備攜行規定完整10點",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=d0xwM1JzbmdybnFuUDI5N3Q2VzhIZkROS1pUNEVzTFFZR200UVZsMlJOdWR0RTFOaDNGUFBzT3BYbzBqZEI1ZDlUVDhtUjMrbENFQXUzSGx2azdFblNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkcEprSllIVy9xcFpWNXMxTHhKdmxuOWZpRzhST0k4clFiU2FhS3BnTTJVM1RVNkRaejJZUDM1TTNVZUxWSFFNYXJSb1dHWnFTZE1FTGxhNVU4aGljWDc2dXBoKy9CN1N1L3J5SHREV3MvazZFNHptWnJwdlI2ZHJ6QURBdkpUMno4LzZ3S3VGMUJZUzRNb1p2ZzZqR1lTSU1xYyt1ZDl2YTUxRzhqTERVclV4OGE4eFFhQ0psbHpldTFORVM5anpwQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=&cg=967"
+            },
+            {
+              "title": "臺中市政府警察局勤務實施細則第2、11、28、31、32、52、53條",
+              "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003498"
+            },
+            {
+              "title": "保訓會113公審決字第000038號完整決定書",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=180506"
+            },
+            {
+              "title": "全國法規資料庫・警察勤務條例第11、17、18、21、22條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+            },
+            {
+              "title": "全國法規資料庫・公務員服務法第3、5、6、8、11條（111修正版作現行對照）",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020038"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "A符合原題備勤項目。CPU109釋疑第35題引用歷史備勤SOP明列替補缺勤之派遣；中央勤務條例第11條第6款則提供機動待命及臨時派遣目的，兩者層次不同。 新增警大113學年度二技警察勤務第40題：選項C「替補缺勤之派遣」列入最終答案BCDE；這是晚於112.6.19的官方學校考試旁證，不是取得該次修正的完整作業程序。 【2026-12-28勤務法條補充】勤務條例第17條第1項第4款要求經常控制適當機動警力以備缺勤替班及突發事件，和備勤第11條第6款的機動待命目的可相互理解。這是替班規劃的一般法律架構，並未逐列112年備勤SOP的全部五項工作。",
+            "correction": "保留原題A；替補缺勤仍須依法派遣與登錄，不能從工作項目清單推成員警可自行變更他人或自己的勤務。 113年校卷可交叉支持工作項目，仍須區別考試答案與112修正版全文；不能據此補齊未列的所有類別。 備缺勤替班有一般勤務規劃依據，完整工作清單仍依SOP。"
+          },
+          {
+            "index": 2,
+            "explanation": "C的臨時勤務派遣新增112年6月之後的具體SOP適用資料。113公審000038理由一、三就112年8月28日備勤員警未受命出勤案，直接引備勤SOP工作「臨時任務之派遣」及遇派遣應迅速準時出勤、不得藉詞推託；不是僅重引109年警大釋疑舊清單。該案並認勤指經代理主管以電話傳達已完成合法派遣。 警大113學年度二技第40題另把B「臨時勤務之派遣」列入最終答案BCDE，與上述個案引文交叉支持；校卷未公布所依函號或完整修正版。 【2026-12-28勤務法條補充】勤務條例第21條規定臨時特別勤務須變更平時編配時，依上級命令服行；現行服務法第3條則區分合法監督命令、違法報告與書面命令責任，違反刑事法律者無服從義務。不能把任何臨時口頭要求都概括當作可不問權限的派遣。",
+            "correction": "C保留為備勤工作項目。接獲合法臨時派遣應迅速出勤；不能僅因未經110電腦派案就拒絕。但本件只引臨時派遣，沒有列出A、B、D所在完整五項清單，不據此核定全部選項。 113年校卷旁證與保訓會個案的行政規則引文分列；兩者均不代替完整五類工作清單。 依法受命與臨時機動相配合；命令仍受權限及違法命令規則限制。"
+          }
+        ],
+        "takeaway": "備勤替補缺勤與臨時派遣有113年官方校卷旁證；重要／一般公文及完整分類須查原規範。 法條對照：機動備勤服務替班與突發事件，但臨時派遣不排除合法命令的審查。"
+      },
+      {
+        "targetId": "duty114_18",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部114年警察勤務概要原卷；考選部標準答案；考選部更正答案；臺北市政府警察局勤務實施細則（110.2.9訂定）；警政署111.12.20警察機關勤務指揮中心作業規定第26點（所引版本）",
+          "checkedAt": "2026-12-28",
+          "note": "本批使用既存全國111.12.20勤務指揮規定第26點(二)，把D報告對象由原先地方概括管制條款補成全國直接規範。該條點未含入網口令及完整上車／發動／開台時序，亦未單獨證明114／115當期完整手冊承接，故全題仍待核。原A至C解析、原題與官方D給分保持；原取得UTC及SHA保留，不新增取文。 【P72條文補充】補中央勤務指揮機制；指定巡邏口令與上車／開台完整手冊仍缺。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "官方考古答案已核對；題示行政規則或理論文字尚未取得完整最新版原件，不把歷史答案冒稱現行結論。",
+          "newRule": "出收勤報勤指的對象有全國條點；入網口令及車輛、電台操作時序另核手冊。",
+          "sources": [
+            {
+              "title": "考選部114年警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "臺北市政府警察局勤務實施細則（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "警政署111.12.20勤務指揮中心作業規定全文・第26點(二)、(四)1至3（警專公開PDF12頁）",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=VWJZZ1JxeS8zQmh0MUtsemIyYVFwK2xLVTR4TFE5dGNDOUFWU2ZWZ2RPZ1Bwa2lVWndHaWFVWGs4VkZ4WE13ckU3LzBENlFyMDF6YTg3YlZHTi96akNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=ckFVU21mT1Roa2JxdW1rOTJSVDVuT0tzNFo3bXN5bXJ1Y1lKSnhRdy9pTElZeTFQR1FicFlURm4rZXBYWVNYRUR1ODhpcHBjMUhyaGhCZXNiajdFR1h1Wnd1NnlrR3JCdmRITUtvcHdpVGtXRmdNZU9FQmluczdWQjd4R3lxNVl3Ui92SEZDQUFRc2lCQUNmUjlrUGdBK0trTmNhUk4rUjlmN3BOT3lFL3RFcFZCL2lFMkZ3T21UeWNRQng5V1Fa&cg=967"
+            },
+            {
+              "title": "全國法規資料庫・警察勤務條例第11、17、18、21、22條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "D為114官方答案。新增111.12.20全國《警察機關勤務指揮中心作業規定》第26點(二)，直接明定巡邏、守望或臨檢等勤務，出勤及收勤均應向勤指中心報告，故報告對象已有全國條點對照。該點沒有寫發動車輛、開電台及報入網的完整順序，不能把報告義務冒稱口令全文。 【2026-12-28勤務法條補充】勤務條例第22條直接將所屬警力的統一調度、指揮及管制交勤務指揮中心，補強本題報告對象的中央法源。勤務條例本身沒有入網／出勤口令及上車發動順序；法律上的指揮機制與手冊的無線電操作語仍須分開。",
+            "correction": "向所屬勤指中心報告與所內出勤登錄分別完成。保留官方D；本補獨核111.12.20版的報告對象，入網口令及上車發動、開台的完整手冊時序與114／115適用版本仍待指定原件。 保留原D，勤指對象有法律架構，入網精確口令不冒稱來自條例。"
+          }
+        ],
+        "takeaway": "所內出勤登錄與勤指入網管制各有功能，兩項都須依適用程序辦理。 法條對照：對象由勤指權限理解，口令與操作時序另核手冊。"
+      },
+      {
+        "targetId": "duty114_05",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）；考選部114年警察勤務概要原卷；考選部標準答案；考選部更正答案；保訓會112公審決字第000133號・理由一（執行守望勤務作業程序四(三)）",
+          "checkedAt": "2026-12-28",
+          "note": "新增112公審000133理由一所引全國「執行守望勤務作業程序」二、作業內容四(三)，直接補A周圍約50公尺及事故離崗報告要件，將原先僅地方規定的核心依據補為全國SOP直接引文。該決定適用111.12.26個案，未證明114考試至目前全國相關條點的承接；B便衣藏於無形及C/D設崗分類仍欠相應全國直接資料，維持待核。原題、選項、真假及官方給分保持；查核日不是修法日。 【P72條文補充】補中央守望法定任務，未把勤務條例當距離、便衣配置原件。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "原題原解析未有守望距離原件。本次讀臺北市細則第27至29條：第27條定守望在衝要地點或事故特多地區，第28條第5款為除特別規定外周圍50公尺內巡視，重要崗位不能離開時報請派人；第29條載必要時埋伏、化裝及藏於無形。補上A距離及B隱蔽要領的直接地方依據，仍不以地方法規一舉核清全國守望細則。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "守望SOP直接引文為周圍約50公尺，特別規定／事故例外與離崗報告須併讀；尚未核齊的全國要領保持複查。",
+          "sources": [
+            {
+              "title": "臺北市法規查詢系統・臺北市政府警察局勤務實施細則全文（110.2.9訂定）",
+              "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL096198"
+            },
+            {
+              "title": "考選部114年警察勤務概要原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "考選部更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=601&s=1007&q=1"
+            },
+            {
+              "title": "保訓會112公審決字第000133號・理由一（執行守望勤務作業程序四(三)）",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=179145"
+            },
+            {
+              "title": "全國法規資料庫・警察勤務條例第11、17、18、21、22條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080026"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "C符合守望預防警戒的基本構造。臺北第27條列衝要地點或事故特多地區設固定崗位或劃定區域；工作還包含報案、交通及一般勤務，並非只有靜止觀察。 【2026-12-28勤務法條補充】勤務條例第11條第4款同時容許設崗或劃定區域，並列警戒、警衛、管制、受理報告、解釋疑難及交通秩序等工作。這補中央法律對守望基本任務的直接依據；條文沒有50或200公尺數字，不能以中央定義取代SOP距離及便衣設崗細節。",
+            "correction": "原題C保留；依任務與地點配置守望，並履行受理及必要處置，勿把固定式守望理解為遇事完全不能反應。 守望任務不只是靜止觀看；距離與配置仍須原專門規定。"
+          }
+        ],
+        "takeaway": "守望SOP為周圍約50公尺，事故離崗仍須報告；版本與便衣設崗要領分別核。 法條對照：守望含警戒與受理等任務，條例的劃定區域不是200公尺數字的依據。"
+      },
+      {
+        "targetId": "investigation111_15",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・111年官方原卷；考選部・原始標準答案；考選部・最終答案清冊；法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史完整原文）・第59點；去氧核醣核酸採樣條例施行細則現行全文；去氧核醣核酸樣本採集準則現行全文；臺灣高等法院 臺南分院 113 年度 上易 字第 635 號刑事判決（114.6.12；限唾液採證程序及證據能力判斷）",
+          "checkedAt": "2026-12-28",
+          "effectiveStatus": "mixed",
+          "note": "新增臺灣高等法院臺南分院113年度上易字第635號判決原件（114.6.12），僅補C之作業規格與證據能力區別。兩枝棉棒及未漱口等是判決整理的辯方主張，不能當成鑑驗機關結論或法院公布的新規格；法院理由明認未全然符合手冊第59點第2款第1目，不當然使檢體不具證據能力。本題原先已補現行DNA準則第5條三枝，本次不重計該成果；未取得111指定版及114修訂後鑑識手冊完整原文，2毫升當期數值仍待核。保留原題、原選項、真偽標記及全部官方初始／最終給分；法院日期不是修法日，快取取回時間另列。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。 【P72條文補充】補準則第5、6條採血冷藏、數值範圍與封緘紀錄，111及114後手冊完整版本仍缺。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "重讀已成功取得的現行《去氧核醣核酸樣本採集準則》全文後，補上此前詳解未涵攝的第5條第1、2款：採樣卡套組與唾液棉棒分列，棉棒明定三枝。因此C的「三枝」不只可由103歷史手冊支持；但該準則適用於採樣條例程序，不能直接取代一般自願參考檢體全部規格。111指定版／114修正鑑識手冊及B至少2毫升的當期沿革仍缺，整題維持待核。查核日2026-12-07（Asia/Taipei）不是修法日；沿用舊檔原下載UTC，不改原題與全部官方給分。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+          "newRule": "辨識唾液優先、血液採取人員及三枝棉棒的適用來源；採樣作業規格與個案證據能力分開判斷，不能以法院容許證據代替合規採證。",
+          "sources": [
+            {
+              "title": "考選部・111年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=111070&q=1&s=1305&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=111070&q=1&s=1305&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+            },
+            {
+              "title": "法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史完整原文）・第59點",
+              "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true"
+            },
+            {
+              "title": "去氧核醣核酸採樣條例施行細則現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080187"
+            },
+            {
+              "title": "去氧核醣核酸樣本採集準則現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080196"
+            },
+            {
+              "title": "臺灣高等法院 臺南分院 113 年度 上易 字第 635 號刑事判決（114.6.12；限唾液採證程序及證據能力判斷）",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNHM%2c113%2c%e4%b8%8a%e6%98%93%2c635%2c20250612%2c1&ot=in"
+            },
+            {
+              "title": "全國法規資料庫・去氧核醣核酸樣本採集準則第5、6條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080196"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "103版第59點第2款第2目明文醫事人員採血、至少2毫升及EDTA試管冷藏；現行準則亦要求血液由醫事人員採取。 【2026-12-28勤務法條補充】採集準則第5條第3款明定血液由醫事人員抽取並低溫冷藏，但該款沒有2毫升數值；本題至少2毫升仍限原103手冊引文。醫事人員、保存溫度與送鑑需要量是可分別核對的三件事。",
+            "correction": "B符合已讀歷史版本；2毫升及送驗規格仍須對照適用版本與收件實驗室要求，不當成所有醫療或鑑定採血的唯一規格。 不把手冊歷史2毫升宣稱為準則第5條的現行明文。"
+          },
+          {
+            "index": 2,
+            "explanation": "103版鑑識手冊第59點第2款第1目是三枝棉棒；已讀現行DNA樣本採集準則第5條第2款，也對唾液棉棒明定三枝。第1款另列採樣卡套組，不能把卡套組與棉棒枝數混為一談；C兩枝不符這兩個已核分支。 新增臺南分院113上易635（114.6.12）：辯方以僅兩枝、未漱口等爭執；法院理由指出採檢未全然符合手冊第59點第2款第1目，亦難逕認因此違法而使唾液檢體不具證據能力。此係個案證據能力判斷，不是把規格改成兩枝。 【2026-12-28勤務法條補充】準則第6條另要求樣本外包裝封口封緘、註日期、騎縫由採樣人員簽章，保管運送留紀錄。棉棒數量之外，還須讓樣本來源與移轉可追溯；這些程序要求不等於任何瑕疵即當然排除證據，仍須依具體法律判斷。",
+            "correction": "採樣條例程序使用唾液棉棒時依現行準則第5條處理；一般參考檢體仍核對適用鑑識手冊版本。三枝已有現行限定依據，不能再籠統寫成只有103歷史數字或所有新規格均未知。 作業要求、違失是否影響鑑驗可靠性與法院判斷證據能力須分開；不能因少枝就自動排除，也不能因該案容許證據便任意省略採樣步驟。 分別核採樣卡／棉棒方法、封緘與紀錄，不以數量一項取代完整保管鏈。"
+          }
+        ],
+        "takeaway": "辨識唾液優先、血液採取人員及三枝棉棒的適用來源；採樣作業規格與個案證據能力分開判斷，不能以法院容許證據代替合規採證。 法條對照：醫事採血與冷藏有準則明文，2毫升及特定手冊版本另核；封口日期、簽章、保管運送留痕。"
+      },
+      {
+        "targetId": "investigation115_09",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・115年官方原卷；考選部・原始標準答案；考選部・最終答案清冊；考選部・更正答案；法務部刑政中心109年研究報告附錄6・103.3.11刑事鑑識手冊（歷史完整原文）・第63、64點；全國法規資料庫・性侵害犯罪防治法現行全文；警政署114年7月大事記要：7月11日警署刑鑑識字第1140011390號函修正刑事鑑識手冊",
+          "checkedAt": "2026-12-28",
+          "note": "P50-A接續已存研究，原頁核讀後作限定補充；不是修法或全題核清。補105衛福表同頁六個月與18個月的不同前提，並指出檢還後與本題採樣日起算不同；歷史表件不代115專門流程。 仍缺114.7.11修訂後鑑識手冊相應條點或115未成案性侵證物正式流程的期間、起算與適用前提。 原題、四選項文字／真假及初始、最終、特殊給分保持；查核日不是法規生效日。 【P72條文補充】補17條告訴乃論保存的全部前提、未知嫌疑人例外與同意／報告／保密分流；115指定手冊18月原件仍缺。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "分清採樣起算、特定失聯情境及其他證物保存制度；期限不是所有性侵物證自動銷毀日。",
+          "newRule": "補105衛福表同頁六個月與18個月的不同前提，並指出檢還後與本題採樣日起算不同；歷史表件不代115專門流程。",
+          "sources": [
+            {
+              "title": "考選部・115年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A"
+            },
+            {
+              "title": "考選部・更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=M"
+            },
+            {
+              "title": "法務部刑政中心109年研究報告附錄6・103.3.11刑事鑑識手冊（歷史完整原文）・第63、64點",
+              "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true"
+            },
+            {
+              "title": "全國法規資料庫・性侵害犯罪防治法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080079"
+            },
+            {
+              "title": "警政署114年7月大事記要：7月11日警署刑鑑識字第1140011390號函修正刑事鑑識手冊",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s"
+            },
+            {
+              "title": "衛福部105.11二版《兒少虐待及疏忽：醫事人員工作手冊》附件3・PDF94／出版資訊304",
+              "url": "https://www.mohw.gov.tw/dl-50288-cb294df9-d861-45c5-b0a9-2835f1ea27d2.html#page=94"
+            },
+            {
+              "title": "全國法規資料庫・性侵害犯罪防治法第15、17條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080079"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "6個月在其他規定另有用途：103版血液胚胎實驗室保存，以及現行性侵法17條特定告訴乃論情境；不等於題示失聯／未報案證物袋期間。 衛福部105年二版附件3（PDF94）同頁另有告訴乃論案件保管六個月的同意內容；這是歷史表件的特定安排，不是把失聯／未正式報案的全部證物都縮成六個月。現行權限與例外仍須依目前法律及正式流程判斷。 【2026-12-28勤務法條補充】性侵法第17條第6項限告訴乃論、尚未告訴或自訴的證物由犯罪發生地地方主管機關保管，並有未能知悉犯罪嫌疑人的除外條件，才談保管六個月後得銷毀。被害人失聯與犯罪嫌疑人不明是不同事實；該六個月也不是所有未報案證物通用期限。",
+            "correction": "先核適用主體、保管者及起算點，不能把不同場景的6個月互換。 案類、程序狀態、保管主體與未知嫌疑人例外逐一核，不只看到六個月即套用。"
+          },
+          {
+            "index": 3,
+            "explanation": "103版第64點第6款一年六個月即18個月，且仍須失聯或查無其他證據等條件；鑑定書依法保存，證物袋與報告處理不同。新增警政署大事記另證114.7.11手冊已修訂，歷史原文不能自行證成新版本相同。 105年衛福部二版附件3備註1亦曾列未正式報案證物盒經鑑驗檢還後，保存一年六個月仍未進入司法程序時進入銷毀程序；該表的「檢還後」敘述與本題「自採樣蒐集起」不可互換。它只補歷史來源，不證115鑑識手冊仍同文，也不表示時間一到即可自動處分證物。 【2026-12-28勤務法條補充】第17條第1至4項另有採證同意與特定例外，未報案本身不等於可省略同意；第5項要求證物保全於袋並即送鑑、鑑驗報告依法保存，第15條又有被害人識別資料保密。採樣同意、原物保存、報告保存及資料保密須各自處理，不能把18個月當全部義務一併消滅的時間。",
+            "correction": "D仍依115年官方答案保留；已知114.7.11有專門手冊修訂，未取得其後完整保存條文，故不將103版18個月教成115／現行所有個案可自動銷毀的指令。 保留歷史D辨題，不以未報案或期限屆至即自動銷毀，也不省略同意及保密規則。"
+          }
+        ],
+        "takeaway": "分清採樣起算、特定失聯情境及其他證物保存制度；期限不是所有性侵物證自動銷毀日。 法條對照：失聯被害人不等於未知嫌疑人；報告、原物、同意與保密分別核，不一律時間到即銷毀。"
+      },
+      {
+        "targetId": "duty112_15",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・112年警勤原卷；考選部・112年標準答案；警專公開・1100719警察機關受理報案e化平臺作業程序完整3頁",
+          "checkedAt": "2026-12-28",
+          "note": "本輪使用既存成功存本的實質補充：新增完整e化程序對照，獨立排除系統故障補登24小時及保密義務被誤套為影音保存期限。 受理民眾報案全程錄音錄影立即辦理事項完整現行原件與影音期限尚缺，整題維持待核。 原題、原選項、真偽標記、初始及官方最終給分均保留；查核日不是修法日。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。 【P72條文補充】補個資11正確性與目的／期限、必要職務例外；專門錄影期限及鏡頭全文仍作備註。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "oldRule": "已核原題公告答案B，但錄音錄影保存期限、設備要求與例外需依現行完整原件核對；不以其他種類影像的一年保存期替代。",
+          "newRule": "e化輸登、證明單與受理影音各有規則，不能把一個系統期限移作另一種檔案保存期。",
+          "sources": [
+            {
+              "title": "考選部・112年警勤原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部・112年標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "警專公開・1100719警察機關受理報案e化平臺作業程序完整3頁",
+              "url": "https://admin.tpa.edu.tw/app/index.php?Action=downloadfile&file=OWNEZm1sS1dtSExEWVIxTlhmbCtGY1ZuOVB4d0FlVWpqM3RIMHNQQ2ZmN2Z1Mk5iSmN6WFFtSlpXV2xCd3MwckZ2cE44S0tLdzJIR05jVUFyUFNmL0NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=MkRkKzFPUlJPTEUvTFRyZ1h5UlhEb0hzZllzM3Q3MTRSdllqNTQ3K3J2WUtWR3QxN0NIMDJ2dHZXTGMxNWdaRzJFTEVZaTNaaWVmeFpES1JVRnJFTkpLRUJlYzBBWXNHUm8wU2lnQ0xzYjFzQmFzdkFUUllkS1h3OXdTaWZGVGNJQUlNakRFclZPd3VwL0c3dys3TDlDbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=967"
+            },
+            {
+              "title": "全國法規資料庫・個人資料保護法第11條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
+            }
+          ],
+          "effectiveStatus": "unverified"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "C的二個月不是原題正解。1100719程序注意事項（二）所稱系統恢復後24小時補登，是系統中斷的案件輸登期限，並非影音檔案保存期限。 【2026-12-28勤務法條補充】個資法第11條第3項對特定目的消失或期限屆滿設刪除、停止處理或利用義務，並保留執行職務所必須或書面同意例外；它沒有把報案錄影保存期定成二個月。第11條第1、2項另處理資料正確、補充更正及爭議註記與必要利用，不能用期限概念任意抹去仍須保存的受理證明。",
+            "correction": "影音保存依專屬規定核對；把故障補登24小時、案件表單管理與錄音錄影保存三種期限分開，勿互相套用。 先核錄影專門保存期限與合法必要性；個資一般規則不能補出二個月或一年固定數值。"
+          }
+        ],
+        "takeaway": "e化輸登、證明單與受理影音各有規則，不能把一個系統期限移作另一種檔案保存期。 法條對照：個資法是處理保存與利用的規則，不是二個月或一年錄影期限的替代來源。"
+      },
+      {
+        "targetId": "scene113-e3",
+        "verified": false,
+        "model": {
+          "intro": "本題為113年6月原卷，兩小題各10分。先以已核的道路交通事故處理辦法一般義務整理現場蒐證與返所製圖；113年10月後出的注意事項及處理規範修正，只作後版對照，不能默認回填考試當日。考年專門注意事項全文仍待核，以下不是官方評分標準。",
+          "basis": "已核一般法條為道路交通事故處理辦法第3條第2項、第9條第1項第4至6款及第10條第1、2項；科學儀器製作現場圖或草圖在第10條第2項，第8條是處理機關分工。另依警政署113年10月大事紀要：113.10.16警署交字第1130165585號函修正A3攝錄影製圖注意事項；113.10.21警署交字第1130167284號函修正的是道路交通事故處理規範。兩件均晚於6月原考試；後者第20點僅作後版對照。紀要不證其施行日或全文，考年舊版及115承接仍缺。",
+          "analysis": "一、現場攝影蒐證（10分）\n（一）依已核處理辦法第9條第1項第4、5款先設警戒、管制並維持安全，記錄題示無人傷亡、車輛可行駛、日間光線與攝影基準等事實；這些題示事實不等於已核出113年6月注意事項的全部適用要件。後出113.10.21第20點的車種、適用及排除範圍另作版本對照，不把它或地方機車例外直接當作6月考題的既定依據。\n（二）攝錄現場道路、方位、車道配置、兩車停止位置及其相互關係，再記錄車牌、車損、散落物與刮擦痕等跡證，使基準與待定位物能相互判讀，避免只拍車損近照。注意清晰度、光線、遮蔽與連續銜接，保存原始影像；影像無法表達的必要位置、距離仍應量測記錄。\n（三）現場必須變動時，依第9條第1項第6款先就未移動前的人、車、物狀態標繪及攝影存證；確認證據已保存後，依法協助移車至安全處續處，並詢問當事人及證人，記錄事故經過與爭議。以上為已核法源下的一般蒐證原則，不能冒稱已完成注意事項所列全部固定攝影程序。\n二、返所製圖（10分）\n（一）依原始影像與現場紀錄整理、選取可呈現道路及兩車相對位置的畫面，對應方位、基準、車號、行向及跡證；依規定製成現場圖或現場草圖，保留影像編號與製作可追溯性。\n（二）記載事故地點、時間、道路設施、各車代號、停止位置及重要跡證，將必要量測與示意連結；不憑記憶補造精確碰撞點或距離，不任意修改影像內容，依法記錄當事人陳述及異議。\n（三）注意事項全文未齊，現場張數、攝影方位配置、返所圖面編排、文字填註及簽認等具體要領仍待核，不能以本段一般原則取代原題要求的專門操作程序。\n【版本註】上述為一般蒐證與可追溯製圖的練習整理。113.10.16注意事項與10.21處理規範是兩件不同修正；紀要只供定位，不能補出未取得的固定攝影程序、返所製圖細目或考年施行狀態。\n\n【2026-12-28法條補充】事故處理辦法第10條第3項的七日，是當事人當場不能或不宜製作調查紀錄等資料時，於事故發生或原因消失後聯繫處理單位補製的程序；第13條的事故七日後，是當事人或利害關係人可申請閱覽／提供現場圖、照片的起點，三十日後另可申請初步分析研判表。兩者不同，不能由七日後才能申請資料反推警方可延後七日才蒐證，也不把它當返所製圖一律七日的專門SOP期限。第10條仍要求記錄關係人陳述及以現場圖或草圖、攝影留存，科學儀器製圖不等於免除其他蒐證紀錄。",
+          "conclusion": "原題與現場10分、返所10分均保留。已核一般法條及兩件不同修正的時間、文名與函號，並修正將考後10月版默認並作6月依據的表述；仍須113年6月適用的注意事項原文或舊新對照，另核115承接，才可完成專門要領驗收。本擬答非官方評分標準，整題保持待核。"
+        },
+        "amendment": {
+          "status": "review",
+          "effectiveStatus": "mixed",
+          "checkedAt": "2026-12-28",
+          "law": "113年6月原題；道路交通事故處理辦法一般法條；113.10.16 A3注意事項修正與113.10.21事故處理規範修正（後版對照）",
+          "note": "P51-A接P39及NPA紀要原頁，分清考年與考後：113.10.16第1130165585號函修正A3注意事項，10.21第1130167284號函另修處理規範，均晚於原6月考試。紀要不證施行日、本文或115續用。移除擬答中把後出第20點適用／排除條件默認回填原考試的表述；一般法條及蒐證練習架構保持，考年專門原件未齊仍待核。原題、兩項各10分與總20分不改，本站擬答非官方評分標準。 【P72條文補充】補事故第10與13條兩種七日及三十日資料程序，113考前A3注意事項及固定攝影方法仍缺。 本批限所列現行法律界線，不冒充考年指定內規；原題、給分及詳解完成標記保持。",
+          "sources": [
+            {
+              "title": "全國法規資料庫・道路交通事故處理辦法（113.2.17修正）",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+            },
+            {
+              "title": "警政署113.10.21道路交通事故處理規範部分規定修正・第20點（警專公開）",
+              "url": "https://traffic.tpa.edu.tw/app/index.php?Action=downloadfile&file=RE8zMHdIREVyQyt6QjFkcW9lQWdRWGJpeldXM0RJRlR4bFZOdWxJbk1Ob3V4QzY0SkJZTjRmS0tsWEhqT3N2MGlma2J2dG10elpnbkpNbEgvMFBPVnlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=dnNBK3hudHkzMGp2N0NXdlgyY2RLYWV2c1ZTTDlIM3pTeUJleTg3QWhSQ3VkYm92SDJxT2JmcGFCTGZ4bk9aRk5aRUFneHlkRU5oUEN6ejBUckR6eXpLZHVTaUI5SEIzMVJpRVRPbC96Tjh2TXR4ZXd1ZGEyeU9iL09lQ3dteFVvR2xmaDQ5U2dDd0xPUld4V2pvSTlpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ==&cg=969"
+            },
+            {
+              "title": "警政署113年10月大事紀要・PDF2第13、18項兩不同修正函",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1306861145763614720&module=events&type=s#page=2"
+            },
+            {
+              "title": "考選部113060考試公告・113.6.15至16日（P39已核，本批沿用）",
+              "url": "https://wwwc.moex.gov.tw/main/exam/wFrmExamDetail.aspx?c=113060"
+            },
+            {
+              "title": "全國法規資料庫・道路交通事故處理辦法第10、13條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+            }
+          ],
+          "oldRule": "先前已更正一般法條為第10條第2項，但擬答把113.10.21第20點並列原題依據，未明示晚於113年6月考試。",
+          "newRule": "考年一般法條、後出兩件修正及尚缺舊版注意事項分開；不以紀要或後版推定原題全部前提。"
+        }
+      }
+    ],
+    "createdAt": 1798422590551
   }
 ]
