@@ -1990,3 +1990,9 @@ TODO-20261228-LEGAL-FINAL45內容、驗收、上線與回讀均完成，先記�
 - GitHub 與 Sites 發布來源 ffcc317609514a246eab515698346c52d9551aea，版本 appgver_3ac004eb7ec08191836827c6b4566aad，部署 appgdep_6b326b3ee11481918c2983aaff2e0007 回讀 succeeded。沿用原網址、public 及 DB 綁定。
 - Playwright MCP 隔離 Chromium 320、390、650、1280px 實際展收 33 張、跳至第 20 張、回頂端 scrollY 0、檢視 122 筆與歷屆年份明細。390px 另驗篩選單張、列印媒體 33 張及練習結算。作答、詳解、草稿、擬答、搜尋、設定、計時等頁面無整頁橫向溢出，320／390px 原卷表格保留區內捲動。390px 共 20 張截圖保存在本機 .sites-runtime/v80-*.png。
 - 正式 /api/session 匿名，瀏覽器限制 GET／HEAD，攔下 CDN 背景 POST，無學習 API 寫入。未測正式登入、跨裝置同步、真機或 Safari。公開 /api/legal-updates 三頁均 HTTP 200，50＋50＋22 筆，逐頁回應 SHA-256 符合 docs/production-legal-p74-p76-release-2026-12-28.json 的 readback.pages。本次未重跑內容重播。
+
+## 2026-12-28 P77：法條速記33卡固定範圍開工
+
+P77開工：已同步最新main576c54b及Sites來源，沿用v80卡片閱讀改版；固定33張法條／程序卡逐張複查並補完整。119整理、910選擇與66申論保持；已保存33個穩定ID、原文hash及三批順序。法條來源區核對日固定2026-11-09的顯示需按卡片後續查核日期更正。 [清單與保護範圍](docs/legal-review-2026-12-28-p77-lawcards.json)。GitHub576c54b正常整合；Sites來源原ffcc317已正常同步576c54b，無另發布。環境設定識別與共用設定一致，unrestricted／enforced；check-workspace首頁及session200、無問題，但不是帳號驗收。
+
+33卡既有內容已逐張讀取，尚待官方原文比較，不提前稱全部已核。0學習寫入，不清舊版本或別名；TODO-20261228-LAW33持續至補充、發布及回讀完成。
