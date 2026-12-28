@@ -181,10 +181,10 @@
     "scene113-e3",
     "duty112_s02"
   ],
-  "nextBatch": "固定23選擇及1申論已採入，直接最終合併型別、build、同源整合發布及正式全量回讀。",
+  "nextBatch": "本輪無未處理項目；剩21選擇已有詳解但無新直接原件可增，保留來源備註。只有新可靠原件或具體錯誤才另按題修訂，不重開舊搜尋。",
   "uniqueChoiceCount": 61,
   "uniqueEssayCount": 4,
-  "publicationStatus": "P70至P73已上線v78；P74至P76已在Git，待三批同源整合發布。",
+  "publicationStatus": "P70至P76均已上線，最新v79；來源fa3edeb，全119整理／122公開事件及1009項正式重播通過。",
   "pendingExplanations": [
     0,
     0
@@ -194,7 +194,7 @@
     4
   ],
   "remainingWithoutNewStatutoryAdditionsThisPass": {
-    "meaning": "本輪尚未新增一般法條說明的題目，並非缺詳解、答案錯誤或已判定永遠不可補；指定原件缺口依原紀錄保留。",
+    "meaning": "本輪21題均已檢視、四項詳解齊全；目前沒有新的直接原件支持再補專門數值、分工或版本，不是欠詳解、答案錯誤或永遠無法補。原因見P74至P76最終成果。",
     "choiceCount": 21,
     "essayCount": 0,
     "groups": {
@@ -351,6 +351,8 @@
         "explanationAlreadyComplete": true
       }
     ],
-    "essays": []
-  }
+    "essays": [],
+    "reviewStatus": "all21-reviewed-no-new-reliable-addition-current-pass"
+  },
+  "finalPassReport": "legal-review-2026-12-28-p74-p76-final.md"
 }

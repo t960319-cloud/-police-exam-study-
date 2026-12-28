@@ -487,7 +487,7 @@
       "result": "legal-review-2026-12-28-p74.md"
     }
   ],
-  "next": "三批最終驗收完成；同源整合發布119整理並回讀原119正式歷史及新3事件。21題缺口已列表，不等待新指令才發布。",
+  "next": "本輪45項已逐一完成處置且可補的23選擇／1申論均已上線，無未完成採題或發布步驟。21題無新直接原件的具體缺口保留，不重跑停止搜尋；日後有可靠新原件或明確錯誤再按指定題目修訂。",
   "completedSupplementChoices": 23,
   "completedSupplementEssays": 1,
   "remainingPlannedChoices": 0,
@@ -510,5 +510,11 @@
     "legalEvents": "passed",
     "typescript": "passed",
     "build": "passed"
+  },
+  "publication": {
+    "version": 79,
+    "source": "fa3edeb8dbf98355e70893053ea93bebd727371c",
+    "proof": "production-legal-p74-p76-release-2026-12-28.json",
+    "status": "succeeded-and-full-replay-passed"
   }
 }
