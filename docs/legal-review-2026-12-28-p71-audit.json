@@ -1,0 +1,191 @@
+{
+  "batch": "P71-A",
+  "passed": true,
+  "checkedAtUTC": "2026-12-28T00:35:08.190Z",
+  "updatedChoices": 13,
+  "updatedEssays": 0,
+  "updatedOptionExplanations": 20,
+  "targets": [
+    {
+      "id": "investigation110_13",
+      "kind": "choice",
+      "options": [
+        0,
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴5與230、231的法院／警察分工及立即調查；110年詐欺面交優先專則原件仍缺。"
+    },
+    {
+      "id": "investigation110_28",
+      "kind": "choice",
+      "options": [
+        1
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴245訊問通知及在場保障，未拿它取代110年指認專門通知／等待原件。"
+    },
+    {
+      "id": "investigation110_39",
+      "kind": "choice",
+      "options": [
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "新增刑訴8的法院繫屬與警察受理先後區別；110匯款詐欺專則及其後承接仍缺。"
+    },
+    {
+      "id": "investigation112_04",
+      "kind": "choice",
+      "options": [
+        3
+      ],
+      "sources": [
+        "wiretap"
+      ],
+      "remainingGap": "補監察書期間／方法等範圍及執行、建置機關區別；C指定投單系統及層級原件仍缺。"
+    },
+    {
+      "id": "investigation114_03",
+      "kind": "choice",
+      "options": [
+        0
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補法院繫屬、警方立即調查與主辦協調的層次，當期手冊與特別分工仍未全核。"
+    },
+    {
+      "id": "investigation114_08",
+      "kind": "choice",
+      "options": [
+        0,
+        2
+      ],
+      "sources": [
+        "dna-rules",
+        "dna-act"
+      ],
+      "remainingGap": "補採血人員與第8條拒絕重採的三種例外；114手冊及性侵證物保存版本仍缺。"
+    },
+    {
+      "id": "investigation114_09",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴42、43的法定筆錄／目錄及製作責任；主機專用蒐證表件原件仍缺。"
+    },
+    {
+      "id": "investigation114_10",
+      "kind": "choice",
+      "options": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補扣押標的、筆錄／收據、封緘標識及無留存必要發還；介面封緘、初篩與送刑事局規則仍缺。"
+    },
+    {
+      "id": "investigation114_20",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補第182條拒絕證言與文件搜索扣押的不同制度；C自製自持完整情形之原判決直接依據仍缺。"
+    },
+    {
+      "id": "investigation115_02",
+      "kind": "choice",
+      "options": [
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補越區協調與搜索票／強制處分授權分流；A、C指定注意事項完整115版仍缺。"
+    },
+    {
+      "id": "investigation115_17",
+      "kind": "choice",
+      "options": [
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "新增31條之1與93條之1兩種四小時的程序區別；仍未取得115指認專門等待及例外全文。"
+    },
+    {
+      "id": "investigation115_18",
+      "kind": "choice",
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "sources": [
+        "pawn"
+      ],
+      "remainingGap": "補當舖法2及23至25的主管、查察與業者通報方向；下網時限、每月次數及分局代收全國路徑仍缺。"
+    },
+    {
+      "id": "investigation115_27",
+      "kind": "choice",
+      "options": [
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴98、100條之2的詢問方法禁止與準用；原附件十三四步驟仍待原件。"
+    }
+  ],
+  "curatedEvents": 114,
+  "priorEventsPreserved": 113,
+  "unchangedQuestions": 897,
+  "unchangedEssays": 66,
+  "unchangedLawCards": 33,
+  "allRaw1009ItemsUnchanged": true,
+  "originalPromptsOptionsTruthOfficialGradingAndEssayAllocationsUnchanged": true,
+  "gradingCombinationsCompared": 14560,
+  "priorExplanationCompletionMetadataUnchanged": true,
+  "unverifiedSourceStatusesRetained": true,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "mergedDataSha256": "199efe7ccf6462c1905e7a9a69bba95333e455629b30f5bb0d618241d1828034",
+  "eventSha256": "59f6786d3850f7618c842c54168acf335386a6be9dd624a6c24ca73f45e1d4f8",
+  "legalSourceExcerptSha256": "059cf74b635d9459380ef283bae8ee74e60a72afe2c8c452117c5efb1e0feec1",
+  "productionLearningWrites": 0,
+  "productionDeploymentPerformed": false,
+  "checks": {
+    "completeness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "passed",
+    "build": "passed"
+  }
+}
