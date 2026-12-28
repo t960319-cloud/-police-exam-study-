@@ -487,9 +487,28 @@
       "result": "legal-review-2026-12-28-p74.md"
     }
   ],
-  "next": "固定23選擇及1申論已採入，直接最終合併型別、build、同源整合發布及正式全量回讀。",
+  "next": "三批最終驗收完成；同源整合發布119整理並回讀原119正式歷史及新3事件。21題缺口已列表，不等待新指令才發布。",
   "completedSupplementChoices": 23,
   "completedSupplementEssays": 1,
   "remainingPlannedChoices": 0,
-  "remainingPlannedEssays": 0
+  "remainingPlannedEssays": 0,
+  "completionStatus": "all-45-reviewed-and-all-currently-supported-additions-complete",
+  "all45Dispositioned": true,
+  "remainingUnprocessedItems": 0,
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "wholeSourceClosuresThisPass": 0,
+  "checks": {
+    "completeness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "passed",
+    "build": "passed"
+  }
 }
