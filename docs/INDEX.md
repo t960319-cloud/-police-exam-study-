@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（273 份）
+## 法規查證與證據（275 份）
+
+- [P77-C法條卡逐張成果](legal-review-2026-12-28-p77-c.md)
+- [P77-C原題／給分／卡片ID保護稽核](legal-review-2026-12-28-p77-c-audit.json)
 
 - [P77-B法條卡逐張成果](legal-review-2026-12-28-p77-b.md)
 - [P77-B原題／給分／卡片ID保護稽核](legal-review-2026-12-28-p77-b-audit.json)
