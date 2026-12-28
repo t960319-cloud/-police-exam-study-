@@ -1,0 +1,52 @@
+{
+  "batch": "P75-R",
+  "recordedAtUTC": "2026-12-28T11:35:55.952168+00:00",
+  "baselineGit": "60661910894a698ea8cdaa2c44513e38152a1816",
+  "targetChoices": [
+    "duty112_14",
+    "investigation110_05",
+    "investigation110_32",
+    "investigation111_06",
+    "investigation113_33",
+    "investigation114_31",
+    "investigation115_12",
+    "investigation115_38",
+    "investigation115_41"
+  ],
+  "newOfficialHttpReads": 1,
+  "reusedOriginalCaptures": [
+    "P71刑訴法原bytes；原UTC及SHA保持"
+  ],
+  "excerpt": "legal-sources/p75-2026-12-28-evidence-law.json",
+  "excerptSha256": "e62ceb8ad3fba0220821e90c627bb2d6d7c898517fee81e3c40026c876522a48",
+  "sourceVersions": {
+    "criminal": {
+      "meta": "法規名稱：\n刑事訴訟法\nEN\n修正日期：\n民國 115 年 05 月 13 日\n法規類別：\n司法 ＞ 院本部 ＞ 刑事目\n所有條文\n編章節\n條號查詢\n條文檢索\n授權子法\n沿革\n立法歷程(附帶決議)\n※如已配合行政院組織改造，公告變更管轄或停止辦理業務之法規條文，請詳見沿革",
+      "articles": [
+        "42",
+        "43",
+        "154",
+        "155",
+        "198",
+        "206",
+        "208",
+        "230",
+        "231"
+      ]
+    },
+    "penal": {
+      "meta": "中華民國刑法；全法修正日期：民國 115 年 11 月 20 日",
+      "articles": [
+        "358",
+        "359",
+        "360"
+      ]
+    }
+  },
+  "scope": "證據與法律程序補充；技術分類、數值、手冊版本與分工未取得者保持備註，並非整題核清。",
+  "searchesRepeated": 0,
+  "externalRequestsSent": 0,
+  "questionChanges": 0,
+  "productionLearningWrites": 0,
+  "next": "P75-A固定9題採入後立即P76六題，最後三批合驗及同源發布。"
+}
