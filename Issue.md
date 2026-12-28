@@ -1984,3 +1984,9 @@ TODO-20261228-LEGAL-FINAL45內容、驗收、上線與回讀均完成，先記�
 - Playwright MCP 本機 Chromium 320、390、650、1280px 驗證展收 33 張、跳至第 20 張、回頂端 scrollY 0。390px 篩選單張、列印媒體 33 張重點、單題結算亦通過。唯讀接入正式公開查核 API，四寬度均可查看 122 筆，開啟歷年題目與修法欄位。
 - 涵蓋原文與遮背、新增題目、進階篩選、作答與詳解、申論編輯與擬答、搜尋、設定、計時。未見整頁水平溢出或頁面例外。320、390px 原卷表格保留局部橫捲。390px 截圖留於本機 .sites-runtime/c-*.png，未驗真機、正式登入或部署。
 - git diff --check、app/page.tsx ESLint、TypeScript、建置通過。同步 27、優先順序 6、隔離環境預讀紀錄端點後原瀏覽器測試 24 組通過。冷啟動問題未判定修復。
+
+### 2026-12-28 C 批 v80 正式站驗收通過
+
+- GitHub 與 Sites 發布來源 ffcc317609514a246eab515698346c52d9551aea，版本 appgver_3ac004eb7ec08191836827c6b4566aad，部署 appgdep_6b326b3ee11481918c2983aaff2e0007 回讀 succeeded。沿用原網址、public 及 DB 綁定。
+- Playwright MCP 隔離 Chromium 320、390、650、1280px 實際展收 33 張、跳至第 20 張、回頂端 scrollY 0、檢視 122 筆與歷屆年份明細。390px 另驗篩選單張、列印媒體 33 張及練習結算。作答、詳解、草稿、擬答、搜尋、設定、計時等頁面無整頁橫向溢出，320／390px 原卷表格保留區內捲動。390px 共 20 張截圖保存在本機 .sites-runtime/v80-*.png。
+- 正式 /api/session 匿名，瀏覽器限制 GET／HEAD，攔下 CDN 背景 POST，無學習 API 寫入。未測正式登入、跨裝置同步、真機或 Safari。公開 /api/legal-updates 三頁均 HTTP 200，50＋50＋22 筆，逐頁回應 SHA-256 符合 docs/production-legal-p74-p76-release-2026-12-28.json 的 readback.pages。本次未重跑內容重播。

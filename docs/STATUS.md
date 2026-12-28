@@ -20,7 +20,7 @@
 - 唯一正式入口：https://police-exam-study.middlelapwing4.chatgpt.site
 - Sites project_id：`appgprj_6af12822277881919dd2fcce0d109104`，沿用既有 Site 與正式 D1。
 - GitHub 共同來源：https://github.com/t960319-cloud/-police-exam-study- ，分支 `main`。其他 AI／對話一律從 GitHub 最新 `main` 抓取資料同時運作，不以舊快照為準。
-- 已發布版本：**v79**，來源 [`fa3edeb`](https://github.com/t960319-cloud/-police-exam-study-/commit/fa3edeb8dbf98355e70893053ea93bebd727371c)，部署 `appgdep_6b324c81b6788191bc01dd27564e8dca` succeeded；119整理／122事件及全1009項正式回讀相符。DB、存取、auth client與學習同步保持；純文件同步不重新部署。正式帳號登入／寫入未在本輪重驗。
+- 已發布版本：**v80**，來源 [`ffcc317`](https://github.com/t960319-cloud/-police-exam-study-/commit/ffcc317609514a246eab515698346c52d9551aea)，部署 `appgdep_6b326b3ee11481918c2983aaff2e0007` succeeded。手機 C 批正式匿名驗收通過，公開查核 122 筆三頁 SHA-256 與 v79 相同。未重驗正式帳號登入及同步。
 - 內容規模：910 道選擇題、66 道申論、33 張法條與程序卡；110～115 年歷屆原卷 30 份（870 選擇、54 申論）。
 - 文件查找入口：[INDEX.md](INDEX.md)
 
@@ -327,7 +327,7 @@
 - 額外的正式環境壓力驗收（作答／申論寫入、多裝置同時修改）保留為按需測項；隔離自動測試已涵蓋，不要求使用者重做。
 
 ## 已完成（近期）
-- 2026-12-28 C 批法條展收與跳轉、查核摘要與歷年分類、次級畫面排版已完成本機四寬度檢查，尚未發布。詳見 [驗證紀錄](../Issue.md)。
+- 2026-12-28 C 批法條展收與跳轉、查核摘要與歷年分類、次級畫面排版已隨 v80 發布，正式站四寬度驗收通過。詳見 [驗證紀錄](../Issue.md)。
 - 手機版 A、B 批已隨 v74 發布。2026-12-28 在 v79 正式站完成匿名 Chromium 七頁四寬度與申論切題驗收，未測真機與正式登入。詳見 [驗收紀錄](../Issue.md)。
 
 - **正式帳號核心驗收**：主帳號跨裝置讀取通過；獨立正式測試帳號實測筆記儲存、雲端同步、舊版還原並重新整理讀回成功。主帳號未寫入。見 [正式驗收紀錄](production-account-acceptance-2026-12-16.md)。
