@@ -636,7 +636,7 @@
     "沿最新v80閱讀改版，只修必要的核對日期顯示"
   ],
   "sourcePolicy": "優先重用既有原存本及節錄，保留原UTC與raw-byte SHA；不足時直接讀既有官方URL，原停止搜尋不重跑，不以個案代替內規全文。",
-  "next": "33卡內容已全數採入，直接最終建置、正式整合發布、全文回讀及畫面抽驗。",
+  "next": "33卡資料及最終檢查已完成，GitHub／Sites同源後合併發布一次，正式回讀及唯讀文字抽驗。",
   "sourceNotesQuestions": [
     82,
     4
@@ -646,5 +646,22 @@
   "sourceComparison": "legal-research-2026-12-28-p77-source-comparison.json",
   "completedCards": 33,
   "remainingCards": 0,
-  "versionAndProcedureEvidence": "legal-research-2026-12-28-p77-versions-procedures.json"
+  "versionAndProcedureEvidence": "legal-research-2026-12-28-p77-versions-procedures.json",
+  "completionStatus": "all33-content-reviewed-and-complete-publication-pending",
+  "sourceScopeCounts": {
+    "currentStatutoryCards": 27,
+    "historicalRepealedCards": 2,
+    "specifiedVersionFullProceduralTexts": 2,
+    "proceduralSummariesWithMissingCurrentOriginals": 2
+  },
+  "checks": {
+    "contentCompleteness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "passed",
+    "build": "passed"
+  },
+  "cardSpecificCheckDateCorrected": true,
+  "current1853StructureCorrected": true,
+  "remainingUnprocessedCards": 0
 }
