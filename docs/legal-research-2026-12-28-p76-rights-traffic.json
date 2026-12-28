@@ -1,0 +1,83 @@
+{
+  "batch": "P76-R",
+  "recordedAtUTC": "2026-12-28T11:41:00.265773+00:00",
+  "baselineGit": "db84fb1b98a11354fbf315cc34e0e82964741efa",
+  "targetChoices": [
+    "duty110_20",
+    "duty112_10",
+    "investigation110_08",
+    "scene114-19",
+    "scene114-20",
+    "scene115-15"
+  ],
+  "newOfficialHttpReads": 4,
+  "adoptedNewOfficialReads": 2,
+  "rejectedWrongPcodeReads": [
+    {
+      "id": "traffic",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080060",
+      "finalUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080060",
+      "http": 200,
+      "retrievedAtUTC": "2026-12-28T11:38:47.832598+00:00",
+      "sha256": "0ce2e317cacbc545704595d4e7531003bf3423c9017f0f3982ca2d055509bc30",
+      "bytes": 48493,
+      "adopted": false,
+      "reason": "誤用D警政法規代碼；前者為電氣警棍管理辦法，後者轉官方錯誤頁。依repo既有K交通法規URL更正，不重試錯誤代碼，HTTP200本身不當取得正確原文。"
+    },
+    {
+      "id": "traffic102",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080091&flno=102",
+      "finalUrl": "https://law.moj.gov.tw/ErrorPage.aspx?err=903",
+      "http": 200,
+      "retrievedAtUTC": "2026-12-28T11:38:49.587535+00:00",
+      "sha256": "3a03e75ef4f57aa2cace30310a81693b85ef8a22b7c4e72bc3873179e8eda42e",
+      "bytes": 33022,
+      "adopted": false,
+      "reason": "誤用D警政法規代碼；前者為電氣警棍管理辦法，後者轉官方錯誤頁。依repo既有K交通法規URL更正，不重試錯誤代碼，HTTP200本身不當取得正確原文。"
+    }
+  ],
+  "reusedOriginalCaptures": 3,
+  "excerpt": "legal-sources/p76-2026-12-28-rights-traffic.json",
+  "excerptSha256": "f96793f6886ca8c6cf65ba85acc7e19004c6ae3e8e3c1be71cecf80e1a8bed45",
+  "sourceVersions": {
+    "police": {
+      "meta": "法規名稱：\n警察職權行使法\nEN\n修正日期：\n民國 100 年 04 月 27 日\n法規類別：\n行政 ＞ 內政部 ＞ 警政目\n所有條文\n編章節\n條號查詢\n條文檢索\n授權子法\n沿革\n立法歷程(附帶決議)\n※如已配合行政院組織改造，公告變更管轄或停止辦理業務之法規條文，請詳見沿革",
+      "articles": [
+        "3",
+        "4"
+      ]
+    },
+    "service": {
+      "meta": "法規名稱：\n公務員服務法\n修正日期：\n民國 111 年 06 月 22 日\n法規類別：\n考試 ＞ 銓敘部 ＞ 人事管理目\n所有條文\n條號查詢\n條文檢索\n授權子法\n沿革\n立法歷程(附帶決議)\n※如已配合行政院組織改造，公告變更管轄或停止辦理業務之法規條文，請詳見沿革",
+      "articles": [
+        "5"
+      ]
+    },
+    "criminal": {
+      "meta": "法規名稱：\n刑事訴訟法\nEN\n修正日期：\n民國 115 年 05 月 13 日\n法規類別：\n司法 ＞ 院本部 ＞ 刑事目\n所有條文\n編章節\n條號查詢\n條文檢索\n授權子法\n沿革\n立法歷程(附帶決議)\n※如已配合行政院組織改造，公告變更管轄或停止辦理業務之法規條文，請詳見沿革",
+      "articles": [
+        "89",
+        "89-1",
+        "90"
+      ]
+    },
+    "traffic": {
+      "meta": "道路交通管理處罰條例；全法修正日期：民國 115 年 08 月 17 日",
+      "articles": [
+        "4"
+      ]
+    },
+    "traffic102": {
+      "meta": "道路交通安全規則第102條單條頁；未顯全法修正日，不猜填。",
+      "articles": [
+        "102-1-1"
+      ]
+    }
+  },
+  "scope": "警職比例及身分、機密、解送戒具必要性與指揮優先；不補造噴霧器定義、背心穿著例外、警衛站位、車輛熄火或控燈切換時序。",
+  "searchesRepeated": 0,
+  "externalRequestsSent": 0,
+  "questionChanges": 0,
+  "productionLearningWrites": 0,
+  "next": "P76-A固定六題採入後全量合驗、同源整合發布及回讀。"
+}

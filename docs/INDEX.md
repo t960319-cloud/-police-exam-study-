@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（261 份）
+## 法規查證與證據（262 份）
+
+- [P76最後六題來源與誤碼回應不採紀錄](legal-research-2026-12-28-p76-rights-traffic.json)
 
 - [P75逐題補充成果](legal-review-2026-12-28-p75.md)
 - [P75原1009及給分保護稽核](legal-review-2026-12-28-p75-audit.json)
@@ -419,7 +421,9 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（93 份）
+## 法規原文節錄（94 份）
+
+- [P76職權、保密、戒具及交通法規原文](legal-sources/p76-2026-12-28-rights-traffic.json)
 
 - [P75刑訴及刑法妨害電腦使用原文](legal-sources/p75-2026-12-28-evidence-law.json)
 
