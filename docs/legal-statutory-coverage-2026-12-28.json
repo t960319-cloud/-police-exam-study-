@@ -1,0 +1,84 @@
+{
+  "scope": "只統計P70起新增一般法條補充覆蓋的唯一題號，不等於整題法源核清；82／4原缺口不因此減少。",
+  "completedBatches": [
+    {
+      "batch": "P70-A",
+      "choices": [
+        "law112-inner-21",
+        "duty110_13",
+        "duty115_08",
+        "law114-inner-13",
+        "duty112_09",
+        "duty113_21",
+        "scene112-05",
+        "scene111-02"
+      ],
+      "essays": [
+        "duty110_s01",
+        "duty115_s01"
+      ]
+    },
+    {
+      "batch": "P71-A",
+      "choices": [
+        "investigation110_13",
+        "investigation110_28",
+        "investigation110_39",
+        "investigation112_04",
+        "investigation114_03",
+        "investigation114_08",
+        "investigation114_09",
+        "investigation114_10",
+        "investigation114_20",
+        "investigation115_02",
+        "investigation115_17",
+        "investigation115_18",
+        "investigation115_27"
+      ],
+      "essays": []
+    }
+  ],
+  "uniqueChoiceIds": [
+    "duty110_13",
+    "duty112_09",
+    "duty113_21",
+    "duty115_08",
+    "investigation110_13",
+    "investigation110_28",
+    "investigation110_39",
+    "investigation112_04",
+    "investigation114_03",
+    "investigation114_08",
+    "investigation114_09",
+    "investigation114_10",
+    "investigation114_20",
+    "investigation115_02",
+    "investigation115_17",
+    "investigation115_18",
+    "investigation115_27",
+    "law112-inner-21",
+    "law114-inner-13",
+    "scene111-02",
+    "scene112-05"
+  ],
+  "uniqueEssayIds": [
+    "duty110_s01",
+    "duty115_s01"
+  ],
+  "nextBatch": "P72-A",
+  "plannedChoiceIds": [
+    "duty110_06",
+    "duty113_07",
+    "duty113_10",
+    "duty114_21",
+    "duty115_25",
+    "duty114_18",
+    "duty114_05",
+    "investigation111_15",
+    "investigation115_09",
+    "duty112_15"
+  ],
+  "plannedEssayIds": [
+    "scene113-e3"
+  ]
+}
