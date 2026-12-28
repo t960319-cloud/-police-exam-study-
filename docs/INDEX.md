@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（270 份）
+## 法規查證與證據（271 份）
+
+- [P77新舊法生效及四程序卡來源界限](legal-research-2026-12-28-p77-versions-procedures.json)
 
 - [P77-A法條卡逐張成果](legal-review-2026-12-28-p77-a.md)
 - [P77-A原題／給分／卡片ID保護稽核](legal-review-2026-12-28-p77-a-audit.json)
@@ -434,7 +436,9 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（95 份）
+## 法規原文節錄（96 份）
+
+- [P77刑法生效、18點與6點完整原文及程序來源](legal-sources/p77-2026-12-28-lawcards-versions-procedures.json)
 
 - [P77法條卡官方原文及直接關聯條文](legal-sources/p77-2026-12-28-lawcards-statutes.json)
 
