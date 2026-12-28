@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（256 份）
+## 法規查證與證據（258 份）
+
+- [P74逐題補充成果](legal-review-2026-12-28-p74.md)
+- [P74原1009及給分保護稽核](legal-review-2026-12-28-p74-audit.json)
 
 - [P74至P76固定44選擇／1申論逐題處置及接續](legal-research-2026-12-28-p74-final-pass.json)
 
