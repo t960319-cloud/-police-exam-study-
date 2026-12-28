@@ -61178,5 +61178,474 @@
       }
     ],
     "createdAt": 1798457567610
+  },
+  {
+    "eventId": "legal-20261228-p75-evidence-framework",
+    "kind": "update",
+    "checkedAt": "2026-12-28",
+    "summary": "P75-A：9選擇補證據、鑑定、法定報告與電腦犯罪要件的14處判讀，分開技術結果、內部流程與法律責任；保留全部原題、官方給分及當期原件缺口。",
+    "sources": [
+      {
+        "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+      },
+      {
+        "title": "全國法規資料庫・中華民國刑法第358至360條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001"
+      }
+    ],
+    "patches": [
+      {
+        "targetId": "investigation110_05",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・110年官方原卷；法務部刑政中心109年研究報告附錄6：103.3.11刑事鑑識手冊（歷史完整原文）；全國法規資料庫：內政部警政署刑事警察局辦事細則（114.11.5）；新北市警察局刑事鑑識中心：組織編制、工作概況（114.1.16）；警政署114年7月大事記要：7月11日函修正刑事鑑識手冊；刑事警察局理化科：化學鑑定方法說明（114.9.24更新頁之現存附件）",
+          "checkedAt": "2026-12-28",
+          "note": "2026-12-14重核12/13已保存原件，原下載UTC保留。新增刑事局理化科現存官方「化學鑑定方法說明」，直接列火藥／炸藥成分鑑定及本局化學股實驗室，補C現行實驗室承辦依據。附件未標獨立修訂日，發布頁更新114.9.24，不能視為114.7.11修訂刑事鑑識手冊全文。B各警察局動能初篩的110當期全國送鑑分工與C110當期特定承辦範圍仍缺，維持review。保留原題、四選項、真假標記、官方初始及最終給分；查核日不是修法日。 【P75證據法律補充】新增鑑定資格及機關鑑定的法律層次；110送鑑分工完整原件與全部現行承接仍依原備註。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "已核103版功能分工；最新正式送鑑分工表、空氣槍初篩專項及110當期單位沿革未齊，保留待核，不把歷史科股當2026組織。 核讀日2026-11-24（Asia/Taipei）；此為查核日，不作修法日期；保留原題、選項、trueStatement及全部官方原始／最終給分。 本輪補足A～D逐項說明，保留原題、原選項及官方初始／最終給分；補充與法源已核分別計數，查核日不是修法日。",
+          "newRule": "火炸藥化學成分鑑定有刑事局化學股實驗室的直接公開依據；另分清爆裂物排除、現場支援及全國送鑑分工。地方空氣槍初篩仍須其指定分工。",
+          "sources": [
+            {
+              "title": "考選部・110年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=110070&q=1&s=1405&t=Q"
+            },
+            {
+              "title": "法務部刑政中心109年研究報告附錄6：103.3.11刑事鑑識手冊（歷史完整原文）",
+              "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true"
+            },
+            {
+              "title": "全國法規資料庫：內政部警政署刑事警察局辦事細則（114.11.5）",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0010042"
+            },
+            {
+              "title": "新北市警察局刑事鑑識中心：組織編制、工作概況（114.1.16）",
+              "url": "https://www.police.ntpc.gov.tw/cp-3331-4872-1.html"
+            },
+            {
+              "title": "警政署114年7月大事記要：7月11日函修正刑事鑑識手冊",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s"
+            },
+            {
+              "title": "刑事警察局理化科：化學鑑定方法說明（現存官方附件）",
+              "url": "https://www.cib.npa.gov.tw/ch/app/data/doc?module=wg122&detailNo=1303284897913245696&type=s"
+            },
+            {
+              "title": "刑事警察局理化科：鑑識項目所採用方法等（頁面更新114.9.24）",
+              "url": "https://www.cib.npa.gov.tw/ch/app/data/view?module=wg122&id=1938&serno=c4730cde-3cca-4e47-8069-a0c932c84904"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "103版第5點第3款把火炸藥鑑定列化學鑑識，第3點列鑑識科化學股。新增刑事局理化科「化學鑑定方法說明」現存官方附件：爆炸物與爆炸殘跡鑑定用以研判何種火藥或炸藥，抽樣地點明列「本局化學股實驗室」。這提供C現行化學實驗室承辦的直接依據；不能將第五偵查大隊的防爆或現場支援職掌概括代替火炸藥成分鑑定。 【2026-12-28證據法律對照】現行刑訴第208條處理法院、檢察官囑託機關等鑑定，也另規當事人聲請及委任鑑定；實施人須具第198條第1項資格並於書面報告具名。這是鑑定資格與報告責任，與警察機關把不同證物送哪科股的行政分工不同。某大隊有防爆任務，不能據此直接證成其負責所有火炸藥成分鑑定；反之，也不宜只靠舊科名判定今日所有報告均不合法。",
+            "correction": "按鑑定目的區分化學成分鑑定、爆裂物排除及現場支援。新附件直接核現存化學實驗室承辦，不倒推為110當期全國送鑑分工表；該表及第五大隊當期特定範圍仍待核。 分開看證物送鑑分工、實施者專業資格及報告責任；115法律對照不回填110科股名稱。"
+          }
+        ],
+        "takeaway": "分清地方初篩、正式鑑定、刑事局內部職掌與收件分工。空氣槍有地方鑑識能量，不等於任一機關、任一時間均能承辦所有氣體動力式槍枝鑑定。 法條對照：辦案／防爆支援、實驗室分工與依法實施鑑定的資格責任分開。"
+      },
+      {
+        "targetId": "investigation110_32",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・110年官方原卷；考選部・原始標準答案；考選部・最終答案清冊；警專公開115年《警察偵查犯罪手冊》完整主文；警專公開《警察機關受理刑事案件報案單一窗口實施要點》114.1.13全文，第3至5點；警專公開《刑案紀錄表作業規定》114.12.17全文，第17至19、27、57點",
+          "checkedAt": "2026-12-28",
+          "note": "新增直接原件114.1.13單一窗口要點第3、4點及114.12.17刑案紀錄表規定第17至19、27、57點，具體區分受理證明、填輸期限、更正權責與逐級通報。現行紀錄表的遲報另指第17點，不能拿其120小時代替題D重大刑案1小時；原110逐級報告第6點完整原件仍缺。本次為解析及查核範圍補正，查核日2026-12-07（Asia/Taipei）不是修法日；原題、四個選項文字、真偽標記、官方初始及最終答案與特殊給分均保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。 【P75證據法律補充】補刑訴230、231法定調查報告與內部通報／填輸的區別；110一小時遲報完整原件仍缺。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "已核手冊受理詳實記錄、即時處置與立即逐級報告原則；但報案證明的完整作業要點、資料錯誤更正時限及逐級報告紀律規定一小時條文，均未取得完整官方原件，不能改列全題已核。 本輪補齊A～D逐項說明，保留原題、原選項及官方初始與最終給分；補充詳解與已核範圍分開，查核日不是修法日。",
+          "newRule": "受理證明、120小時領表填輸、建檔後更正及重大刑案逐級通報是不同程序，期間與起算點不可互換。",
+          "sources": [
+            {
+              "title": "考選部・110年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=110070&q=1&s=1405&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=110070&q=1&s=1405&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=110070&t=A"
+            },
+            {
+              "title": "警專公開115年《警察偵查犯罪手冊》完整主文",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "警專公開《警察機關受理刑事案件報案單一窗口實施要點》114.1.13全文，第3至5點",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiOVBCM01Tcno0ZE1RYnplQk5aZ3d0RU4vSmVVaDFJTUVtdXIvV1M4bmJ2cDI5a3VZQlhQVjU3REZaNzJ0VWpHQlNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=VnpFeGxPQWtoUnFzYzc5dEpTdExkbUJCQ05oYVJnYU1rVi9KZFR3VHVqSEwwbE5pWXRmTHBoTE1yQXpMdEl0eFFCL3pKQXhOV3hTU1NvL1liQ290U2xpcVRuaVpSNzhqVEg4bzNydmJON2o0ckpVbUZ0d09RZ2JTWGdDd1lVeTNLTWo1dTVnRHJNTjh3U292NEJDTGJqTHB3VlZ0MW0zcmpmQW5DVGR4bDFZPQ==&cg=968"
+            },
+            {
+              "title": "警專公開《刑案紀錄表作業規定》114.12.17全文，第17至19、27、57點",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJieVRQaS9sVXN2Z3FjczdNRlVDUTZpei9UWEJqQ014NG1pdUlubHFlSkhNYkpIN21xT2l3c1I2bEt0RVB4NzFDZ1NsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=QUpQaUlmTmpYR2xEV3kzRmNQVU9zQ3RWaXl0VHVKMllPalJiN1NTbGExWkdRRDdhSTgxNVMxeHpaOUt1RXRmZW9HbGZoNDlTZ0N3TE9SV3hXam9JOWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&cg=968"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 3,
+            "explanation": "115手冊第18至21、288點要求立即逐級通報並區分初報、續報、結報；紀錄表第57點第3款的遲報則是未依其第17點期限填輸，與重大刑案通報偵防中心及署勤指中心是不同義務。 【2026-12-28證據法律對照】現行刑訴第230、231條分別要求司法警察官、司法警察知有犯罪嫌疑時即開始調查，並把調查情形報告檢察官及相應司法警察官。這是偵查及法定報告關係；重大刑案另通報偵防中心、署勤指中心與刑案表填輸，對象及功能各有不同。條文本身沒有本項一小時遲報數字，不能由內部填輸時限倒推法定調查可一併延後。",
+            "correction": "保留原D給分；未取得原110逐級報告規定第6點完整一小時條文前，不以120小時、普通刑案72小時或紀錄更正期限代替它，亦不宣稱D兩窗口精確門檻已齊。 法定開始調查／向檢察官報告、內部重大刑案通報及系統填輸分列，不互相抵免或代證時限。"
+          }
+        ],
+        "takeaway": "受理證明、120小時領表填輸、建檔後更正及重大刑案逐級通報是不同程序，期間與起算點不可互換。 法條對照：內部報表及勤指通報不能取代刑訴法的調查與報告義務。"
+      },
+      {
+        "targetId": "duty112_14",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・112年警勤原卷；考選部・112年標準答案；保訓會113公審決字第000285號：當時逐級報告及認定個案；保訓會112公審決字第000651號完整決定書；保訓會107公申決字第0134號完整決定書",
+          "checkedAt": "2026-12-28",
+          "effectiveStatus": "mixed",
+          "note": "P50-A接續已存研究，原頁核讀後作限定補充；不是修法或全題核清。補112年3月事實、113年裁決所引72小時；立即處置／層報與紀錄表填報時限、裁決日與適用事實日分開。 仍缺112考試指定版、第6點重大刑案條款、112.1.7完整修正對照及115沿革。 原題、四選項文字／真假及初始、最終、特殊給分保持；查核日不是法規生效日。 【P75證據法律補充】補法定偵查／報告與48小時歷史填輸的不同；112年72小時修正確切生效與當期全文仍缺。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "先分匿報與遲報，再按版本及發生、破獲起算點核期限。",
+          "newRule": "補112年3月事實、113年裁決所引72小時；立即處置／層報與紀錄表填報時限、裁決日與適用事實日分開。",
+          "sources": [
+            {
+              "title": "保訓會113公審決字第000285號：當時逐級報告及認定個案",
+              "url": "https://web13.csptc.gov.tw/SearchContent.aspx?IN_ID=181119"
+            },
+            {
+              "title": "考選部・112年警勤原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "考選部・112年標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=112070&c=601&s=1209&q=1"
+            },
+            {
+              "title": "保訓會112公審決字第000651號完整決定書",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=179663"
+            },
+            {
+              "title": "保訓會107公申決字第0134號完整決定書",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=49087"
+            },
+            {
+              "title": "保訓會113公審決字第000285號（113.7.9）理由一、二及五・112年3月事實",
+              "url": "https://web13.csptc.gov.tw/SearchContent_Print.aspx?IN_ID=181119&KWD1=&KWD2=&KWD3="
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "C為112年官方答案48小時。新增107公申0134直接引刑案紀錄表第16點，發生紀錄自受理告訴、告發等本轄犯罪後48小時、破獲紀錄自人犯或案件移送起48小時完成填報輸入；112公審000651更明示其引用的是112.1.7修正發布前第16點。這為48小時找到具體歷史條文與起算點，並限制其時間範圍；既有113個案的72小時不能不核版本就互換。 另核113公審000285理由一直接引第6點「逾七十二小時填報」，理由二涉及112年3月17日起的事實；因此這份資料的裁決日在113年，但所審事實已在112年。它沒有交代72小時修正的生效日，也不把立即處置、迅速層報延後成72小時。 【2026-12-28證據法律對照】現行刑訴第230、231條所定知有犯罪嫌疑即開始調查及報告檢察官、司法警察官，不以刑案紀錄表期限屆滿才發動。題目四十八小時是指定歷史填輸與遲報分類，並非可等待四十八小時才處理犯罪的法定寬限；是否另有立即內部通報，也須另依案類和有效規定判斷。",
+            "correction": "保留原官方C。48小時歷史引文與既有72小時個案應列為不同時間的證據；112.1.7只是這份決定明示的版本界線，未取得修正全文前，不宣稱該日就必然改成72小時。 分清偵查及報告義務、紀錄表填輸起算與遲報分類；不把歷史四十八小時當通用等待期間。"
+          }
+        ],
+        "takeaway": "先分匿報與遲報，再按版本及發生、破獲起算點核期限。 法條對照：四十八小時填輸不等於犯罪可以先不處理，法定偵查及報告另有義務。"
+      },
+      {
+        "targetId": "investigation111_06",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・111年官方原卷；考選部・原始標準答案；考選部・最終答案清冊；法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）；警專公開115年《警察偵查犯罪手冊》完整主文；警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊",
+          "checkedAt": "2026-12-28",
+          "note": "將A至D逐項直接對應103版刑事鑑識手冊第16點第2款與第4款三目；保留原NIJ技術補充，但其列於technicalSources，不再由外國技術文獻充當臺灣指定清單的主要核對。114.7.11手冊已修訂，111當期及新版本指定清單原件缺口仍保留。本次為解析及查核範圍補正，查核日2026-12-07（Asia/Taipei）不是修法日；原題、四個選項文字、真偽標記、官方初始及最終答案與特殊給分均保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。 【P75證據法律補充】新增刑訴42、43法定勘驗紀錄與初到現場觀察的區別；111及114後手冊分類版本仍缺。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。 警政署官方大事記已證明114.7.11修正《刑事鑑識手冊》，因此103歷史全文不得冒稱現行專門手冊。 缺少111當期及114修正後刑事鑑識手冊對本題清單的完整原文；NIJ不能代替臺灣指定清單。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "A不在舊版特定子目，仍須注意嫌犯；異常狀況、設備原狀與易逝觀察都應先記錄。",
+          "sources": [
+            {
+              "title": "考選部・111年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=111070&q=1&s=1305&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=601&code=111070&q=1&s=1305&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=111070&t=A"
+            },
+            {
+              "title": "法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）",
+              "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true"
+            },
+            {
+              "title": "警專公開115年《警察偵查犯罪手冊》完整主文",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "103版第16點第4款第2目直接列門窗及電燈、電視、音響等設備原始狀況，C符合該指定子目。NIJ p12逐列門窗開閉、鎖具或破壞、燈光、電視與音響是否開啟及頻道；它們不只是要採取的物品，也可能是容易被人更動的現場條件。 【2026-12-28證據法律對照】如依法實施刑訴第42條的勘驗，應有筆錄記實施年月日、時間、處所及其他必要事項，圖畫、照片得附於筆錄；第43條另定製作與實施人簽名。門窗、設備原狀與實際觀察時間的文字紀錄有助還原照片未呈現的條件。這裡是法定勘驗的紀錄規範，不把所有初到現場觀察都直接等同已完成法定勘驗。",
+            "correction": "維持抵達時狀態，記錄開關與頻道等細節；如救護或安全需要改動，另記原狀、變動原因及執行人。 辨明初步觀察與法定勘驗；依法實施時落實筆錄、必要原狀與實施者紀錄。"
+          },
+          {
+            "index": 3,
+            "explanation": "103版第16點第4款第3目直接列溫度、氣味、顏色、聲音等易消失跡證，D屬該款三目；易逝性是記錄優先理由。NIJ p6要求記錄氣味、天候與溫度，p38–39優先最易逝的證據。這些可能隨通風、時間或人流消失，僅有靜態照片不一定足以保存聲音與氣味。 【2026-12-28證據法律對照】第42條容許照片附在勘驗筆錄，並不表示照片可完整代替其他必要記錄。聲音、氣味及當時溫度不能只靠事後靜態照片再現；依法勘驗時應將與案相關而易消失的實際觀察記入紀錄，不憑事後印象補成當時測得的數值。",
+            "correction": "及時以筆記或適合的紀錄方法留下觀察時間、位置及感知條件；勿為了觀察而開窗、調整空調，改變原現場。 易逝資訊按實際觀察與量測留紀錄，不以照片推造未觀察或未測量的資料。"
+          }
+        ],
+        "takeaway": "A不在舊版特定子目，仍須注意嫌犯；異常狀況、設備原狀與易逝觀察都應先記錄。 法條對照：現場原狀與易逝資訊不都能靠照片保存；初勘與法定勘驗程序須分清。"
+      },
+      {
+        "targetId": "investigation115_12",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・115年官方原卷；考選部・原始標準答案；考選部・最終答案清冊；考選部・更正答案；法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）；全國法規資料庫・刑事訴訟法現行全文；警專公開115年《警察偵查犯罪手冊》完整主文；警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊",
+          "checkedAt": "2026-12-28",
+          "note": "在四項說明逐一補上103版刑事鑑識手冊第30點第2至5款直接對應，與既有NIJ攝影技術段落分層；外國技術來源另列technicalSources。原卷C的平行近攝保留，解析以鏡頭主軸與感光平面區分。114.7.11後的新鑑識手冊攝影條文仍未取得，不升為整題已核。本次為解析及查核範圍補正，查核日2026-12-07（Asia/Taipei）不是修法日；原題、四個選項文字、真偽標記、官方初始及最終答案與特殊給分均保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。 【P75證據法律補充】補法定勘驗筆錄與專業鑑定報告的程序區別；115新版攝影條文仍未取得。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。 警政署官方大事記已證明114.7.11修正《刑事鑑識手冊》，因此103歷史全文不得冒稱現行專門手冊。 未取得114修正後鑑識手冊命案攝影完整條文；原卷平行近攝的特定用語仍保留官方給分，不另改唯一答案。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
+          "newRule": "命案照相須保留原狀、全景關係與階段；比例尺同物面，鏡頭主軸垂直物面。",
+          "sources": [
+            {
+              "title": "考選部・115年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A"
+            },
+            {
+              "title": "考選部・更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=M"
+            },
+            {
+              "title": "法務部刑政中心109年證物保管研究・附錄6所載103.3.11刑事鑑識手冊（歷史全文）",
+              "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法現行全文",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            },
+            {
+              "title": "警專公開115年《警察偵查犯罪手冊》完整主文",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "警政署114年7月大事記要・7月11日警署刑鑑識字第1140011390號修正刑事鑑識手冊",
+              "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1407541190550622208&module=events&type=s"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 0,
+            "explanation": "103版第30點第2款直接規定各房間陳設及原始狀態，A有臺灣歷史手冊的直接對應。NIJ pp27–28要求在放標示或拆解前拍原貌，並以全景、中景及近景相互連結；每個房間的陳設只有局部近照，無法交代彼此位置與原始狀態。 【2026-12-28證據法律對照】刑訴第42條要求依法實施勘驗時製作筆錄，圖畫或照片可附在筆錄。室內全貌照片可說明空間關係，但不能只因拍過照片，就省略法定程序的時間、處所及其他必要事項紀錄；亦不可把事後重新擺設的情形標成原始狀態。",
+            "correction": "先記錄各房間全景與出入口，再補中近景；如救護或其他人已移動陳設，另記錄其改變而不重排成推測原狀。 依法勘驗的筆錄與原貌照片相互對照，拍照本身不取代程序及必要紀錄。"
+          },
+          {
+            "index": 3,
+            "explanation": "103版第30點第5款直接區分相驗前屍體整體照及配合法醫解剖重點的創傷形狀、大小，必要顯示大小時放比例尺。NIJ p34說傷勢近照要垂直並依角度補光，瘀傷可於不同時間重拍記錄顏色變化；因此屍體整體照及法醫關注創傷照有不同紀錄功能。 【2026-12-28證據法律對照】依第43條，勘驗筆錄的製作及實施公務員簽名各有規範；第206條的鑑定報告則須交代經過、結果及專業、資料和方法等事項。現場照、相驗前整體照及法醫鑑定的創傷照片可能服務不同程序，不能因照片都含屍體，就把攝影紀錄等同完整法醫鑑定結論。",
+            "correction": "先拍整體原狀，再依法醫檢查需要拍形狀、大小與細節，記錄拍攝時間；不得將不同階段傷勢變化誤作相同時間外觀。 區分現場紀錄、相驗及專業鑑定用途；照片的拍攝責任不自動取代鑑定報告責任。"
+          }
+        ],
+        "takeaway": "命案照相須保留原狀、全景關係與階段；比例尺同物面，鏡頭主軸垂直物面。 法條對照：照片是紀錄資料，法定勘驗筆錄與鑑定結論仍各有應遵程序。"
+      },
+      {
+        "targetId": "investigation115_38",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部115年犯罪偵查概要原卷（題意範圍；給分另見既有標準答案來源）",
+          "checkedAt": "2026-12-28",
+          "note": "新增UNODC完整SOCTA手冊之Network analysis章，從「位置可能作節點」的推論進展為原文直接列locations；仍未找到命題三分法原典，不藉國際文獻更改臺灣官方給分。 保留原題、原選項及官方初始／最終給分；下述新證據只更新詳解與已核範圍。2026-11-29為本次複核日，原件取得時間另列且不改寫。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。 【P75證據法律補充】補刑訴154、155關聯推理與證據的區別；題目三分法原典仍缺。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "已實讀中央警察大學2009年犯罪網路模型研究第4節，文中節點可包括人、組織、車輛與地點，並以案件事件與關係邊建模。它支持圖模型說明，不足以確認原題所用三項分類的排他性；故保留當年D及review，不教成連結分析永不包含地點。該篇屬研究方法來源，並非搜索、調閱或個資蒐集授權。 本輪補齊A～D逐項說明，保留原題、原選項及官方初始與最終給分；補充詳解與已核範圍分開，查核日不是修法日。",
+          "newRule": "連結分析以實體及關係構成網路；地點可作節點或屬性。空間統計與GIS是另外的技術重點，但分析地點關聯不因而被網路分析全面排除。",
+          "sources": [
+            {
+              "title": "考選部115年犯罪偵查概要原卷（題意範圍；給分另見既有標準答案來源）",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=Q"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "UNODC以links和associations說明分析目的，關聯是連結分析核心；但關係的強弱、方向與來源仍需另外驗證。 【2026-12-28證據法律對照】刑訴第154條要求犯罪事實依證據認定，第155條雖由法院自由判斷證明力，仍不得違背經驗及論理法則，且不能以無證據能力、未經合法調查的證據作判斷依據。分析圖上的同現、接觸或推定連結，應區分原始證據、已核事實與分析假設，不能只因畫出關聯就認定該人犯罪。這是證據評價界線，不是命題三分法的原典。",
+            "correction": "記明是通聯、交易、共同活動或其他關係，附時間、來源與可信程度；圖上有線不等於已證明犯罪。 連結分析提供待驗關係；每條連結仍核來源與推理，不以圖形取代證明。"
+          }
+        ],
+        "takeaway": "連結分析以實體及關係構成網路；地點可作節點或屬性。空間統計與GIS是另外的技術重點，但分析地點關聯不因而被網路分析全面排除。 法條對照：圖上有連結不等於已證明犯罪，原始資料、推論及法律證明須分開。"
+      },
+      {
+        "targetId": "investigation115_41",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "考選部・115年官方原卷；考選部・原始標準答案；考選部・最終答案清冊；考選部・更正答案；法務部刑政中心109年研究報告附錄6・103.3.11刑事鑑識手冊（歷史完整原文）・第49點；臺灣警察專科學校公開115版警察偵查犯罪手冊（本輪重新取得完整主文）・第72點；臺灣高等法院 111 年度 上訴 字第 295 號刑事判決（112.2.23；法院直接引刑事鑑識規範第51點及110年新北警函）；臺灣新北地方法院 109 年度 訴 字第 219 號刑事判決（110.11.16；法院援110.4.22新北警鑑字第1100768358號函）；臺灣高等法院 臺南分院 108 年度 上訴 字第 1509 號刑事判決（110.3.31；限106年個案及當時刑事局受理情形）",
+          "checkedAt": "2026-12-28",
+          "effectiveStatus": "mixed",
+          "note": "新增法院原件：臺高院111上訴295（112.2.23）在法院理由直接引刑事鑑識規範第51點之手部八小時、衣物十二小時，並援新北警110.4.22新北警鑑字第1100768358號函，明認超過八小時採獲機率較低但仍可能；新北地院109訴219有同樣函文依據。另臺南分院108上訴1509記錄另一106年案件逾十二小時且洗手，未符刑事局當時受理標準而未受理，避免把仍可能檢出誤教成一律受理。既有ENFSI技術原件沿用不重計。已知114.7.11手冊修訂，以上不能證成115指定版數值未變，整題維持未完全核實（歷史與現行版本並列）。原題、選項、真偽標記及全部官方初始／最終給分不動；判決或查核日期不是修法日，快取原UTC取回時間保留。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。 【P75證據法律補充】補鑑定報告要件及技術結果／犯罪證明的層次；115當期手冊數值仍缺。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "本輪新增ENFSI GSR-BPM-02 Issue01（May2022）完整17頁技術原件，補手部射擊殘跡的採樣間隔記錄、方法順序及污染解釋條件。第8、12節不提供臺灣8或12小時數值，不能據以核准115題所指定當期手冊。103歷史第49點數值與115安全原則仍分別標記，維持待核。查核日2026-12-07（Asia/Taipei）不是該手冊出版日或臺灣修法日；原題與全部官方給分不動。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
+          "newRule": "手部8小時、外層衣物12小時在已讀歷史規範與法院實務中分列；超過8小時仍可能檢出。採樣窗、實驗室受理與證據能力須分開，115當期手冊仍待核。",
+          "sources": [
+            {
+              "title": "考選部・115年官方原卷",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=Q"
+            },
+            {
+              "title": "考選部・原始標準答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=S"
+            },
+            {
+              "title": "考選部・最終答案清冊",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?code=115060&t=A"
+            },
+            {
+              "title": "考選部・更正答案",
+              "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=241&code=115060&q=1&s=1106&t=M"
+            },
+            {
+              "title": "法務部刑政中心109年研究報告附錄6・103.3.11刑事鑑識手冊（歷史完整原文）・第49點",
+              "url": "https://www.cprc.moj.gov.tw/media/20210462/109%E5%B9%B4%E5%A7%94%E8%A8%97%E7%A0%94%E7%A9%B6%E6%A1%88-%E6%9E%97%E8%A3%95%E9%A0%86%E7%AD%89-%E6%88%91%E5%9C%8B%E5%BB%BA%E7%AB%8B%E5%AE%8C%E5%96%84%E5%88%91%E4%BA%8B%E8%AD%89%E7%89%A9%E4%BF%9D%E7%AE%A1%E5%88%B6%E5%BA%A6%E4%B9%8B%E7%A0%94%E7%A9%B6-%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf?mediaDL=true"
+            },
+            {
+              "title": "臺灣警察專科學校公開115版警察偵查犯罪手冊（本輪重新取得完整主文）・第72點",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "臺灣高等法院 111 年度 上訴 字第 295 號刑事判決（112.2.23；法院直接引刑事鑑識規範第51點及110年新北警函）",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHM%2c111%2c%e4%b8%8a%e8%a8%b4%2c295%2c20230223%2c1&ot=in"
+            },
+            {
+              "title": "臺灣新北地方法院 109 年度 訴 字第 219 號刑事判決（110.11.16；法院援110.4.22新北警鑑字第1100768358號函）",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDM%2c109%2c%e8%a8%b4%2c219%2c20211116%2c1&ot=in"
+            },
+            {
+              "title": "臺灣高等法院 臺南分院 108 年度 上訴 字第 1509 號刑事判決（110.3.31；限106年個案及當時刑事局受理情形）",
+              "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNHM%2c108%2c%e4%b8%8a%e8%a8%b4%2c1509%2c20210331%2c2&ot=in"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "6小時不是已讀103第49點的規範數字；它同樣在8小時內。ENFSI第12節還要求考量污染風險、採樣情況與個人環境，故不能只憑較早兩小時，就保證必能檢出或判定曾射擊。 【2026-12-28證據法律對照】現行刑訴第206條要求鑑定報告交代足夠事實或資料、可靠原理方法及其可靠適用。六小時這一項時間資訊，不能取代採樣環境、清洗、污染可能及檢測方法等資料的整體評估；即使早於歷史八小時，也不能只憑時間保證檢出或逕認曾射擊。",
+            "correction": "把考題所問時限與檢驗結果判讀分開；記錄採樣時間、位置及環境等資料，再由專業鑑驗者綜合評估，不另創6小時的統一截止線。 採樣時距是鑑定資料之一，報告應連同方法及其適用基礎判讀，不由時間單獨作結論。"
+          },
+          {
+            "index": 2,
+            "explanation": "103第49點第2款列案發後8小時內儘速採集未清洗、擦拭、救護的手部殘跡。新增臺高院111上訴295（112.2.23）法院理由直接引舊刑事鑑識規範第51點相同手部8小時文字，並援新北警110.4.22函：8小時內採獲機率較高，超過較低但仍可能。這補實際運用及判讀限制，仍未證明114修訂後手冊數字。 【2026-12-28證據法律對照】第206條所定鑑定經過及結果，與第154、155條的犯罪證明及證據評價是不同層次。歷史八小時受理或採獲機率說明，不等於檢出即必為射手，也不等於未檢出即可排除；個案仍須提出實際檢測結果、限制及其他相關證據。法律條文同樣不能證明115手冊仍採八小時。",
+            "correction": "保留官方C；及早採樣並記錄實際時間與清洗等情形，不能等到8小時才處理，也不能超過8小時就推定不可能檢出。此法院就個案區分證明力與證據能力，並非所有超窗檢體自動受理或當然可採；115當期手冊版本仍待核。 分開受理門檻、技術結果與犯罪證明，不由一項殘跡或單一陰性結果直接判罪或排除。"
+          }
+        ],
+        "takeaway": "手部8小時、外層衣物12小時在已讀歷史規範與法院實務中分列；超過8小時仍可能檢出。採樣窗、實驗室受理與證據能力須分開，115當期手冊仍待核。 法條對照：八小時是歷史採樣門檻，鑑定與犯罪證明仍須完整資料及可靠方法。"
+      },
+      {
+        "targetId": "investigation113_33",
+        "verified": false,
+        "amendment": {
+          "status": "changed",
+          "law": "臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文；刑事警察局刑事雙月刊・科技警網VS.網路犯罪（廣義／狹義分類原文）",
+          "checkedAt": "2026-12-28",
+          "note": "查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  未取得113年專責隊協辦案類全文及其完整修訂對照；115第261點已證明當前不同列舉，但不能據此指定原題新的唯一答案。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。 【P75證據法律補充】補刑法358至360的具體要件與系統受侵害／網路作工具之別；113科技協助完整分工及115專規承接仍缺。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "已於2026-11-20（Asia/Taipei）補充列示官方原件可證明的內容；原題、選項及當年度初始／最終給分均維持。整題仍有下列明示缺口，未升為已核。本題有版本或現行適用落差，核對日不是修法日。 本批保留原題、原選項及當年官方給分；已核限於所列來源與明示範圍，查核日非修法日。",
+          "newRule": "廣義網路犯罪可包括網路恐嚇；專責協辦案類則須依當期手冊與具體行為判斷。",
+          "sources": [
+            {
+              "title": "臺灣警察專科學校公開115年警察偵查犯罪手冊・完整主文",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "刑事警察局刑事雙月刊・科技警網VS.網路犯罪（廣義／狹義分類原文）",
+              "url": "https://www.cib.npa.gov.tw/ch/app/data/doc?detailNo=792999130505965568&module=wg135&type=s"
+            },
+            {
+              "title": "全國法規資料庫・中華民國刑法第358至360條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001"
+            }
+          ],
+          "effectiveStatus": "mixed"
+        },
+        "optionOverrides": [
+          {
+            "index": 1,
+            "explanation": "雙月刊將以電腦系統為攻擊客體、入侵控制系統或散播病毒列為一類；115第261點另明列資安駭侵，能把殭屍網路攻擊與單純透過網路聯絡加以區分。 【2026-12-28證據法律對照】現行刑法第360條處理無故以程式或其他電磁方式干擾他人電腦等設備並致損害的情形；第358、359條另各有入侵、取得刪變紀錄的要件。B須依具體攻擊事實逐一檢驗，而非看到殭屍網路名詞就自動滿足所有罪名。這也說明以系統為受攻擊客體與單純利用網路傳話的區別；法律構成要件不直接給出內部協助分工名單。",
+            "correction": "依實際入侵、阻斷或控制行為判斷，保全流量與系統紀錄；不能只因名稱有Botnet便省略具體犯罪事實認定。 以具體行為及損害核刑法要件，再依指定程序判斷科技偵查協助範圍。"
+          },
+          {
+            "index": 3,
+            "explanation": "雙月刊對以電腦為客體的分類，可補強勒索軟體封鎖伺服器屬攻擊系統的理由；115第261點資安駭侵及妨害電腦使用亦提供現行案類連結。 【2026-12-28證據法律對照】伺服器被程式鎖住，可能涉及第359條無故取得、刪除或變更他人電磁紀錄致損害，或第360條干擾設備致損害，須依實際行為與證據判斷；不只因附有贖金要求就忽略系統與紀錄受侵害的部分。這裡只補法律分類，未提供任何入侵或破解方法，也不拿115法規頁日期代證113內部分工。",
+            "correction": "依感染、存取限制、加密及受害設備等具體證據研判，區分技術受害與後續勒贖金流，按權責協調偵辦。 勒索、紀錄侵害及系統干擾分別檢驗，不以廣義網路犯罪一語取代具體要件。"
+          }
+        ],
+        "takeaway": "廣義網路犯罪可包括網路恐嚇；專責協辦案類則須依當期手冊與具體行為判斷。 法條對照：系統攻擊、紀錄侵害與利用網路聯絡須看實際行為，罪名要件與內部分工分開。"
+      },
+      {
+        "targetId": "investigation114_31",
+        "verified": false,
+        "amendment": {
+          "status": "review",
+          "law": "警察偵查犯罪手冊（臺灣警察專科學校公開115年版）",
+          "checkedAt": "2026-12-28",
+          "note": "手冊第51、59點已直接核救護及初期廣泛封鎖原則；D四項功能及C固定層數涉及另外的圍捕規範，完整官方原件尚未取得。不得把四種任務名稱直接寫成固定四層實體封鎖線。 本輪補齊A～D逐項說明，保留原題、原選項及官方初始與最終給分；補充詳解與已核範圍分開，查核日不是修法日。 【P75證據法律補充】補刑訴230、231封鎖必要與其他強制處分分離；114指定手冊封鎖線原文仍缺。 本次所列115現行條文供法律對照，不回填110至114當年專門規定，也不把整法修正日當各條修改日。原題、真假、官方給分及詳解完成標記保持，未取得的原件仍備註。",
+          "oldRule": "原資料僅為官方答案對照與短考點，完整A～D逐項詳解及適用依據未齊。",
+          "newRule": "所有傷者均應迅速救護，封鎖初期範圍宜廣；攻堅、勘察、警戒、交通是不同功能，實際封鎖範圍與層數須依現場決定。",
+          "sources": [
+            {
+              "title": "警察偵查犯罪手冊（臺灣警察專科學校公開115年版）",
+              "url": "https://crime.tpa.edu.tw/app/index.php?Action=downloadfile&file=MXhJelg5YUJjalIzWEx5c3JvZFJiNjlsUFRna1JNYitCM0JQb3pSNE9SaUpRbFR3dUpVcTByM2FXcUJxRGZabEFDMW1pRk41NDBsKy80RFZQZlNsRXlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RTcwK3dOSmFwdnlqVzFTUXRPZlM4aDFnQWFqeVUxNUNCSmRKdTdYb05HV1lEZDdKbkJWcTNqMEwwRlNXcEROSjFQM3Bjbkg1QlhKMEdCUmsxQm4wS1FKUVM4T25HczJaRlEvQTAvMzgyd1FwVkIvaUUyRndPbVR5Y1FCeDlXUVo=&cg=968"
+            },
+            {
+              "title": "全國法規資料庫・刑事訴訟法第42、43、154、155、198、206、208、230、231條",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+            }
+          ]
+        },
+        "optionOverrides": [
+          {
+            "index": 2,
+            "explanation": "手冊第59點要求封鎖範圍及層數依環境與事實需要決定，未將四層寫成所有現場原則。功能有四種，也不等於每案必須畫四個同心圈。 【2026-12-28證據法律對照】刑訴第230、231條以實施犯罪調查有必要，作為封鎖現場並即時勘察的前提，並未固定四層。法定必要性與手冊對環境、範圍、層數的具體規劃須同時分清；不能因未滿四層就認定當然違法，也不能因已畫四層就不審必要性。",
+            "correction": "應依地形、危險範圍、勘察與通行需求配置，另核圍捕規範的特殊安排；本次未取得該全文，不臆造其固定層數或版本。 先核調查及封鎖必要，再依現場條件安排；法律不是固定層數的來源。"
+          },
+          {
+            "index": 3,
+            "explanation": "攻堅著重控制高危險目標，勘察著重跡證保全，警戒防止非必要進出，交通則維持周邊秩序與救援通路；四者在任務上可作區分。 【2026-12-28證據法律對照】第230、231條的封鎖、即時勘察權限，不因把區域命名為攻堅、勘察、警戒或交通，就自動授權各種搜索、逮捕或武力使用。功能分區是作業安排；涉及其他強制處分，仍須另有相應法律要件及權限。",
+            "correction": "原題D給分保留，但這些功能名稱與圍捕規範原文的精確關係尚待核；不把它們直接教成四層固定物理封鎖線。 任務功能不等於強制處分授權；封鎖以外的措施逐項核合法依據。"
+          }
+        ],
+        "takeaway": "所有傷者均應迅速救護，封鎖初期範圍宜廣；攻堅、勘察、警戒、交通是不同功能，實際封鎖範圍與層數須依現場決定。 法條對照：封鎖層數及功能是作業規劃，不能取代必要性或其他強制處分的法律依據。"
+      }
+    ],
+    "createdAt": 1798457864046
   }
 ]

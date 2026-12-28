@@ -1,0 +1,144 @@
+{
+  "batch": "P75-A",
+  "passed": true,
+  "checkedAtUTC": "2026-12-28T11:38:09.198Z",
+  "updatedChoices": 9,
+  "updatedEssays": 0,
+  "updatedOptionExplanations": 14,
+  "targets": [
+    {
+      "id": "investigation110_05",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "新增鑑定資格及機關鑑定的法律層次；110送鑑分工完整原件與全部現行承接仍依原備註。"
+    },
+    {
+      "id": "investigation110_32",
+      "kind": "choice",
+      "options": [
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴230、231法定調查報告與內部通報／填輸的區別；110一小時遲報完整原件仍缺。"
+    },
+    {
+      "id": "duty112_14",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補法定偵查／報告與48小時歷史填輸的不同；112年72小時修正確切生效與當期全文仍缺。"
+    },
+    {
+      "id": "investigation111_06",
+      "kind": "choice",
+      "options": [
+        2,
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "新增刑訴42、43法定勘驗紀錄與初到現場觀察的區別；111及114後手冊分類版本仍缺。"
+    },
+    {
+      "id": "investigation115_12",
+      "kind": "choice",
+      "options": [
+        0,
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補法定勘驗筆錄與專業鑑定報告的程序區別；115新版攝影條文仍未取得。"
+    },
+    {
+      "id": "investigation115_38",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴154、155關聯推理與證據的區別；題目三分法原典仍缺。"
+    },
+    {
+      "id": "investigation115_41",
+      "kind": "choice",
+      "options": [
+        1,
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補鑑定報告要件及技術結果／犯罪證明的層次；115當期手冊數值仍缺。"
+    },
+    {
+      "id": "investigation113_33",
+      "kind": "choice",
+      "options": [
+        1,
+        3
+      ],
+      "sources": [
+        "penal"
+      ],
+      "remainingGap": "補刑法358至360的具體要件與系統受侵害／網路作工具之別；113科技協助完整分工及115專規承接仍缺。"
+    },
+    {
+      "id": "investigation114_31",
+      "kind": "choice",
+      "options": [
+        2,
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴230、231封鎖必要與其他強制處分分離；114指定手冊封鎖線原文仍缺。"
+    }
+  ],
+  "curatedEvents": 118,
+  "priorEventsPreserved": 117,
+  "unchangedQuestions": 901,
+  "unchangedEssays": 66,
+  "unchangedLawCards": 33,
+  "allRaw1009ItemsUnchanged": true,
+  "originalPromptsOptionsTruthOfficialGradingAndEssayAllocationsUnchanged": true,
+  "gradingCombinationsCompared": 14560,
+  "priorExplanationCompletionMetadataUnchanged": true,
+  "unverifiedSourceStatusesRetained": true,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "mergedDataSha256": "5d69725b49464ded1d5427d9d21fb538f58f2c25e99740090b8789a80f1585fb",
+  "eventSha256": "5931bffe7b4b023eaa62a5f89f5a07ccecb4bffb76791af423ff6a2c92cc7a51",
+  "legalSourceExcerptSha256": "e62ceb8ad3fba0220821e90c627bb2d6d7c898517fee81e3c40026c876522a48",
+  "productionLearningWrites": 0,
+  "productionDeploymentPerformed": false,
+  "checks": {
+    "completeness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "deferred-to-final-combined-candidate",
+    "build": "deferred-to-final-combined-candidate"
+  }
+}

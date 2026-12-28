@@ -83,6 +83,21 @@
       "essays": [
         "duty112_s02"
       ]
+    },
+    {
+      "batch": "P75-A",
+      "choices": [
+        "investigation110_05",
+        "investigation110_32",
+        "duty112_14",
+        "investigation111_06",
+        "investigation115_12",
+        "investigation115_38",
+        "investigation115_41",
+        "investigation113_33",
+        "investigation114_31"
+      ],
+      "essays": []
     }
   ],
   "uniqueChoiceIds": [
@@ -131,7 +146,16 @@
     "duty113_12",
     "duty113_20",
     "duty113_22",
-    "duty113_25"
+    "duty113_25",
+    "investigation110_05",
+    "investigation110_32",
+    "duty112_14",
+    "investigation111_06",
+    "investigation115_12",
+    "investigation115_38",
+    "investigation115_41",
+    "investigation113_33",
+    "investigation114_31"
   ],
   "uniqueEssayIds": [
     "duty110_s01",
@@ -139,10 +163,10 @@
     "scene113-e3",
     "duty112_s02"
   ],
-  "nextBatch": "P75九選擇的證據及刑法條文，完成即P76六選擇。",
-  "uniqueChoiceCount": 46,
+  "nextBatch": "P76六選擇的職權、保密、戒具及交通法條，完成即最終合併驗收與發布。",
+  "uniqueChoiceCount": 55,
   "uniqueEssayCount": 4,
-  "publicationStatus": "P70至P73已上線v78；P74至P74已在Git，待三批同源整合發布。",
+  "publicationStatus": "P70至P73已上線v78；P74至P75已在Git，待三批同源整合發布。",
   "pendingExplanations": [
     0,
     0
@@ -153,11 +177,11 @@
   ],
   "remainingWithoutNewStatutoryAdditionsThisPass": {
     "meaning": "本輪尚未新增一般法條說明的題目，並非缺詳解、答案錯誤或已判定永遠不可補；指定原件缺口依原紀錄保留。",
-    "choiceCount": 36,
+    "choiceCount": 27,
     "essayCount": 0,
     "groups": {
-      "勤務內規／SOP與沿革": 8,
-      "鑑識或偵查專門原件": 19,
+      "勤務內規／SOP與沿革": 7,
+      "鑑識或偵查專門原件": 11,
       "特定函釋／公告或情境程序": 9
     },
     "choices": [
@@ -190,13 +214,6 @@
         "explanationAlreadyComplete": true
       },
       {
-        "id": "duty112_14",
-        "title": "刑案逐級報告遲報標準",
-        "remainingSourceType": "勤務內規／SOP與沿革",
-        "existingGapNote": "P50-A接續已存研究，原頁核讀後作限定補充；不是修法或全題核清。補112年3月事實、113年裁決所引72小時；立即處置／層報與紀錄表填報時限、裁決日與適用事實日分開。 仍缺112考試指定版、第6點重大刑案條款、112.1.7完整修正對照及115沿革。 原題、四選項文字／真假及初始、最終、特殊給分保持；查核日不是法規生效日。",
-        "explanationAlreadyComplete": true
-      },
-      {
         "id": "duty113_04",
         "title": "無法吐氣酒測的採血同意",
         "remainingSourceType": "勤務內規／SOP與沿革",
@@ -215,13 +232,6 @@
         "title": "110報案複查小組・官方雙答",
         "remainingSourceType": "勤務內規／SOP與沿革",
         "existingGapNote": "P50-A接續已存研究，原頁核讀後作限定補充；不是修法或全題核清。更正召集人說明為臺北第3點；刑事業務副主官、督察長指導官及第4點疑義案件查證分工分別說明。 仍缺114考試時全國第8點與原表附件、115沿革；不以地方文本清除待核。 原題、四選項文字／真假及初始、最終、特殊給分保持；查核日不是法規生效日。",
-        "explanationAlreadyComplete": true
-      },
-      {
-        "id": "investigation110_05",
-        "title": "送鑑分工",
-        "remainingSourceType": "鑑識或偵查專門原件",
-        "existingGapNote": "2026-12-14重核12/13已保存原件，原下載UTC保留。新增刑事局理化科現存官方「化學鑑定方法說明」，直接列火藥／炸藥成分鑑定及本局化學股實驗室，補C現行實驗室承辦依據。附件未標獨立修訂日，發布頁更新114.9.24，不能視為114.7.11修訂刑事鑑識手冊全文。B各警察局動能初篩的110當期全國送鑑分工與C110當期特定承辦範圍仍缺，維持review。保留原題、四選項、真假標記、官方初始及最終給分；查核日不是修法日。",
         "explanationAlreadyComplete": true
       },
       {
@@ -246,24 +256,10 @@
         "explanationAlreadyComplete": true
       },
       {
-        "id": "investigation110_32",
-        "title": "重大刑案遲報",
-        "remainingSourceType": "鑑識或偵查專門原件",
-        "existingGapNote": "新增直接原件114.1.13單一窗口要點第3、4點及114.12.17刑案紀錄表規定第17至19、27、57點，具體區分受理證明、填輸期限、更正權責與逐級通報。現行紀錄表的遲報另指第17點，不能拿其120小時代替題D重大刑案1小時；原110逐級報告第6點完整原件仍缺。本次為解析及查核範圍補正，查核日2026-12-07（Asia/Taipei）不是修法日；原題、四個選項文字、真偽標記、官方初始及最終答案與特殊給分均保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
-        "explanationAlreadyComplete": true
-      },
-      {
         "id": "investigation110_40",
         "title": "重大案件慰問時限",
         "remainingSourceType": "鑑識或偵查專門原件",
         "existingGapNote": "必要修錯：既有C解析以115年手冊80、81點的即時關懷及案類分流，推論所有重大刑案逾3日未破後由主官或指派人員慰問不成立，證據不足。即時關懷與未破滿一定日數後再次慰問可以並存；80、81點未直接寫出、排除或廢止C所述3日期限，第81點反而轉依尚未取得的刑案處理作業程序。第289點逾7日屬未破偵查報告，也不能代換慰問日數。保留A/B/D既有詳解、110年官方C、所有原題選項文字、真偽標記及初始／最終給分；僅修正C及現行結論的證據強度。仍缺直接期限與主官責任條點，維持待核；本次重讀既存原件，不計新增法源或解除複查。",
-        "explanationAlreadyComplete": true
-      },
-      {
-        "id": "investigation111_06",
-        "title": "現場觀察分類",
-        "remainingSourceType": "鑑識或偵查專門原件",
-        "existingGapNote": "將A至D逐項直接對應103版刑事鑑識手冊第16點第2款與第4款三目；保留原NIJ技術補充，但其列於technicalSources，不再由外國技術文獻充當臺灣指定清單的主要核對。114.7.11手冊已修訂，111當期及新版本指定清單原件缺口仍保留。本次為解析及查核範圍補正，查核日2026-12-07（Asia/Taipei）不是修法日；原題、四個選項文字、真偽標記、官方初始及最終答案與特殊給分均保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
         "explanationAlreadyComplete": true
       },
       {
@@ -288,24 +284,10 @@
         "explanationAlreadyComplete": true
       },
       {
-        "id": "investigation113_33",
-        "title": "網路犯罪分工",
-        "remainingSourceType": "鑑識或偵查專門原件",
-        "existingGapNote": "查核日2026-12-06（Asia/Taipei），不是修法日；本稿不變更原題、四個選項文字、trueStatement及任何初始／最終答案或特殊給分。  未取得113年專責隊協辦案類全文及其完整修訂對照；115第261點已證明當前不同列舉，但不能據此指定原題新的唯一答案。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "explanationAlreadyComplete": true
-      },
-      {
         "id": "investigation114_07",
         "title": "勘察由外而內",
         "remainingSourceType": "鑑識或偵查專門原件",
         "existingGapNote": "本題B由外而內、C先顯後潛及D勘察組長先行，已有103歷史原文與NIJ技術對照；114命題時及114.7.11修訂後與這三項相應的正式段落仍未取得，維持複查。A須依證物性質選擇保存措施，不能概括成全部陰乾後冷藏。本題未問的其餘勘察口訣不作驗收當期相應條點的額外前提。 保留原題、選項、真假判斷及全部官方給分；查核日不是修法日。",
-        "explanationAlreadyComplete": true
-      },
-      {
-        "id": "investigation114_31",
-        "title": "圍捕四層警戒",
-        "remainingSourceType": "鑑識或偵查專門原件",
-        "existingGapNote": "手冊第51、59點已直接核救護及初期廣泛封鎖原則；D四項功能及C固定層數涉及另外的圍捕規範，完整官方原件尚未取得。不得把四種任務名稱直接寫成固定四層實體封鎖線。 本輪補齊A～D逐項說明，保留原題、原選項及官方初始與最終給分；補充詳解與已核範圍分開，查核日不是修法日。",
         "explanationAlreadyComplete": true
       },
       {
@@ -316,31 +298,10 @@
         "explanationAlreadyComplete": true
       },
       {
-        "id": "investigation115_12",
-        "title": "命案照相原卷用語",
-        "remainingSourceType": "鑑識或偵查專門原件",
-        "existingGapNote": "在四項說明逐一補上103版刑事鑑識手冊第30點第2至5款直接對應，與既有NIJ攝影技術段落分層；外國技術來源另列technicalSources。原卷C的平行近攝保留，解析以鏡頭主軸與感光平面區分。114.7.11後的新鑑識手冊攝影條文仍未取得，不升為整題已核。本次為解析及查核範圍補正，查核日2026-12-07（Asia/Taipei）不是修法日；原題、四個選項文字、真偽標記、官方初始及最終答案與特殊給分均保留。 已有實質補正；所列關鍵原件或版本仍缺，維持待核。 原題、選項及官方給分保持；查核日不是修法日。",
-        "explanationAlreadyComplete": true
-      },
-      {
-        "id": "investigation115_38",
-        "title": "連結分析目標",
-        "remainingSourceType": "鑑識或偵查專門原件",
-        "existingGapNote": "新增UNODC完整SOCTA手冊之Network analysis章，從「位置可能作節點」的推論進展為原文直接列locations；仍未找到命題三分法原典，不藉國際文獻更改臺灣官方給分。 保留原題、原選項及官方初始／最終給分；下述新證據只更新詳解與已核範圍。2026-11-29為本次複核日，原件取得時間另列且不改寫。 本題已有實質補充，關鍵原件或版本仍缺，維持待核，不因原給分而補造依據。 保留原題與官方給分；查核日不是修法日。",
-        "explanationAlreadyComplete": true
-      },
-      {
         "id": "investigation115_39",
         "title": "火炸藥送鑑量",
         "remainingSourceType": "鑑識或偵查專門原件",
         "existingGapNote": "實讀103版第48點第1款後，更正原currentAnswer把「專用塑膠證物袋」當原文字樣；103原文明有紙包步驟，與題幹真正未對到的是尼龍材質及115當期版本。歷史數量0.5公克可明確驗收；未取得114修訂後相應條點，不升整題已核。 保留原題、四項選項文字、真偽標記及全部官方初始／最終給分；查核日不是修法日。",
-        "explanationAlreadyComplete": true
-      },
-      {
-        "id": "investigation115_41",
-        "title": "手部槍擊殘跡時效",
-        "remainingSourceType": "鑑識或偵查專門原件",
-        "existingGapNote": "新增法院原件：臺高院111上訴295（112.2.23）在法院理由直接引刑事鑑識規範第51點之手部八小時、衣物十二小時，並援新北警110.4.22新北警鑑字第1100768358號函，明認超過八小時採獲機率較低但仍可能；新北地院109訴219有同樣函文依據。另臺南分院108上訴1509記錄另一106年案件逾十二小時且洗手，未符刑事局當時受理標準而未受理，避免把仍可能檢出誤教成一律受理。既有ENFSI技術原件沿用不重計。已知114.7.11手冊修訂，以上不能證成115指定版數值未變，整題維持未完全核實（歷史與現行版本並列）。原題、選項、真偽標記及全部官方初始／最終給分不動；判決或查核日期不是修法日，快取原UTC取回時間保留。 保留原題、選項、原始及最終官方給分；查核日不是修法日。 未取得的完整當期原件或沿革明示保留，整題仍待核。",
         "explanationAlreadyComplete": true
       },
       {
