@@ -1,0 +1,121 @@
+{
+  "batch": "P76-A",
+  "passed": true,
+  "checkedAtUTC": "2026-12-28T11:43:20.629Z",
+  "updatedChoices": 6,
+  "updatedEssays": 0,
+  "updatedOptionExplanations": 10,
+  "targets": [
+    {
+      "id": "duty110_20",
+      "kind": "choice",
+      "options": [
+        1,
+        3
+      ],
+      "sources": [
+        "police"
+      ],
+      "remainingGap": "補警職3比例及終止要求，未用警械種類推代噴霧器定義；110當期及後續完整要點版本仍備註。"
+    },
+    {
+      "id": "duty112_10",
+      "kind": "choice",
+      "options": [
+        2,
+        3
+      ],
+      "sources": [
+        "police"
+      ],
+      "remainingGap": "補警職3適當性、最少侵害及急迫例外界線；112指定完整版本及現行承接仍作備註。"
+    },
+    {
+      "id": "investigation110_08",
+      "kind": "choice",
+      "options": [
+        0,
+        3
+      ],
+      "sources": [
+        "police"
+      ],
+      "remainingGap": "補警職4法定識別與背心穿著規定的區別；110完整背心規定與現行例外全文仍缺。"
+    },
+    {
+      "id": "scene114-20",
+      "kind": "choice",
+      "options": [
+        0
+      ],
+      "sources": [
+        "service"
+      ],
+      "remainingGap": "補服務法5政府機密及資訊提供權限，未核清警衛共同／特別守則完整版本或站位。"
+    },
+    {
+      "id": "scene115-15",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴89之1解送戒具必要程度、身體名譽及解除要求；警備車隨車人數、下車分工及熄火專門原件仍缺。"
+    },
+    {
+      "id": "scene114-19",
+      "kind": "choice",
+      "options": [
+        2,
+        3
+      ],
+      "sources": [
+        "traffic",
+        "traffic102"
+      ],
+      "remainingGap": "補道交4與安全規則102第1項第1款指揮及號誌並用的優先關係；設備復位與撤崗程序原件仍缺。"
+    }
+  ],
+  "newPositionalOverrideIndices": [
+    {
+      "id": "scene114-19",
+      "index": 3
+    },
+    {
+      "id": "scene114-20",
+      "index": 0
+    }
+  ],
+  "curatedEvents": 119,
+  "priorEventsPreserved": 118,
+  "unchangedQuestions": 904,
+  "unchangedEssays": 66,
+  "unchangedLawCards": 33,
+  "allRaw1009ItemsUnchanged": true,
+  "originalPromptsOptionsTruthOfficialGradingAndEssayAllocationsUnchanged": true,
+  "gradingCombinationsCompared": 14560,
+  "priorExplanationCompletionMetadataUnchanged": true,
+  "unverifiedSourceStatusesRetained": true,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "mergedDataSha256": "dbcdab5ee0fdd0108cc7f7ed3cce946ba0277f214f941d68a8a1e07be9d088f4",
+  "eventSha256": "130c95e76099e15f6403bb765251ee8a456d7a273c31d0dbc2c5bfda36f036ed",
+  "legalSourceExcerptSha256": "f96793f6886ca8c6cf65ba85acc7e19004c6ae3e8e3c1be71cecf80e1a8bed45",
+  "productionLearningWrites": 0,
+  "productionDeploymentPerformed": false,
+  "checks": {
+    "completeness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "deferred-to-final-combined-candidate",
+    "build": "deferred-to-final-combined-candidate"
+  }
+}
