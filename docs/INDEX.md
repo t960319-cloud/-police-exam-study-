@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（241 份）
+## 法規查證與證據（243 份）
+
+- [P71五部法規與固定13題採入斷點](legal-research-2026-12-28-p71-procedure.json)
+- [P71程序法條、取得UTC與SHA摘錄](legal-sources/p71-2026-12-28-procedure.json)
 
 - [P70已補8選擇及2申論的逐題範圍](legal-review-2026-12-28-p70.md)
 - [P70全部1009項與14560給分保護稽核](legal-review-2026-12-28-p70-audit.json)
