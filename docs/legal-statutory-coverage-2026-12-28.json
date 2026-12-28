@@ -54,6 +54,19 @@
       "essays": [
         "scene113-e3"
       ]
+    },
+    {
+      "batch": "P73-A",
+      "choices": [
+        "investigation110_03",
+        "investigation112_25",
+        "investigation112_33",
+        "investigation115_07",
+        "investigation115_10",
+        "investigation115_20",
+        "investigation115_45"
+      ],
+      "essays": []
     }
   ],
   "uniqueChoiceIds": [
@@ -69,21 +82,28 @@
     "duty114_21",
     "duty115_08",
     "duty115_25",
+    "investigation110_03",
     "investigation110_13",
     "investigation110_28",
     "investigation110_39",
     "investigation111_15",
     "investigation112_04",
+    "investigation112_25",
+    "investigation112_33",
     "investigation114_03",
     "investigation114_08",
     "investigation114_09",
     "investigation114_10",
     "investigation114_20",
     "investigation115_02",
+    "investigation115_07",
     "investigation115_09",
+    "investigation115_10",
     "investigation115_17",
     "investigation115_18",
+    "investigation115_20",
     "investigation115_27",
+    "investigation115_45",
     "law112-inner-21",
     "law114-inner-13",
     "scene111-02",
@@ -94,8 +114,8 @@
     "duty115_s01",
     "scene113-e3"
   ],
-  "nextBatch": "P73-R then P73-A",
-  "uniqueChoiceCount": 31,
+  "nextBatch": "P72+P73 same-source publication and full production readback",
+  "uniqueChoiceCount": 38,
   "uniqueEssayCount": 3,
-  "publicationStatus": "P70及P71已上線；P72內容檢查完成，待與P73同源發布"
+  "publicationStatus": "P70及P71已上線；P72及P73內容與最終建置通過，待共同發布"
 }

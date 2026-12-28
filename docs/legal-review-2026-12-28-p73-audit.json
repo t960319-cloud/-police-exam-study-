@@ -1,0 +1,122 @@
+{
+  "batch": "P73-A",
+  "passed": true,
+  "checkedAtUTC": "2026-12-28T01:56:19.916Z",
+  "updatedChoices": 7,
+  "updatedEssays": 0,
+  "updatedOptionExplanations": 11,
+  "targets": [
+    {
+      "id": "investigation110_03",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補送鑑技術規格、真實性及158之4違法蒐證權衡的區別；110與114後鑑識手冊仍缺。"
+    },
+    {
+      "id": "investigation112_25",
+      "kind": "choice",
+      "options": [
+        3
+      ],
+      "sources": [
+        "criminal",
+        "penal165"
+      ],
+      "remainingGap": "補扣押物適當保管／危險例外與刑法165的有限要件；染血行政表單完整專規仍缺。"
+    },
+    {
+      "id": "investigation112_33",
+      "kind": "choice",
+      "options": [
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補設備盤點與搜索授權範圍分離；指定網路蒐證順序的臺灣手冊仍待原件。"
+    },
+    {
+      "id": "investigation115_07",
+      "kind": "choice",
+      "options": [
+        2,
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補刑訴230、231封鎖及即時勘察權限；115指定鑑識手冊固定層數仍缺。"
+    },
+    {
+      "id": "investigation115_10",
+      "kind": "choice",
+      "options": [
+        2,
+        3
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "補合法扣押對象、採取量及不便搬運保管分流；勘察組長角色與115手冊完整條點仍缺。"
+    },
+    {
+      "id": "investigation115_20",
+      "kind": "choice",
+      "options": [
+        1,
+        2
+      ],
+      "sources": [
+        "privacy"
+      ],
+      "remainingGap": "補個資11正確性、補正與爭議資料利用前提；115指定輸入前查證清單仍缺。"
+    },
+    {
+      "id": "investigation115_45",
+      "kind": "choice",
+      "options": [
+        0,
+        2
+      ],
+      "sources": [
+        "criminal"
+      ],
+      "remainingGap": "只補A同意扣押與C保全法條，不增加任何密碼或加密破解方法；115專門數位分工及包裝原件仍缺。"
+    }
+  ],
+  "curatedEvents": 116,
+  "priorEventsPreserved": 115,
+  "unchangedQuestions": 903,
+  "unchangedEssays": 66,
+  "unchangedLawCards": 33,
+  "allRaw1009ItemsUnchanged": true,
+  "originalPromptsOptionsTruthOfficialGradingAndEssayAllocationsUnchanged": true,
+  "gradingCombinationsCompared": 14560,
+  "priorExplanationCompletionMetadataUnchanged": true,
+  "unverifiedSourceStatusesRetained": true,
+  "pendingExplanations": [
+    0,
+    0
+  ],
+  "sourceNotes": [
+    82,
+    4
+  ],
+  "mergedDataSha256": "21c4e36c530c42c2af09bf08da12e8f00d7144a63d6b08053922c0e560119623",
+  "eventSha256": "2fb8ffc6fd1763db3b0d33e6a00428a275781b081e0de90c0d1e7c86cd40a83d",
+  "legalSourceExcerptSha256": "86c75d9c853d93f531f1f5909fbe1ce7945af30e36c1579901104e9272dfddf6",
+  "productionLearningWrites": 0,
+  "productionDeploymentPerformed": false,
+  "checks": {
+    "completeness": "passed",
+    "curatedHistory": "passed",
+    "legalEvents": "passed",
+    "typescript": "passed",
+    "build": "passed"
+  }
+}
