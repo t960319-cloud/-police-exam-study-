@@ -16,13 +16,16 @@
       "title": "警察法第9條",
       "subtitle": "警察職權與法定任務",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "0e2cbc86531757f8f6a2bb1ce1255b326ba6528a63211cc29ac17e9abfa896e8",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080001&flno=9"
-      ]
+      ],
+      "source": "police-act",
+      "article": "9",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 2,
@@ -30,13 +33,16 @@
       "title": "行政執行法第28條",
       "subtitle": "間接強制與直接強制",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "a8b125a160cb1236cf4ccb997d9342a734e223b7aa96e7538895f8362b4a8e0f",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030023&flno=28"
-      ]
+      ],
+      "source": "execution",
+      "article": "28",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 3,
@@ -44,7 +50,7 @@
       "title": "社會秩序維護法第72條",
       "subtitle": "噪音與妨害安寧",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "d26c39535616b3be0a6fb8d22ce8bbb3dfbda0f188999c62ceae3134e7f3469c",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
@@ -52,7 +58,10 @@
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080067&flno=72",
         "https://www.president.gov.tw/Page/294/49902",
         "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080070"
-      ]
+      ],
+      "source": "social",
+      "article": "72",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 4,
@@ -60,13 +69,16 @@
       "title": "行政程序法第7條",
       "subtitle": "比例原則三項內涵",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "d8ad7123723a5df471a659df93d9d3ce42f12fb4dbfbab74be2816b903edbecd",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030055&flno=7"
-      ]
+      ],
+      "source": "procedure",
+      "article": "7",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 5,
@@ -74,13 +86,16 @@
       "title": "公務人員行政中立法第5條",
       "subtitle": "加入政黨與兼任職務",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "219a7504678f1ca920d2bcb1a66610f513ee22fa13d9b32a9ab36a51a841fbcd",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=S0110036&flno=5"
-      ]
+      ],
+      "source": "neutrality",
+      "article": "5",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 6,
@@ -88,13 +103,16 @@
       "title": "警職法第3條",
       "subtitle": "比例原則與終止執行",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "f9cf153a5989fc5b4b7480231ce0ac6a65148b3337cd74752c1c4850dd4e57f2",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=3"
-      ]
+      ],
+      "source": "police",
+      "article": "3",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 7,
@@ -102,13 +120,16 @@
       "title": "警職法第4條",
       "subtitle": "表明身分與告知事由",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "1d73b98f2333a450fe120c1ff6a278228b3995dc3c5dc754f8674f0e96b9df68",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=4"
-      ]
+      ],
+      "source": "police",
+      "article": "4",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 8,
@@ -116,13 +137,16 @@
       "title": "警職法第6條",
       "subtitle": "六類身分查證對象",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "bd937aa05a0af3a64850f319a8848d7e3198d8206f897ca654bb5a6b7323a832",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=6"
-      ]
+      ],
+      "source": "police",
+      "article": "6",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 9,
@@ -130,13 +154,16 @@
       "title": "警職法第7條",
       "subtitle": "必要措施與帶往查證",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "82f582d30764150badd7ec5028359b2211268b974eb0b813439b0c6c926dc455",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=7"
-      ]
+      ],
+      "source": "police",
+      "article": "7",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 10,
@@ -144,13 +171,16 @@
       "title": "警職法第8條",
       "subtitle": "交通工具攔停與離車",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "5a0ea0b617c252d8574c0e441d414297c334184b0b7940d66d86ccff765d74e4",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=8"
-      ]
+      ],
+      "source": "police",
+      "article": "8",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 11,
@@ -158,13 +188,16 @@
       "title": "警職法第19條",
       "subtitle": "保護管束與二十四小時上限",
       "batch": "A",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "3f7fdc617448951418ed7c82e3ea650d1bf797b90dc68935d3a7d4548db9f0e7",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=19"
-      ]
+      ],
+      "source": "police",
+      "article": "19",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 12,
@@ -172,13 +205,16 @@
       "title": "警職法第29條",
       "subtitle": "當場異議與後續救濟",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "1921a5a254a0248874af757337bbc09c6cbb08e8169acc76925dd756249c1d92",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080145&flno=29"
-      ]
+      ],
+      "source": "police",
+      "article": "29",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 13,
@@ -186,13 +222,16 @@
       "title": "警械條例第6～10條",
       "subtitle": "必要程度、停止使用與報告",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "a03e8ceceece3b88aad496dfa6cd332f300c6b5888a1bcc4a9d372ebb4b9e768",
       "originalLabel": "法條原文・第6至10條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080042"
-      ]
+      ],
+      "source": "weapons",
+      "article": "6-10",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 14,
@@ -200,13 +239,16 @@
       "title": "警械條例第11條",
       "subtitle": "違法賠償、合法第三人補償",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "9e3927f0308e1f49935d7d376d154e93fbe6155b01dd769ee92e72db148167ac",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080042&flno=11"
-      ]
+      ],
+      "source": "weapons",
+      "article": "11",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 15,
@@ -214,13 +256,16 @@
       "title": "警械條例第14條",
       "subtitle": "許可制與訂定機關",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "bc77fc13f5ee9ec2118ea3b5cbaef9744e16e10b14dc994a26673fbb8a0e08cd",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080042&flno=14"
-      ]
+      ],
+      "source": "weapons",
+      "article": "14",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 16,
@@ -228,7 +273,7 @@
       "title": "刑法第185條之3",
       "subtitle": "酒駕與毒駕四款構成要件",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "5a1f912446c41801333a9662f16807fb678167f023f778ead3e6b98039dd23a6",
       "originalLabel": "法條原文・本條全文（附表另見原文）",
       "verifiedBefore": true,
@@ -238,7 +283,10 @@
         "https://gazette.nat.gov.tw/egFront/e_detail.do?metaid=169898",
         "https://www.npa.gov.tw/ch/app/data/view?id=2306&module=wg076&serno=53010c6d-4dd2-4ec0-9a70-716ceec11ed9",
         "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=K0040012"
-      ]
+      ],
+      "source": "penal",
+      "article": "185-3",
+      "normalizedOriginalMatches": false
     },
     {
       "order": 17,
@@ -246,13 +294,16 @@
       "title": "刑訴法第88條",
       "subtitle": "現行犯與準現行犯",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "60dc773b4ae3d074c139e4de38c395710bc35a22c0024e8c447daaaa9b973b72",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=88"
-      ]
+      ],
+      "source": "criminal",
+      "article": "88",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 18,
@@ -260,13 +311,16 @@
       "title": "刑訴法第95條",
       "subtitle": "訊問前權利告知",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "1ece92a3df971239619928739419bc29b8395730994e58a0d40469fd6f285620",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=95"
-      ]
+      ],
+      "source": "criminal",
+      "article": "95",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 19,
@@ -274,13 +328,16 @@
       "title": "刑訴法第100-2條",
       "subtitle": "警詢準用訊問規定",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "fe6c35ed7926235d967fa63e847baafb7af9251bd844d67acdb2d2994075bdf6",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=100-2"
-      ]
+      ],
+      "source": "criminal",
+      "article": "100-2",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 20,
@@ -288,13 +345,16 @@
       "title": "刑訴法第130條",
       "subtitle": "逮捕後附帶搜索範圍",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "78f3e8d8e9a478bf3657648573d6209e9c84a670d091f1f1e20af7ea014a3c7b",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=130"
-      ]
+      ],
+      "source": "criminal",
+      "article": "130",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 21,
@@ -302,13 +362,16 @@
       "title": "刑訴法第237條",
       "subtitle": "告訴期間與效力",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "3c97d78ed8c73163f8863b0302f88ac3c1eda63d7411f2687826d646d1055687",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=237"
-      ]
+      ],
+      "source": "criminal",
+      "article": "237",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 22,
@@ -316,13 +379,16 @@
       "title": "刑訴法第238條",
       "subtitle": "撤回告訴的期限與效果",
       "batch": "B",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "ce079260d993969d2c445ffd4289901d68680d95d8830862c671c649435242a4",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=238"
-      ]
+      ],
+      "source": "criminal",
+      "article": "238",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 23,
@@ -330,7 +396,7 @@
       "title": "刑訴法第205-2條",
       "subtitle": "強制採樣與非侵入採尿",
       "batch": "C",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "9aaaea865568b2d47a40fc164bac3e2ad2089ca1dc57fd010e1f17082d648552",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
@@ -340,7 +406,10 @@
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=205-4",
         "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010002&flno=7"
-      ]
+      ],
+      "source": "criminal",
+      "article": "205-2",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 24,
@@ -348,14 +417,17 @@
       "title": "刑訴法第205-1條",
       "subtitle": "鑑定採樣與血液許可",
       "batch": "C",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "c8b31a0a55afec51bbdc2c9afd0d41765f4c5b00c77bd191f7ed1da1c0c0caec",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
       "sourceUrlsBefore": [
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=205-1",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=204-1"
-      ]
+      ],
+      "source": "criminal",
+      "article": "205-1",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 25,
@@ -363,7 +435,7 @@
       "title": "刑訴法第205-3條",
       "subtitle": "通常採尿的許可書與出示義務",
       "batch": "C",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "b1a96af9298a856a5d2dfb28ca814f45e4db98ee82455b7c4ab25b2a027428f7",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
@@ -371,7 +443,10 @@
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=205-3",
         "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010002&flno=7"
-      ]
+      ],
+      "source": "criminal",
+      "article": "205-3",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 26,
@@ -379,7 +454,7 @@
       "title": "刑訴法第205-4條",
       "subtitle": "急迫採尿的法院救濟",
       "batch": "C",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "6be04de46bb1f4df4c3eb8c3ef72df1ef3a355f934b83e77cc718c5b923fe1f6",
       "originalLabel": "法條原文・本條全文",
       "verifiedBefore": true,
@@ -387,7 +462,10 @@
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010001&flno=205-4",
         "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0010002&flno=7"
-      ]
+      ],
+      "source": "criminal",
+      "article": "205-4",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 27,
@@ -395,7 +473,7 @@
       "title": "解送人犯辦法第6條（已廢止）",
       "subtitle": "解送出發前八項檢查",
       "batch": "C",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "db1e582b8dfc21112350416195c1c932cfb7bee253ddb602a0fa58ca054c5fc7",
       "originalLabel": "廢止前條文・歷史資料，非現行法",
       "verifiedBefore": false,
@@ -403,7 +481,10 @@
         "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0040007",
         "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0040007&flno=6"
-      ]
+      ],
+      "source": "historical-escort",
+      "article": "6",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 28,
@@ -411,7 +492,7 @@
       "title": "解送人犯辦法第11條（已廢止）",
       "subtitle": "途中戒護與交接前責任",
       "batch": "C",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "c5d059d14093f6ec60c1e81feac197529913fd62141d36c695fda8824be0cd32",
       "originalLabel": "廢止前條文・歷史資料，非現行法",
       "verifiedBefore": false,
@@ -419,7 +500,10 @@
         "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=I0040007",
         "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040007",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0040007&flno=11"
-      ]
+      ],
+      "source": "historical-escort",
+      "article": "11",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 29,
@@ -427,7 +511,7 @@
       "title": "拘提逮捕解送的戒具界限",
       "subtitle": "法定必要性、少年與妊產保護",
       "batch": "C",
-      "status": "pending-source-comparison",
+      "status": "source-compared-awaiting-enrichment",
       "baselineOriginalSha256": "c5b0a294b09bfe6b16ae5c5df20996a95fb5b8e99ebb16662c7c055a57393789",
       "originalLabel": "刑事訴訟法第89條之1全文",
       "verifiedBefore": true,
@@ -436,7 +520,10 @@
         "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030058",
         "https://ws.csptc.gov.tw/Download.ashx?n=MTE05L2Q5Y2H5q2jX%2Be3muS4iuewoeWgsTIo5Yuk5YuZ5Z%2B36KGMLuitpuWvn%2BWft%2BWLpC7liJHkuovms5Xku6QpX%2BitpuWvn%2BS6uuWToS5wZGY%3D&u=LzAwMS9VcGxvYWQvNy9yZWxmaWxlLzEyMDIwLzQzMTIzL2E4MDUxY2I2LTQ0NzMtNDgyNC1hOTYxLTY4Y2NiYzYxYzFhZC5wZGY%3D",
         "https://www.cy.gov.tw/public/Data/114mo/114%E5%85%A7%E8%AA%BF0015.pdf"
-      ]
+      ],
+      "source": "criminal",
+      "article": "89-1",
+      "normalizedOriginalMatches": true
     },
     {
       "order": 30,
@@ -516,11 +603,12 @@
     "沿最新v80閱讀改版，只修必要的核對日期顯示"
   ],
   "sourcePolicy": "優先重用既有原存本及節錄，保留原UTC與raw-byte SHA；不足時直接讀既有官方URL，原停止搜尋不重跑，不以個案代替內規全文。",
-  "next": "完成直接法條與既存程序原文的33卡來源對照，先保存證據，再依A／B／C各11卡採入、檢查及commit＋push，最後整合發布回讀。",
+  "next": "先核185-3具體修正沿革及生效、4程序卡原件與毒品公告附表；不重跑停止來源。保存後分A／B／C採入。",
   "sourceNotesQuestions": [
     82,
     4
   ],
   "productionLearningWrites": 0,
-  "published": false
+  "published": false,
+  "sourceComparison": "legal-research-2026-12-28-p77-source-comparison.json"
 }

@@ -31,7 +31,9 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（267 份）
+## 法規查證與證據（268 份）
+
+- [P77原文29卡逐字比對與185-3過時缺口](legal-research-2026-12-28-p77-source-comparison.json)
 
 - [P77法條速記33卡固定複查清單及原文hash](legal-review-2026-12-28-p77-lawcards.json)
 
@@ -429,7 +431,9 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（94 份）
+## 法規原文節錄（95 份）
+
+- [P77法條卡官方原文及直接關聯條文](legal-sources/p77-2026-12-28-lawcards-statutes.json)
 
 - [P76職權、保密、戒具及交通法規原文](legal-sources/p76-2026-12-28-rights-traffic.json)
 

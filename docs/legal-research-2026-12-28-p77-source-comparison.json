@@ -1,0 +1,262 @@
+{
+  "phase": "P77 statutory original comparison",
+  "recordedAtUTC": "2026-12-28T14:21:21.118738+00:00",
+  "baselineGit": "3b91658340d7f0bc85adebd1b30a699da2119f97",
+  "scope": "29法律原文及歷史條文卡逐字正規化比對；其中26原法條卡、2已廢止舊條文及1戒具法律卡。其餘4程序卡另依既存原件核讀。",
+  "newOfficialHttpReads": 7,
+  "reusedOriginalCaptureHashesVerified": 6,
+  "sourceExcerpt": "legal-sources/p77-2026-12-28-lawcards-statutes.json",
+  "sourceExcerptSha256": "89da04b4ba54e8b325b3802b8d4ed470d942fc46891c24d1435e69de20c12d2a",
+  "cardsCompared": 29,
+  "normalizedOriginalMatches": 28,
+  "originalDifferences": [
+    {
+      "id": "c1853",
+      "source": "penal",
+      "article": "185-3",
+      "normalizedOriginalMatches": false,
+      "beforeChars": 380,
+      "officialChars": 613,
+      "officialOriginal": "駕駛動力交通工具而有下列情形之一者，處三年以下有期徒刑，得併科三十萬元以下罰金：\n一、吐氣所含酒精濃度達每公升零點二五毫克或血液中酒精濃度達百分之零點零五以上。\n二、有前款以外之其他情事足認服用酒類或其他相類之物，致不能安全駕駛。\n駕駛動力交通工具而有下列情形之一者，處六月以上五年以下有期徒刑，得併科五十萬元以下罰金：\n一、尿液或血液所含毒品、麻醉藥品或其他相類之物或其代謝物達行政院公告之品項及濃度值以上。\n二、有前款以外之其他情事足認施用毒品、麻醉藥品或其他相類之物，致不能安全駕駛。\n犯第一項之罪因而致人於死者，處三年以上十年以下有期徒刑，得併科二百萬元以下罰金；致重傷者，處一年以上七年以下有期徒刑，得併科一百萬元以下罰金。\n犯第二項之罪因而致人於死者，處七年以上有期徒刑，得併科七百萬元以下罰金；致重傷者，處五年以上十二年以下有期徒刑，得併科五百萬元以下罰金。\n曾犯本條或陸海空軍刑法第五十四條之罪，經有罪判決確定或經緩起訴處分確定，於十年內再犯第一項之罪因而致人於死者，處無期徒刑或五年以上有期徒刑，得併科三百萬元以下罰金；致重傷者，處三年以上十年以下有期徒刑，得併科二百萬元以下罰金。\n曾犯本條或陸海空軍刑法第五十四條之罪，經有罪判決確定或經緩起訴處分確定，於十年內再犯第二項之罪因而致人於死者，處死刑、無期徒刑或十年以上有期徒刑，得併科一千萬元以下罰金；致重傷者，處七年以上有期徒刑，得併科七百萬元以下罰金。"
+    }
+  ],
+  "comparison": [
+    {
+      "id": "pl9",
+      "source": "police-act",
+      "article": "9",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 136,
+      "officialChars": 136
+    },
+    {
+      "id": "ae28",
+      "source": "execution",
+      "article": "28",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 159,
+      "officialChars": 159
+    },
+    {
+      "id": "so72",
+      "source": "social",
+      "article": "72",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 105,
+      "officialChars": 105
+    },
+    {
+      "id": "ap7",
+      "source": "procedure",
+      "article": "7",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 94,
+      "officialChars": 94
+    },
+    {
+      "id": "neutral5",
+      "source": "neutrality",
+      "article": "5",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 86,
+      "officialChars": 86
+    },
+    {
+      "id": "a3",
+      "source": "police",
+      "article": "3",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 130,
+      "officialChars": 130
+    },
+    {
+      "id": "a4",
+      "source": "police",
+      "article": "4",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 51,
+      "officialChars": 51
+    },
+    {
+      "id": "a6",
+      "source": "police",
+      "article": "6",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 297,
+      "officialChars": 297
+    },
+    {
+      "id": "a7",
+      "source": "police",
+      "article": "7",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 241,
+      "officialChars": 241
+    },
+    {
+      "id": "a8",
+      "source": "police",
+      "article": "8",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 172,
+      "officialChars": 172
+    },
+    {
+      "id": "a19",
+      "source": "police",
+      "article": "19",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 243,
+      "officialChars": 243
+    },
+    {
+      "id": "a29",
+      "source": "police",
+      "article": "29",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 179,
+      "officialChars": 179
+    },
+    {
+      "id": "w6",
+      "source": "weapons",
+      "article": "6-10",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 169,
+      "officialChars": 169
+    },
+    {
+      "id": "w11",
+      "source": "weapons",
+      "article": "11",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 175,
+      "officialChars": 175
+    },
+    {
+      "id": "w14",
+      "source": "weapons",
+      "article": "14",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 116,
+      "officialChars": 116
+    },
+    {
+      "id": "c1853",
+      "source": "penal",
+      "article": "185-3",
+      "normalizedOriginalMatches": false,
+      "beforeChars": 380,
+      "officialChars": 613
+    },
+    {
+      "id": "p88",
+      "source": "criminal",
+      "article": "88",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 107,
+      "officialChars": 107
+    },
+    {
+      "id": "p95",
+      "source": "criminal",
+      "article": "95",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 171,
+      "officialChars": 171
+    },
+    {
+      "id": "p1002",
+      "source": "criminal",
+      "article": "100-2",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 30,
+      "officialChars": 30
+    },
+    {
+      "id": "p130",
+      "source": "criminal",
+      "article": "130",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 82,
+      "officialChars": 82
+    },
+    {
+      "id": "p237",
+      "source": "criminal",
+      "article": "237",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 63,
+      "officialChars": 63
+    },
+    {
+      "id": "p238",
+      "source": "criminal",
+      "article": "238",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 42,
+      "officialChars": 42
+    },
+    {
+      "id": "p2052",
+      "source": "criminal",
+      "article": "205-2",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 301,
+      "officialChars": 301
+    },
+    {
+      "id": "p2051",
+      "source": "criminal",
+      "article": "205-1",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 109,
+      "officialChars": 109
+    },
+    {
+      "id": "p2053",
+      "source": "criminal",
+      "article": "205-3",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 153,
+      "officialChars": 153
+    },
+    {
+      "id": "p2054",
+      "source": "criminal",
+      "article": "205-4",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 151,
+      "officialChars": 151
+    },
+    {
+      "id": "e6",
+      "source": "historical-escort",
+      "article": "6",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 238,
+      "officialChars": 238
+    },
+    {
+      "id": "e11",
+      "source": "historical-escort",
+      "article": "11",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 415,
+      "officialChars": 415
+    },
+    {
+      "id": "escort-constraints",
+      "source": "criminal",
+      "article": "89-1",
+      "normalizedOriginalMatches": true,
+      "beforeChars": 121,
+      "officialChars": 121
+    }
+  ],
+  "confirmedSubstantiveIssue": "c1853仍為酒駕毒駕合列第1項四款舊版，現行官方條文分酒駕第1項、毒駕第2項及不同刑度、致死傷和十年內再犯等分項，須更正原文、核心、短背誦及舊四款副題。尚待核具體修正生效沿革，不以全法日期猜作本條日期。",
+  "questionChanges": 0,
+  "lawCardChanges": 0,
+  "productionLearningWrites": 0,
+  "next": "先核185-3具體修正沿革及生效、4程序卡原件與毒品公告附表；不重跑停止來源。保存後分A／B／C採入。"
+}
