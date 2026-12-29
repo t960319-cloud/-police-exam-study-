@@ -155,7 +155,17 @@
     "studyDataWrites": 0,
     "oldVersionsAndAliasesKept": true
   },
-  "browser": {
+  "sourceScope": {
+    "currentStatutoryCards": 27,
+    "historicalRepealedCards": 2,
+    "specifiedVersionFullProceduralTexts": 2,
+    "summariesWithCurrentOriginalLimits": 2
+  },
+  "contentAndPublicationComplete": true,
+  "fullBrowserQaComplete": true,
+  "remainingContentCards": 0,
+  "outstandingScope": "None within P77 content/publication/planned detail checks. Source gaps stay notes; formal account testing remains separate.",
+  "browserAtPublication": {
     "status": "partial-list-confirmed-detail-check-blocked",
     "method": "CUA cloud Chrome; read-only navigation to published #laws",
     "observedUrl": "https://police-exam-study.middlelapwing4.chatgpt.site/#laws",
@@ -185,16 +195,19 @@
     "formalAccountLoginOrWritesRetested": false,
     "viewportMatrixRerun": false,
     "learningControlsOperated": false,
-    "next": "Once browser approval usage is available, resume only the blocked search/detail checks on #laws; do not redo 33-card research, build, or publication."
+    "next": "Once browser approval usage is available, resume only the blocked search/detail checks on #laws; do not redo 33-card research, build, or publication.",
+    "fullBrowserQaComplete": false
   },
-  "sourceScope": {
-    "currentStatutoryCards": 27,
-    "historicalRepealedCards": 2,
-    "specifiedVersionFullProceduralTexts": 2,
-    "summariesWithCurrentOriginalLimits": 2
+  "browser": {
+    "status": "passed-scoped-five-live-details",
+    "followupRecordedAtUtc": "2026-12-29T03:52:12.338860+00:00",
+    "evidence": "production-lawcards-p77-ui-2026-12-29.json",
+    "detailCardsChecked": 5,
+    "individualChecksPassed": 28,
+    "allPlannedChecksCompleted": true,
+    "all33DetailsIndividuallyOpened": false,
+    "viewportMatrixRerun": false,
+    "formalAccountLoginOrWritesRetested": false
   },
-  "contentAndPublicationComplete": true,
-  "fullBrowserQaComplete": false,
-  "remainingContentCards": 0,
-  "outstandingScope": "Only read-only detail GUI check; source gaps remain notes, not fabricated completion."
+  "browserQaScope": "The five specified P77 follow-up details only; not a claim of all33 individual visual or device/account testing."
 }

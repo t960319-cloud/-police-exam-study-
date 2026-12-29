@@ -1,0 +1,137 @@
+{
+  "task": "TODO-20261228-LAW33-UI",
+  "recordedAtUtc": "2026-12-29T03:52:12.338860+00:00",
+  "passed": true,
+  "method": "CUA cloud Chrome; live published UI only",
+  "url": "https://police-exam-study.middlelapwing4.chatgpt.site/#laws",
+  "formalVersionObservedFromSites": 81,
+  "publishedSourceCommit": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+  "githubMainBeforeCheck": "c891d16a831a7760d057325ccfa1bd8803316eeb",
+  "resumePoint": "Previous search-and-expand operation blocked by approval usage limit; executed successfully on this run.",
+  "detailCardsChecked": 5,
+  "individualChecksPassed": 28,
+  "checks": [
+    {
+      "id": "c1853",
+      "title": "刑法第185條之3",
+      "checks": {
+        "sixParagraphLabel": true,
+        "drugBasePenalty": true,
+        "effectiveDate": true,
+        "futureBloodRulesSeparated": true,
+        "cardCheckDate": true,
+        "sourceFooterDate": true
+      },
+      "sourceLinksExpanded": true,
+      "displayedSourceFooter": "核對日：2026-12-28。整理摘要不取代原件。"
+    },
+    {
+      "id": "missing",
+      "title": "失蹤人口緊急查尋",
+      "checks": {
+        "full18PointLabel": true,
+        "all18PointMarkers": true,
+        "lastPointShown": true,
+        "versionDate": true,
+        "sourceFooterDate": true,
+        "no24HourWaiting": true
+      },
+      "sourceLinksExpanded": true,
+      "displayedSourceFooter": "核對日：2026-12-28。整理摘要不取代原件。"
+    },
+    {
+      "id": "report",
+      "title": "刑事報案單一窗口",
+      "checks": {
+        "sixPointFullTextLabel": true,
+        "allSixPointMarkers": true,
+        "revisionDate": true,
+        "printDateSeparated": true,
+        "transferApprovalDeadlines": true,
+        "sourceFooterDate": true
+      },
+      "sourceLinksExpanded": true,
+      "displayedSourceFooter": "核對日：2026-12-28。整理摘要不取代原件。"
+    },
+    {
+      "id": "e6",
+      "title": "解送人犯辦法第6條（已廢止）",
+      "checks": {
+        "repealDate": true,
+        "historicalOriginalLabel": true,
+        "eightClauses": true,
+        "currentOriginalGapExplicit": true,
+        "sourceFooterDate": true
+      },
+      "sourceLinksExpanded": true,
+      "displayedSourceFooter": "核對日：2026-12-28。整理摘要不取代原件。"
+    },
+    {
+      "id": "e11",
+      "title": "解送人犯辦法第11條（已廢止）",
+      "checks": {
+        "repealDate": true,
+        "historicalOriginalLabel": true,
+        "nineClauses": true,
+        "currentOriginalGapExplicit": true,
+        "sourceFooterDate": true
+      },
+      "sourceLinksExpanded": true,
+      "displayedSourceFooter": "核對日：2026-12-28。整理摘要不取代原件。"
+    }
+  ],
+  "visualObservations": {
+    "screenshotsViewed": 2,
+    "screenshotsSavedAsFiles": false,
+    "scope": "Existing desktop viewport; DUI source area and repealed-escort source footer visually inspected. No device or width matrix rerun."
+  },
+  "finalUiState": {
+    "restored33CardList": true,
+    "unfamiliarCountStill33": true,
+    "deliverableTabMarked": true
+  },
+  "studyDataWrites": 0,
+  "learningControlsOperated": false,
+  "formalAccountLoginOrWritesRetested": false,
+  "viewportMatrixRerun": false,
+  "all33DetailsIndividuallyOpened": false,
+  "newDeploymentPerformed": false,
+  "websiteSourceChanged": false,
+  "allPlannedP77DetailChecksCompleted": true,
+  "remainingP77ContentPublicationOrPlannedUiTasks": 0,
+  "limits": [
+    "Five specified detail cards checked; not a claim of all33 individual visual inspections or a complete device matrix.",
+    "Official originals and latest amendment histories were not re-fetched in this UI-only follow-up. Prior source/version limits stay as notes.",
+    "Account login, persistence and cross-device sync remain separate work."
+  ],
+  "workspaceReadiness": {
+    "checkedAt": "2026-12-29T03:45:56.258Z",
+    "productionUrl": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "productionWrites": 0,
+    "head": "c891d16a831a7760d057325ccfa1bd8803316eeb",
+    "remoteHead": "c891d16a831a7760d057325ccfa1bd8803316eeb",
+    "source": {
+      "ahead": 0,
+      "behind": 0
+    },
+    "worktreeEntries": 0,
+    "startupNetworkMode": "unrestricted",
+    "http": [
+      {
+        "endpoint": "/",
+        "http": 200,
+        "connect": 200,
+        "curlExit": 0
+      },
+      {
+        "endpoint": "/api/session",
+        "http": 200,
+        "connect": 200,
+        "curlExit": 0
+      }
+    ],
+    "problems": [],
+    "warnings": [],
+    "scope": "Git source and anonymous HTTP only; browser, runtime-policy enforcement, login, and production persistence require separate evidence."
+  }
+}

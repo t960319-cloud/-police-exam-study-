@@ -636,7 +636,7 @@
     "沿最新v80閱讀改版，只修必要的核對日期顯示"
   ],
   "sourcePolicy": "優先重用既有原存本及節錄，保留原UTC與raw-byte SHA；不足時直接讀既有官方URL，原停止搜尋不重跑，不以個案代替內規全文。",
-  "next": "Content and publication complete. Resume only TODO-20261228-LAW33-UI when approval usage is available. Do not redo legal research.",
+  "next": "P77 complete. No remaining content, publication or planned UI step; only update a specific item for new evidence or a demonstrated error. Account login/writes remain separate.",
   "sourceNotesQuestions": [
     82,
     4
@@ -647,7 +647,7 @@
   "completedCards": 33,
   "remainingCards": 0,
   "versionAndProcedureEvidence": "legal-research-2026-12-28-p77-versions-procedures.json",
-  "completionStatus": "all33-content-reviewed-complete-and-published-browser-detail-check-limited",
+  "completionStatus": "all33-content-published-api-validated-and-planned-ui-checks-complete",
   "sourceScopeCounts": {
     "currentStatutoryCards": 27,
     "historicalRepealedCards": 2,
@@ -667,5 +667,6 @@
   "productionVersion": 81,
   "productionSourceCommit": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
   "publicationEvidence": "production-lawcards-p77-release-2026-12-28.json",
-  "browserQa": "partial-list-confirmed-detail-check-blocked"
+  "browserQa": "passed-scoped-five-live-details",
+  "browserQaEvidence": "production-lawcards-p77-ui-2026-12-29.json"
 }

@@ -2,7 +2,7 @@
 
 > 查找入口：先看 [目前狀態](STATUS.md) 知道現在做到哪，再依下表分類找文件。法規與發布證據不刪、不搬，避免斷連結；新文件建立時請同步加到本索引對應分類。
 
-最後整理：2026-12-28（Asia/Taipei）
+最後整理：2026-12-29（Asia/Taipei）
 
 ## 快速查找
 
@@ -552,7 +552,9 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（50 份）
+## 發布與正式站證據（51 份）
+
+- [P77五卡詳情28項唯讀抽驗完成](production-lawcards-p77-ui-2026-12-29.json)
 
 - [production-lawcards-p77-release-2026-12-28.json](production-lawcards-p77-release-2026-12-28.json)
 

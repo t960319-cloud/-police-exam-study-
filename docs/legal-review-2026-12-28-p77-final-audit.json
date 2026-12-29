@@ -478,8 +478,11 @@
     "status": "succeeded",
     "proof": "production-lawcards-p77-release-2026-12-28.json"
   },
-  "browserQa": "partial-list-confirmed-detail-check-blocked",
+  "browserQa": "passed-scoped-five-live-details",
   "productionReplayPassed": true,
-  "fullBrowserQaComplete": false,
-  "remainingContentCards": 0
+  "fullBrowserQaComplete": true,
+  "remainingContentCards": 0,
+  "browserQaScope": "All planned P77 read-only detail checks: five cards, existing desktop viewport; excludes all33 visual, device matrix, account login and writes.",
+  "browserQaEvidence": "production-lawcards-p77-ui-2026-12-29.json",
+  "remainingP77Tasks": 0
 }
