@@ -458,7 +458,7 @@
   "mergedDataSha256": "50dbc35b98a5ec3c547bbf913460bbee21d1ce5ffff90fd7935e671cb095d0fa",
   "eventsSha256": "31ebbab80cb67a004380c3b09ff6892188c7b50bd6bb418820db02d2300013f1",
   "productionLearningWrites": 0,
-  "productionDeploymentPerformed": false,
+  "productionDeploymentPerformed": true,
   "finalValidatedAtUTC": "2026-12-28T15:01:44.357557+00:00",
   "all33LawCardsReviewed": true,
   "officialOrHistoricalOriginalCardsCompared": 31,
@@ -471,6 +471,15 @@
     "typescript": "passed",
     "build": "passed"
   },
-  "publication": "not-yet-deployed",
-  "browserQa": "pending-formal-read-only-check"
+  "publication": {
+    "version": 81,
+    "sourceCommit": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+    "deploymentId": "appgdep_6b327ae24fb081918f81651bc0d5d428",
+    "status": "succeeded",
+    "proof": "production-lawcards-p77-release-2026-12-28.json"
+  },
+  "browserQa": "partial-list-confirmed-detail-check-blocked",
+  "productionReplayPassed": true,
+  "fullBrowserQaComplete": false,
+  "remainingContentCards": 0
 }

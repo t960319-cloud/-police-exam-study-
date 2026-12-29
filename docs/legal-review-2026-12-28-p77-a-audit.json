@@ -180,5 +180,13 @@
     "typescript": "passed",
     "build": "passed"
   },
-  "finalValidation": "型別及build於最終122整理及33卡候選通過"
+  "finalValidation": "型別及build於最終122整理及33卡候選通過",
+  "integratedPublication": {
+    "version": 81,
+    "sourceCommit": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+    "status": "succeeded",
+    "replayPassed": true,
+    "proof": "production-lawcards-p77-release-2026-12-28.json",
+    "browserQa": "partial-list-confirmed-detail-check-blocked"
+  }
 }

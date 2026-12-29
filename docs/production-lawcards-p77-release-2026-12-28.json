@@ -1,0 +1,200 @@
+{
+  "task": "P77 all33 law cards review and completion",
+  "recordedAtUtc": "2026-12-29T02:04:31.850567+00:00",
+  "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+  "sourceCommit": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+  "previousFormalVersion": 80,
+  "version": {
+    "id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_8031703230f48191841a40485e18e43f",
+    "version_number": 81,
+    "source": {
+      "commit_sha": "efa4585f68d0c38b8826e27669dcd637561c6ff8"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000cd4c9206a0ca60aaf0063486",
+      "content_hash": "sha256:a77cabd5cf5c4df78b78cacb5b070e7d881c77034b72be5fd7fa3ed124bc23c3",
+      "size_bytes": 24360960,
+      "file_count": 188
+    }
+  },
+  "deployment": {
+    "id": "appgdep_6b327ae24fb081918f81651bc0d5d428",
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "version_id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_8031703230f48191841a40485e18e43f",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "env_set_revision": 0,
+    "updated_at": "2026-12-28T15:06:24.595030+00:00",
+    "failure_message": null
+  },
+  "sourceSynchronization": {
+    "githubMain": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+    "siteMainBefore": "576c54b52c8e463e85c279cc1fb7e2f077d7da25",
+    "siteMainAtSave": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+    "normalPush": true,
+    "forcePush": false
+  },
+  "localArchive": {
+    "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+    "commit_sha": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+    "archive": "/workspace/police-release-20261228-p77-law33/police-release-efa4585.tar",
+    "sha256": "b234b220dbe3f5c24e3fe275a2da1bdc3d6c00afc035d5e9bf363a05a5e1242f",
+    "bytes": 24555520,
+    "fileCount": 188,
+    "curatedUpdatesCompiled": 122,
+    "migrationFilesMatched": 7,
+    "sqlMigrationsMatched": 3,
+    "databaseBinding": "DB",
+    "workerEntry": "dist/server/index.js",
+    "credentialsLocalDatabasesOrLearningRecordsIncluded": false
+  },
+  "archiveNormalizationNote": "Local uncompressed tar and native storage tar hashes/sizes differ because the save tool normalizes packaging; both contain 188 deployment files. This is not a claim of byte-identical archives.",
+  "readbackBefore": {
+    "readAtUtc": "2026-12-28T15:05:33.511254+00:00",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "pages": [
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "30ea5d26f0d757bd72c08335433e6201bb3bb3988256b016f4163513ca3d650a"
+      },
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "4b3351919d236ac87ade5ecd6b1753fd20a8b10758246da2373c23df47c50a1d"
+      },
+      {
+        "http": 200,
+        "events": 22,
+        "sha256": "3b266dea95f55fbf7f63242c27a67c92269837f30e814ce3f2ce65d5eb363c38"
+      }
+    ],
+    "eventCount": 122,
+    "pageCount": 3,
+    "studyDataWrites": 0
+  },
+  "readback": {
+    "readAtUtc": "2026-12-28T15:06:42.387786+00:00",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "pages": [
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "9b546b8d858cc1479a9a5485a037ec7d612f72e1651c5de9d0b5550b77b7f326"
+      },
+      {
+        "http": 200,
+        "events": 50,
+        "sha256": "77ef3425f0fe65f6896e170d858ae3a80b642a2319d1328693e98f0a4b396c13"
+      },
+      {
+        "http": 200,
+        "events": 25,
+        "sha256": "d13e513602a3f658463cc6f7db218732dff6c799788405eac88b35ce401e1905"
+      }
+    ],
+    "eventCount": 125,
+    "pageCount": 3,
+    "studyDataWrites": 0
+  },
+  "replay": {
+    "passed": true,
+    "readAtUtc": "2026-12-28T15:06:42.387786+00:00",
+    "productionEvents": 125,
+    "pages": [
+      50,
+      50,
+      25
+    ],
+    "originalProductionEventsPreserved": 122,
+    "curatedPayloadsMatchSource": 122,
+    "newEventsPublished": 3,
+    "updatedLawCardsPublished": 33,
+    "all1009ItemsReplayEqualToSource": true,
+    "mergedCanonicalSha256": "482489d95e6b07c0ebf7ec249a845ffcf33fbcf993cda9e88149fad16feb1946",
+    "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+    "all910MergedQuestionsUnchanged": true,
+    "all66MergedEssaysUnchanged": true,
+    "gradingCombinationsCompared": 14560,
+    "pendingExplanations": [
+      0,
+      0
+    ],
+    "sourceNotes": [
+      82,
+      4
+    ],
+    "primaryOrSpecifiedVersionOriginalTextsMatched": 31,
+    "scopeLimitedProcedureSummaries": 2,
+    "stable33LawIdsTitlesTopicsAndLearningKeysPreserved": true,
+    "lawVerifiedFlagsRetained": {
+      "true": 29,
+      "false": 4
+    },
+    "allLawCardDates": "2026-12-28",
+    "duiCurrentSixParagraphTextAndSubtitlePublished": true,
+    "missingPerson18PointsPublished": true,
+    "reportingSixPointsPublished": true,
+    "enrichedQuestionTakeawaysPreserved": 90,
+    "specificFeedbackOptionsPreserved": 116,
+    "agentExplanationAndOfficialDAnswerPreserved": true,
+    "remainingUnprocessedLawCards": 0,
+    "studyDataWrites": 0,
+    "formalAccountLoginOrWritesRetested": false,
+    "browserViewportMatrixRerun": false
+  },
+  "accessAndStorage": {
+    "accessMode": "public",
+    "policyAndAuthUnchangedComparedPrivatelyBeforeAndAfter": true,
+    "databaseBinding": "DB",
+    "r2": null,
+    "migrationFilesMatched": 7,
+    "sqlMigrationsMatched": 3,
+    "studyDataWrites": 0,
+    "oldVersionsAndAliasesKept": true
+  },
+  "browser": {
+    "status": "partial-list-confirmed-detail-check-blocked",
+    "method": "CUA cloud Chrome; read-only navigation to published #laws",
+    "observedUrl": "https://police-exam-study.middlelapwing4.chatgpt.site/#laws",
+    "observed": {
+      "lawAndProcedureCardCount": 33,
+      "duiNewSubtitle": "酒駕、毒駕分項要件與刑度",
+      "all33TitlesPresent": true,
+      "historicalEscortLabelsAndFourUnverifiedBadgesRetained": true,
+      "existingExpandJumpAndTopControlsPresent": true,
+      "syncBadge": "僅此裝置"
+    },
+    "attemptedButNotExecuted": "Fill 搜尋法條原文與重點 with 刑法第185; no search or detail expansion executed",
+    "blocker": {
+      "kind": "automatic-approval-review-usage-limit",
+      "message": "Automatic approval review failed: You’ve hit your usage limit. The action was not executed because automatic approval review could not be completed.",
+      "unsafeActionDetermination": false,
+      "bypassAttempted": false
+    },
+    "notVerifiedInBrowser": [
+      "per-card date inside expanded source details",
+      "new DUI full text and version inside detail",
+      "missing-person 18-point full text inside detail",
+      "reporting 6-point full text inside detail",
+      "repealed escort detail and present-day limits"
+    ],
+    "apiTextAndSourceReplayPassed": true,
+    "formalAccountLoginOrWritesRetested": false,
+    "viewportMatrixRerun": false,
+    "learningControlsOperated": false,
+    "next": "Once browser approval usage is available, resume only the blocked search/detail checks on #laws; do not redo 33-card research, build, or publication."
+  },
+  "sourceScope": {
+    "currentStatutoryCards": 27,
+    "historicalRepealedCards": 2,
+    "specifiedVersionFullProceduralTexts": 2,
+    "summariesWithCurrentOriginalLimits": 2
+  },
+  "contentAndPublicationComplete": true,
+  "fullBrowserQaComplete": false,
+  "remainingContentCards": 0,
+  "outstandingScope": "Only read-only detail GUI check; source gaps remain notes, not fabricated completion."
+}
