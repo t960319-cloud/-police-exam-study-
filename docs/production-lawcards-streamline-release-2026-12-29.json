@@ -1,0 +1,316 @@
+{
+  "recordedAtUtc": "2026-12-29T09:34:28.231905+00:00",
+  "task": "整合14e911c的法條速記精簡整理，統一發布並正式回讀",
+  "git": {
+    "repository": "https://github.com/t960319-cloud/-police-exam-study-.git",
+    "startingHead": "072a055b372dda4d6f910e73e0352bfa3a8dcf11",
+    "backupBranch": "backup/pre-lawcards-20261229-072a055",
+    "integration": "fast-forward",
+    "integratedCommits": 53,
+    "candidateCommit": "14e911c3bec77b5220089203bd3d6b2915c9922a",
+    "candidateWorktreeClean": true,
+    "uncommittedWorkDiscarded": false,
+    "sourcePush": {
+      "before": "e6456c338b3d91ecfaf813269322af7beb15fac8",
+      "commit_sha": "14e911c3bec77b5220089203bd3d6b2915c9922a",
+      "sitesSourceVerified": "14e911c3bec77b5220089203bd3d6b2915c9922a",
+      "githubVerified": "14e911c3bec77b5220089203bd3d6b2915c9922a",
+      "normalPush": true
+    }
+  },
+  "publication": {
+    "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+    "status": "active",
+    "liveUrl": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "versionNumber": 82,
+    "access": "public",
+    "authClientUnchanged": true,
+    "previousVersion": 81,
+    "previousSourceCommit": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+    "version": {
+      "id": "appgprj_6af12822277881919dd2fcce0d109104~appgver_c3c47a0949c881919ea04ae586eb5bb3",
+      "versionNumber": 82,
+      "source": {
+        "commit_sha": "14e911c3bec77b5220089203bd3d6b2915c9922a"
+      },
+      "archiveStorage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_000000009f349206b763187aeb3534b0",
+        "content_hash": "sha256:a4803ccf2caf8d5dde6cd139c243e23a4e1f470ea8deb68b437f80753484b464",
+        "size_bytes": 24412160,
+        "file_count": 188
+      }
+    },
+    "deployment": {
+      "id": "appgdep_6b337d108e548191bd02e67519507552",
+      "versionId": "appgprj_6af12822277881919dd2fcce0d109104~appgver_c3c47a0949c881919ea04ae586eb5bb3",
+      "status": "succeeded",
+      "updatedAt": "2026-12-29T09:27:57.826148+00:00",
+      "url": "https://police-exam-study.middlelapwing4.chatgpt.site"
+    },
+    "localArchive": {
+      "project_id": "appgprj_6af12822277881919dd2fcce0d109104",
+      "commit_sha": "14e911c3bec77b5220089203bd3d6b2915c9922a",
+      "archive": "/workspace/police-lawcards-release-20261229/police-lawcards-14e911c.tar",
+      "sha256": "bb9368499b77ae62696e1cec6a2f418654c2617c04593bda63d14ca8e11969dd",
+      "bytes": 24688640,
+      "fileCount": 188,
+      "curatedUpdatesCompiled": 122,
+      "migrationFilesMatched": 7,
+      "databaseBinding": "DB",
+      "localCredentialsAndDatabasesIncluded": false,
+      "workerEntry": "dist/server/index.js",
+      "archiveLayout": "Root hosting manifest plus canonical dist/server and dist/client paths."
+    },
+    "environmentPublicationPerformed": false,
+    "scheduleChanged": false
+  },
+  "checks": {
+    "workspace": {
+      "checkedAt": "2026-12-29T09:20:51.570Z",
+      "productionUrl": "https://police-exam-study.middlelapwing4.chatgpt.site",
+      "productionWrites": 0,
+      "head": "14e911c3bec77b5220089203bd3d6b2915c9922a",
+      "remoteHead": "14e911c3bec77b5220089203bd3d6b2915c9922a",
+      "source": {
+        "ahead": 0,
+        "behind": 0
+      },
+      "worktreeEntries": 0,
+      "startupNetworkMode": "unrestricted",
+      "http": [
+        {
+          "endpoint": "/",
+          "http": 200,
+          "connect": 200,
+          "curlExit": 0
+        },
+        {
+          "endpoint": "/api/session",
+          "http": 200,
+          "connect": 200,
+          "curlExit": 0
+        }
+      ],
+      "problems": [],
+      "warnings": [],
+      "scope": "Git source and anonymous HTTP only; browser, runtime-policy enforcement, login, and production persistence require separate evidence."
+    },
+    "passedCommands": [
+      "node --experimental-strip-types scripts/check-content-completeness.mjs",
+      "node --experimental-strip-types scripts/check-curated-updates.mjs",
+      "node --experimental-strip-types scripts/check-legal-updates.mjs",
+      "node node_modules/typescript/bin/tsc --noEmit",
+      "node node_modules/eslint/bin/eslint.js app/page.tsx lib/law-enhancements.ts",
+      "npm run build"
+    ],
+    "contentCompleteness": {
+      "passed": true,
+      "checkedAtUtc": "2026-12-29T09:22:22.290Z",
+      "scope": "Content fields, concrete feedback, essay allocations, law-card fields, source notes and unchanged grading; not a new substantive legal review",
+      "questions": 910,
+      "options": 3640,
+      "essays": 66,
+      "lawCards": 33,
+      "curatedEvents": 122,
+      "blankOrPlaceholderFields": 0,
+      "identicalFourOptionExplanations": 0,
+      "knownGenericFeedbackRemaining": 0,
+      "essayModelsAndAllocationsComplete": true,
+      "lawCardContentFieldsComplete": true,
+      "unresolvedSourcesHaveNotes": true,
+      "gradingCombinationsCompared": 14560,
+      "pendingExplanations": [
+        0,
+        0
+      ],
+      "sourceNotes": [
+        82,
+        4
+      ],
+      "rawCorpusCanonicalSha256": "ead09f9bf0bce54061c39e26464ab86fe40f5cf6d91c7336ebb787cfd299eea4",
+      "productionLearningWrites": 0,
+      "sourceResearchPerformed": false,
+      "productionDeploymentPerformed": false
+    },
+    "displayIntegrity": {
+      "originalLaws": 33,
+      "displayLaws": 41,
+      "originalIdsAndContentPreserved": true,
+      "inputNotMutated": true,
+      "extraLaws": [
+        {
+          "id": "a2",
+          "title": "警職法第2條",
+          "verified": true
+        },
+        {
+          "id": "ae32",
+          "title": "行政執行法第32條",
+          "verified": true
+        },
+        {
+          "id": "ae36",
+          "title": "行政執行法第36條",
+          "verified": true
+        },
+        {
+          "id": "ap19",
+          "title": "行政程序法第19條",
+          "verified": true
+        },
+        {
+          "id": "duty11",
+          "title": "警察勤務條例第11條",
+          "verified": true
+        },
+        {
+          "id": "p89",
+          "title": "刑訴法第89條",
+          "verified": true
+        },
+        {
+          "id": "p891",
+          "title": "刑訴法第89-1條",
+          "verified": true
+        },
+        {
+          "id": "p128",
+          "title": "刑訴法第128條",
+          "verified": true
+        }
+      ],
+      "procedureCards": [
+        {
+          "id": "escort-constraints",
+          "title": "拘提逮捕解送的戒具界限",
+          "groupCount": 4,
+          "stepCount": 7
+        },
+        {
+          "id": "missing",
+          "title": "失蹤人口緊急查尋",
+          "groupCount": 4,
+          "stepCount": 12
+        },
+        {
+          "id": "report",
+          "title": "刑事報案單一窗口",
+          "groupCount": 4,
+          "stepCount": 10
+        },
+        {
+          "id": "chase",
+          "title": "路檢攔檢追緝判斷",
+          "groupCount": 4,
+          "stepCount": 9
+        },
+        {
+          "id": "cross",
+          "title": "越區辦案通報程序",
+          "groupCount": 4,
+          "stepCount": 7
+        }
+      ]
+    },
+    "protectedDiff": {
+      "baselineCommit": "efa4585f68d0c38b8826e27669dcd637561c6ff8",
+      "candidateCommit": "14e911c3bec77b5220089203bd3d6b2915c9922a",
+      "unchangedPaths": [
+        "lib/study-data.ts",
+        "lib/curated-updates.json",
+        "db",
+        "drizzle",
+        "app/api",
+        ".openai/hosting.json",
+        "lib/grading.ts",
+        "lib/study-sync.ts"
+      ],
+      "allMatched": true
+    },
+    "archiveMigrationFilesMatched": 7,
+    "archiveNote": "本機 tar 與 Sites 儲存的 archive 各記實際 hash／大小；平台重新封存後不同，不宣稱兩者位元組相同。"
+  },
+  "productionReadback": {
+    "before": {
+      "checkedAtUtc": "2026-12-29T09:26:50.024756+00:00",
+      "phase": "before",
+      "pages": [
+        {
+          "page": 1,
+          "httpStatus": 200,
+          "eventCount": 50
+        },
+        {
+          "page": 2,
+          "httpStatus": 200,
+          "eventCount": 50
+        },
+        {
+          "page": 3,
+          "httpStatus": 200,
+          "eventCount": 25
+        }
+      ],
+      "totalEvents": 125,
+      "curatedPayloadsMatched": 122,
+      "extraPublicEventsPreserved": 3,
+      "anonymousOnly": true,
+      "productionLearningWrites": 0
+    },
+    "after": {
+      "checkedAtUtc": "2026-12-29T09:28:36.437956+00:00",
+      "phase": "after",
+      "pages": [
+        {
+          "page": 1,
+          "httpStatus": 200,
+          "eventCount": 50
+        },
+        {
+          "page": 2,
+          "httpStatus": 200,
+          "eventCount": 50
+        },
+        {
+          "page": 3,
+          "httpStatus": 200,
+          "eventCount": 25
+        }
+      ],
+      "totalEvents": 125,
+      "curatedPayloadsMatched": 122,
+      "extraPublicEventsPreserved": 3,
+      "anonymousOnly": true,
+      "productionLearningWrites": 0,
+      "exactBeforeAfterPayloadsMatched": true
+    },
+    "browser": {
+      "checkedAtUtc": "2026-12-29T09:31:12.639Z",
+      "url": "https://police-exam-study.middlelapwing4.chatgpt.site/#laws",
+      "displayCards": 41,
+      "displayIdsMatched": true,
+      "extraLawFullTextsMatched": 8,
+      "procedureGroupsAndStepsMatched": 5,
+      "detailsChecked": 13,
+      "footnotesInitiallyCollapsed": true,
+      "footnotesOpenAndClosePassed": true,
+      "primarySourceLinks": 0,
+      "editableFields": 0,
+      "primaryCheckDateLabels": 0,
+      "browserInitialLoadRequiredOneReload": true,
+      "browserNavigationWorkedAfterReload": true,
+      "productionLearningWriteActions": 0,
+      "authenticatedLearningAcceptance": false,
+      "screenshot": "production-lawcards-streamline-ui-2026-12-29.jpg"
+    }
+  },
+  "limitations": [
+    "既有桌面視窗公開畫面，未重做全41卡逐張視覺或多寬度矩陣。",
+    "未進行正式帳號登入、保存、跨裝置及還原驗收；公開HTTP200不代替上述驗收。",
+    "保留既有來源、法規版本及現行內規原件缺口；本輪未重新進行實質法源研究。",
+    "只整合本次可存取的已提交Git來源；其他隔離工作階段的未提交草稿不在範圍。"
+  ],
+  "productionLearningWriteActions": 0,
+  "openGitSynchronizationErrors": []
+}

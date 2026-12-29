@@ -552,7 +552,10 @@
 - [legal-sources/verify60-root-excerpt.txt](legal-sources/verify60-root-excerpt.txt)
 - [legal-sources/verify60-scene-excerpt.txt](legal-sources/verify60-scene-excerpt.txt)
 
-## 發布與正式站證據（51 份）
+## 發布與正式站證據（53 份）
+
+- [法條速記41卡 v82 同源發布、8全文及5程序正式回讀](production-lawcards-streamline-release-2026-12-29.json)
+- [法條速記 v82 正式畫面](production-lawcards-streamline-ui-2026-12-29.jpg)
 
 - [P77五卡詳情28項唯讀抽驗完成](production-lawcards-p77-ui-2026-12-29.json)
 
