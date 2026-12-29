@@ -293,3 +293,38 @@
   .legal-watch-panel .panel-header { flex-wrap: wrap; }
   .legal-watch-panel .panel-header button { min-height: 44px; }
 }
+.law-steps { margin-bottom: 18px; }
+.law-steps-grid { display: grid; gap: 10px; margin-top: 10px; }
+.law-step-group {
+  border: 1px solid var(--line, #e6e1ee);
+  border-radius: 10px;
+  background: var(--surface-subtle, var(--primary-light, #f8f5fc));
+  padding: 12px 14px;
+}
+.law-step-group h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary, #6f5aa6);
+  margin: 0 0 6px;
+}
+.law-step-group ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.law-step-group li { font-size: 14px; line-height: 1.75; color: var(--ink, #463c54); }
+.law-footnotes {
+  margin-top: 16px;
+  border: 1px solid var(--line, #e6e1ee);
+  border-radius: 10px;
+  padding: 0 14px;
+}
+.law-footnotes summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 0;
+  min-height: 44px;
+  font-size: 13px;
+  color: var(--text-secondary, #7d738d);
+  cursor: pointer;
+}
+.law-footnotes-body { padding-bottom: 14px; display: grid; gap: 10px; }
+.law-footnotes[open] summary svg { transform: rotate(180deg); }
