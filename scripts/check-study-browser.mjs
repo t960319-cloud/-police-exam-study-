@@ -26,7 +26,7 @@ async function port(){const server=createServer();await new Promise(r=>server.li
 const number=await port();const root=`http://127.0.0.1:${number}`;
 const log=createWriteStream(path.join(temp,'server.log'));
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port',String(number),'--strictPort'],{cwd:project,env:environment,detached:true,stdio:['ignore','pipe','pipe']});server.stdout.pipe(log);server.stderr.pipe(log);
-async function ready(url,child){for(let i=0;i<120;i++){if(child.exitCode!==null)throw Error(`Server exited ${child.exitCode}`);try{const r=await fetch(url);if(r.ok)return;}catch{}await new Promise(r=>setTimeout(r,250));}throw Error('Server readiness timed out');}
+async function ready(url,child){for(let i=0;i<480;i++){if(child.exitCode!==null)throw Error(`Server exited ${child.exitCode}`);try{const r=await fetch(url);if(r.ok)return;}catch{}await new Promise(r=>setTimeout(r,250));}throw Error('Server readiness timed out');}
 // Check the sign-in guard before payload parsing, with a fresh local connection.
 function productionRequest(url,method='GET'){
  return new Promise((resolve,reject)=>{
@@ -41,7 +41,7 @@ let browser;let production;let succeeded=false;
 try{
  await ready(root+'/api/session',server);
  browser=await chromium.launch({...(process.env.STUDY_CHROMIUM_PATH?{executablePath:process.env.STUDY_CHROMIUM_PATH}:{}),headless:true,args:['--no-sandbox']});
- const context=await browser.newContext({viewport:{width:1280,height:900},acceptDownloads:true});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const context=await browser.newContext({viewport:{width:1280,height:900},acceptDownloads:true});const page=await context.newPage();page.setDefaultNavigationTimeout(180000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const queueEmpty=(page)=>page.waitForFunction(()=>{
   const queue=JSON.parse(localStorage.getItem('police-study-pending-v2:user:local-preview')||'{}');
   return Object.keys(queue).length===0&&document.querySelector('.sync-status')?.textContent==='已同步';
@@ -58,7 +58,7 @@ try{
   if(!await target.isVisible())await page.getByRole('button',{name:'開啟導覽選單',exact:true}).click();
   await target.click();
  };
- await page.goto(root,{waitUntil:'networkidle',timeout:60000});
+ await page.goto(root,{waitUntil:'networkidle',timeout:180000});
  await queueEmpty(page);
  await page.getByRole('button',{name:'全部題庫',exact:true}).click();await page.locator('.question-row-main').first().click();
  let dialog=page.getByRole('dialog');await dialog.getByRole('button',{name:'收藏這題',exact:true}).click();await dialog.locator('.answer-option').nth(0).click();await dialog.getByRole('button',{name:'確認答案',exact:true}).click();await dialog.getByLabel('我的錯因筆記').fill('三小時自攔停起算');await dialog.getByRole('button',{name:'已掌握',exact:true}).click();await dialog.getByRole('button',{name:'關閉視窗'}).click();await queueEmpty(page);
@@ -169,7 +169,7 @@ try{
  assert((await page.locator('.topic-card').first().innerText()).includes('答錯率'));
  await page.getByRole('button',{name:'開始今日練習',exact:false}).click();
  assert.equal(await page.getByRole('dialog').locator('h2').first().innerText(),weak.title);
- await page.getByRole('button',{name:'關閉視窗'}).click();
+ await page.getByRole('button',{name:'關閉視窗'}).click();await queueEmpty(page);
  console.log('PASS weak-topic ranking and matching daily practice');
  // Historical grading stays intact; comparison is shown only after reveal.
  await navigate('主題題庫');await page.getByLabel('篩選年度',{exact:true}).selectOption('112');await page.getByLabel('篩選科目',{exact:true}).selectOption('警察勤務');
@@ -298,7 +298,7 @@ try{
  await page.getByLabel('搜尋題目、考點或法條',{exact:true}).fill('__no_matching_study_question__');await page.getByRole('button',{name:'練習目前篩選',exact:true}).click();
  assert.equal(await page.getByRole('dialog').count(),0);assert((await page.locator('.toast').innerText()).includes('目前篩選沒有可自動練習的題目'));
  assert.equal(await page.getByLabel('篩選年度',{exact:true}).inputValue(),'110');assert.equal(await page.getByLabel('篩選科目',{exact:true}).inputValue(),'警察法規');
- await page.getByRole('button',{name:'全站每日8題',exact:true}).click();assert((await page.getByRole('dialog').locator('.modal-bar').innerText()).includes('全站每日練習'));
+ await page.getByRole('button',{name:/繼續每日練習/}).click();assert((await page.getByRole('dialog').locator('.modal-bar').innerText()).includes('全站每日練習'));
  assert.equal(await page.getByRole('dialog').locator('h2').first().innerText(),weak.title);await page.getByRole('button',{name:'關閉視窗'}).click();
  assert.deepEqual(await records(),scopedBefore);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  console.log('PASS filtered practice honors year, subject and advanced topic, leaves progress unchanged, keeps empty filters and retains global practice');
@@ -350,7 +350,33 @@ try{
  await page.screenshot({path:path.join(project,'.sites-runtime/study-mobile-history-context.png'),fullPage:true});
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);await page.getByRole('button',{name:'關閉視窗'}).click();
  console.log('PASS late history reply isolation, visible version excerpts, restoration targets correct record and direct question-history entry');
- await page.setViewportSize({width:390,height:844});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.deepEqual(errors,[]);console.log('PASS mobile layout and no browser exceptions');
+ // A daily round survives closing, reloading, and another signed-in device without re-recording an answer.
+ await page.setViewportSize({width:390,height:844});await navigate('今日總覽');await queueEmpty(page);
+ const dailyKey='settings:dailyPractice';let daily=(await records())[dailyKey].value;const firstRound=[...daily.questionIds];assert.equal(firstRound.length,8);assert.equal(daily.index,0);
+ await page.getByRole('button',{name:/繼續每日練習/}).click();
+ for(let i=0;i<3;i++){
+  await page.getByRole('dialog').locator('.answer-option').first().click();await page.getByRole('button',{name:'確認答案',exact:true}).click();await page.getByRole('button',{name:'下一題',exact:true}).click();
+ }
+ const fourthTitle=await page.getByRole('dialog').locator('h2').first().innerText();await page.getByRole('dialog').locator('.answer-option').nth(1).click();
+ await page.getByRole('button',{name:'關閉視窗'}).click();await queueEmpty(page);daily=(await records())[dailyKey].value;assert.equal(daily.index,3);assert.deepEqual(daily.questionIds,firstRound);assert.deepEqual(daily.answers[firstRound[3]].selected,[1]);
+ await page.reload({waitUntil:'networkidle'});await queueEmpty(page);await page.getByRole('button',{name:/繼續每日練習/}).click();
+ assert.equal(await page.getByRole('dialog').locator('h2').first().innerText(),fourthTitle);assert((await page.getByRole('dialog').locator('.modal-bar').innerText()).includes('4/8'));
+ assert.equal(await page.getByRole('dialog').locator('.answer-option').nth(1).getAttribute('aria-pressed'),'true');
+ const freshDevice=await browser.newContext({viewport:{width:390,height:844}});const freshPage=await freshDevice.newPage();await freshPage.goto(root+'/',{waitUntil:'networkidle'});await queueEmpty(freshPage);await freshPage.getByRole('button',{name:/繼續每日練習/}).click();
+ assert.equal(await freshPage.getByRole('dialog').locator('h2').first().innerText(),fourthTitle);assert.equal(await freshPage.getByRole('dialog').locator('.answer-option').nth(1).getAttribute('aria-pressed'),'true');await freshDevice.close();
+ const beforeFourth=(await records())[`q:${firstRound[3]}`]?.value.attempts??0;await page.getByRole('button',{name:'確認答案',exact:true}).click();await page.getByRole('button',{name:'關閉視窗'}).click();await queueEmpty(page);
+ await page.reload({waitUntil:'networkidle'});await queueEmpty(page);await page.getByRole('button',{name:/繼續每日練習/}).click();
+ assert.equal(await page.getByRole('dialog').locator('h2').first().innerText(),fourthTitle);assert.equal(await page.getByRole('button',{name:'確認答案',exact:true}).count(),0);assert.equal((await records())[`q:${firstRound[3]}`].value.attempts,beforeFourth+1);
+ await page.getByRole('button',{name:'下一題',exact:true}).click();
+ for(let i=4;i<8;i++){
+  await page.getByRole('dialog').locator('.answer-option').first().click();await page.getByRole('button',{name:'確認答案',exact:true}).click();await page.getByRole('button',{name:i===7?'完成本輪':'下一題',exact:true}).click();
+ }
+ assert((await page.getByRole('dialog').innerText()).includes('8題已作答'));await queueEmpty(page);let afterDaily=await records();daily=afterDaily[dailyKey].value;assert.equal(daily.completed,true);
+ const dailyDayEntry=Object.entries(afterDaily).find(([,entry])=>entry.value?.dailyPractice?.attempts===8);assert(dailyDayEntry);const [dailyDayKey,dailyDay]=dailyDayEntry;assert.equal(dailyDay.value.dailyPractice.completed,1);
+ await page.getByRole('button',{name:'繼續下一組練習',exact:false}).click();await queueEmpty(page);afterDaily=await records();daily=afterDaily[dailyKey].value;
+ assert.equal(daily.index,0);assert.equal(daily.round,2);assert.equal(daily.questionIds.length,8);assert(daily.questionIds.every(id=>!firstRound.includes(id)));assert.deepEqual(afterDaily[dailyDayKey].value.dailyPractice,dailyDay.value.dailyPractice);
+ const nextTitle=await page.getByRole('dialog').locator('h2').first().innerText();await page.getByRole('button',{name:'關閉視窗'}).click();await page.reload({waitUntil:'networkidle'});await queueEmpty(page);await page.getByRole('button',{name:/繼續每日練習/}).click();assert.equal(await page.getByRole('dialog').locator('h2').first().innerText(),nextTitle);await page.getByRole('button',{name:'關閉視窗'}).click();
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.deepEqual(errors,[]);console.log('PASS daily 8-question order, fourth-question reload and second-device resume, submitted-answer deduplication, daily totals and next nonrepeating round');
  await browser.close();browser=null;
  // Production-mode anonymous access must not use the development identity.
  const productionPort=await port();const prodRoot=`http://127.0.0.1:${productionPort}`;

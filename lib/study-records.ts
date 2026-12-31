@@ -30,7 +30,9 @@ export function validBackupEntry(key: string, entry: unknown): entry is RecordEn
   if (key.startsWith("custom:")) return isQuestion(v);
   if (key.startsWith("law:")) return typeof v === "string" && statuses.includes(v);
   if (!isObject(v)) return false;
-  if (key.startsWith("day:")) return strings(v.questions) && strings(v.tasks) && strings(v.essays) && count(v.seconds);
+  if (key.startsWith("day:")) return strings(v.questions) && strings(v.tasks) && strings(v.essays) && count(v.seconds)
+    && (v.dailyPractice === undefined || (isObject(v.dailyPractice) && count(v.dailyPractice.attempts)
+      && count(v.dailyPractice.correct) && v.dailyPractice.correct <= v.dailyPractice.attempts && count(v.dailyPractice.completed)));
   if (key.startsWith("q:")) return typeof v.status === "string" && statuses.includes(v.status)
     && typeof v.bookmarked === "boolean" && typeof v.wrong === "boolean"
     && count(v.attempts) && count(v.correct) && v.correct <= v.attempts

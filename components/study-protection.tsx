@@ -2,6 +2,7 @@
 import { useState } from "react";
 import type { useStudyStore } from "../lib/study-store";
 import { isObject } from "../lib/study-records";
+import { DAILY_PRACTICE_KEY, readDailyPractice } from "../lib/daily-practice";
 import type { HistoryEntry } from "../lib/study-sync";
 import { ALL_QUESTIONS, ALL_ESSAYS } from "../lib/past-exams";
 import { LAWS, UPDATE_TASKS } from "../lib/study-data";
@@ -10,6 +11,7 @@ type Store = ReturnType<typeof useStudyStore>;
 const date = (stamp: number) => new Intl.DateTimeFormat("zh-TW", { dateStyle: "short", timeStyle: "medium", timeZone: "Asia/Taipei" }).format(stamp);
 const versionDate = (stamp: number) => `${date(stamp)}.${String(stamp % 1000).padStart(3, "0")}`;
 function title(key: string) {
+  if (key === DAILY_PRACTICE_KEY) return "每日練習進度";
   const [kind, id] = key.split(":");
   if (kind === "day") return `${id} 每日安排`;
   return [...ALL_QUESTIONS, ...ALL_ESSAYS, ...LAWS, ...UPDATE_TASKS].find(item => item.id === id)?.title ?? ({ q: "題目紀錄", essay: "申論草稿", law: "法條熟悉度", custom: "自建題目", settings: "個人設定", update: "查證筆記" }[kind] ?? "學習紀錄");
@@ -18,9 +20,18 @@ const names: Record<string, string> = { intro: "前言", allocation: "依配分�
 const kinds: Record<string, string> = { q: "選擇題", essay: "申論草稿", law: "法條熟悉度", day: "每日安排", update: "查證筆記", custom: "自建題目", settings: "個人設定" };
 const label = (key: string) => `${kinds[key.split(":")[0]] ?? "學習紀錄"}・${title(key)}`;
 function preview(value: unknown) {
+  const daily = readDailyPractice(value);
+  if (daily) {
+    const id = daily.questionIds[daily.index];
+    const question = ALL_QUESTIONS.find(item => item.id === id)?.title ?? id;
+    const answered = Object.values(daily.answers).filter(answer => answer.answered).length;
+    return `${daily.startedOn}・第${daily.round}組・${daily.completed ? "已完成" : `第${daily.index + 1}/${daily.questionIds.length}題：${question}`}\n已作答：${answered}題`;
+  }
   if (typeof value === "string") return ({ mastered: "已掌握", unseen: "尚未練習", review: "待複習", verify: "需要查證" }[value] ?? value);
   if (!isObject(value)) return "無紀錄";
-  return Object.entries(value).filter(([key]) => names[key]).map(([key, value]) => `${names[key]}：${Array.isArray(value) ? value.join("、") : typeof value === "boolean" ? value ? "是" : "否" : String(value ?? "")}`).join("\n") || "個人學習紀錄";
+  const fields = Object.entries(value).filter(([key]) => names[key]).map(([key, value]) => `${names[key]}：${Array.isArray(value) ? value.join("、") : typeof value === "boolean" ? value ? "是" : "否" : String(value ?? "")}`);
+  if (isObject(value.dailyPractice)) fields.push(`每日練習：作答${value.dailyPractice.attempts}次、答對${value.dailyPractice.correct}次、完成${value.dailyPractice.completed}組`);
+  return fields.join("\n") || "個人學習紀錄";
 }
 function excerpt(value: unknown) {
   const text = isObject(value) && typeof value.note === "string" ? `筆記：${value.note || "（空白）"}` : preview(value);

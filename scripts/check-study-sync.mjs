@@ -9,6 +9,7 @@ export async function resolve(specifier, context, next) {
 const {createStudyStore}=await import('../lib/study-sync.ts');
 const {CACHE_KEY,QUEUE_KEY,scopedKeys,validBackupEntry}=await import('../lib/study-records.ts');
 const {hasResettableQuestionProgress,resetQuestionProgress}=await import('../lib/study-priorities.ts');
+const {DAILY_PRACTICE_KEY,startDailyPractice,savePracticeAnswer,advanceDailyPractice}=await import('../lib/daily-practice.ts');
 globalThis.window=new EventTarget();globalThis.document=new EventTarget();document.visibilityState='visible';
 const stamp=Date.now();const entry=(value,offset=0)=>({value,updatedAt:stamp+offset});
 const disposers=[];afterEach(()=>{for(const dispose of disposers.splice(0))dispose();});
@@ -43,6 +44,25 @@ function mount(remote=server(),storage=new MemoryStorage(),request=remote.reques
  const store=createStudyStore({storage,request,now:()=>stamp});const stop=store.subscribe(()=>{});disposers.push(stop);
  return {store,storage,remote,stop,ready:()=>store.refresh(),queue:()=>JSON.parse(storage.getItem(scopedKeys(store.getSnapshot().user?.userId??null).queue)||'{}')};
 }
+
+test('daily practice resumes on another device and remains isolated between accounts',async()=>{
+ const remote=server();const a=mount(remote);await a.ready();
+ let session=startDailyPractice(['one','two','three','four'],'2026-12-31',null);
+ for(let i=0;i<3;i++){session=savePracticeAnswer(session,session.questionIds[i],{selected:[0],revealed:true,answered:true,correct:i!==1});session=advanceDailyPractice(session,'2026-12-31');}
+ session=savePracticeAnswer(session,'four',{selected:[2],revealed:false,answered:false,correct:null});
+ a.store.put(DAILY_PRACTICE_KEY,session);await a.ready();
+ const b=mount(remote);await b.ready();assert.deepEqual(b.store.read(DAILY_PRACTICE_KEY,null),session);
+ remote.setUser('B');await b.ready();assert.equal(b.store.read(DAILY_PRACTICE_KEY,null),null);
+ remote.setUser('A');await b.ready();assert.equal(b.store.read(DAILY_PRACTICE_KEY,null).index,3);
+});
+
+test('daily practice offline edits retain the competing cloud version as a conflict',async()=>{
+ const remote=server();const a=mount(remote),b=mount(remote);await Promise.all([a.ready(),b.ready()]);
+ const initial=startDailyPractice(['one','two'],'2026-12-31',null);a.store.put(DAILY_PRACTICE_KEY,initial);await a.ready();await b.ready();
+ remote.offline();const local=savePracticeAnswer(initial,'one',{selected:[0],revealed:false,answered:false,correct:null});b.store.put(DAILY_PRACTICE_KEY,local);await b.ready();
+ remote.online();const cloud=savePracticeAnswer(initial,'one',{selected:[1],revealed:false,answered:false,correct:null});a.store.put(DAILY_PRACTICE_KEY,cloud);await a.ready();await b.ready();
+ const conflict=b.store.getSnapshot().conflicts[DAILY_PRACTICE_KEY];assert.deepEqual(conflict.local.value,local);assert.deepEqual(conflict.remote.value,cloud);
+});
 
 test('offline draft survives reload after identity is confirmed, then syncs',async()=>{
  const remote=server();const a=mount(remote);await a.ready();remote.offline();a.store.put('essay:one',{analysis:'離線草稿',checks:['法源']});await a.ready();assert.equal(a.store.getSnapshot().sync,'offline');a.stop();
@@ -139,6 +159,9 @@ test('an account switch during cloud deletion cannot affect the next account',as
 test('damaged progress and invalid timestamps are rejected',()=>{
  assert.equal(validBackupEntry('q:one',entry({status:'review',attempts:1,correct:2,bookmarked:false,wrong:true})),false);
  assert.equal(validBackupEntry('essay:one',entry({checks:[42]})),false);assert.equal(validBackupEntry('day:one',entry({questions:[],tasks:[],essays:[],seconds:-1})),false);assert.equal(validBackupEntry('essay:one',{value:{intro:'x'},updatedAt:Infinity}),false);
+ const day={questions:[],tasks:[],essays:[],seconds:0};assert(validBackupEntry('day:one',entry(day)));
+ assert(validBackupEntry('day:one',entry({...day,dailyPractice:{attempts:8,correct:6,completed:1}})));
+ assert.equal(validBackupEntry('day:one',entry({...day,dailyPractice:{attempts:1,correct:2,completed:0}})),false);
 });
 
 test('an asynchronous backup import cannot cross a later account switch',async()=>{

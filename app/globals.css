@@ -328,3 +328,7 @@
 }
 .law-footnotes-body { padding-bottom: 14px; display: grid; gap: 10px; }
 .law-footnotes[open] summary svg { transform: rotate(180deg); }
+
+.hero-actions { flex-wrap: wrap; }
+.hero-copy > .daily-practice-total { margin-top: 12px; font-size: 14px; color: var(--text-secondary); }
+.session-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 23px; }
