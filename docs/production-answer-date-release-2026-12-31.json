@@ -1,0 +1,33 @@
+{
+  "recordedAtUtc": "2026-12-31T02:42:20Z",
+  "task": "答案與法規時效對照隱藏法源核對紀錄日",
+  "source": {
+    "commit": "0ec14fd21ecfbffe9deffa4f0240b1b2d873e3aa",
+    "githubMainVerified": true,
+    "sitesMainVerified": true,
+    "previousSitesCommit": "14e911c3bec77b5220089203bd3d6b2915c9922a"
+  },
+  "publication": {
+    "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+    "version": 83,
+    "versionId": "appgprj_6af12822277881919dd2fcce0d109104~appgver_a71201d1ef508191bfa8b873480b415e",
+    "deploymentId": "appgdep_6b35c086f13081918fba088b6ae8c400",
+    "status": "succeeded",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "accessMode": "public",
+    "databaseBinding": "DB",
+    "localArchiveSha256": "180c7543837edb15e73795a625f1e3cd615469c1fb7fefa7ee75c08ea46f5ad6",
+    "savedArchiveSha256": "1c9469a39ff3067bd8606b9c5a02febf1971ff5ccfe108613214857d36212629",
+    "migrationFilesMatched": 7
+  },
+  "verification": {
+    "productionQuestion": "110年內軌四等警察勤務概要第8題：職務協助的權限與界線",
+    "productionBrowser": "匿名正式站搜尋題目並使用直接看解析，答案對照保留當年答案B及現行作答內容，圈選的法源核對紀錄日不再顯示。",
+    "preservedEffectiveDate": "React元件靜態渲染及部署產物確認施行日期欄位保留。",
+    "otherCheckDates": "其他位置的核對日期不屬本次圈選欄位，仍保留。",
+    "priorChecks": ["TypeScript", "修改元件 ESLint", "React 元件渲染", "pnpm build"],
+    "localPreview": "sites-preview 啟動時 listen EPERM 127.0.0.1；未繞過限制，改以正式站完成上述畫面核對。",
+    "limitations": "正式畫面僅核對上述題目及當前桌面瀏覽器，未執行實體手機或登入帳號驗收。",
+    "productionStudyDataWrites": 0
+  }
+}
