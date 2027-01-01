@@ -448,7 +448,10 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（97 份）
+## 法規原文節錄（99 份）
+
+- [legal-sources/p78-2027-01-01-judgments.json](legal-sources/p78-2027-01-01-judgments.json)
+- [legal-sources/p78-2027-01-01-current-law-excerpts.json](legal-sources/p78-2027-01-01-current-law-excerpts.json)
 
 - [legal-sources/p78-2027-01-01-interpretations.json](legal-sources/p78-2027-01-01-interpretations.json)
 
