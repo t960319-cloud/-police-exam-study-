@@ -1,0 +1,48 @@
+{
+  "task": "P78",
+  "completedAtUtc": "2027-01-01T15:26:20.730487+00:00",
+  "passed": true,
+  "inputRows": 64,
+  "inputInterpretations": 52,
+  "inputJudgments": 12,
+  "priorAssistantItemsAlreadyContained": 30,
+  "mergedUniqueMainItems": 64,
+  "duplicateMainItems": 0,
+  "all64Dispositioned": true,
+  "remainingUnprocessed": 0,
+  "counts": {
+    "context": 9,
+    "current": 51,
+    "paused": 4
+  },
+  "retainedMainItems": 60,
+  "retainedMainPrimarySources": {
+    "interpretations": 49,
+    "judgments": 11
+  },
+  "necessaryLaterDecisionReferencedWithoutNewMainItem": [
+    "CC-115-1"
+  ],
+  "uniqueRetainedDecisionSourcesIncludingNecessaryFollowup": 61,
+  "officialInputPrimarySources": 64,
+  "all64RawHashesMatched": true,
+  "all64IdentityAndDatePresent": true,
+  "currentLawPagesTitleMatched": 30,
+  "selectedCurrentArticleExcerpts": 158,
+  "perItemArticleReferencesValidated": 161,
+  "laterJudgmentsPrimaryChecked": 9,
+  "allReferencesPointToCapturedOfficialText": true,
+  "latestExamNumericParametersClaimedVerified": false,
+  "examParameterHolds": [
+    "JY-626",
+    "CC-113-6"
+  ],
+  "otherPausedSpecialLawFollowup": [
+    "CC-111-13"
+  ],
+  "sourceBaseCommit": "7d70d1f4ce6747e22092aaaf3c0e7d19ba6481bf",
+  "websiteSourceOrLearningDataChanged": false,
+  "productionStudyWrites": 0,
+  "productionDeploymentPerformed": false,
+  "formalAccountLoginOrWritesRetested": false
+}

@@ -12,8 +12,31 @@
       "number": 166,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "舊違警拘留、罰役與法院裁決",
+      "disposition": "context",
+      "priority": "S",
+      "holdingSummary": "舊警察官署裁決拘留、罰役不符憲法第8條。",
+      "currentUseAndReason": "保留警察裁罰司法化的核心沿革，搭配現行社維法43、45分清警察與法院裁處；舊違警罰法不是現行依據。",
+      "currentRefs": [
+        {
+          "code": "D0080067",
+          "articles": [
+            "43",
+            "45"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [
+        "JY-251"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 69 年 11 月 07 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=166",
+      "primaryRawSha256": "6f2e16b5bf116fd5366161a334b8f2a0a6411211f6cddaa5aebabdbfbcd168f7",
+      "parameterGapNote": null
     },
     {
       "id": "JY-243",
@@ -21,8 +44,40 @@
       "number": 243,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "公務員免職與司法救濟",
+      "disposition": "context",
+      "priority": "A",
+      "holdingSummary": "免職涉及服公職權，應有行政訴訟救濟；當年對其他措施仍有救濟限制。",
+      "currentUseAndReason": "保留救濟演進起點，必須合讀785；不得把當年記大過或職務命令一概不可訴的說法沿用至今。",
+      "currentRefs": [
+        {
+          "code": "S0120001",
+          "articles": [
+            "25",
+            "77"
+          ]
+        },
+        {
+          "code": "A0030154",
+          "articles": [
+            "4",
+            "8"
+          ]
+        }
+      ],
+      "correctionFromInput": "不是所有內容都可直接當現行救濟規則。",
+      "pairedWith": [
+        "JY-298",
+        "JY-491",
+        "JY-785"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 78 年 07 月 19 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=243",
+      "primaryRawSha256": "6efe50b05b06e03597661e0dcd7b8b3a60cba4dc4daf38b93f6512b5ccfa9d89",
+      "parameterGapNote": null
     },
     {
       "id": "JY-251",
@@ -30,8 +85,31 @@
       "number": 251,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "舊違警矯正處分與限期修法",
+      "disposition": "context",
+      "priority": "S",
+      "holdingSummary": "送交處所矯正等限制自由的裁決也須法院為之，並補充166的失效期限。",
+      "currentUseAndReason": "與166合併成警察裁罰沿革主題，保留其法官保留原則；現行程序讀社維法，不再背舊違警程序。",
+      "currentRefs": [
+        {
+          "code": "D0080067",
+          "articles": [
+            "43",
+            "45"
+          ]
+        }
+      ],
+      "correctionFromInput": "主文不只有催修法，也處理矯正處分；現行雙軌不宜簡化為警察只罰鍰、法院只拘留。",
+      "pairedWith": [
+        "JY-166"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 79 年 01 月 19 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=251",
+      "primaryRawSha256": "0d95042a9ef7c88151c91c0429d72969fcd6ee83c3b2807bed9c857316a6facd",
+      "parameterGapNote": null
     },
     {
       "id": "JY-298",
@@ -39,8 +117,40 @@
       "number": 298,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "重大懲戒處分與司法救濟",
+      "disposition": "context",
+      "priority": "A",
+      "holdingSummary": "改變公務員身分或有重大影響的懲戒須有司法審查，補充243。",
+      "currentUseAndReason": "留在243至785救濟時間線，分清行政懲處與司法懲戒及其現行法定途徑，不作今日只有重大處分才可訴的限制。",
+      "currentRefs": [
+        {
+          "code": "A0030155",
+          "articles": [
+            "2",
+            "4"
+          ]
+        },
+        {
+          "code": "S0120001",
+          "articles": [
+            "25",
+            "77"
+          ]
+        }
+      ],
+      "correctionFromInput": "不能將重大不利處分的舊階段說成目前全部救濟範圍。",
+      "pairedWith": [
+        "JY-243",
+        "JY-491",
+        "JY-785"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 81 年 06 月 12 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=298",
+      "primaryRawSha256": "efce86f7657acb9d65f00946ec084aff977317ba43cedc0a5af9ee24f1e2aba2",
+      "parameterGapNote": null
     },
     {
       "id": "JY-384",
@@ -48,8 +158,32 @@
       "number": 384,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "檢肅流氓程序與實質正當程序",
+      "disposition": "context",
+      "priority": "S",
+      "holdingSummary": "警察逕行強制到案、秘密證人限制防禦權等多項舊規定違憲。",
+      "currentUseAndReason": "檢肅流氓條例已屬歷史，保留正當程序、對質詰問及救濟原則；不能再使用流氓提報、感訓作今日職權。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "2",
+            "166",
+            "186"
+          ]
+        }
+      ],
+      "correctionFromInput": "不只秘密證人一點，也包括強制到案、告誡救濟及感訓等範圍。",
+      "pairedWith": [
+        "JY-636"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 84 年 07 月 28 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=384",
+      "primaryRawSha256": "7eed7dacd7cbd601f7c3c7846f61c07acb806b41b8333c67872121946b46d555",
+      "parameterGapNote": null
     },
     {
       "id": "JY-491",
@@ -57,8 +191,37 @@
       "number": 491,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "一次記二大過免職的法律與程序保障",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "免職要件應由法律規定，並須具明確性與陳述申辯等正當程序。",
+      "currentUseAndReason": "對應現行考績法12、18及警察人事31；分清一次記二大過與同一考績年度平時獎懲相抵累積二大過。",
+      "currentRefs": [
+        {
+          "code": "S0040001",
+          "articles": [
+            "12",
+            "18"
+          ]
+        },
+        {
+          "code": "S0020005",
+          "articles": [
+            "31"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [
+        "CC-111-10"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 88 年 10 月 15 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=491",
+      "primaryRawSha256": "674ca7adf19dbfb02fcf5c79c8a9d5922b484083d851a4e23871058913344639",
+      "parameterGapNote": null
     },
     {
       "id": "JY-583",
@@ -66,8 +229,38 @@
       "number": 583,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "懲處權行使期間",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "免職懲處未設期間不合權益保障；舊階段要求類推懲戒期間及通盤檢討。",
+      "currentUseAndReason": "保留法安定與期間限制原則；現行考績法12已依處分列15年、7年、5年，其修正依25自公布日施行；司法懲戒另讀懲戒法20，不抄舊一律十年。",
+      "currentRefs": [
+        {
+          "code": "S0040001",
+          "articles": [
+            "12",
+            "25"
+          ]
+        },
+        {
+          "code": "A0030155",
+          "articles": [
+            "20"
+          ]
+        }
+      ],
+      "correctionFromInput": "應區分行政懲處與司法懲戒，期間不能只背舊類推規則。",
+      "pairedWith": [
+        "JY-491",
+        "JY-785"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 93 年 09 月 17 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=583",
+      "primaryRawSha256": "35193fb2afe8b677d1dd3b90241b04679399aa174bd5dd6c1e0fee4e02965cab",
+      "parameterGapNote": null
     },
     {
       "id": "JY-626",
@@ -75,8 +268,24 @@
       "number": 626,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "警大91學年度研究所色盲招生限制",
+      "disposition": "context",
+      "priority": "A",
+      "holdingSummary": "該特定招生簡章的色盲限制與教育目的具實質關聯，並無違憲。",
+      "currentUseAndReason": "保留警界平等審查比較案例，與消防身高案合讀；本輪未取得最新招生／體格表，不填現行色覺資格，也不推成所有警察考試都可同樣限制。",
+      "currentRefs": [],
+      "correctionFromInput": "本案對象是91學年度警大研究所簡章；不得套成今日通用警考體格規則。",
+      "pairedWith": [
+        "CC-113-6",
+        "JY-760"
+      ],
+      "currentExamParameterHeld": true,
+      "primaryDate": "民國 96 年 06 月 08 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=626",
+      "primaryRawSha256": "ce5ea5cdbaed4bc4f6f9407c55ba268e86ac80f99b3a6ef138f101c7ab9786f8",
+      "parameterGapNote": "最新招生／一般警考體格表未取得，不列現行色覺或身高數值。"
     },
     {
       "id": "JY-636",
@@ -84,8 +293,31 @@
       "number": 636,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "檢肅流氓要件與防禦權界線",
+      "disposition": "context",
+      "priority": "A",
+      "holdingSummary": "欺壓善良、品行惡劣遊蕩無賴等與明確性不符，過度限制對質詰問閱卷亦違憲；其他部分有合憲結論。",
+      "currentUseAndReason": "只保留與384同主題的法治沿革及明確性、防禦權原則，不保留流氓制度作現行處置。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "166",
+            "186"
+          ]
+        }
+      ],
+      "correctionFromInput": "不是條例全部規定一律違憲，須分主文各段。",
+      "pairedWith": [
+        "JY-384"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 97 年 02 月 01 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=636",
+      "primaryRawSha256": "33a1b9578079d863c14f6b468996de55b43535e46dd9a8f85fe06aec760407eb",
+      "parameterGapNote": null
     },
     {
       "id": "JY-760",
@@ -93,8 +325,31 @@
       "number": 760,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "特定舊制外軌三等任用資格不利待遇",
+      "disposition": "context",
+      "priority": "S",
+      "holdingSummary": "100年前特定外軌三等錄取者因訓練安排而無法取得特定任用資格，構成系統性不利差別待遇。",
+      "currentUseAndReason": "保留警界任用平等的重要背景；任用仍依現行人事11及個人考試、教育訓練資格認定。",
+      "currentRefs": [
+        {
+          "code": "S0020005",
+          "articles": [
+            "11"
+          ]
+        }
+      ],
+      "correctionFromInput": "主文沒有保證所有外軌必派巡官，亦未一概指定所有人必須赴警大受訓。",
+      "pairedWith": [
+        "JY-626",
+        "CC-113-6"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 107 年 01 月 26 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=760",
+      "primaryRawSha256": "40bfb4da16605b6834e87a1d99feaca2da954ec8611d2e8b7398905c18958117",
+      "parameterGapNote": null
     },
     {
       "id": "JY-785",
@@ -102,8 +357,48 @@
       "number": 785,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "警消勤休、超勤補償與公務員救濟",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "公務員權利爭議得依措施性質請求司法救濟；勤休及補償欠缺必要框架部分違憲，特定勤一休一規定則非當然違憲。",
+      "currentUseAndReason": "以服務法12、保障法23對照健康權與特殊輪班補償；救濟仍須法定要件及權利保護必要，不是每項不滿都可起訴。",
+      "currentRefs": [
+        {
+          "code": "S0020038",
+          "articles": [
+            "12"
+          ]
+        },
+        {
+          "code": "S0120001",
+          "articles": [
+            "23",
+            "25",
+            "77"
+          ]
+        },
+        {
+          "code": "A0030154",
+          "articles": [
+            "4",
+            "8"
+          ]
+        }
+      ],
+      "correctionFromInput": "本案起於消防，不用警消一體概括全部制度；不能只標整體違憲或全面無條件開放訴訟。",
+      "pairedWith": [
+        "JY-243",
+        "JY-298",
+        "JY-491",
+        "JY-583"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 108 年 11 月 29 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=785",
+      "primaryRawSha256": "b8453f1979fa3275fc8ffdc19ff5567d9b188761a0918c0a41d1be55129005eb",
+      "parameterGapNote": null
     },
     {
       "id": "CC-111-10",
@@ -112,8 +407,30 @@
       "number": 10,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "警消同一考績年度獎懲相抵累積二大過免職",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "人事條例31第1項第11款與平等服公職權及司法院掌理懲戒等規定尚無牴觸。",
+      "currentUseAndReason": "讀現行31的同一考績年度、獎懲相抵及累積二大過，並注意免職確定與先停職規定。",
+      "currentRefs": [
+        {
+          "code": "S0020005",
+          "articles": [
+            "31"
+          ]
+        }
+      ],
+      "correctionFromInput": "同一考績年度不是任意滾動一年；本款合憲不表示每件具體考核處分都合法。",
+      "pairedWith": [
+        "JY-491"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "111年06月24日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309974",
+      "primaryRawSha256": "ae57fb7cf6047132c301673a58b5734b497a6b9f808490c298dd73bbdc3939ad",
+      "parameterGapNote": null
     },
     {
       "id": "CC-113-6",
@@ -122,8 +439,24 @@
       "number": 6,
       "inputModule": "警界制度與人事",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "消防警察類別考試身高限制",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "舊身高標準適用消防類別造成女性群體不利差別待遇，於該範圍違憲；必要時體格複檢用語尚屬明確。",
+      "currentUseAndReason": "保留消防警考平等審查界線，舊160公分不得當現行一律要求；最新一般警考體格表本輪未取得，現行數值欄暫緩，不猜替代數字。",
+      "currentRefs": [],
+      "correctionFromInput": "違憲範圍限本案消防類別身高；不是全部警察考試體格條件或必要時複檢都違憲。",
+      "pairedWith": [
+        "JY-626",
+        "JY-760"
+      ],
+      "currentExamParameterHeld": true,
+      "primaryDate": "113年05月31日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=349469",
+      "primaryRawSha256": "4bf61649daa01678903620ab334477328c0f13654403c69bcbafdd6aecf2b5bd",
+      "parameterGapNote": "最新招生／一般警考體格表未取得，不列現行色覺或身高數值。"
     },
     {
       "id": "JY-418",
@@ -131,8 +464,34 @@
       "number": 418,
       "inputModule": "第一線執法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "舊交通裁決普通法院聲明異議",
+      "disposition": "paused",
+      "priority": "A",
+      "holdingSummary": "當時由普通法院處理交通異議的制度尚未違憲。",
+      "currentUseAndReason": "暫緩獨立背誦舊救濟程序；現行道交87及行政訴訟法交通裁決事件程序已採高等行政法院地方行政訴訟庭。舊題版本與原解釋存查。",
+      "currentRefs": [
+        {
+          "code": "K0040012",
+          "articles": [
+            "87"
+          ]
+        },
+        {
+          "code": "A0030154",
+          "articles": [
+            "237-1"
+          ]
+        }
+      ],
+      "correctionFromInput": "不能把當年合憲當成今日仍走普通法院聲明異議。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 85 年 12 月 20 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=418",
+      "primaryRawSha256": "bd74123f7454e92e4294f68923922685840f054b383132b0af90231028014203",
+      "parameterGapNote": null
     },
     {
       "id": "JY-445",
@@ -140,8 +499,33 @@
       "number": 445,
       "inputModule": "第一線執法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "集會遊行許可及內容審查界線",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "許可制部分未違憲，但政治言論內容審查、抽象危害等部分受憲法限制。",
+      "currentUseAndReason": "合讀集遊4、8、11及718；法規庫保留某些文字時仍須排除已失效適用範圍，維護和平集會與比例原則。",
+      "currentRefs": [
+        {
+          "code": "D0080058",
+          "articles": [
+            "4",
+            "8",
+            "11"
+          ]
+        }
+      ],
+      "correctionFromInput": "不能簡化為整個事前許可制永遠完全合憲。",
+      "pairedWith": [
+        "JY-718",
+        "JY-644"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 87 年 01 月 23 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=445",
+      "primaryRawSha256": "ef8614cea381d70b157b5726a1719ab77800a0e52210971bd2ed083c1922cbbf",
+      "parameterGapNote": null
     },
     {
       "id": "JY-535",
@@ -149,8 +533,40 @@
       "number": 535,
       "inputModule": "第一線執法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "臨檢、盤查與職權程序",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "警勤條例臨檢規定於符合合理事由、必要性、告知及救濟等限縮意旨內適用始合憲。",
+      "currentUseAndReason": "現場直接要件與措施讀警職3、4、6、7、29；535保留為警察行使職權的憲法界線，不以勤務名稱取代法定授權。",
+      "currentRefs": [
+        {
+          "code": "D0080145",
+          "articles": [
+            "3",
+            "4",
+            "6",
+            "7",
+            "29"
+          ]
+        },
+        {
+          "code": "D0080026",
+          "articles": [
+            "11"
+          ]
+        }
+      ],
+      "correctionFromInput": "應標限縮適用下合憲，不能籠統寫部分違憲並直接據此任意拒絕所有臨檢。",
+      "pairedWith": [
+        "JY-443"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 90 年 12 月 14 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=535",
+      "primaryRawSha256": "8523146db3dfc08e9cf2c8db7c0f0de315fbeea7b86ab0efb8f4b790466b4d08",
+      "parameterGapNote": null
     },
     {
       "id": "JY-570",
@@ -158,8 +574,30 @@
       "number": 570,
       "inputModule": "第一線執法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "舊玩具槍管理規則與法律授權",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "以欠缺具體明確法律授權的命令限制、處罰人民，不符法律保留。",
+      "currentUseAndReason": "保留模擬槍管理的授權界線；今日具體定義、公告查禁及許可處罰讀槍砲20-1，不用舊玩具槍規則執法。",
+      "currentRefs": [
+        {
+          "code": "D0080047",
+          "articles": [
+            "20-1"
+          ]
+        }
+      ],
+      "correctionFromInput": "舊規則的違憲不表示現行依法公告的模擬槍一律可自由持有。",
+      "pairedWith": [
+        "JY-443"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 92 年 12 月 26 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=570",
+      "primaryRawSha256": "c8b6155c3d58ec9253e8f358dccac1f9e5411e280ebd06a1b37f8738b557a705",
+      "parameterGapNote": null
     },
     {
       "id": "JY-644",
@@ -167,8 +605,31 @@
       "number": 644,
       "inputModule": "第一線執法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "團體設立政治主張審查",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "以主張共產或分裂國土的政治內容拒絕設立團體，違反結社與言論自由。",
+      "currentUseAndReason": "現行人民團體法2、53已刪除；保留禁止單憑政治主張作設立拒絕理由的憲法原則，與集會445合讀。",
+      "currentRefs": [
+        {
+          "code": "D0050091",
+          "articles": [
+            "2",
+            "53"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [
+        "JY-445"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 97 年 06 月 20 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=644",
+      "primaryRawSha256": "bcd2e7d5dd557bdd67e867e5402878831d40d869f5fc39c89b4507be3f8b78e9",
+      "parameterGapNote": null
     },
     {
       "id": "JY-664",
@@ -176,8 +637,31 @@
       "number": 664,
       "inputModule": "第一線執法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "逃學逃家少年之自由限制",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "當時虞犯保護制度本身未逕認違憲，但逃學逃家少年的特定收容、感化限制違反比例與人格權。",
+      "currentUseAndReason": "現行少事3、18已是刑罰行為與三類曝險事項分流、輔導先行；逃學逃家不是現行列舉的獨立曝險事由。",
+      "currentRefs": [
+        {
+          "code": "C0010011",
+          "articles": [
+            "3",
+            "18",
+            "26",
+            "42"
+          ]
+        }
+      ],
+      "correctionFromInput": "刪虞犯與改曝險是後續修法發展，不能寫成此判決直接宣告整個虞犯制度違憲。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 98 年 07 月 31 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=664",
+      "primaryRawSha256": "b088c3a0ef4093c4929ab6f708d136896709bc89d158671d6ef940c775d320a9",
+      "parameterGapNote": null
     },
     {
       "id": "JY-666",
@@ -185,8 +669,29 @@
       "number": 666,
       "inputModule": "第一線執法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "性交易差別處罰與平等",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "舊法只處罰意圖得利一方的規定違反平等。",
+      "currentUseAndReason": "現行社維80及91-1另有性交易與自治條例例外，依現行要件處理；本案不等於性交易全面合法，也不證明任何地方已設專區。",
+      "currentRefs": [
+        {
+          "code": "D0080067",
+          "articles": [
+            "80",
+            "91-1"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 98 年 11 月 06 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=666",
+      "primaryRawSha256": "b6502bad9cdfe3d8591a06df273298824f01ef64eef9c9701b5d8ca9cf6ebb0b",
+      "parameterGapNote": null
     },
     {
       "id": "JY-689",
@@ -194,8 +699,28 @@
       "number": 689,
       "inputModule": "第一線執法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "社維跟追與新聞採訪",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "無正當理由、經勸阻仍跟追的處罰，於權衡公益性新聞採訪正當理由之範圍內尚未違憲。",
+      "currentUseAndReason": "依社維89第2款逐項判斷正當理由與勸阻；公共場域仍有合理不受侵擾利益，記者身分也不一概免責。",
+      "currentRefs": [
+        {
+          "code": "D0080067",
+          "articles": [
+            "89"
+          ]
+        }
+      ],
+      "correctionFromInput": "與跟蹤騷擾防制法是不同規範，不混用其構成要件。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 100 年 07 月 29 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=689",
+      "primaryRawSha256": "c3615a1d31f5e74033ee9d1160e80767e73459e69396ac86a8cd61b971ac382c",
+      "parameterGapNote": null
     },
     {
       "id": "JY-699",
@@ -203,8 +728,30 @@
       "number": 699,
       "inputModule": "第一線執法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "拒絕酒測吊照的比例審查",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "針對當時吊照、限制考領及各級駕照等規定，認與比例原則尚無牴觸。",
+      "currentUseAndReason": "保留拒測處罰的憲法衡量；當日罰額、吊照與告知程序讀現行道交35、67、68及具體作業規定，不照抄舊三年或舊罰額。",
+      "currentRefs": [
+        {
+          "code": "K0040012",
+          "articles": [
+            "35",
+            "67",
+            "68"
+          ]
+        }
+      ],
+      "correctionFromInput": "不能由本案推出所有新增拒測處罰或任意攔測均當然合憲合法。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 101 年 05 月 18 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=699",
+      "primaryRawSha256": "2cfbc348d0a8b9f107763f05dd4fca18ee1e15c4f749432276d1fac14cbacaa3",
+      "parameterGapNote": null
     },
     {
       "id": "JY-718",
@@ -212,8 +759,32 @@
       "number": 718,
       "inputModule": "第一線執法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "緊急性與偶發性集會",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "未排除兩類集會的一般事前許可要求等違憲，104.1.1起失效。",
+      "currentUseAndReason": "依判決排除失效範圍；原法8、9、12仍須合憲解讀，並非所有未申請集會都免除其他合法秩序要求。",
+      "currentRefs": [
+        {
+          "code": "D0080058",
+          "articles": [
+            "8",
+            "9",
+            "12"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [
+        "JY-445"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 103 年 03 月 21 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=718",
+      "primaryRawSha256": "62bc8a3d74dd16153c280d9ca4bf186cdf013774873a27330431a4cf604e75e0",
+      "parameterGapNote": null
     },
     {
       "id": "JY-749",
@@ -221,8 +792,30 @@
       "number": 749,
       "inputModule": "第一線執法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "計程車駕駛禁業與駕照處分",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "不問乘客安全實質風險一律禁業部分違憲；相關吊銷駕照部分另有立即失效結論。",
+      "currentUseAndReason": "對照現行道交37、67、68，分清執業登記、駕照與個別法定要件，不能機械套舊罪名清單剝奪工作。",
+      "currentRefs": [
+        {
+          "code": "K0040012",
+          "articles": [
+            "37",
+            "67",
+            "68"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 106 年 06 月 02 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=749",
+      "primaryRawSha256": "e838ff1402c75c6a3cc1dab4df0b5df67fa8a330eefb942e26495eea6cfc8e23",
+      "parameterGapNote": null
     },
     {
       "id": "JY-777",
@@ -230,8 +823,28 @@
       "number": 777,
       "inputModule": "第一線執法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "肇逃明確性與情輕法重",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "舊肇事用語對非故意過失事故的範圍不明確，舊較重法定刑在輕微個案亦過苛。",
+      "currentUseAndReason": "今日刑法185-4已改發生交通事故並分傷害、死重傷，無過失者另有減免；不能用舊判決認為現在無過失一律可離開。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "185-4"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 108 年 05 月 31 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=777",
+      "primaryRawSha256": "ca19fdd4f428d917839c004febff56e0b12b7b952c793091279dec240ace5573",
+      "parameterGapNote": null
     },
     {
       "id": "JY-797",
@@ -239,8 +852,28 @@
       "number": 797,
       "inputModule": "第一線執法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "行政文書寄存送達生效",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "行政程序法74於依法送達完畢時即生效的規範尚屬正當。",
+      "currentUseAndReason": "須完成74條全部法定寄存與通知作法才談效力；不是郵件送到郵局就算，亦不把民事或其他程序的期間混入。",
+      "currentRefs": [
+        {
+          "code": "A0030055",
+          "articles": [
+            "74"
+          ]
+        }
+      ],
+      "correctionFromInput": "應寫依法寄存送達完畢時生效，不宜只背寄存當日而省略合法送達前提。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 109 年 11 月 20 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=797",
+      "primaryRawSha256": "5f8c0bcd0267e4bd46f79b1ea706599591bebda7fa4a05490cf24ad8ba88b22f",
+      "parameterGapNote": null
     },
     {
       "id": "JY-808",
@@ -248,8 +881,37 @@
       "number": 808,
       "inputModule": "第一線執法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "刑事有罪確定與社維罰鍰重複處罰",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "同一行為已受刑事追訴並有罪判決確定，再依社維38但書處罰鍰的範圍違憲。",
+      "currentUseAndReason": "社維38文字仍見罰鍰，但不可適用已失效範圍；分清同一行為、刑事結果及其他種類處罰，並合讀行政罰26。",
+      "currentRefs": [
+        {
+          "code": "D0080067",
+          "articles": [
+            "38"
+          ]
+        },
+        {
+          "code": "A0030210",
+          "articles": [
+            "26"
+          ]
+        }
+      ],
+      "correctionFromInput": "不能簡化為凡移送刑案，所有行政處分及罰鍰在任何結果下一律禁止。",
+      "pairedWith": [
+        "JY-503",
+        "JY-754"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 110 年 09 月 10 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=808",
+      "primaryRawSha256": "58a8eb737db49c50087be95cbf30984c4c592b7536645953bac8253bb6e339d5",
+      "parameterGapNote": null
     },
     {
       "id": "CC-113-5",
@@ -258,8 +920,28 @@
       "number": 5,
       "inputModule": "第一線執法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "侮辱公務員與侮辱職務",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "當場侮辱公務員限於妨害公務目的且足以影響執行的範圍始合憲；侮辱職務罪部分失效。",
+      "currentUseAndReason": "刑法140文字尚含失效部分，仍須依判決排除；依法執勤、主觀目的與客觀影響皆須核，不能見粗話就套罪。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "140"
+          ]
+        }
+      ],
+      "correctionFromInput": "原表漏了妨害公務主觀目的；刑事判決也不能直接說成社維85已違憲。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "113年05月24日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=339983",
+      "primaryRawSha256": "7313d2a223f8ca2e31042318c1bd52702332eec0d817fd05b89fab11664e9d7a",
+      "parameterGapNote": null
     },
     {
       "id": "JY-392",
@@ -267,8 +949,29 @@
       "number": 392,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "羈押法官保留與提審",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "檢察官自行羈押等舊規定違憲；憲法8所稱審問的法院指有審判權的法官。",
+      "currentUseAndReason": "現行刑訴93、101讀法院羈押；勿將憲法8第一項廣義司法機關與第二項法院混為同一概念。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "93",
+            "101"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 84 年 12 月 22 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=392",
+      "primaryRawSha256": "179f0b61d1483cadb79deadd0dd7feae702ffd9367aaf454646ba863e9488bb4",
+      "parameterGapNote": null
     },
     {
       "id": "JY-582",
@@ -276,8 +979,30 @@
       "number": 582,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "共同被告證人適格及詰問",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "不能只因合併被告身分，排除對其他被告案件應有的人證程序及詰問保障。",
+      "currentUseAndReason": "筆錄不能自動替代審判的證人調查；與刑訴158-3、166、186及具體傳聞例外合讀。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "158-3",
+            "166",
+            "186"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 93 年 07 月 23 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=582",
+      "primaryRawSha256": "5ffad9c9655e5ef8af3c6bb50eda792674707a76eb55bd3ca31f70b65736f75d",
+      "parameterGapNote": null
     },
     {
       "id": "JY-603",
@@ -285,8 +1010,42 @@
       "number": 603,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "指紋資訊與資訊自主",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "將全面按捺錄存指紋作核發身分證前提的舊規定不符資訊隱私及比例原則。",
+      "currentUseAndReason": "戶籍法現行8已不同；偵查指紋、個資蒐集利用仍須各自法源、目的與保護，不能以603說所有採指紋違法，也不能以治安目的概括採集。",
+      "currentRefs": [
+        {
+          "code": "D0030006",
+          "articles": [
+            "8"
+          ]
+        },
+        {
+          "code": "I0050021",
+          "articles": [
+            "6",
+            "15",
+            "16"
+          ]
+        },
+        {
+          "code": "C0010001",
+          "articles": [
+            "205-2"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 94 年 09 月 28 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=603",
+      "primaryRawSha256": "11cb610e160947db28944811aa8c83c08fa09c29152daee25748eed16c4b1cc6",
+      "parameterGapNote": null
     },
     {
       "id": "JY-631",
@@ -294,8 +1053,29 @@
       "number": 631,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "偵查通訊監察書核發",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "由偵查者同時聲請與核發監察書的舊規定不符合理正當程序，應原則由法官核發。",
+      "currentUseAndReason": "現行通保5與6分通常、急迫等不同程序；與採血採尿原則檢察官許可不同，不把許可者全部背成法官。",
+      "currentRefs": [
+        {
+          "code": "K0060044",
+          "articles": [
+            "5",
+            "6"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 96 年 07 月 20 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=631",
+      "primaryRawSha256": "1f3c780f8a420dbea1aea1e5e0f5da15486cf8c0237380113d00c53bd0a0a966",
+      "parameterGapNote": null
     },
     {
       "id": "JY-654",
@@ -303,8 +1083,30 @@
       "number": 654,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "羈押接見律師秘密溝通",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "不問必要性一律監聽錄音及將所得作本案證據的舊規定，侵害防禦權。",
+      "currentUseAndReason": "保留秘密溝通保障，搭配現行刑訴34；具體羈押管理另須有效法律依據，不能由行政監督規定自行授權。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "34"
+          ]
+        }
+      ],
+      "correctionFromInput": "本輪不把所有接見方式及例外僅縮成一句一律只能監看。",
+      "pairedWith": [
+        "CC-112-9"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 98 年 01 月 23 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=654",
+      "primaryRawSha256": "5cbc14d5e800236c22de9323949f36c6bf23ed65c964de2fe68fc65205193e71",
+      "parameterGapNote": null
     },
     {
       "id": "JY-665",
@@ -312,8 +1114,28 @@
       "number": 665,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "重罪羈押與必要性",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "重罪、嫌疑重大且有相當理由認逃亡滅證等風險並具必要性的範圍，羈押規定合憲。",
+      "currentUseAndReason": "刑訴101第1項第3款現有風險要件；重罪本身不足以跳過必要性及具體理由審查。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "101"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 98 年 10 月 16 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=665",
+      "primaryRawSha256": "ebc86484dcb04a012602f420f95bc1669c41152272378790ea5a7910de2e7ede",
+      "parameterGapNote": null
     },
     {
       "id": "JY-690",
@@ -321,8 +1143,34 @@
       "number": 690,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "防疫隔離的人身自由程序",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "本案傳染病隔離規定尚未違憲，所需程序可依非刑事目的與措施性質判斷。",
+      "currentUseAndReason": "對照傳染病法44至48及具體隔離要件，不推成所有非刑事拘禁都免法院或救濟；應與708、710的收容區別。",
+      "currentRefs": [
+        {
+          "code": "L0050001",
+          "articles": [
+            "44",
+            "45",
+            "46",
+            "48"
+          ]
+        }
+      ],
+      "correctionFromInput": "非刑事目的不是一概免除司法控制的口訣。",
+      "pairedWith": [
+        "JY-708",
+        "JY-710"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 100 年 09 月 30 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=690",
+      "primaryRawSha256": "d31860064a0f95a5b5b70ccb43260113951c0132d098e8c020ec1c5114401320",
+      "parameterGapNote": null
     },
     {
       "id": "JY-708",
@@ -330,8 +1178,32 @@
       "number": 708,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "外國人收容司法救濟",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "暫時收容無即時司法救濟、逾合理作業期間非由法院決定的舊法範圍違憲。",
+      "currentUseAndReason": "現行移民38最長15日及38-2異議、38-4法院續延收容分別適用；不要將15日當可任意收滿或所有收容總上限。",
+      "currentRefs": [
+        {
+          "code": "D0080132",
+          "articles": [
+            "38",
+            "38-2",
+            "38-4"
+          ]
+        }
+      ],
+      "correctionFromInput": "15日應標現行法律的暫予收容期間，不能只用主文一句話替代現行各階段。",
+      "pairedWith": [
+        "JY-710"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 102 年 02 月 06 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=708",
+      "primaryRawSha256": "47139996cf44a86948b68bc5ee823156f7fb5088b41aed2b8c8f9c5c5d3ec605",
+      "parameterGapNote": null
     },
     {
       "id": "JY-710",
@@ -339,8 +1211,31 @@
       "number": 710,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "大陸人民強制出境與收容",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "合法入境者申辯、收容明確要件及期間、即時司法救濟等不足的舊法範圍違憲。",
+      "currentUseAndReason": "依兩岸18、18-1及準用規範處理，陳述意見與急迫例外、收容期間及續延各有條件，不把外國人全部期限整套照抄。",
+      "currentRefs": [
+        {
+          "code": "Q0010001",
+          "articles": [
+            "18",
+            "18-1"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [
+        "JY-708"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 102 年 07 月 05 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=710",
+      "primaryRawSha256": "960905d40a7e1b102a693b8420d67f59eca234040c0590fe5b908387b26492f3",
+      "parameterGapNote": null
     },
     {
       "id": "JY-737",
@@ -348,8 +1243,31 @@
       "number": 737,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "偵查羈押卷證資訊獲知",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "須適時獲知聲押理由及相關證據，例外得限制；當時僅告知事由不足。",
+      "currentUseAndReason": "現行刑訴33-1對辯護人已有閱卷規定，無辯護人者應適當告知；並與101第3、4項準備防禦合讀。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "33-1",
+            "101"
+          ]
+        }
+      ],
+      "correctionFromInput": "不能用原主文獲知方式不以閱卷必要，倒退成今日一律不准辯護人閱卷。",
+      "pairedWith": [
+        "JY-762"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 105 年 04 月 29 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=737",
+      "primaryRawSha256": "7090477a9d5c1e86a0a431e5dac2dbb4eb7d7426c0cccd784ee1405e114cef5f",
+      "parameterGapNote": null
     },
     {
       "id": "JY-762",
@@ -357,8 +1275,30 @@
       "number": 762,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "審判中被告本人卷證資訊",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "審判中被告本人有效獲知卷證的保障不足部分違憲。",
+      "currentUseAndReason": "依現行刑訴33的影本、許可檢閱及限制抗告判斷；資訊獲知不等於可不受限制任意公開全卷。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "33"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [
+        "JY-737"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 107 年 03 月 09 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=762",
+      "primaryRawSha256": "43cb8006b0bd329065f22b231c79d58b445ce8bc277a8cca8868104eec831749",
+      "parameterGapNote": null
     },
     {
       "id": "JY-789",
@@ -366,8 +1306,34 @@
       "number": 789,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "性侵被害人警詢證據的補償保障",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "特定身心創傷不能陳述情況的例外採證，須從嚴、補強及公平審判補償，於此範圍合憲。",
+      "currentUseAndReason": "舊性侵法17的對應現見26；本判決原案著重現行第26第1項第1款背景，不能概括為性侵警詢一律可採或足作唯一主要證據。",
+      "currentRefs": [
+        {
+          "code": "D0080079",
+          "articles": [
+            "26"
+          ]
+        },
+        {
+          "code": "C0010001",
+          "articles": [
+            "159-3"
+          ]
+        }
+      ],
+      "correctionFromInput": "須有特信與必要性，且不得以警詢作唯一或主要定罪依據，需確實補強。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 109 年 02 月 27 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=789",
+      "primaryRawSha256": "7ade4f822d9a94dfe3468a764d3e5fbb07b642bd4af1f65bb1c3333133a838b5",
+      "parameterGapNote": null
     },
     {
       "id": "CC-111-1",
@@ -376,8 +1342,44 @@
       "number": 1,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "肇事駕駛人強制採血",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "舊道交肇事拒測或不能酒測的強制抽血規定違憲，並訂修法前過渡程序。",
+      "currentUseAndReason": "本次116.1.1應讀已於115.12.31施行的道交35第6、15項及採血辦法；特定交通事故、酒駕犯罪嫌疑、拒測或不能測等須齊，原則檢察官鑑定許可、急迫事後報許可及法院救濟。",
+      "currentRefs": [
+        {
+          "code": "K0040012",
+          "articles": [
+            "35"
+          ]
+        },
+        {
+          "code": "D0080234",
+          "articles": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        }
+      ],
+      "correctionFromInput": "不是所有拒測都可抽血；不是一律回歸刑訴或一律法官事前核發。新法生效後不能只背原判過渡程序。",
+      "pairedWith": [
+        "CC-111-16"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "111年02月25日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310024",
+      "primaryRawSha256": "9ce23b7f99f14fdc688785a589e88ad6d53b6ff66733b75ef9cd2f1f7ee2454f",
+      "parameterGapNote": null
     },
     {
       "id": "CC-111-3",
@@ -386,8 +1388,37 @@
       "number": 3,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "辯護人對羈押、延羈裁定抗告",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "依403、419解釋，辯護人除反於被告明示意思外，得為其利益抗告，始合憲。",
+      "currentUseAndReason": "依現行刑訴403、419核被告明示意思及羈押、延羈裁定；另併115憲判1，區分對審判長、受命或受託法官羈押處分的416準抗告，同樣不得反於被告明示意思。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "403",
+            "416",
+            "419"
+          ]
+        }
+      ],
+      "correctionFromInput": "結論不是該兩條整體違憲；原表所稱獨立抗告須保留不得反於明示意思的限制。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "111年03月25日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340434",
+      "primaryRawSha256": "542b1f456caebfacd1bf225a05c89c8c4c4b25ef38f1aaa94eda457d0ce5a3f1",
+      "parameterGapNote": null,
+      "laterRelatedDecisions": [
+        {
+          "id": "CC-115-1",
+          "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=350743",
+          "scope": "對法官羈押處分之416準抗告；與111憲判3裁定抗告區分，同樣不得反於被告明示意思。"
+        }
+      ]
     },
     {
       "id": "CC-111-7",
@@ -396,8 +1427,29 @@
       "number": 7,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "限制偵查辯護權的法院救濟",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "檢察官限制245第2項在場、筆記、陳述意見，欠缺法院救濟的範圍違憲；修法前準用416。",
+      "currentUseAndReason": "現行245與416須併判決讀；主文處理檢察官所為限制，不把每一警詢現場措施都直接當成416的同一標的。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "245",
+            "416"
+          ]
+        }
+      ],
+      "correctionFromInput": "保障內容不是只准筆記，亦包括在場與陳述；限制本身及救濟規範要分開。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "111年05月27日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309994",
+      "primaryRawSha256": "689ce7402a1a30fd7804425decbae5a14f3af6d811b798a4c88ce37020d2f403",
+      "parameterGapNote": null
     },
     {
       "id": "CC-111-13",
@@ -406,8 +1458,30 @@
       "number": 13,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "健保資料庫目的外利用",
+      "disposition": "paused",
+      "priority": "A",
+      "holdingSummary": "研究例外部分合憲，獨立監督及健保資料法律保留、停止利用等另有違憲或立法要求。",
+      "currentUseAndReason": "仍有隱私法理價值，但本輪警政清單暫不展開健保專法；後續健保法制未核，不將健保研究例外、退出權直接移植為警方科技偵查權限。資訊隱私主線先讀603。",
+      "currentRefs": [
+        {
+          "code": "I0050021",
+          "articles": [
+            "6"
+          ]
+        }
+      ],
+      "correctionFromInput": "不能只寫科技偵查比照；不同資料利用目的須各有法律依據。",
+      "pairedWith": [
+        "JY-603"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "111年08月12日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309956",
+      "primaryRawSha256": "ef45a10b9fc02b69abbf83ff5bb0dcf2578d7e1d450ca297beeb90a32ff1c868",
+      "parameterGapNote": null
     },
     {
       "id": "CC-111-16",
@@ -416,8 +1490,32 @@
       "number": 16,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "司法警察非侵入性採尿",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "舊205-2非侵入採尿缺正當程序違憲，另訂修法前過渡規則。",
+      "currentUseAndReason": "現行205-2第2、3項、205-3許可書及205-4救濟已承接；限定拘捕到案、證據及鑑定必要，原則檢察官書面許可，急迫依法報許可及救濟。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "205-2",
+            "205-3",
+            "205-4"
+          ]
+        }
+      ],
+      "correctionFromInput": "不是侵入性導尿的概括授權；現行許可書規定應與舊過渡鑑定許可用語區分，也不是法官一律事前發令狀。",
+      "pairedWith": [
+        "CC-111-1"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "111年10月14日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310030",
+      "primaryRawSha256": "08233eefba7f2cd929ef6ac071a996e70f5f820253624ba0b013694257cc62c0",
+      "parameterGapNote": null
     },
     {
       "id": "CC-112-9",
@@ -426,8 +1524,31 @@
       "number": 9,
       "inputModule": "偵查隱私與收容",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "搜索律所及秘密溝通文件",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "未排除受秘密溝通權保障文件的範圍違憲；未另設律所特別搜索程序本身，主文認尚未違憲。",
+      "currentUseAndReason": "依122、133合讀本判決保護特定秘密溝通文件，非所有律所資料一律不可搜扣；具體例外與文件性質須審查。",
+      "currentRefs": [
+        {
+          "code": "C0010001",
+          "articles": [
+            "122",
+            "133"
+          ]
+        }
+      ],
+      "correctionFromInput": "原表把欠缺特別程序標成違憲，與主文第2項相反；應分開兩部分結論。",
+      "pairedWith": [
+        "JY-654"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "112年06月16日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=345006",
+      "primaryRawSha256": "559a1c88a142d15144632d504c3c16ab7f71fbdd0b7d607e7b86f2c9afb00531",
+      "parameterGapNote": null
     },
     {
       "id": "JY-471",
@@ -435,8 +1556,36 @@
       "number": 471,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "舊槍砲罪刑後強制工作",
+      "disposition": "paused",
+      "priority": "A",
+      "holdingSummary": "不問個別預防矯治必要，一律刑後強制工作三年的範圍違憲。",
+      "currentUseAndReason": "保留索引與原文，不獨立展開舊槍砲19及轉用刑法90的歷史處理；19已刪，強制工作現行界線集中讀812，避免抄回已失效舊方案。",
+      "currentRefs": [
+        {
+          "code": "D0080047",
+          "articles": [
+            "19"
+          ]
+        },
+        {
+          "code": "C0000001",
+          "articles": [
+            "90"
+          ]
+        }
+      ],
+      "correctionFromInput": "原文是特定刑後強制工作，不能與812各類刑前／刑後強制工作完全混稱。",
+      "pairedWith": [
+        "JY-812"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 87 年 12 月 18 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=471",
+      "primaryRawSha256": "7520f29dc792a69c2923535ec3714b63cb40b60bdcd61e09b7c2bb06770bf369",
+      "parameterGapNote": null
     },
     {
       "id": "JY-509",
@@ -444,8 +1593,31 @@
       "number": 509,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "誹謗真實性抗辯與舉證",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "有相當理由確信為真實者不應逕負誹謗刑責，且不免除追訴者舉證責任。",
+      "currentUseAndReason": "與112憲判8合成同一誹謗主題，依現行310、311核公共利益與合理查證，不單獨用舊摘要省略後續標準。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "310",
+            "311"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [
+        "CC-112-8"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 89 年 07 月 07 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=509",
+      "primaryRawSha256": "99921369b9e2e89cb11abcc7c3d4f974394b6c0e87d4bdb44beb516e81dcabaa",
+      "parameterGapNote": null
     },
     {
       "id": "JY-556",
@@ -453,8 +1625,29 @@
       "number": 556,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "參與犯罪組織與繼續行為舉證",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "加入成為成員即可能成立；是否仍持續參與應看活動聯絡等，由檢察官舉證，不能僅因未自首便永遠推定繼續。",
+      "currentUseAndReason": "現行組織法2、3與判決原則合讀，分清犯罪成立及繼續狀態，不把長期已脫離者一律視為仍參與。",
+      "currentRefs": [
+        {
+          "code": "C0000013",
+          "articles": [
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "correctionFromInput": "原表須限仍參與活動過度簡化：加入即成立與繼續中之判斷是兩個層次。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 92 年 01 月 24 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=556",
+      "primaryRawSha256": "47f7e8152eb75971b144f039865e5f6f4c9be81d2592a08438439eadb0ff5884",
+      "parameterGapNote": null
     },
     {
       "id": "JY-617",
@@ -462,8 +1655,28 @@
       "number": 617,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "猥褻資訊傳布與隔絕措施",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "235條於對特定無藝術醫學教育價值資訊及其他未適當隔絕之猥褻傳布作限縮解釋的範圍合憲。",
+      "currentUseAndReason": "依現行刑法235判斷資訊內容、價值、傳布方式及安全隔絕；另有特殊性影像、兒少規範時須各依其法，不只用硬蕊軟蕊口訣。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "235"
+          ]
+        }
+      ],
+      "correctionFromInput": "硬蕊一律罰省略主文的無藝術性、醫學性、教育性價值等條件，不採該過度概括。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 95 年 10 月 26 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=617",
+      "primaryRawSha256": "ce4df378fcd141b8bc02a88615e172a2aa90076020f16380e6451adbc8a25702",
+      "parameterGapNote": null
     },
     {
       "id": "JY-669",
@@ -471,8 +1684,28 @@
       "number": 669,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "空氣槍情節輕微的刑度",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "具殺傷力空氣槍特定製販運罪，欠缺情節輕微減刑空間的範圍違憲。",
+      "currentUseAndReason": "現行槍砲8第6項已有空氣槍情節輕微得減刑，仍須核殺傷力、槍種、行為與許可；不因情輕就無罪。",
+      "currentRefs": [
+        {
+          "code": "D0080047",
+          "articles": [
+            "8"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 98 年 12 月 25 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=669",
+      "primaryRawSha256": "4a9e4ed7cd4aa3e74a51d9992e79770f5b0ff305eddd4fe9864995fc5f182963",
+      "parameterGapNote": null
     },
     {
       "id": "JY-775",
@@ -480,8 +1713,30 @@
       "number": 775,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "累犯最低本刑個案裁量",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "一律加重最低本刑在造成個案過苛的範圍違憲；判確後才發覺累犯更定其刑另違一事不再理。",
+      "currentUseAndReason": "現行47文字須併判決運用，不把累犯制度全部刪除；48頁面仍載更定其刑文字，但其前段已依775失效，不能當有效規定，原給分及行為時法分開。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "47",
+            "48",
+            "59"
+          ]
+        }
+      ],
+      "correctionFromInput": "不能只背累犯一律不加重，也不能忽略主文的更定其刑失效部分。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 108 年 02 月 22 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=775",
+      "primaryRawSha256": "a3d5d16d88517858c044f2b046041b6f7b78fc26759c5761227138c6222b7c95",
+      "parameterGapNote": null
     },
     {
       "id": "JY-790",
@@ -489,8 +1744,29 @@
       "number": 790,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "栽種大麻情輕法重",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "舊12第2項對情輕可憫恕個案欠適當減刑空間的範圍違憲；17減刑未包含本罪部分另認合憲。",
+      "currentUseAndReason": "現行毒品12第3項對供自己施用且情節輕微另設刑度，應讀新條件，不將判決變成栽大麻全面除罪。",
+      "currentRefs": [
+        {
+          "code": "C0000008",
+          "articles": [
+            "12",
+            "17"
+          ]
+        }
+      ],
+      "correctionFromInput": "判決違憲範圍不只限原表所說供自用；供自用且情輕是後續現行特別條件。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 109 年 03 月 20 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=790",
+      "primaryRawSha256": "746f3838b72febb8252a24846220f023165192da57a4ce8a56d487dcf43f03d8",
+      "parameterGapNote": null
     },
     {
       "id": "JY-791",
@@ -498,8 +1774,28 @@
       "number": 791,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "通姦除罪化與其他法益",
+      "disposition": "context",
+      "priority": "A",
+      "holdingSummary": "刑法239通姦罪違憲失效，並有相關告訴效力規範的處理。",
+      "currentUseAndReason": "現行239已刪；保留警方處理婚姻衝突時的負面界線，不能再以通姦犯罪搜捕，侵入住宅、秘密或暴力仍各按現行要件處理。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "239"
+          ]
+        }
+      ],
+      "correctionFromInput": "保留理由是警察現場仍需避免拿已除罪規定作授權，並非重留舊通姦罪條文。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 109 年 05 月 29 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=791",
+      "primaryRawSha256": "948afd98a4890ffb3fecb66e89ad3fdf974db63aa984699132c43edeedf80062",
+      "parameterGapNote": null
     },
     {
       "id": "JY-799",
@@ -507,8 +1803,43 @@
       "number": 799,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "性侵犯罪刑後強制治療",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "制度多部分尚合憲，但陳述辯護程序不足違憲，長期治療與執行明顯區隔須改善。",
+      "currentUseAndReason": "保留刑法91-1、性侵法37、38及刑訴481對照；現行治療有期間、延長及年度評估等規定，須法院程序與防禦保障，不把舊至再犯危險降低一句當無限制收容依據。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "91-1"
+          ]
+        },
+        {
+          "code": "C0010001",
+          "articles": [
+            "481"
+          ]
+        },
+        {
+          "code": "D0080079",
+          "articles": [
+            "37",
+            "38"
+          ]
+        }
+      ],
+      "correctionFromInput": "不宜僅標原則合憲檢討而漏掉具體程序保障違憲部分。",
+      "pairedWith": [
+        "JY-812"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 109 年 12 月 31 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=799",
+      "primaryRawSha256": "8f21edd53685df4038dfa6995973d202161aac7b22e9c954d0e10a4bfb4749ad",
+      "parameterGapNote": null
     },
     {
       "id": "JY-812",
@@ -516,8 +1847,37 @@
       "number": 812,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "特定強制工作規定失效",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "刑法、竊贓及組織犯罪相關強制工作規定違憲失效，部分舊見解變更。",
+      "currentUseAndReason": "刑法90等法規頁仍可能保留文字，不得因此繼續宣告或執行已失效制度；保留比例、明顯區隔與免執行的現行界線。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "90"
+          ]
+        },
+        {
+          "code": "C0000013",
+          "articles": [
+            "3"
+          ]
+        }
+      ],
+      "correctionFromInput": "不是只有一律強制工作才有問題，主文列特定多套規定及未執行、執行未畢的處理。",
+      "pairedWith": [
+        "JY-471",
+        "JY-799"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 110 年 12 月 10 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=812",
+      "primaryRawSha256": "7b5a575a120d5c4f10c594d521ec9708bd153be1580212bc3373a00142a22f70",
+      "parameterGapNote": null
     },
     {
       "id": "CC-112-8",
@@ -526,8 +1886,31 @@
       "number": 8,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "誹謗罪合理查證標準",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "對涉公益言論依合理查證、合理相信與非明知或重大輕率惡意等條件，310、311整體合憲並補充509。",
+      "currentUseAndReason": "與509合併教學，保留合理查證、公共利益與個案名譽言論衡量；不把任何相信都當免責。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "310",
+            "311"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [
+        "JY-509"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "112年06月09日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340775",
+      "primaryRawSha256": "d8639783ce4838caee02d5c7f1f1b5c2430c893bc3b2847290b17f1a9fb9b088",
+      "parameterGapNote": null
     },
     {
       "id": "CC-112-13",
@@ -536,8 +1919,34 @@
       "number": 13,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "販賣第一級毒品極輕微個案",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "個案即使刑法59減刑仍情輕法重的範圍違憲，修法前法院另得依判決減刑。",
+      "currentUseAndReason": "現行毒品4仍列死刑或無期，須併判決及刑59核極輕微、可憫恕等條件，不普遍降低所有販毒案法定刑。",
+      "currentRefs": [
+        {
+          "code": "C0000008",
+          "articles": [
+            "4"
+          ]
+        },
+        {
+          "code": "C0000001",
+          "articles": [
+            "59"
+          ]
+        }
+      ],
+      "correctionFromInput": "判決不是所有第一級毒品販賣一律降刑，也不能把兩年修法期限當判決保障到期失效。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "112年08月11日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=325399",
+      "primaryRawSha256": "2b5918a6754fbabde9f220cd61b842d118287e10871f48afac5461babc3d6e3a",
+      "parameterGapNote": null
     },
     {
       "id": "CC-113-8",
@@ -546,8 +1955,37 @@
       "number": 8,
       "inputModule": "實體刑法與特別刑法",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-judgments.json",
+      "title": "特定故意殺人死刑與最嚴密程序",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "特定故意殺人犯罪只有最嚴重個案及最嚴密程序下死刑始合憲；另有多項違憲及直接適用保障。",
+      "currentUseAndReason": "警察最直接須留主文第3項：所列案件到場接受訊問詢問應有辯護人；其兩年期限至115.9.20已過，若未完整修法仍須依主文辦理。刑訴31與判決合讀，不把一般四小時例外直接套入；388、389仍見舊文字，第三審辯護及辯論須排除判決已否定的範圍。",
+      "currentRefs": [
+        {
+          "code": "C0000001",
+          "articles": [
+            "19",
+            "271"
+          ]
+        },
+        {
+          "code": "C0010001",
+          "articles": [
+            "31",
+            "388",
+            "389"
+          ]
+        }
+      ],
+      "correctionFromInput": "不是所有死刑罪名全面合憲；本次取得刑訴頁未見完整承接文字，不能以此否認判決逾期直接適用的效力。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "113年09月20日",
+      "primaryUrl": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=351689",
+      "primaryRawSha256": "3f970a05fd60892f729af9e1159fc3784239bb8708764c22e0e9b2e01af95bfb",
+      "parameterGapNote": null
     },
     {
       "id": "JY-443",
@@ -555,8 +1993,38 @@
       "number": 443,
       "inputModule": "憲法行政法總論",
       "inPriorAssistantList": true,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "法律保留與限制基本權的依據",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "役男出境限制欠缺法律或明確授權的規定違憲，理由建立不同強度法律保留的討論。",
+      "currentUseAndReason": "保留警察職權審查的法律授權基礎；依權利及限制強度判斷，不能只有四階口訣而省略實際授權條文。",
+      "currentRefs": [
+        {
+          "code": "D0080145",
+          "articles": [
+            "3",
+            "4",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "code": "A0030055",
+          "articles": [
+            "5",
+            "7"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 86 年 12 月 26 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=443",
+      "primaryRawSha256": "c50fa35d886373422dce928025fed913991b1ae94ed3589cf4433e3390bd9c1b",
+      "parameterGapNote": null
     },
     {
       "id": "JY-503",
@@ -564,8 +2032,32 @@
       "number": 503,
       "inputModule": "憲法行政法總論",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "同一行為與同種類罰鍰",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "同一行為兼具行為罰、漏稅罰要件，同種類從一重已足達目的時不得重複處罰。",
+      "currentUseAndReason": "雖起於稅務，保留行政處罰共通原則，對照行政罰24、26與808；仍須先認定一行為及各處罰性質。",
+      "currentRefs": [
+        {
+          "code": "A0030210",
+          "articles": [
+            "24",
+            "26"
+          ]
+        }
+      ],
+      "correctionFromInput": "不是只因處罰目的不同就可任意併罰，也不是所有不同處罰種類都一概禁止。",
+      "pairedWith": [
+        "JY-808",
+        "JY-754"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 89 年 04 月 20 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=503",
+      "primaryRawSha256": "3af5d73d08d5a633f4dd2cd851e4e3f8430fb77b617df239a885193303b62509",
+      "parameterGapNote": null
     },
     {
       "id": "JY-525",
@@ -573,8 +2065,31 @@
       "number": 525,
       "inputModule": "憲法行政法總論",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "法規變更的信賴保護",
+      "disposition": "current",
+      "priority": "A",
+      "holdingSummary": "法規變更亦有信賴保護，但本案未具體表現信賴事實者無從主張，並非任何期待均受保護。",
+      "currentUseAndReason": "對照行政程序法8、119、120、126，分清信賴基礎、表現、值得保護與公益及補救過渡。",
+      "currentRefs": [
+        {
+          "code": "A0030055",
+          "articles": [
+            "8",
+            "119",
+            "120",
+            "126"
+          ]
+        }
+      ],
+      "correctionFromInput": "",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 90 年 05 月 04 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=525",
+      "primaryRawSha256": "0abe9217b9cc399b2ea4f9905a1b7d6bb8957e9bb59aeb281142b0250f2fbdf9",
+      "parameterGapNote": null
     },
     {
       "id": "JY-588",
@@ -582,8 +2097,30 @@
       "number": 588,
       "inputModule": "憲法行政法總論",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "行政拘提管收與實質警察",
+      "disposition": "current",
+      "priority": "S",
+      "holdingSummary": "管收並非一概違憲，但部分事由及欠缺法院審問程序違憲；憲法8警察機關採功能理解。",
+      "currentUseAndReason": "現行行政執行17、17-1、19分清拘提、法院審問與管收；功能概念不能反推任何公務員都有警察干預權。",
+      "currentRefs": [
+        {
+          "code": "A0030023",
+          "articles": [
+            "17",
+            "17-1",
+            "19"
+          ]
+        }
+      ],
+      "correctionFromInput": "組織法與作用法的分類不能取代法律授權及各項強制要件。",
+      "pairedWith": [],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 94 年 01 月 28 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=588",
+      "primaryRawSha256": "9136c6ee36629f7537277d5dfb97f1e9e665c8d86810dbc6d9b369a9194ab65b",
+      "parameterGapNote": null
     },
     {
       "id": "JY-754",
@@ -591,17 +2128,67 @@
       "number": 754,
       "inputModule": "憲法行政法總論",
       "inPriorAssistantList": false,
-      "status": "primary-obtained-current-disposition-pending",
-      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json"
+      "status": "disposition-complete",
+      "primarySourceFile": "legal-sources/p78-2027-01-01-interpretations.json",
+      "title": "進口報單三種稅務申報行為",
+      "disposition": "paused",
+      "priority": "A",
+      "holdingSummary": "本案認分別申報進口稅、貨物稅、營業稅為實質三個行為，併罰未違一行為不二罰。",
+      "currentUseAndReason": "原見解仍有參考價值，但純稅務申報細節不在本輪警政核心，暫緩獨立展開；原則先讀行政罰24、503及808，保留索引待需要再接。",
+      "currentRefs": [
+        {
+          "code": "A0030210",
+          "articles": [
+            "24",
+            "26"
+          ]
+        }
+      ],
+      "correctionFromInput": "核心先判為三個行為，不是單以目的不同就許同一行為任意重複處罰。",
+      "pairedWith": [
+        "JY-503",
+        "JY-808"
+      ],
+      "currentExamParameterHeld": false,
+      "primaryDate": "民國 106 年 10 月 20 日",
+      "primaryUrl": "https://law.moj.gov.tw/LawClass/ExContent.aspx?ty=C&CC=D&CNO=754",
+      "primaryRawSha256": "6e6edb980cb6be9e2c1e828d59f5343f482aa4cb4a3ec19a1d87385c9e8691e6",
+      "parameterGapNote": null
     }
   ],
   "recordedAtUtc": "2027-01-01T15:00:54.633848+00:00",
-  "phase": "B-all64-primary-and-current-law-sources-saved",
+  "phase": "complete",
   "primaryInterpretationsObtained": 52,
   "judgmentsRemaining": 0,
-  "currentUseDispositionCompleted": 0,
-  "next": "Classify and explain all64 once against saved holdings and current-law excerpts; produce main retained list, police-history exceptions and paused list. No further broad search.",
+  "currentUseDispositionCompleted": 64,
+  "next": "本輪固定64主項已處置完成；最新體格數值及健保後續專法等依明示缺口暫緩，只有新原件或明確錯誤才續改指定項。",
   "officialJudgmentsObtained": 12,
   "currentLawPagesObtained": 30,
-  "currentLawSourceFile": "legal-sources/p78-2027-01-01-current-law-excerpts.json"
+  "currentLawSourceFile": "legal-sources/p78-2027-01-01-current-law-excerpts.json",
+  "completedAtUtc": "2027-01-01T15:26:20.730487+00:00",
+  "sourceBaseCommit": "7d70d1f4ce6747e22092aaaf3c0e7d19ba6481bf",
+  "remainingUnprocessed": 0,
+  "counts": {
+    "context": 9,
+    "current": 51,
+    "paused": 4
+  },
+  "retainedMainItems": 60,
+  "pausedMainItems": 4,
+  "retainedMainSourceKinds": {
+    "interpretations": 49,
+    "constitutionalJudgments": 11
+  },
+  "additionalNecessaryFollowupReferences": 1,
+  "laterJudgmentsChecked": 9,
+  "currentLawArticleExcerpts": 158,
+  "priorityMeaning": "S優先建立警政架構，A分科延伸；為本次讀書建議，沒有歷年出題頻率統計。",
+  "statusMeaning": {
+    "current": "現行法對照或裁判適用界線；含法律文字尚在但應依裁判排除的失效範圍，不等於保留舊違憲規定作授權。",
+    "context": "僅保留警界重要原則／沿革及保留理由，不作當前執法程序。",
+    "paused": "暫緩獨立教材展開，保留唯一ID及來源；不是宣告該裁判本身無效。"
+  },
+  "websiteChanged": false,
+  "productionDeploymentPerformed": false,
+  "productionStudyWrites": 0
 }

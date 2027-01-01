@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（279 份）
+## 法規查證與證據（281 份）
+
+- [constitutional-current-use-2027-01-01.md](constitutional-current-use-2027-01-01.md)
+- [constitutional-current-use-2027-01-01-audit.json](constitutional-current-use-2027-01-01-audit.json)
 
 - [constitutional-current-use-2027-01-01.json](constitutional-current-use-2027-01-01.json)
 - [legal-research-2027-01-01-p78.md](legal-research-2027-01-01-p78.md)
@@ -448,7 +451,9 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（99 份）
+## 法規原文節錄（100 份）
+
+- [legal-sources/p78-2027-01-01-later-judgment-check.json](legal-sources/p78-2027-01-01-later-judgment-check.json)
 
 - [legal-sources/p78-2027-01-01-judgments.json](legal-sources/p78-2027-01-01-judgments.json)
 - [legal-sources/p78-2027-01-01-current-law-excerpts.json](legal-sources/p78-2027-01-01-current-law-excerpts.json)
