@@ -1,0 +1,33 @@
+{
+  "recordedAtUtc": "2027-01-01T15:11:27Z",
+  "task": "TODO-20261231-02：全站每日練習續接與下一組",
+  "source": {
+    "commit": "90897ed0fe2fb59997a99502f3cc0520f431a9a0",
+    "githubMainVerifiedBeforeDeployment": true,
+    "sitesMainVerifiedBeforeDeployment": true,
+    "featureCommit": "873d14ffaf4c8d54f91cb67314766b9bb6cb312f"
+  },
+  "publication": {
+    "projectId": "appgprj_6af12822277881919dd2fcce0d109104",
+    "version": 84,
+    "versionId": "appgprj_6af12822277881919dd2fcce0d109104~appgver_92317476e704819193ffc5c7680d5782",
+    "deploymentId": "appgdep_6b37c13ff54c8191a3d8889b7356cdf6",
+    "status": "succeeded",
+    "url": "https://police-exam-study.middlelapwing4.chatgpt.site",
+    "accessMode": "public",
+    "databaseBinding": "DB",
+    "localArchiveSha256": "3763cbfa1abc539feeaf5f37f8bfdbe1ac382be406dd6d2e510e6b1e857fbfb0",
+    "savedArchiveSha256": "e4b6b23234207286cb6aa910022d317ce988a1568496793768008976441747a9",
+    "migrationFilesMatched": 7
+  },
+  "verification": {
+    "dailyPractice": "每組八題；保存順序、題號及當題作答狀態，完成後優先選當天未練題目並累計當日作答、答對及完成組數。未完成題組跨日繼續，只看解析不計作答。",
+    "productionBrowser": "正式站匿名僅此裝置狀態下使用直接看解析前進至第四題；重新整理後顯示繼續每日練習第4題，開啟仍為遴選第三人秘密蒐集資料。未登入或寫入正式帳號學習紀錄。",
+    "targetedTests": "每日練習5項、同步29項、排序6項通過；390px瀏覽器使用隔離本機D1及模擬帳號測試，包含第四題續接、兩個獨立瀏覽器環境、避免重複計分、下一組與當日累積。法規更新請求使用測試回應。",
+    "regressionTests": "本機pnpm test:browser全套通過；GitHub Actions 53155831432全部成功，包括D1、認證、備份、離線、衝突及每日練習。冷啟動測試問題及暖機修正記錄於ISSUE-20261231-02。",
+    "githubActions": "https://github.com/t960319-cloud/-police-exam-study-/actions/runs/53155831432",
+    "otherChecks": "TypeScript、pnpm build及全站lint通過；lint無錯誤，既有來源檔有11個警告。",
+    "limitations": "正式畫面以匿名桌面瀏覽器驗收；未使用正式登入帳號或兩部實體裝置。測試中的跨瀏覽器同步不是兩部實體裝置驗收。",
+    "productionAccountStudyDataWrites": 0
+  }
+}
