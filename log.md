@@ -2332,6 +2332,7 @@ GitHub main與本機c891d16同源、worktree乾淨，check-workspace首頁與ses
 - `pnpm test:daily` 5項、`pnpm test:sync` 29項、`pnpm test:priorities` 6項、全站 ESLint（0錯誤，既有來源檔11警告）、TypeScript及建置通過；390px瀏覽器以模擬API及隔離本機 D1 分別驗證第四題重載、第二瀏覽器讀回、不重複計分、八題完成及下一組。D1 定向測試的法規更新請求使用測試回應，未碰正式資料。
 - 完整既有瀏覽器套件的隔離開發服務發生 `Network connection lost`、`/api/records` 500，該套件尚未通過；重現及後續另記 ISSUE-20261231-02，不將定向測試算成整套回歸成功。
 - 尚未正式發布；保留 TODO-20261231-02，後續核對來源、完成發布及正式站驗收後再結案。未操作正式學習資料。
+- 完整瀏覽器回歸後續：GitHub Actions 亦重現冷啟動 `Network connection lost`。測試腳本先完成本機 records 與 legal-updates 路由暖機後重跑，全套本機 D1、同步／衝突／備份、每日八題續練、手機版及匿名拒絕檢查均通過；CI 新一次結果另行核對。ISSUE-20261231-02 記錄重現及修正。
 
 
 ## 2027-01-01 P78-A：64裁判唯一清單與52官方主文保存
