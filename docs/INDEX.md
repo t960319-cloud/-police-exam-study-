@@ -2,7 +2,7 @@
 
 > 查找入口：先看 [目前狀態](STATUS.md) 知道現在做到哪，再依下表分類找文件。法規與發布證據不刪、不搬，避免斷連結；新文件建立時請同步加到本索引對應分類。
 
-最後整理：2026-12-29（Asia/Taipei）
+最後整理：2027-01-01（Asia/Taipei）
 
 ## 快速查找
 
@@ -31,7 +31,10 @@
 - [project-settings.json](project-settings.json)
 - [site-audit-2026-11-12.md](site-audit-2026-11-12.md)
 
-## 法規查證與證據（277 份）
+## 法規查證與證據（279 份）
+
+- [constitutional-current-use-2027-01-01.json](constitutional-current-use-2027-01-01.json)
+- [legal-research-2027-01-01-p78.md](legal-research-2027-01-01-p78.md)
 
 - [P77法條速記33卡最終成果與逐卡範圍](legal-review-2026-12-28-p77-final.md)
 - [P77三批合併及全部原題／給分保護驗收](legal-review-2026-12-28-p77-final-audit.json)
@@ -445,7 +448,9 @@
 - [legal-verification.md](legal-verification.md)
 - [review-corrections-2026-11-16.json](review-corrections-2026-11-16.json)
 
-## 法規原文節錄（96 份）
+## 法規原文節錄（97 份）
+
+- [legal-sources/p78-2027-01-01-interpretations.json](legal-sources/p78-2027-01-01-interpretations.json)
 
 - [P77刑法生效、18點與6點完整原文及程序來源](legal-sources/p77-2026-12-28-lawcards-versions-procedures.json)
 
