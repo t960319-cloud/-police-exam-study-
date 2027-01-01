@@ -40,6 +40,13 @@ function productionRequest(url,method='GET'){
 let browser;let production;let succeeded=false;
 try{
  await ready(root+'/api/session',server);
+ // Warm both server routes before the browser's 15-second sync timeout starts.
+ // Cold Vite compilation can take longer and an aborted first record request
+ // leaves the local worker runner disconnected for the rest of the suite.
+ const warmRecords=await fetch(root+'/api/records',{headers:{'X-Study-User':'local-preview'},signal:AbortSignal.timeout(180000)});
+ assert.equal(warmRecords.status,200,'Local records route must be ready before browser startup');
+ const warmLegal=await fetch(root+'/api/legal-updates',{signal:AbortSignal.timeout(180000)});
+ assert.equal(warmLegal.status,200,'Local legal-updates route must be ready before browser startup');
  browser=await chromium.launch({...(process.env.STUDY_CHROMIUM_PATH?{executablePath:process.env.STUDY_CHROMIUM_PATH}:{}),headless:true,args:['--no-sandbox']});
  const context=await browser.newContext({viewport:{width:1280,height:900},acceptDownloads:true});const page=await context.newPage();page.setDefaultNavigationTimeout(180000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const queueEmpty=(page)=>page.waitForFunction(()=>{
